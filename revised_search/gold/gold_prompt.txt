@@ -1,0 +1,24 @@
+GOLD-SET MEMBERSHIP JUDGEMENT (independent recall test of a database search for a systematic review of LLM-agent systems)
+
+Decide for each record, from its title, year and abstract only, whether it is a member of the gold set, i.e. a work the database search should be able to retrieve.
+This is a test of retrieval recall, not a screening for the review, so the production-property criterion IC4 and the capability-only exclusion EC5 are NOT applied.
+Decision = include if, as far as the title and abstract show, the record meets IC1, IC2 and IC3 and none of EC1, EC2, EC3, EC4.
+Decision = exclude otherwise, with the single most relevant exclusion code (IC1, IC2, IC3 if an inclusion criterion fails, else EC1-EC4). When in doubt about a criterion the abstract cannot settle, prefer include.
+If no abstract is given, judge from the title alone under the same rule.
+Citation counts are not given.
+
+Criteria:
+IC1 | The study concerns an LLM-based agent system (an LLM that plans and acts through tools, memory, retrieval or other agents), or a component, serving infrastructure or evaluation method that such systems use
+IC2 | The study is primary research (method, system, benchmark or dataset, empirical study) or an official specification of a protocol or standard
+IC3 | The contribution is usable outside a single application domain (see the domain rule below)
+EC1 | Contribution specific to an application domain outside the general-purpose domains
+EC2 | Embodied, robotic, game or video agents whose contribution lies in perception or control
+EC3 | Secondary study (survey, review, systematization of knowledge, position or vision paper); used for citation chasing and positioning only
+EC4 | Not about agent systems or their components (model technical reports, properties of base LLMs, social or psychological behavior of LLMs)
+
+Domain rule (EC1): web browsing, graphical user interface (GUI) and operating-system control, mobile control, software engineering, office and enterprise workflows, and cloud and IT operations are general-purpose task domains. Studies whose contribution is specific to another domain (medicine, the natural sciences, mathematics, finance, law, education, hardware design, recommendation, telecommunications, offensive security, driving, robotics or games) are excluded under EC1.
+
+OUTPUT: one CSV line per record, in input order, with header  record,decision,reason
+ - decision is exactly include or exclude
+ - reason is IC for include, otherwise one of IC1, IC2, IC3, EC1, EC2, EC3, EC4
+ - every record in the batch gets exactly one line; do not skip or merge records

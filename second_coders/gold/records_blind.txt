@@ -1,0 +1,752 @@
+### G0015
+Title: Deep Research Bench: Evaluating AI Web Research Agents
+Year: 2025
+Abstract: [removed]
+
+### G0418
+Title: Testing and Understanding Erroneous Planning in LLM Agents through Synthesized User Inputs
+Year: 2024
+Abstract: [removed]
+
+### G0024
+Title: IntellAgent: A Multi-Agent Framework for Evaluating Conversational AI Systems
+Year: 2025
+Abstract: [removed]
+
+### G0020
+Title: Multi-Agent Risks from Advanced AI
+Year: 2025
+Abstract: [removed]
+
+### G0403
+Title: The Role of Multi-Agents in Digital Twin Implementation: Short Survey
+Year: 2024
+Abstract: [removed]
+
+### G0454
+Title: Self-Adaptive Large Language Model (LLM)-Based Multiagent Systems
+Year: 2023
+Abstract: [removed]
+
+### G0581
+Title: AI Governance and Accountability: An Analysis of Anthropic's Claude
+Year: 2024
+Abstract: [removed]
+
+### G0189
+Title: Misusing Tools in Large Language Models With Visual Adversarial Examples
+Year: 2023
+Abstract: [removed]
+
+### G0109
+Title: . Harbor: A framework for evaluating and optimizing agents and models in container environments
+Year: 2026
+Abstract: [removed]
+
+### G0537
+Title: The AI Agent Index
+Year: 2025
+Abstract: [removed]
+
+### G0570
+Title: Principal-Agent Reinforcement Learning: Orchestrating AI Agents with Contracts
+Year: 2024
+Abstract: [removed]
+
+### G0078
+Title: Memory Matters: The Need to Improve Long-Term Memory in LLM-Agents
+Year: 2024
+Abstract: [removed]
+
+### G0267
+Title: DeepAgent: A General Reasoning Agent with Scalable Toolsets
+Year: 2025
+Abstract: [removed]
+
+### G0145
+Title: JAILJUDGE: A Comprehensive Jailbreak Judge Benchmark with Multi-Agent Enhanced Explanation Evaluation Framework
+Year: 2024
+Abstract: [removed]
+
+### G0567
+Title: Future Trends and Technological Innovations of Private AI Deployment
+Year: 2024
+Abstract: [removed]
+
+### G0027
+Title: TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+Year: 2024
+Abstract: [removed]
+
+### G0412
+Title: MSADM: Large Language Model (LLM) Assisted End-to-End Network Health Management Based on Multi-Scale Semanticization
+Year: 2024
+Abstract: [removed]
+
+### G0448
+Title: Large AI Model Empowered Multimodal Semantic Communications
+Year: 2023
+Abstract: [removed]
+
+### G0401
+Title: All Too Human? Mapping and Mitigating the Risk from Anthropomorphic AI
+Year: 2024
+Abstract: [removed]
+
+### G0428
+Title: Cultural Commonsense Knowledge for Intercultural Dialogues
+Year: 2024
+Abstract: [removed]
+
+### G0342
+Title: IDEA: Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction
+Year: 2024
+Abstract: [removed]
+
+### G0235
+Title: Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents
+Year: 2025
+Abstract: [removed]
+
+### G0349
+Title: CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification
+Year: 2024
+Abstract: [removed]
+
+### G0099
+Title: Self-Instruct: Aligning Language Models with Self-Generated Instructions
+Year: 2022
+Abstract: [removed]
+
+### G0045
+Title: Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale
+Year: 2024
+Abstract: [removed]
+
+### G0193
+Title: Trustworthy LLMs: a Survey and Guideline for Evaluating Large Language Models' Alignment
+Year: 2023
+Abstract: [removed]
+
+### G0286
+Title: Where LLM Agents Fail and How They can Learn From Failures
+Year: 2025
+Abstract: [removed]
+
+### G0334
+Title: Titans: Learning to Memorize at Test Time
+Year: 2024
+Abstract: [removed]
+
+### G0539
+Title: Agentic AI: Autonomy, Accountability, and the Algorithmic Society
+Year: 2025
+Abstract: [removed]
+
+### G0588
+Title: An Early Categorization of Prompt Injection Attacks on Large Language Models
+Year: 2024
+Abstract: [removed]
+
+### G0196
+Title: Understanding Multi-Turn Toxic Behaviors in Open-Domain Chatbots
+Year: 2023
+Abstract: [removed]
+
+### G0525
+Title: Real AI Agents with Fake Memories: Fatal Context Manipulation Attacks on Web3 Agents
+Year: 2025
+Abstract: [removed]
+
+### G0391
+Title: Federated Domain Generalization with Data-free On-server Matching Gradient
+Year: 2025
+Abstract: [removed]
+
+### G0094
+Title: Gorilla: Large Language Model Connected with Massive APIs
+Year: 2023
+Abstract: [removed]
+
+### G0493
+Title: Explainable AI Based Diagnosis of Poisoning Attacks in Evolutionary Swarms
+Year: 2025
+Abstract: [removed]
+
+### G0441
+Title: Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks
+Year: 2023
+Abstract: [removed]
+
+### G0093
+Title: ToolAlpaca: Generalized Tool Learning for Language Models with 3000 Simulated Cases
+Year: 2023
+Abstract: [removed]
+
+### G0579
+Title: Can We Trust Embodied Agents? Exploring Backdoor Attacks against Embodied LLM-Based Decision-Making Systems
+Year: 2024
+Abstract: [removed]
+
+### G0011
+Title: Establishing Best Practices for Building Rigorous Agentic Benchmarks
+Year: 2025
+Abstract: [removed]
+
+### G0514
+Title: Adversarial Attacks on Agentic AI Systems: Mechanisms, Impacts, and Defense Strategies
+Year: 2025
+Abstract: [removed]
+
+### G0600
+Title: An EU landmark for AI governance
+Year: 2023
+Abstract: [removed]
+
+### G0599
+Title: Do agents dream of abiding by the rules?: Learning norms via behavioral exploration and sparse human supervision
+Year: 2023
+Abstract: [removed]
+
+### G0522
+Title: Decentralized AI at the Edge: Federated Learning, Quantum Optimization and IoT Scalability
+Year: 2025
+Abstract: [removed]
+
+### G0466
+Title: Harms from Increasingly Agentic Algorithmic Systems
+Year: 2023
+Abstract: [removed]
+
+### G0249
+Title: Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution
+Year: 2025
+Abstract: [removed]
+
+### G0072
+Title: WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?
+Year: 2024
+Abstract: [removed]
+
+### G0052
+Title: AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?
+Year: 2024
+Abstract: [removed]
+
+### G0361
+Title: Personalized Large Language Model Assistant with Evolving Conditional Memory
+Year: 2023
+Abstract: [removed]
+
+### G0501
+Title: Memorization and Knowledge Injection in Gated LLMs
+Year: 2025
+Abstract: [removed]
+
+### G0626
+Title: Exploring the Risks of General-Purpose AI: The Role of the Brain's Reward Mechanism and Nearsighted Goals in Processes of Decision-Makings
+Year: 2023
+Abstract: [removed]
+
+### G0060
+Title: SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents
+Year: 2024
+Abstract: [removed]
+
+### G0202
+Title: Tool Learning with Foundation Models
+Year: 2023
+Abstract: [removed]
+
+### G0138
+Title: Imprompter: Tricking LLM Agents into Improper Tool Use
+Year: 2024
+Abstract: [removed]
+
+### G0117
+Title: Langsmith
+Year: 2023
+Abstract: [removed]
+
+### G0530
+Title: The Rise of Agentic AI: Implications, Concerns, and the Path Forward
+Year: 2025
+Abstract: [removed]
+
+### G0100
+Title: Execution-Based Evaluation for Open-Domain Code Generation
+Year: 2022
+Abstract: [removed]
+
+### G0381
+Title: Uncertainty in Causality: A New Frontier
+Year: 2025
+Abstract: [removed]
+
+### G0212
+Title: Pandora:Detailedllmjailbreakingviacollaboratedphishingagentswithdecomposedreasoning
+Year: 2024
+Abstract: [removed]
+
+### G0194
+Title: Universal and Transferable Adversarial Attacks on Aligned Language Models
+Year: 2023
+Abstract: [removed]
+
+### G0610
+Title: Optimizing Security in IoT Ecosystems Using Hybrid Artificial Intelligence and Blockchain Models: A Scalable and Efficient Approach for Threat Detection
+Year: 2025
+Abstract: [removed]
+
+### G0279
+Title: ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory
+Year: 2025
+Abstract: [removed]
+
+### G0459
+Title: LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generative Fusion
+Year: 2023
+Abstract: [removed]
+
+### G0229
+Title: LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm
+Year: 2025
+Abstract: [removed]
+
+### G0243
+Title: From Personalization to Prejudice: Bias and Discrimination in Memory-Enhanced AI Agents for Recruitment
+Year: 2025
+Abstract: [removed]
+
+### G0477
+Title: 2024. Tool Learning with Foundation Models
+Year: 2024
+Abstract: [removed]
+
+### G0575
+Title: Position: Technical Research and Talent is Needed for Effective AI Governance
+Year: 2024
+Abstract: [removed]
+
+### G0549
+Title: Zero trust architecture and AI: A synergistic approach to next-generation cybersecurity frameworks
+Year: 2024
+Abstract: [removed]
+
+### G0484
+Title: Strategic Integration of Generative AI: Opportunities, Challenges, and Organizational Impacts
+Year: 2025
+Abstract: [removed]
+
+### G0195
+Title: (Ab)using Images and Sounds for Indirect Instruction Injection in Multi-Modal LLMs
+Year: 2023
+Abstract: [removed]
+
+### G0103
+Title: ReAct: Synergizing Reasoning and Acting in Language Models
+Year: 2022
+Abstract: [removed]
+
+### G0161
+Title: Is My Data in Your Retrieval Database? Membership Inference Attacks Against Retrieval Augmented Generation
+Year: 2024
+Abstract: [removed]
+
+### G0225
+Title: Pushing the Boundaries of Natural Reasoning: Interleaved Bonus from Formal-Logic Verification
+Year: 2026
+Abstract: [removed]
+
+### G0344
+Title: AriGraph: Learning Knowledge Graph World Models with Episodic Memory for LLM Agents
+Year: 2024
+Abstract: [removed]
+
+### G0578
+Title: AI Alignment with Changing and Influenceable Reward Functions
+Year: 2024
+Abstract: [removed]
+
+### G0211
+Title: RiskAwareBench: Towards Evaluating Physical Risk Awareness for High-level Planning of LLM-based Embodied Agents
+Year: 2024
+Abstract: [removed]
+
+### G0016
+Title: SWE-smith: Scaling Data for Software Engineering Agents
+Year: 2025
+Abstract: [removed]
+
+### G0003
+Title: MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers
+Year: 2026
+Abstract: [removed]
+
+### G0288
+Title: MemOrb: A Plug-and-Play Verbal-Reinforcement Memory Layer for E-Commerce Customer Service
+Year: 2025
+Abstract: [removed]
+
+### G0325
+Title: Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework for Implicit Reasoning
+Year: 2025
+Abstract: [removed]
+
+### G0326
+Title: Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs
+Year: 2025
+Abstract: [removed]
+
+### G0294
+Title: DeepMEL: A Multi-Agent Collaboration Framework for Multimodal Entity Linking
+Year: 2025
+Abstract: [removed]
+
+### G0087
+Title: MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback
+Year: 2023
+Abstract: [removed]
+
+### G0035
+Title: AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents
+Year: 2024
+Abstract: [removed]
+
+### G0523
+Title: AI-driven adaptive authentication for zero trust security architectures
+Year: 2025
+Abstract: [removed]
+
+### G0092
+Title: Mind2Web: Towards a Generalist Agent for the Web
+Year: 2023
+Abstract: [removed]
+
+### G0606
+Title: Making sense of the conceptual nonsense ‘trustworthy AI’
+Year: 2022
+Abstract: [removed]
+
+### G0532
+Title: Advancing innovation in financial stability: A comprehensive review of ai agent frameworks, challenges and applications
+Year: 2025
+Abstract: [removed]
+
+### G0168
+Title: Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack
+Year: 2024
+Abstract: [removed]
+
+### G0169
+Title: Enhancing Anomaly Detection in Financial Markets with an LLM-based Multi-Agent Framework
+Year: 2024
+Abstract: [removed]
+
+### G0608
+Title: NATIONAL RESILIENCE THROUGH AI-DRIVEN DATA ANALYTICS AND CYBERSECURITY FOR REAL-TIME CRISIS RESPONSE AND INFRASTRUCTURE PROTECTION
+Year: 2022
+Abstract: [removed]
+
+### G0410
+Title: Large Language Models Assume People are More Rational than We Really are
+Year: 2024
+Abstract: [removed]
+
+### G0314
+Title: Group-in-Group Policy Optimization for LLM Agent Training
+Year: 2025
+Abstract: [removed]
+
+### G0255
+Title: Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning
+Year: 2025
+Abstract: [removed]
+
+### G0247
+Title: VideoARM: Agentic Reasoning over Hierarchical Memory for Long-Form Video Understanding
+Year: 2025
+Abstract: [removed]
+
+### G0440
+Title: CompeteAI: Understanding the Competition Dynamics of Large Language Model-based Agents
+Year: 2023
+Abstract: [removed]
+
+### G0474
+Title: Chain-of-Experts: When LLMs Meet Complex Operations Research Problems
+Year: 2024
+Abstract: [removed]
+
+### G0009
+Title: ResearcherBench: Evaluating Deep AI Research Systems on the Frontiers of Scientific Inquiry
+Year: 2025
+Abstract: [removed]
+
+### G0039
+Title: SWE-Bench+: Enhanced Coding Benchmark for LLMs
+Year: 2024
+Abstract: [removed]
+
+### G0097
+Title: Reflexion: language agents with verbal reinforcement learning
+Year: 2023
+Abstract: [removed]
+
+### G0174
+Title: The Wolf Within: Covert Injection of Malice into MLLM Societies via an MLLM Operative
+Year: 2024
+Abstract: [removed]
+
+### G0223
+Title: M2A: Multimodal Memory Agent with Dual-Layer Hybrid Memory for Long-Term Personalized Interactions
+Year: 2026
+Abstract: [removed]
+
+### G0479
+Title: Are Emergent Abilities of Large Language Models a Mirage?
+Year: 2023
+Abstract: [removed]
+
+### G0293
+Title: HiPlan: Hierarchical Planning for LLM-Based Agents with Adaptive Global-Local Guidance
+Year: 2025
+Abstract: [removed]
+
+### G0165
+Title: Aligning LLM Agents by Learning Latent Preference from User Edits
+Year: 2024
+Abstract: [removed]
+
+### G0278
+Title: Enabling Personalized Long-term Interactions in LLM-based Agents through Persistent Memory and User Profiles
+Year: 2025
+Abstract: [removed]
+
+### G0251
+Title: Guided Self-Evolving LLMs with Minimal Human Supervision
+Year: 2025
+Abstract: [removed]
+
+### G0388
+Title: Exploring the opportunities and challenges of using large language models to represent institutional agency in land system modelling
+Year: 2025
+Abstract: [removed]
+
+
+### G0431
+Title: AutoAct: Automatic Agent Learning from Scratch for QA via Self-Planning
+Year: 2024
+Abstract: [removed]
+
+### G0309
+Title: WebChoreArena: Evaluating Web Browsing Agents on Realistic Tedious Web Tasks
+Year: 2025
+Abstract: [removed]
+
+### G0322
+Title: Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory
+Year: 2025
+Abstract: [removed]
+
+### G0091
+Title: RestGPT: Connecting Large Language Models with Real-World RESTful APIs
+Year: 2023
+Abstract: [removed]
+
+### G0290
+Title: REMI: A Novel Causal Schema Memory Architecture for Personalized Lifestyle Recommendation Agents
+Year: 2025
+Abstract: [removed]
+
+### G0246
+Title: Forgetful but Faithful: A Cognitive Memory Architecture and Benchmark for Privacy-Aware Generative Agents
+Year: 2025
+Abstract: [removed]
+
+### G0439
+Title: Enabling Synergistic Knowledge Sharing and Reasoning in Large Language Models with Collaborative Multi-Agents
+Year: 2023
+Abstract: [removed]
+
+### G0609
+Title: OECD Framework for the Classification of AI systems
+Year: 2022
+Abstract: [removed]
+
+### G0147
+Title: Enhancing LLM-based Autonomous Driving Agents to Mitigate Perception Attacks
+Year: 2024
+Abstract: [removed]
+
+### G0001
+Title: CUBE: A Standard for Unifying Agent Benchmarks
+Year: 2026
+Abstract: [removed]
+
+### G0017
+Title: BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents
+Year: 2025
+Abstract: [removed]
+
+### G0120
+Title: Safeguarding Decentralized Social Media: LLM Agents for Automating Community Rule Compliance
+Year: 2025
+Abstract: [removed]
+
+### G0452
+Title: Llama 2: Open Foundation and Fine-Tuned Chat Models
+Year: 2023
+Abstract: [removed]
+
+### G0423
+Title: Is this the real life? Is this just fantasy? The Misleading Success of Simulating Social Interactions With LLMs
+Year: 2024
+Abstract: [removed]
+
+### G0495
+Title: UserCentrix: An Agentic Memory-augmented AI Framework for Smart Spaces
+Year: 2025
+Abstract: [removed]
+
+### G0033
+Title: Agent-as-a-Judge: Evaluate Agents with Agents
+Year: 2024
+Abstract: [removed]
+
+### G0398
+Title: Evaluating Cultural and Social Awareness of LLM Web Agents
+Year: 2024
+Abstract: [removed]
+
+### G0544
+Title: Navigating ASEAN Region Artificial Intelligence (AI) Governance Readiness in Healthcare
+Year: 2025
+Abstract: [removed]
+
+### G0317
+Title: RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning
+Year: 2025
+Abstract: [removed]
+
+### G0481
+Title: AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges
+Year: 2025
+Abstract: [removed]
+
+### G0059
+Title: WebCanvas: Benchmarking Web Agents in Online Environments
+Year: 2024
+Abstract: [removed]
+
+### G0253
+Title: Agentic Learner with Grow-and-Refine Multimodal Semantic Memory
+Year: 2025
+Abstract: [removed]
+
+### G0050
+Title: ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities
+Year: 2024
+Abstract: [removed]
+
+### G0480
+Title: ViGPTQA - State-of-the-Art LLMs for Vietnamese Question Answering: System Overview, Core Models Training, and Evaluations
+Year: 2023
+Abstract: [removed]
+
+### G0548
+Title: Zero trust and AI: A synergistic approach to next-generation cyber threat mitigation
+Year: 2024
+Abstract: [removed]
+The research investigates the joint operation of AI and Zero Trust through AI security models that deliver elevated functionalities for automated processes, assessment, and data analysis. Real-world deployment of AI-based Zero Trust frameworks is assessed through three different industry sectors including financial, healthcare, and enterprise. The study reveals that AI decreases exposed areas, enhances security decisions, and continuously detects system vulnerabilities. This paper helps progress modern security frameworks because it demonstrates how AI functions as a basic component to develop advanced protective strategies against threats.
+
+### G0430
+Title: Meta-Prompting: Enhancing Language Models with Task-Agnostic Scaffolding
+Year: 2024
+Abstract: [removed]
+
+### G0585
+Title: Artificial Intelligence, Trust, and Perceptions of Agency
+Year: 2024
+Abstract: [removed]
+
+### G0238
+Title: Memory as Resonance: A Biomimetic Architecture for Infinite Context Memory on Ergodic Phonetic Manifolds
+Year: 2025
+Abstract: [removed]
+
+### G0187
+Title: Poisoning Retrieval Corpora by Injecting Adversarial Passages
+Year: 2023
+Abstract: [removed]
+
+### G0051
+Title: AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents
+Year: 2024
+Abstract: [removed]
+
+### G0298
+Title: GraphCogent: Mitigating LLMs' Working Memory Constraints via Multi-Agent Collaboration in Complex Graph Understanding
+Year: 2025
+Abstract: [removed]
+
+### G0444
+Title: A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration
+Year: 2023
+Abstract: [removed]
+
+### G0124
+Title: DemonAgent: Dynamically Encrypted Multi-Backdoor Implantation Attack on LLM-based Agent
+Year: 2025
+Abstract: [removed]
+
+### G0409
+Title: A Survey on Mixture of Experts in Large Language Models
+Year: 2024
+Abstract: [removed]
+
+### G0233
+Title: End-to-End Test-Time Training for Long Context
+Year: 2025
+Abstract: [removed]
+
+### G0627
+Title: Multi-agent Online Planning Architecture for Real-time Compliance
+Year: 2023
+Abstract: [removed]
+
+### G0171
+Title: InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents
+Year: 2024
+Abstract: [removed]
+
+### G0176
+Title: Leveraging the Context through Multi-Round Interactions for Jailbreaking Attacks
+Year: 2024
+Abstract: [removed]
+
+### G0541
+Title: A Hybrid Framework for Securing 5G-Enabled Healthcare Systems
+Year: 2025
+Abstract: [removed]
+
+### G0226
+Title: Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration
+Year: 2026
+Abstract: [removed]
+
+### G0046
+Title: SUPER: Evaluating Agents on Setting Up and Executing Tasks from Research Repositories
+Year: 2024
+Abstract: [removed]
+
+### G0141
+Title: Good Parenting is all you need - Multi-agentic LLM Hallucination Mitigation
+Year: 2024
+Abstract: [removed]
+
+### G0625
+Title: Exploring the Synergy of Generative and Distributed AI in Multi-agent Systems
+Year: 2023
+Abstract: [removed]
+

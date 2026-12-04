@@ -1,0 +1,628 @@
+gid	paperId	arxiv	doi	year	surveys	title
+G0001	e8e945d7d9bcd2bf454cbffb883c46884ce9b605	2603.15798	10.48550/arXiv.2603.15798	2026	evaluation	CUBE: A Standard for Unifying Agent Benchmarks
+G0002	a7729d9ef14fdbf69ed1a53a0c75a70407760ca5	2602.16313	10.48550/arXiv.2602.16313	2026	evaluation	MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks
+G0003	ca23c337b804f33f8a11f50edda785b8d6b860fa	2602.00933	10.48550/arXiv.2602.00933	2026	evaluation	MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers
+G0004	7c0e8d7d52de470b1f0bd3999f27ceb0d8fb9f0c	2601.18137	10.48550/arXiv.2601.18137	2026	evaluation	DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints
+G0005	f50ceb29f76b62dc70909327d8a5f84ed4584b2e	2510.25726	10.48550/arXiv.2510.25726	2025	evaluation	The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution
+G0006	4b83aa6340be8e0e59309d37ac4a3c9ae1ece14e	2509.16941	10.48550/arXiv.2509.16941	2025	evaluation	SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?
+G0007	565864b8d6d7198fbc4cbd7fdbc3c9e6a3525b43	2508.20033	10.48550/arXiv.2508.20033	2025	evaluation	DeepScholar-Bench: A Live Benchmark and Automated Evaluation for Generative Research Synthesis
+G0008	a1b1590452727b80805cf9c90d4a181856267794	2508.06600	10.48550/arXiv.2508.06600	2025	evaluation	BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent
+G0009	6c9288c709db52adf7df7a1e32df5683edbbdcc2	2507.16280	10.48550/arXiv.2507.16280	2025	evaluation	ResearcherBench: Evaluating Deep AI Research Systems on the Frontiers of Scientific Inquiry
+G0010	dc7c687809737422a7e2ce870ad55746675d60f2	2507.05257	10.48550/arXiv.2507.05257	2025	evaluation;memory	Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
+G0011	eeff713967bfd94da50e4cc8fda888b01f137e90	2507.02825	10.48550/arXiv.2507.02825	2025	evaluation	Establishing Best Practices for Building Rigorous Agentic Benchmarks
+G0012	87e0d4f6e4fb8c16d69c4444de7319d7698b1711	2506.21506	10.48550/arXiv.2506.21506	2025	evaluation	Mind2Web 2: Evaluating Agentic Search with Agent-as-a-Judge
+G0013	ccdd3d4ba73aa28c538960f8ac91deba61cd670f	2506.21605	10.48550/arXiv.2506.21605	2025	evaluation	MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
+G0014	cca73506ab839718879a49ccce389d33907aa053	2506.11763	10.48550/arXiv.2506.11763	2025	evaluation	DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents
+G0015	763880bd5e85de7d01492d05c37946fc3d6070ab	2506.06287	10.48550/arXiv.2506.06287	2025	evaluation	Deep Research Bench: Evaluating AI Web Research Agents
+G0016	cbdfe7c75676b6ba85f66bdffe162f5991d6f536	2504.21798	10.48550/arXiv.2504.21798	2025	evaluation	SWE-smith: Scaling Data for Software Engineering Agents
+G0017	41d1ea36a9af136efc42f3c85516d00cc1d13458	2504.12516	10.48550/arXiv.2504.12516	2025	evaluation	BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents
+G0018	e17d67990721add9597890e777cb337ef9a20973	2504.01382	10.48550/arXiv.2504.01382	2025	evaluation	An Illusion of Progress? Assessing the Current State of Web Agents
+G0019	a4f49ce748c51ff05df6a971caf3070f631998c7	2503.04957	10.48550/arXiv.2503.04957	2025	evaluation	SafeArena: Evaluating the Safety of Autonomous Web Agents
+G0020	4c1a51f7b4d97e93564e3a4728dc6ad2bd28e4b6	2502.14143	10.48550/arXiv.2502.14143	2025	evaluation;operations;security	Multi-Agent Risks from Advanced AI
+G0021	431b9e03d31a98ed424c5e4b2e3a5e5d570be96b	2502.12115	10.48550/arXiv.2502.12115	2025	evaluation	SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?
+G0022	1f35a15fe9df43d24ec6ea551ec6c9766c17eccf	2502.12110	10.48550/arXiv.2502.12110	2025	evaluation;memory	A-MEM: Agentic Memory for LLM Agents
+G0023	77fcd2d671765816172215ef3401e660df6162f1	2502.05352	10.48550/arXiv.2502.05352	2025	evaluation	ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks
+G0024	7f1bb453aab994967a93ac7a308f5fefb74d8b95	2501.11067	10.48550/arXiv.2501.11067	2025	evaluation	IntellAgent: A Multi-Agent Framework for Evaluating Conversational AI Systems
+G0025	3898d9cd946fd5bbc4ee50ce2a71834d9e2663fd	2501.10132	10.48550/arXiv.2501.10132	2025	evaluation	ComplexFuncBench: Exploring Multi-Step and Constrained Function Calling under Long-Context Scenario
+G0026	d3f0dc8ec576c9a1dcc31375bbbbfe65135609a1	2412.21139	10.48550/arXiv.2412.21139	2024	evaluation	Training Software Engineering Agents and Verifiers with SWE-Gym
+G0027	c13e8d0d00687e8fc04b4e263818abd451d8e4de	2412.14161	10.48550/arXiv.2412.14161	2024	evaluation	TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+G0028	cdee27ca18f11adae733aa9baf1b1377b864cfa1	2412.05467	10.48550/arXiv.2412.05467	2024	evaluation	The BrowserGym Ecosystem for Web Agent Research
+G0029	42c7be5306a6712dad85f182b78f0c199bc13c43	2412.02883	10.48550/arXiv.2412.02883	2024	evaluation	TDD-Bench Verified: Can LLMs Generate Tests for Issues Before They Get Resolved?
+G0030	ad04be174d549cf02a67140893da672ce395d53d	2411.05338	10.18653/v1/2024.emnlp-main.1163	2024	evaluation	SciDQA: A Deep Reading Comprehension Dataset over Scientific Papers
+G0031	0d73f0f5cfa58b96c023dd0dc1940faf3451c0ce	2411.02305	10.48550/arXiv.2411.02305	2024	evaluation	CRMArena: Understanding the Capacity of LLM Agents to Perform Professional CRM Tasks in Realistic Environments
+G0032	fc7e58340e84edf85023cac2894c51921ca8c501	2410.22394	10.48550/arXiv.2410.22394	2024	evaluation	AAAR-1.0: Assessing AI's Potential to Assist Research
+G0033	10d2842131634263b5a6875319ff53c0da6a7398	2410.10934	10.48550/arXiv.2410.10934	2024	evaluation;multiagent	Agent-as-a-Judge: Evaluate Agents with Agents
+G0034	fd48dc6b433cfcd220b6e769c6179d8ef6fcf862	2410.10813	10.48550/arXiv.2410.10813	2024	evaluation	LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory
+G0035	716c6f6a6e653bebfa676402b887fe2927e06c73	2410.09024	10.48550/arXiv.2410.09024	2024	evaluation;security	AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents
+G0036	3b0acd330d789d2cc71e5b76a2595770b1ef4795	2410.09207	10.48550/arXiv.2410.09207	2024	evaluation	P-FOLIO: Evaluating and Improving Logical Reasoning with Abundant Human-Written Reasoning Chains
+G0037	6c020342b9310c54956fc1e78945f0887a3a4b28	2410.06703	10.48550/arXiv.2410.06703	2024	evaluation	ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents
+G0038	7c44b7fdcec2e517799f6c54f6ba42bf1a89d2e6	2410.07095	10.48550/arXiv.2410.07095	2024	evaluation	MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering
+G0039	05f4f076a8f277f46dff9b6abc3feff1fcf31ff5	2410.06992	10.48550/arXiv.2410.06992	2024	evaluation	SWE-Bench+: Enhanced Coding Benchmark for LLMs
+G0040	7bee11da995d968394477a66e78aaab9721ecdf7	2410.05669	10.48550/arXiv.2410.05669	2024	evaluation	ACPBench: Reasoning about Action, Change, and Planning
+G0041	1d59c7a29723aa56271ff0252b79fb378655cf21	2410.03859	10.48550/arXiv.2410.03859	2024	evaluation	SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?
+G0042	5ede8629a48b2eb07dd61c4779b82a17e33b01b5	2409.15934	10.48550/arXiv.2409.15934	2024	evaluation	Automated test generation to evaluate tool-augmented LLMs as conversational AI agents
+G0043	3dc95c974f19fc305c56ec8a39382308612a37b5	2409.14908	10.1109/ICRA55743.2025.11128047	2024	evaluation	KARMA: Augmenting Embodied AI Agents with Long-and-Short Term Memory Systems
+G0044	4c913d59d150fe7581386b87dfd9f90448a9adee	2409.11363	10.48550/arXiv.2409.11363	2024	evaluation;operations	CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark
+G0045	39c5b07079e3b92aca9629d7cce694f276b9d9c6	2409.08264	10.48550/arXiv.2409.08264	2024	evaluation	Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale
+G0046	053ef8299988680d47df36224bfccffc817472f1	2409.07440	10.48550/arXiv.2409.07440	2024	evaluation	SUPER: Evaluating Agents on Setting Up and Executing Tasks from Research Repositories
+G0047	110f5dc6d5bfe67138d64c261d6851c727021d1f	2409.04109		2024	evaluation	Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers
+G0048	5fc3ea3384d924e344f786fc03d132b3022dc701	2409.03797	10.48550/arXiv.2409.03797	2024	evaluation	NESTFUL: A Benchmark for Evaluating LLMs on Nested Sequences of API Calls
+G0049	352f843fa870125922d1c6978169f4c68c712a0c	2408.14354	10.48550/arXiv.2408.14354	2024	evaluation	SWE-bench-java: A GitHub Issue Resolving Benchmark for Java
+G0050	7738e909d563d84fbd4ab5cb6aacf62c84fe2ab9	2408.04682	10.48550/arXiv.2408.04682	2024	evaluation	ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities
+G0051	19430ba54cc873dc5061bb53601fc576486d5a3c	2407.18901	10.48550/arXiv.2407.18901	2024	evaluation	AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents
+G0052	2026c795a2c0ea07d860bc01843c01f02ed16faf	2407.15711	10.48550/arXiv.2407.15711	2024	evaluation	AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?
+G0053	5bf3ea7b0825424c3c01e48e8fcd8215c950677e	2407.13168	10.48550/arXiv.2407.13168	2024	evaluation	SciCode: A Research Coding Benchmark Curated by Scientists
+G0054	2a87cbb8179f537dc1fa811b83e0b06323223c1f	2407.10362	10.48550/arXiv.2407.10362	2024	evaluation	LAB-Bench: Measuring Capabilities of Language Models for Biology Research
+G0055	be57ec6664b5600810c534f7cc50a9325e9d4f3f	2407.05291	10.48550/arXiv.2407.05291	2024	evaluation	WorkArena++: Towards Compositional Planning and Reasoning-based Common Knowledge Work Tasks
+G0056	ae50c8e255ba55bdbbb05ea470aa63437534438e	2407.01489	10.48550/arXiv.2407.01489	2024	evaluation	Agentless: Demystifying LLM-based Software Engineering Agents
+G0057	264c5cea78011bbadd1757f6a81d65edafc8fdd2	2406.18518	10.48550/arXiv.2406.18518	2024	evaluation	APIGen: Automated Pipeline for Generating Verifiable and Diverse Function-Calling Datasets
+G0058	b49707c75c9f29ea020111e7a6f3af28c7061729	2406.14884	10.48550/arXiv.2406.14884	2024	evaluation	FlowBench: Revisiting and Benchmarking Workflow-Guided Planning for LLM-based Agents
+G0059	6e16277781f81a492b9bdf8ac42559bd8499f724	2406.12373	10.48550/arXiv.2406.12373	2024	evaluation	WebCanvas: Benchmarking Web Agents in Online Environments
+G0060	81f16a255718a9750e450c1d3738647b3bafa9e1	2406.12952	10.52202/079017-2601	2024	evaluation	SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents
+G0061	70aa016c1f68fd5c0261f26ad20017b8307650af	2406.12045	10.48550/arXiv.2406.12045	2024	evaluation	τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
+G0062	47e6256ee02710c7698f49a0360718d561972e40	2406.10400		2024	evaluation	Self-Reflection Makes Large Language Models Safer, Less Biased, and Ideologically Neutral
+G0063	793a791fa20fe3552c1ebad0ec90c0336ada1183	2406.08747	10.48550/arXiv.2406.08747	2024	evaluation;memory	StreamBench: Towards Benchmarking Continuous Improvement of Language Agents
+G0064	71303f1c03a56694d983b1c0230b432714243ba2	2406.07835	10.48550/arXiv.2406.07835	2024	evaluation	SciRIFF: A Resource to Enhance Language Model Instruction-Following over Scientific Literature
+G0065	e366b47c98cb922d7d5b536ca776dde8333b4bdc	2406.06769	10.48550/arXiv.2406.06769	2024	evaluation	DISCOVERYWORLD: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents
+G0066	4d5a40b8bb058330e9ff689966394f2a9e9f5964	2406.04520	10.48550/arXiv.2406.04520	2024	evaluation	NATURAL PLAN: Benchmarking LLMs on Natural Language Planning
+G0067	4636c68fe1fa65c311c38f72b9f7d2f72b4891dc	2405.20477	10.48550/arXiv.2405.20477	2024	evaluation	Automated Focused Feedback Generation for Scientific Writing Assistance
+G0068	94e17ccf5f999689788ba072d8fafa42fe073333	2405.08355	10.48550/arXiv.2405.08355	2024	evaluation	Seal-Tools: Self-Instruct Tool Learning Dataset for Agent Tuning and Detailed Benchmark
+G0069	34fc623e43f60b73827f4d0259013b96aeddfe6f	2404.09992	10.48550/arXiv.2404.09992	2024	evaluation	MMInA: Benchmarking Multihop Multimodal Internet Agents
+G0070	ff3e4f7c2481fb6df539f02be5945235101cbc19	2404.07972	10.48550/arXiv.2404.07972	2024	evaluation	OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments
+G0071	afe0998d191f3ea8490c7df100a3ffc5dcc62c5e	2403.07974	10.48550/arXiv.2403.07974	2024	evaluation	LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code
+G0072	fa96417f8766568ba570088513940bbf14e3b356	2403.07718	10.48550/arXiv.2403.07718	2024	evaluation	WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?
+G0073	0bf3a1867f7245b8a702093901c66b08b518eafc	2402.17753	10.48550/arXiv.2402.17753	2024	evaluation;memory	Evaluating Very Long-Term Conversational Memory of LLM Agents
+G0074	c7d35995a9a4d49011cf47f130535e1391ebeebc	2402.17553	10.48550/arXiv.2402.17553	2024	evaluation	OmniACT: A Dataset and Benchmark for Enabling Multimodal Generalist Autonomous Agents for Desktop and Web
+G0075	45ea1b47195d3d381e4b08f8cc0be3568c780ea9	2402.15491	10.48550/arXiv.2402.15491	2024	evaluation	API-BLEND: A Comprehensive Corpora for Training and Benchmarking API LLMs
+G0076	ce0d07a82ec152258d9ebf2496a16a6737cf89f6	2402.09727	10.48550/arXiv.2402.09727	2024	evaluation	A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts
+G0077	4dd1b575a6ac74bfe9fab2e40c2cf1567c82fc6e	2402.05930	10.48550/arXiv.2402.05930	2024	evaluation	WebLINX: Real-World Website Navigation with Multi-Turn Dialogue
+G0078	a0ca8fff30c8d13c32a8da839e3adf335db86b32		10.1609/aaaiss.v2i1.27688	2024	evaluation;multiagent	Memory Matters: The Need to Improve Long-Term Memory in LLM-Agents
+G0079	592ac35991e583fc37c26ee6659d2deb85142ad9	2312.11970	10.1057/s41599-024-03611-3	2023	evaluation;multiagent	Large language models empowered agent-based modeling and simulation: a survey and perspectives
+G0080	a9089c4c60cea551c724b66420632651fa25455b	2312.06853	10.48550/arXiv.2312.06853	2023	evaluation	LLF-Bench: Benchmark for Interactive Learning from Language Feedback
+G0081	ab8169d6e4dfabfe7c30ebec1bb871bf3e1551cd	2311.12983	10.48550/arXiv.2311.12983	2023	evaluation	GAIA: a benchmark for General AI Assistants
+G0082	743ef29a9406c44c835684c7755d423d6ca0b663	2310.16049	10.48550/arXiv.2310.16049	2023	evaluation	MuSR: Testing the Limits of Chain-of-thought with Multistep Soft Reasoning
+G0083	908dad62c0e43d80e3e3cb3c0402f7c71c70499c	2310.08560	10.48550/arXiv.2310.08560	2023	evaluation;memory	MemGPT: Towards LLMs as Operating Systems
+G0084	94a5f96308729e31c1ffbc0f0618db87795092fe	2310.06770	10.48550/arXiv.2310.06770	2023	evaluation	SWE-bench: Can Language Models Resolve Real-World GitHub Issues?
+G0085	6d4bacb69923e1e94fb4de468b939ce6db32fb51	2310.01798	10.48550/arXiv.2310.01798	2023	evaluation;memory	Large Language Models Cannot Self-Correct Reasoning Yet
+G0086	0a893657e00fe8ecfadcc65c63bf293e70cb1564	2309.15817	10.48550/arXiv.2309.15817	2023	evaluation;security	Identifying the Risks of LM Agents with an LM-Emulated Sandbox
+G0087	12b233752c7097ea6525622bed238ae2d2193c5a	2309.10691	10.48550/arXiv.2309.10691	2023	evaluation	MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback
+G0088	28c6ac721f54544162865f41c5692e70d61bccab	2308.11432	10.1007/s11704-024-40231-1	2023	evaluation;memory;security	A survey on large language model based autonomous agents
+G0089	0bfc804e31eecfd77f45e4ee7f4d629fffdcd628	2307.16789	10.48550/arXiv.2307.16789	2023	evaluation;memory	ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs
+G0090	1733eb7792f7a43dd21f51f4d1017a1bffd217b5	2307.03172	10.1162/tacl_a_00638	2023	evaluation	Lost in the Middle: How Language Models Use Long Contexts
+G0091	ed30969f0e4811473144ffe83c1baa6d54f02202	2306.06624		2023	evaluation	RestGPT: Connecting Large Language Models with Real-World RESTful APIs
+G0092	58f8925a8b87054ad0635a6398a7fe24935b1604	2306.06070	10.48550/arXiv.2306.06070	2023	evaluation	Mind2Web: Towards a Generalist Agent for the Web
+G0093	455866ca838f356b53a7e3e5b344834f9e93dbbc	2306.05301	10.48550/arXiv.2306.05301	2023	evaluation	ToolAlpaca: Generalized Tool Learning for Language Models with 3000 Simulated Cases
+G0094	7d8905a1fd288068f12c8347caeabefd36d0dd6c	2305.15334	10.52202/079017-4020	2023	evaluation;multiagent	Gorilla: Large Language Model Connected with Massive APIs
+G0095	68c834c19cd126bbd6d25a3572d7205cfed76271	2304.06364	10.48550/arXiv.2304.06364	2023	evaluation	AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models
+G0096	5278a8eb2ba2429d4029745caf4e661080073c81	2304.03442	10.1145/3586183.3606763	2023	evaluation	Generative Agents: Interactive Simulacra of Human Behavior
+G0097	0671fd553dd670a4e820553a974bc48040ba0819	2303.11366	10.52202/075280-0377	2023	evaluation;memory;multiagent	Reflexion: language agents with verbal reinforcement learning
+G0098	53d128ea815bcc0526856eb5a9c42cc977cb36a7	2302.04761	10.48550/arXiv.2302.04761	2023	evaluation	Toolformer: Language Models Can Teach Themselves to Use Tools
+G0099	e65b346d442e9962a4276dc1c1af2956d9d5f1eb	2212.10560	10.48550/arXiv.2212.10560	2022	evaluation	Self-Instruct: Aligning Language Models with Self-Generated Instructions
+G0100	1bed34f2c23b97fd18de359cf62cd92b3ba612c3	2212.10481	10.48550/arXiv.2212.10481	2022	evaluation	Execution-Based Evaluation for Open-Domain Code Generation
+G0101	8a4fc5f00cd4aca61e148e46a2125c3a406719f1	2211.11501	10.48550/arXiv.2211.11501	2022	evaluation	DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation
+G0102	663a41c866d49ce052801fbc88947d39764cad29	2210.09261	10.48550/arXiv.2210.09261	2022	evaluation	Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them
+G0103	99832586d55f540f603637e458a292406a0ed75d	2210.03629		2022	evaluation;memory	ReAct: Synergizing Reasoning and Acting in Language Models
+G0104	d3135733aa39dec20ce72aa138589dda27c8406d	2209.09513	10.48550/arXiv.2209.09513	2022	evaluation	Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering
+G0105	23525374cfd3af714f3ffb7a203b1ef3253333fe	2207.01206	10.48550/arXiv.2207.01206	2022	evaluation	WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents
+G0106	e850d4c0dad3aee3b8b40be5e5d5e5c31354d8cc	2206.10498	10.52202/075280-1693	2022	evaluation	PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change
+G0107	1bcde55995a957b3e8a595d536b816cb8989cf1d	2205.00445	10.48550/arXiv.2205.00445	2022	evaluation	MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning
+G0108	0e41fd22d483047bd8fdb1757d90c7702493567e	2203.07540	10.48550/arXiv.2203.07540	2022	evaluation	ScienceWorld: Is your Agent Smarter than a 5th Grader?
+G0109				2026	evaluation	. Harbor: A framework for evaluating and optimizing agents and models in container environments
+G0110	f15f2fa356b48abd7689f3f6ab7889ef22eca3a8			2025	evaluation	ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery
+G0111				2025	evaluation	Agentevals: Evaluating agent trajectories
+G0112				2025	evaluation	. Mastering multi-agent evaluation systems in 2025
+G0113	f554b22d2ccf786a6d61d5858f43024ba9115e15		10.48550/arXiv.2401.13649	2024	evaluation	VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks
+G0114	4b6257e67ec0c353e0b52db0ceba007cd2663668		10.18653/v1/2024.emnlp-main.940	2024	evaluation	LLM-Evolve: Evaluation for LLM’s Evolving Capability on Benchmarks
+G0115	9e2ac7b3bb5601739a5b94aef7359b86a02de008		10.48550/arXiv.2410.16270	2024	evaluation	Reflection-Bench: probing AI intelligence with reflection
+G0116				2024	evaluation	Introducing the model context protocol
+G0117				2023	evaluation	Langsmith
+G0118	616b2749a11ba82c9563eaa8de7de52c849b7de2			2023	evaluation	QASA: Advanced Question Answering on Scientific Articles
+G0119				2023	evaluation	Weights&Biases
+G0120	0176b635a232eeebda6314c56a911c974d77c8a8		10.1016/j.osnem.2025.100319	2025	security	Safeguarding Decentralized Social Media: LLM Agents for Automating Community Rule Compliance
+G0121	f7e1497f82ca6ff0f85ffc3305684adc97756c8f		10.53941/tai.2025.100003	2025	security	A Survey on Backdoor Threats in Large Language Models (LLMs): Attacks, Defenses, and Evaluation Methods
+G0122	a5e0b705c5346e6b3018050c7a3b851b5efc5258	2503.04392	10.48550/arXiv.2503.04392	2025	security	AgentSafe: Safeguarding Large Language Model-based Multi-agent Systems via Hierarchical Data Management
+G0123	4669474df8ee4985a95c43c0ee54d621c0a639e1	2502.14847	10.48550/arXiv.2502.14847	2025	security	Red-Teaming LLM Multi-Agent Systems via Communication Attacks
+G0124	7df6c899cc46514464749bbe33acc51a57cec1d6	2502.12575	10.48550/arXiv.2502.12575	2025	security	DemonAgent: Dynamically Encrypted Multi-Backdoor Implantation Attack on LLM-based Agent
+G0125	579e5f66246a4be83ea52e35b17194f1e17feb72	2502.11358	10.48550/arXiv.2502.11358	2025	security	Mimicking the Familiar: Dynamic Command Generation for Information Theft Attacks in LLM Tool-Learning System
+G0126	4cbf9ea9454039407b244e8d519918e6f85e85d7	2502.09809	10.48550/arXiv.2502.09809	2025	security	AgentGuard: Repurposing Agentic Orchestrator for Safety Evaluation of Tool Orchestration
+G0127	574dfb5c08f0d6a0ca1adf4b9c0bfea7b8f48695	2502.08586	10.48550/arXiv.2502.08586	2025	security	Commercial LLM Agents Are Already Vulnerable to Simple Yet Dangerous Attacks
+G0128	229801e07e4c9706d2f3802cd8b79415f8c58a40	2502.07373	10.48550/arXiv.2502.07373	2025	security	EvoFlow: Evolving Diverse Agentic Workflows On The Fly
+G0129	2e97ac7a6e5f6032f93fc05e6d51ebad4a9f36bf	2502.05224	10.48550/arXiv.2502.05224	2025	security	A Survey on Backdoor Threats in Large Language Models (LLMs): Attacks, Defenses, and Evaluations
+G0130	01f257a840d271d766d741f911bb1078240fbbdf	2502.04180	10.48550/arXiv.2502.04180	2025	security	Multi-agent Architecture Search via Agentic Supernet
+G0131	5d70c13af72d35af52a897a08baef7e82064f762	2501.01593	10.1109/TCCN.2026.3706546	2025	security	BLAST: A Stealthy Backdoor Leverage Attack Against Cooperative Multi-Agent Deep Reinforcement Learning-Based Systems
+G0132	7d11400eeb317ebee278f49e108226a4f8555dda	2412.14470	10.48550/arXiv.2412.14470	2024	security	Agent-SafetyBench: Evaluating the Safety of LLM Agents
+G0133	cc62dfdc347925109b6923f35f7467b9d78f6662	2411.07781	10.48550/arXiv.2411.07781	2024	security	RedCode: Risky Code Execution and Generation Benchmark for Code Agents
+G0134	b6854abdbf539b126751326d8347d6c0f038ebbb	2411.03814	10.48550/arXiv.2411.03814	2024	security	MRJ-Agent: An Effective Jailbreak Agent for Multi-Round Dialogue
+G0135	f01dc983b6bf4218d602c8bc693636dce71825aa	2411.01344		2024	security	Privacy Leakage Overshadowed by Views of AI: A Study on Human Oversight of Privacy in Language Model Agent
+G0136	f3572b73494a2e26bec6b5bdce49056829d87449		10.1177/01655515241284046	2024	security	AI- and LLM-driven search tools: A paradigm shift in information access for education and research
+G0137	676249718345ab1e716d0a789084c085cab576c7	2410.22284	10.48550/arXiv.2410.22284	2024	security	Embedding-based classifiers can detect prompt injection attacks
+G0138	7c834a7ba43a2b5067817426939c362eb06fdb2a	2410.14923	10.48550/arXiv.2410.14923	2024	security	Imprompter: Tricking LLM Agents into Improper Tool Use
+G0139	857f1f2029fdcf655d35113b7fb3f49d0faa4e86	2410.14931	10.48550/arXiv.2410.14931	2024	security	"""Ghost of the past"": identifying and resolving privacy leakage from LLM's memory through proactive user interaction"
+G0140	c624f2a53673375966e444160a02e7e6529f999c	2410.14209	10.1109/TSE.2026.3667895	2024	security	Agents4PLC: Automating Closed-Loop PLC Code Generation and Verification in Industrial Control Systems Using LLM-Based Agents
+G0141	42c3b85fa9c0eac94a591bd1ec0dcb87feaaff85	2410.14262	10.48550/arXiv.2410.14262	2024	security	Good Parenting is all you need - Multi-agentic LLM Hallucination Mitigation
+G0142	dec1065e94c00bc89d73056428c502500347ce30	2410.11906	10.48550/arXiv.2410.11906	2024	security	Empowering Users in Digital Privacy Management through Interactive LLM-Based Agents
+G0143	0d57a75e910ff4161da920f49a99ae703f947c61	2410.09040	10.48550/arXiv.2410.09040	2024	security	AttnGCG: Enhancing Jailbreaking Attacks on LLMs with Attention Manipulation
+G0144	73bb64ec0f1541e58e668845334f14c58d5f79a6	2410.13886	10.48550/arXiv.2410.13886	2024	security	Refusal-Trained LLMs Are Easily Jailbroken As Browser Agents
+G0145	5f0913ff752271bdb958b73e13f6b46577554379	2410.12855	10.48550/arXiv.2410.12855	2024	security	JAILJUDGE: A Comprehensive Jailbreak Judge Benchmark with Multi-Agent Enhanced Explanation Evaluation Framework
+G0146	5f4efbe3aae1d8f44ceab1da257ae685d6beb00b	2410.02644	10.48550/arXiv.2410.02644	2024	security	Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents
+G0147	642171f0d019c60115963d8100a0cdd47c345c49	2409.14488	10.48550/arXiv.2409.14488	2024	security	Enhancing LLM-based Autonomous Driving Agents to Mitigate Perception Attacks
+G0148	d6db93cd4b471c319d46da49ce812925763bea0b	2409.17275	10.48550/arXiv.2409.17275	2024	security	On the Vulnerability of Applying Retrieval-Augmented Generation within Knowledge-Intensive Application Domains
+G0149	6c95608b50d360fc9b2043d5caf89ce804ed5696	2409.00138	10.48550/arXiv.2409.00138	2024	security	PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action
+G0150	697d0dc56b6405d8d0f86e0421c09c03c62aa5b7	2408.11006	10.1609/aaai.v39i22.34537	2024	security	Security Attacks on LLM-based Code Completion Tools
+G0151	46aa99ae2fcbe2437f7469d9d45d05450e219080	2407.19354	10.1145/3773080	2024	security	The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies
+G0152	da4df70c7309af93adc39d064e698cb326ac9bee	2407.16667	10.48550/arXiv.2407.16667	2024	security	RedAgent: Red Teaming Large Language Models with Context-aware Autonomous Language Agent
+G0153	b6948a9e8b3eec5a56a80c69727154fcd7ececce	2407.12784	10.48550/arXiv.2407.12784	2024	security	AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases
+G0154	3d814347e382fc3fcc071876744f139d2c101be7	2407.07791	10.1007/s11432-024-4663-2	2024	security	Flooding spread of manipulated knowledge in LLM-based multi-agent communities
+G0155	e35391872b0170d8f845b9aff3440efbefd0bb02		10.1145/3674399.3674445	2024	security	BlockAgents: Towards Byzantine-Robust LLM-Based Multi-Agent Coordination via Blockchain
+G0156	5e3f005121336f8a3cfda3573cbff7ab3370a448	2407.04151		2024	security	Securing Multi-turn Conversational Language Models From Distributed Backdoor Triggers
+G0157	885bc1bf9dbe546ae9aaca7000b595688eda8d96	2406.14711	10.48550/arXiv.2406.14711	2024	security	MultiAgent Collaboration Attack: Investigating Adversarial Attacks in Large Language Model Collaborations via Debate
+G0158	cf95279b1da9de1aad9e7c651f5048f69af295ed	2406.13352	10.48550/arXiv.2406.13352	2024	security	AgentDojo: A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents
+G0159	2fd69fa8ebbcbdf23f3ca6dff00706df5719a156	2406.09187		2024	security	GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning
+G0160	3c7de2b2d9092e7ac7503067bdb708235f0bd91f	2406.01364	10.48550/arXiv.2406.01364	2024	security	BELLS: A Framework Towards Future Proof Benchmarks for the Evaluation of LLM Safeguards
+G0161	21dc5aa608721f7e8a09e7dd9de8e48a71d9f0c9	2405.20446	10.5220/0013108300003899	2024	security	Is My Data in Your Retrieval Database? Membership Inference Attacks Against Retrieval Augmented Generation
+G0162	f8ff20a083234ae5e8b560babb97a0bb771bec25	2405.19795	10.18653/v1/2024.emnlp-industry.99	2024	security	SLM as Guardian: Pioneering AI Safety with Small Language Model
+G0163	55733b7cc42fd269a361d88822d28c04ef569727	2405.20770		2024	security	Large Language Model Sentinel: LLM Agent for Adversarial Purification
+G0164	0d53dcd8ebe1dd44b43c71bbfbe9076b4ed12dd8	2404.16251		2024	security	Prompt Leakage effect and defense strategies for multi-turn LLM interactions
+G0165	fa018aa098c28bd694b316ddf7e213641e7f86ad	2404.15269	10.48550/arXiv.2404.15269	2024	security	Aligning LLM Agents by Learning Latent Preference from User Edits
+G0166	038cf7f6b8fc781d3b74fe2cfe6db2bf35908a37	2404.13948	10.48550/arXiv.2404.13948	2024	security	Typos that Broke the RAG's Back: Genetic Attack on RAG Pipeline by Simulating Documents in the Wild via Low-level Perturbations
+G0167	b6ab16c8eade03a39830493071d99fc48a736fac	2404.13501	10.1145/3748302	2024	memory;multiagent;security	A Survey on the Memory Mechanism of Large Language Model-based Agents
+G0168	2c4d2d889a1f0ff9598de829a001df11a95d3294	2404.01833	10.48550/arXiv.2404.01833	2024	security	Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack
+G0169	a4d33353dfdc546d499726c87456bf5dfc0e7bf2	2403.19735		2024	security	Enhancing Anomaly Detection in Financial Markets with an LLM-based Multi-Agent Framework
+G0170	e56f14ced9f7ce344ed14bdcb46860ccac72ac83	2403.17710	10.1145/3658644.3690291	2024	security	Optimization-based Prompt Injection Attack to LLM-as-a-Judge
+G0171	c8eee9766f0968e8f1b1be0731bc70b85be0ac97	2403.02691	10.48550/arXiv.2403.02691	2024	operations;security	InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents
+G0172	8ba57771dd6345821a0cbe83c4c7eb50f66b7b65	2403.04783	10.48550/arXiv.2403.04783	2024	security	AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks
+G0173	ea89b058ce619ed16d4de633126b02a8179457c8	2402.16893	10.48550/arXiv.2402.16893	2024	security	The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)
+G0174	d42c94924fb0117e4fdb746c21071a950c2eb83a	2402.14859	10.48550/arXiv.2402.14859	2024	security	The Wolf Within: Covert Injection of Malice into MLLM Societies via an MLLM Operative
+G0175	072d387ad3436f97bce984066c53c1b2e77b1ad9	2402.11208	10.48550/arXiv.2402.11208	2024	security	Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
+G0176	1b95053af03b5a06809a4967c6cf5ca137bbcde4	2402.09177	10.48550/arXiv.2402.09177	2024	security	Leveraging the Context through Multi-Round Interactions for Jailbreaking Attacks
+G0177	b0ada492ba48e85016cbbfd95ec7180fb7e79648	2402.08567	10.48550/arXiv.2402.08567	2024	security	Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast
+G0178	f5e7e22036c3fe7d6660eee90642f716c3b303f5	2402.06363	10.48550/arXiv.2402.06363	2024	security	StruQ: Defending Against Prompt Injection with Structured Queries
+G0179	c8bbce2bd2357932f03a0ae9c96b7b24845af9c2	2402.07939	10.48550/arXiv.2402.07939	2024	security	UFO: A UI-Focused Agent for Windows OS Interaction
+G0180	e3d317fca93654ffb4af005aea35b9d42441fe38	2402.06664	10.48550/arXiv.2402.06664	2024	security	LLM Agents can Autonomously Hack Websites
+G0181	c9db4ccaf91d0d2e44cb6c6b5b77e25b887739c8	2402.01586	10.18653/v1/2024.findings-emnlp.585	2024	security	TrustAgent: Towards Safe and Trustworthy LLM-based Agents
+G0182	684ede7013b3d844dae13090350a5c27b196727f	2401.11880	10.48550/arXiv.2401.11880	2024	multiagent;security	PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety
+G0183	0e0ea3593dda3039cb93d2ec795a87420006ec08	2401.10019	10.48550/arXiv.2401.10019	2024	security	R-Judge: Benchmarking Safety Risk Awareness for LLM Agents
+G0184	38d2f3ea8fc0736a2058d3b1a12daf325ec3f457	2401.05998	10.48550/arXiv.2401.05998	2024	security	Combating Adversarial Attacks with Multi-Agent Debate
+G0185	06d860a5bbb99a4eafdbbb2d5f6aa8dd5fd32cf4	2401.05459	10.48550/arXiv.2401.05459	2024	security	Personal LLM Agents: Insights and Survey about the Capability, Efficiency and Security
+G0186	425f1edd88fe3539c40ddd93c3e07c95de67ba00	2311.16714	10.1109/CVPR52733.2024.02482	2023	security	Embodied Multi-Modal Agent trained by an LLM from a Parallel TextWorld
+G0187	e3a49a110801fd961db887f8af1239cc79b55a5b	2310.19156	10.48550/arXiv.2310.19156	2023	security	Poisoning Retrieval Corpora by Injecting Adversarial Passages
+G0188	d4c4f46b63e4812f0268d99b6528aa6a0c404377	2310.06816	10.48550/arXiv.2310.06816	2023	security	Text Embeddings Reveal (Almost) As Much As Text
+G0189	ac5b4df0e398ca48388330ac5c795b6fe708793c	2310.03185	10.48550/arXiv.2310.03185	2023	security	Misusing Tools in Large Language Models With Visual Adversarial Examples
+G0190	ee2e0077ec46704f2cb930958c9bf3739a904227	2309.09919	10.1109/ICRA57147.2024.10611447	2023	security	Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents
+G0191	1ab91d6ac7afc1a0121487a9089fa70edc1634d4	2309.02705	10.48550/arXiv.2309.02705	2023	security	Certifying LLM Safety against Adversarial Prompting
+G0192	ec58a564fdda29e6a9a0a7bab5eeb4c290f716d7	2308.07201	10.48550/arXiv.2308.07201	2023	multiagent;security	ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate
+G0193	7142e920b6b9355d9cbacc9450818f912eca138e	2308.05374	10.48550/arXiv.2308.05374	2023	security	Trustworthy LLMs: a Survey and Guideline for Evaluating Large Language Models' Alignment
+G0194	47030369e97cc44d4b2e3cf1be85da0fd134904a	2307.15043		2023	security	Universal and Transferable Adversarial Attacks on Aligned Language Models
+G0195	3fa3d818dedba25121faf777e09905ee96faa117	2307.10490	10.48550/arXiv.2307.10490	2023	security	(Ab)using Images and Sounds for Indirect Instruction Injection in Multi-Modal LLMs
+G0196	7be3256b94667b233b2c0ac343c423c03d2e6fe8	2307.09579	10.1145/3607199.3607237	2023	security	Understanding Multi-Turn Toxic Behaviors in Open-Domain Chatbots
+G0197	888728745dbb769e29ed475d4f7661eebe1a71cf	2307.03109	10.1145/3641289	2023	security	A Survey on Evaluation of Large Language Models
+G0198	c12b80b44d9acfe6cd92fdf965264c4b706c367c	2306.13304	10.48550/arXiv.2306.13304	2023	security	ToolQA: A Dataset for LLM Question Answering with External Tools
+G0199	ead6121fbc787d508dc6a6d7106f72bf0d647d03	2306.03314	10.48550/arXiv.2306.03314	2023	multiagent;security	Multi-Agent Collaboration: Harnessing the Power of Intelligent LLM Agents
+G0200	4780d0a027c5c5a8e01d7cf697f6296880ffc945	2305.14325	10.48550/arXiv.2305.14325	2023	multiagent;security	Improving Factuality and Reasoning in Language Models through Multiagent Debate
+G0201	5c0eb412790a0e47b25714a5857f9a1d0d95c6a6	2305.03010	10.48550/arXiv.2305.03010	2023	security	Sentence Embedding Leaks More Information than You Expect: Generative Embedding Inversion Attack to Recover the Whole Sentence
+G0202	352420ee61a8da783ca7750170793613b18b8d9c	2304.08354	10.1145/3704435	2023	security	Tool Learning with Foundation Models
+G0203	7bf72a3b5fbac8bc0f461780810fbc781c28ef53	2303.17760	10.52202/075280-2264	2023	multiagent;security	"CAMEL: Communicative Agents for ""Mind"" Exploration of Large Language Model Society"
+G0204	705e49afd92130f2bc1e0d4d0b1f6cb14e88803f	2302.12173	10.1145/3605764.3623985	2023	security	Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection
+G0205	7a6aca33fcb6adfa0c0237f5ddcc6a5a67a68440		10.48550/arXiv.2501.00879	2025	security	TrustRAG: Enhancing Robustness and Trustworthiness in RAG
+G0206				2024	security	Certifiablyrobustragagainstretrievalcorruption
+G0207	a9e80dfd0fd5ee5426fb062cd7475e1f70636b9e		10.18653/v1/2024.findings-emnlp.267	2024	security	An Evaluation Mechanism of LLM-based Agents on Manipulating APIs
+G0208	97343ee20de31100167b13636dc8d07f39a46b7b		10.18653/v1/2024.emnlp-industry.94	2024	security	Prompt Leakage effect and mitigation strategies for multi-turn LLM Applications
+G0209	6b0948d898aeb0908f2bffecfdcc4697c845f6b4		10.18653/v1/2024.findings-emnlp.750	2024	security	Securing Multi-turn Conversational Language Models From Distributed Backdoor Attacks
+G0210				2024	security	. PrivAgent: Agentic-based Red-teaming for LLM Privacy Leakage
+G0211	552c4b69cd4e78c0fa355942d8e7254bc36ac53c		10.48550/arXiv.2408.04449	2024	security	RiskAwareBench: Towards Evaluating Physical Risk Awareness for High-level Planning of LLM-based Embodied Agents
+G0212				2024	security	Pandora:Detailedllmjailbreakingviacollaboratedphishingagentswithdecomposedreasoning
+G0213				2024	security	Survey on Trustworthy LLM Agents: Threats and Countermeasures topological safety of multi-agent networks
+G0214	99bf7219b8d3e6ac1ad8dc9bfd8589cbcf843f23		10.52202/075280-1480	2023	security	Describe, Explain, Plan and Select: Interactive Planning with LLMs Enables Open-World Multi-Task Agents
+G0215	89218d15fac4bdee1355641fa45dc635a77f511e	2604.01007	10.48550/arXiv.2604.01007	2026	memory	Omni-SimpleMem: Autoresearch-Guided Discovery of Lifelong Multimodal Agent Memory
+G0216	8b02872a17028c037e214fef695304494c809411	2603.25158	10.48550/arXiv.2603.25158	2026	memory	Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills
+G0217	57d3a30cf7a6e91944979acf9b2606d53e4d6e3b	2603.24639	10.48550/arXiv.2603.24639	2026	memory	Experiential Reflective Learning for Self-Improving LLM Agents
+G0218	ab5c040b75765fa805190fc1e74425fb0545ba0d	2603.05484	10.48550/arXiv.2603.05484	2026	memory	Towards Multimodal Lifelong Understanding: A Dataset and Agentic Baseline
+G0219	b35cb4cb7644eaaec26b3e073b2da74bd34abd16	2603.01455	10.48550/arXiv.2603.01455	2026	memory	From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck for Long-Horizon Video Agents
+G0220	5903e7085369d8364ddb739bbf4c10e9b80590c3	2603.00503	10.1109/TMM.2026.3742640	2026	memory	M$^{2}$: Dual-Memory Augmentation for Long-Horizon Web Agents via Trajectory Summarization and Insight Retrieval
+G0221	e99cd9d10791f08f3446cb5c64502f88eb338d72	2602.23008	10.48550/arXiv.2602.23008	2026	memory	Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization
+G0222	370193afcb842f88f725af2e9fd0bfaeee1bf452	2602.08234	10.48550/arXiv.2602.08234	2026	memory	SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning
+G0223	e2098cb6aca601e02c67140fb4d241f15950703b	2602.07624	10.48550/arXiv.2602.07624	2026	memory	M2A: Multimodal Memory Agent with Dual-Layer Hybrid Memory for Long-Term Personalized Interactions
+G0224	3e63ce648f66f935c958a69364af65ee9734cd37	2602.02474	10.48550/arXiv.2602.02474	2026	memory	MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+G0225	41feb935a31c5acae8faf72bce260b9ebcbcdb2b	2601.22642	10.48550/arXiv.2601.22642	2026	memory	Pushing the Boundaries of Natural Reasoning: Interleaved Bonus from Formal-Logic Verification
+G0226	f47803da65556ddf778a1ca75e7a27944e0f4bb7	2601.10744	10.48550/arXiv.2601.10744	2026	memory	Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration
+G0227	5377da3eb275c612adb623b7e663df3f9673612a	2601.03559	10.48550/arXiv.2601.03559	2026	memory	DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs
+G0228	145973d4518f8801c95f0bca6964cf996d2b37d2	2601.02669	10.48550/arXiv.2601.02669	2026	memory	Towards Comprehensive Stage-wise Benchmarking of Large Language Models in Fact-Checking
+G0229	07b408f9914248d1e09f6e7d74bc0f049f4e73ea	2512.24077	10.48550/arXiv.2512.24077	2025	memory	LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm
+G0230	4d200e765b036259bb6e166cb4327c684c10850a	2512.24023	10.48550/arXiv.2512.24023	2025	memory	RSAgent: Learning to Reason and Act for Text-Guided Segmentation via Multi-Turn Tool Invocations
+G0231	2e7417df75dcc3d0b23600d6f8b947f94a0be78e	2512.24103	10.48550/arXiv.2512.24103	2025	memory	Enhancing LLM Planning Capabilities through Intrinsic Self-Critique
+G0232	92f6d296bff754fcc1364c56b986db671cb0682f	2512.23457	10.48550/arXiv.2512.23457	2025	memory	Replay Failures as Successes: Sample-Efficient Reinforcement Learning for Instruction Following
+G0233	c081ead0ce870dae8237cd4d8fa031a2b195acf2	2512.23675	10.48550/arXiv.2512.23675	2025	memory	End-to-End Test-Time Training for Long Context
+G0234	57faa6ba3ed69fdd957aec24d0fda3a943bc9bdc	2512.22087	10.48550/arXiv.2512.22087	2025	memory	Context as a Tool: Context Management for Long-Horizon SWE-Agents
+G0235	005ad8ac18020916b85bda3d85d08583147c3656	2512.20092	10.48550/arXiv.2512.20092	2025	memory	Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents
+G0236	4eed8b3ebd30e24af52a654d4b6cdafa7ce32d59	2512.20578	10.48550/arXiv.2512.20578	2025	memory	Can LLMs Predict Their Own Failures? Self-Awareness via Internal Circuits
+G0237	613c6a0eb88d06d16819c85a6580f7bfc35afd73	2512.20237		2025	memory	Knowing What is Missing: Efficient Conversational Memory via Explicit Evidence-Gap Tracking
+G0238	eefe8fc0f0980b1714aeff02548ade8afa11cade	2512.20245	10.48550/arXiv.2512.20245	2025	memory	Memory as Resonance: A Biomimetic Architecture for Infinite Context Memory on Ergodic Phonetic Manifolds
+G0239	f3ccd4ab2028d163d824fa286407fd8e19bb566e	2512.20845	10.48550/arXiv.2512.20845	2025	memory	MAR:Multi-Agent Reflexion Improves Reasoning Abilities in LLMs
+G0240	a2997a7cf6ce5af5ab528330924c337f90c76402	2512.18950	10.65109/FKYO8341	2025	memory	Learning Hierarchical Procedural Memory for LLM Agents through Bayesian Selection and Contrastive Refinement
+G0241	c7b96bb6306b01778711a1cbc488e9900f3a122a	2512.19682	10.48550/arXiv.2512.19682	2025	memory	GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators
+G0242	fc6e9b47819d2f5cdfd8f47829f7894d37e2059c	2512.18746	10.48550/arXiv.2512.18746	2025	memory	MemEvolve: Meta-Evolution of Agent Memory Systems
+G0243	12bda649c527799cd0b13a25101028cf3a34e7b5	2512.16532	10.1145/3773966.3779376	2025	memory	From Personalization to Prejudice: Bias and Discrimination in Memory-Enhanced AI Agents for Recruitment
+G0244	522d70c946fbcd715937a9c53e63da1ed14c0d68	2512.17102	10.48550/arXiv.2512.17102	2025	memory	Reinforcement Learning for Self-Improving Agent with Skill Library
+G0245	b1d80b2eda7e175e235185bdc7df4e8233f36ef4	2512.16962	10.48550/arXiv.2512.16962	2025	memory	MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval
+G0246	1276f14e96caeff5d2c9812e46ec74da9463abf3	2512.12856	10.48550/arXiv.2512.12856	2025	memory	Forgetful but Faithful: A Cognitive Memory Architecture and Benchmark for Privacy-Aware Generative Agents
+G0247	2615f045d6cdc908516c0809139e0fc302122d35	2512.12360	10.48550/arXiv.2512.12360	2025	memory	VideoARM: Agentic Reasoning over Hierarchical Memory for Long-Form Video Understanding
+G0248	bd5f53db73a367b37fd79e361962f673b38df759	2601.06037	10.48550/arXiv.2601.06037	2025	memory	TeleMem: Building Long-Term and Multimodal Memory for Agentic AI
+G0249	d7de3501b5cb0a3f1c85fadfbf25cc3e6abfd3a7	2512.10696	10.48550/arXiv.2512.10696	2025	memory	Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution
+G0250	261926854c8f4b5d1535b6d9dd46144068961e41	2512.02425	10.48550/arXiv.2512.02425	2025	memory	WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
+G0251	47bada7675891f0296f8fc3a0658f01a984ad935	2512.02472	10.48550/arXiv.2512.02472	2025	memory	Guided Self-Evolving LLMs with Minimal Human Supervision
+G0252	7e2a2809c80cb8eca744edfe51c2aa005913cd6f	2512.03125	10.48550/arXiv.2512.03125	2025	memory	Mitigating Intra- and Inter-modal Forgetting in Continual Learning of Unified Multimodal Models
+G0253	65d4c3a095799d0dca8fb36f1011963f21320326	2511.21678	10.48550/arXiv.2511.21678	2025	memory	Agentic Learner with Grow-and-Refine Multimodal Semantic Memory
+G0254	87dc9cf7adf0a6446c07231c6ff2ae71d48235d3	2511.20857	10.48550/arXiv.2511.20857	2025	memory	Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory
+G0255	ed71e484c8d368302e21c09e614d78a13e467ad6	2511.19900	10.48550/arXiv.2511.19900	2025	memory	Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning
+G0256	a647788b47b1bac9c137ab192316f72de52471d4	2511.16043	10.48550/arXiv.2511.16043	2025	memory	Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning
+G0257	f9e3416f5cb2f207f35d0b372c94d453e7c41e23	2511.15915	10.48550/arXiv.2511.15915	2025	memory	AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization
+G0258	c206fa4de7437be1baec612226985b58b0787b74	2511.13593	10.48550/arXiv.2511.13593	2025	memory	O-Mem: Omni Memory System for Personalized, Long Horizon, Self-Evolving Agents
+G0259	dde18f29056365d8d84460f8cd8a3532077b3137	2511.10395	10.48550/arXiv.2511.10395	2025	memory	AgentEvolver: Towards Efficient Self-Evolving Agent System
+G0260	142e787c3499fe054c46346be00f3f40b961aac5	2511.06449	10.48550/arXiv.2511.06449	2025	memory	FLEX: Continuous Agent Evolution via Forward Learning from Experience
+G0261	dc63a7dfb9b6c0106e14ef521644f9e6d6ecb3d5	2511.05931	10.48550/arXiv.2511.05931	2025	memory	Self-Abstraction from Grounded Experience for Plan-Guided Policy Refinement
+G0262	5af57cec1b06256241621f553f5dd63fb5e6c69f	2511.03506	10.48550/arXiv.2511.03506	2025	memory	HaluMem: Evaluating Hallucinations in Memory Systems of Agents
+G0263	27f8e33cf5eac88b85aabb2e9f9d6e6114cf2cbe		10.1016/j.jocs.2025.102740	2025	memory	Thought Management System for long-horizon, goal-driven LLM agents
+G0264	de7d68cf4796d23ffa562bcde4c4cbc903e16923	2510.27246	10.48550/arXiv.2510.27246	2025	memory	Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs
+G0265	d61dea1dcdf159f226b90287f8899bb9c98d2ef4	2510.24699	10.48550/arXiv.2510.24699	2025	memory	AgentFold: Long-Horizon Web Agents with Proactive Context Management
+G0266	304522cfdc8a0ad04374fa27d9d4272827926433	2510.22732		2025	memory	WebATLAS: An LLM Agent with Experience-Driven Memory and Action Simulation
+G0267	f622b485a175ea114ea85c52c6fb9d15afb164b9	2510.21618	10.1145/3774904.3792460	2025	memory	DeepAgent: A General Reasoning Agent with Scalable Toolsets
+G0268	ce907aa5956608438d6225d404644d78d25efccb	2510.19897	10.1145/3786335.3813154	2025	memory	Learning from Supervision with Semantic and Episodic Memory: A Reflective Approach to Agent Adaptation
+G0269	5e86097153a19e5656ab6a310e6f36b2679b70e8	2510.18866	10.48550/arXiv.2510.18866	2025	memory	LightMem: Lightweight and Efficient Memory-Augmented Generation
+G0270	25cc2d7a89ec6d2674aff9ea886b6e5cadaebcc4	2510.17281	10.48550/arXiv.2510.17281	2025	memory	MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems
+G0271	2d0130f0a6ecd5e94347a41fdead74cc1c414711	2510.17132	10.48550/arXiv.2510.17132	2025	memory	Do LLMs Recognize Your Latent Preferences? A Benchmark for Latent Information Discovery in Personalized Interaction
+G0272	478f9a3f748e11b607a5251850762f888b814fc5	2510.15863	10.48550/arXiv.2510.15863	2025	memory	PolySkill: Learning Generalizable Skills Through Polymorphic Abstraction
+G0273	26f887d7fd771f2e32ce52833a114d35df36aab2	2510.16079	10.48550/arXiv.2510.16079	2025	memory	EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle
+G0274	af9d67c8f373113127a0cb5abedbfedf82ed7648	2510.15047	10.18653/2026.findings-emnlp.1023	2025	memory	Why Do LLM Agents Fail in Exploring New Environments? A World-Modeling Perspective
+G0275	5f0f0c762c094bb6e1deba3222331ee51b98d1fc	2510.12635	10.48550/arXiv.2510.12635	2025	memory	Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks
+G0276	6ca29e9438224626cafa50f121c22244f35575c0	2510.11967	10.48550/arXiv.2510.11967	2025	memory	Scaling Long-Horizon LLM Agent via Context-Folding
+G0277	64d391ce7ab2474d2549911fc6d7ba0087ac31f4	2510.09720	10.48550/arXiv.2510.09720	2025	memory	Preference-Aware Memory Update for Long-Term LLM Agents
+G0278	e34a188febee7ea42dc9d7c18060023b396afb53	2510.07925	10.48550/arXiv.2510.07925	2025	memory	Enabling Personalized Long-term Interactions in LLM-based Agents through Persistent Memory and User Profiles
+G0279	72333c56ad8c4fd3f1483bf65a90170970176126	2510.06664	10.48550/arXiv.2510.06664	2025	memory	ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory
+G0280	535e5e7bb734b4c3d5cb6d33ec21ec469177fc45	2510.05520	10.48550/arXiv.2510.05520	2025	memory	CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension
+G0281	bf675da72e7f157aef6f88fa753fc15e5497cba7	2510.04851	10.65109/VLUA1303	2025	memory	LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation
+G0282	2bceba930ef52d7c4fa317dc3161bedbe5f0f900	2510.04195	10.48550/arXiv.2510.04195	2025	memory	Constructing coherent spatial memory in LLM agents through graph rectification
+G0283	f7fb82d4a79c4692078aab0a64252c3eaa761e30	2510.00732	10.48550/arXiv.2510.00732	2025	memory	EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty
+G0284	50daa134ce31d75c34d6ffd2b93300954b48984d	2509.24704	10.48550/arXiv.2509.24704	2025	memory	MemGen: Weaving Generative Latent Memory for Self-Evolving Agents
+G0285	edf31ba3b76379997f19e1be24fe9ad7e8828559	2509.24771	10.48550/arXiv.2509.24771	2025	memory	LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space
+G0286	9e386aa8a670bda468b5ee81137dedc4e4c151e3	2509.25370	10.48550/arXiv.2509.25370	2025	memory	Where LLM Agents Fail and How They can Learn From Failures
+G0287	309fdeb3ca8d8f60a66390ace2290731c067595a	2509.20648	10.48550/arXiv.2509.20648	2025	memory	Wonder Wins Ways: Curiosity-Driven Exploration through Multi-Agent Contextual Calibration
+G0288	6f25b22540babcb13f32b31c48309825212e757c	2509.18713	10.48550/arXiv.2509.18713	2025	memory	MemOrb: A Plug-and-Play Verbal-Reinforcement Memory Layer for E-Commerce Customer Service
+G0289	236eb16b9f1fb6d1851c25ff9bbd0444ddc33d26	2509.09498		2025	memory	SEDM: Selective Self-Evolving Distributed Memory for Agents
+G0290	6114168ba20ecd9ed5d921b9724eb71e84533efc	2509.06269	10.48550/arXiv.2509.06269	2025	memory	REMI: A Novel Causal Schema Memory Architecture for Personalized Lifestyle Recommendation Agents
+G0291	0d6684fb9604437aefe526aa89c199976f9a5168	2509.03113	10.48550/arXiv.2509.03113	2025	memory	Mitigating Multimodal Hallucinations via Gradient-based Self-Reflection
+G0292	ca38d3dbf0ca25d4eeeb43becdc50aa45052e22d	2509.01055	10.48550/arXiv.2509.01055	2025	memory	VerlTool: Towards Holistic Agentic Reinforcement Learning with Tool Use
+G0293	af135b15be27ea03a7715b4ab571faaccc91104b	2508.19076	10.48550/arXiv.2508.19076	2025	memory	HiPlan: Hierarchical Planning for LLM-Based Agents with Adaptive Global-Local Guidance
+G0294	3ab4e988d63e143ad3ca1e73b388a2835fa1a925	2508.15876	10.48550/arXiv.2508.15876	2025	memory	DeepMEL: A Multi-Agent Collaboration Framework for Multimodal Entity Linking
+G0295	175fa7a43cbf13033f04c7b538d7890fa10a6b89	2508.15305	10.48550/arXiv.2508.15305	2025	memory	Coarse-to-Fine Grounded Memory for LLM Agent Planning
+G0296	6935b713ca7e42dfa2ec93b0adacc16b291edc1d	2508.14704	10.48550/arXiv.2508.14704	2025	memory	MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers
+G0297	b41b2980e9adcb8ba543e3909e1d023f469cde08	2508.13250	10.1145/3770854.3780184	2025	memory	Explicit v.s. Implicit Memory: Exploring Multi-hop Complex Reasoning Over Personalized Information
+G0298	fc479f06955565987aaaf3f4f473787e35d18251	2508.12379	10.1145/3774904.3792314	2025	memory	GraphCogent: Mitigating LLMs' Working Memory Constraints via Multi-Agent Collaboration in Complex Graph Understanding
+G0299	6dafab866aee42bac0e0df26f9206170e711f0e1	2508.08997	10.48550/arXiv.2508.08997	2025	memory	Intrinsic Memory Agents: Heterogeneous Multi-Agent LLM Systems through Structured Contextual Memory
+G0300	463b04e7dfabaefa905e8a1f86d097b168cfb4f2	2508.07010	10.48550/arXiv.2508.07010	2025	memory	Narrative Memory in Machines: Multi-Agent Arc Extraction in Serialized TV
+G0301	a46ea48b846f50e05267291cd881e9363baaf3c0	2508.03680	10.48550/arXiv.2508.03680	2025	memory	Agent Lightning: Train ANY AI Agents with Reinforcement Learning
+G0302	8857068d8701ceae49272deeb54a7d8c707b1afe	2507.23361	10.48550/arXiv.2507.23361	2025	memory	SWE-Exp: Experience-Driven Software Issue Resolution
+G0303	485de643643640b916eb18db1b7028f8441e924f	2507.22281	10.48550/arXiv.2507.22281	2025	memory	CoEx - Co-evolving World-model and Exploration
+G0304	d4b9917737a520c471a7dd0e0e80520b7508562a	2507.06229	10.48550/arXiv.2507.06229	2025	memory	Agent KB: Leveraging Cross-Domain Experience for Agentic Problem Solving
+G0305	cdbb7f2ae1901780c0f0122fdeb56e2f39b728df	2507.21105	10.18653/v1/2025.emnlp-demos.5	2025	memory	AgentMaster: A Multi-Agent Conversational Framework Using A2A and MCP Protocols for Multimodal Information Retrieval and Analysis
+G0306	6c5f3dd82ee674d929a8eb4b256ca2045e02ae60	2506.15841	10.48550/arXiv.2506.15841	2025	memory	MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents
+G0307	204246f01e8870d7244450e5042a32c560263089	2506.06698	10.48550/arXiv.2506.06698	2025	memory	Contextual Experience Replay for Self-Improvement of Language Agents
+G0308	07f67a1187ad0bcd3dfa0f1e414b99ab9ca2ca17	2506.04287	10.48550/arXiv.2506.04287	2025	memory	Automated Skill Discovery for Language Agents through Exploration and Iterative Feedback
+G0309	6c48d821f828542b9797634d14e2435406682efa	2506.01952	10.48550/arXiv.2506.01952	2025	memory	WebChoreArena: Evaluating Web Browsing Agents on Realistic Tedious Web Tasks
+G0310	54b569107d0cc26162438920ed7cb980bebd5863	2505.18279	10.48550/arXiv.2505.18279	2025	memory	Collaborative Memory: Multi-User Memory Sharing in LLM Agents with Dynamic Access Control
+G0311	a343a24a0d47e0acf4d71bfd0215924bc76d0256	2505.16421	10.48550/arXiv.2505.16421	2025	memory	WebAgent-R1: Training Web Agents via End-to-End Multi-Turn Reinforcement Learning
+G0312	7a40273098359b3f25989768bb2555ebb79ec3be	2505.16067	10.48550/arXiv.2505.16067	2025	memory	How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Following Behavior
+G0313	9e9e4e9c5a7c6307598a9b63c9e255d6c7eb10a0	2505.11942	10.48550/arXiv.2505.11942	2025	memory	LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners
+G0314	742d9c80b2ca4d01f8a8675cfe98487e0783d3d7	2505.10978	10.48550/arXiv.2505.10978	2025	memory	Group-in-Group Policy Optimization for LLM Agent Training
+G0315	10df329f8f6b16db86d82a5c40317f5c6145ed45		10.3389/fpsyg.2025.1591618	2025	memory	Enhancing memory retrieval in generative agents through LLM-trained cross attention networks
+G0316	965f10dcceb862d2911bb223aa8ec3171601e4c9	2505.02099	10.1145/3701716.3715299	2025	memory	MemEngine: A Unified and Modular Library for Developing Advanced Memory of LLM-based Agents
+G0317	1d03586baa32b3d6ff657a180053821543e11abb	2504.20073	10.48550/arXiv.2504.20073	2025	memory	RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning
+G0318	a32688780cc763b1d0b2d59f9677521779ee6612	2504.16855	10.48550/arXiv.2504.16855	2025	memory	Monte Carlo Planning with Large Language Model for Text-Based Game Agents
+G0319	18ee9dcd91f50f62973425947b1abd34cc283dbb	2504.15965	10.48550/arXiv.2504.15965	2025	memory	From Human Memory to AI Memory: A Survey on Memory Mechanisms in the Era of LLMs
+G0320	80016486e2b221dc8e9bc1cb67a185a69f3f0f6d	2504.11844	10.48550/arXiv.2504.11844	2025	memory	Evaluating the Goal-Directedness of Large Language Models
+G0321	cf9caf2a9965417da7e0deed24c13973e98cf526	2504.10739	10.1109/CVPRF71909.2026.00573	2025	memory	HippoMM: Hippocampal-Inspired Multimodal Memory for Long Audiovisual Event Understanding
+G0322	4f0b16ed997e790a41d7251e559faca12051603a	2504.07952	10.48550/arXiv.2504.07952	2025	memory	Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory
+G0323	eda5889e6ebcdd761512d1b544c4adeccb9a1981	2504.06821	10.48550/arXiv.2504.06821	2025	memory	Inducing Programmatic Skills for Agentic Tasks
+G0324	c6661578fea389a909644ba51dddeb692fed075f	2503.21760	10.48550/arXiv.2503.21760	2025	memory	MemInsight: Autonomous Memory Augmentation for LLM Agents
+G0325	800d0e03ed4d8dd9e182e4d389733d84261a47ce	2503.07018	10.48550/arXiv.2503.07018	2025	memory	Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework for Implicit Reasoning
+G0326	9202a9a196321e7864373e69c3ed5364eb80f9cf	2502.09597	10.48550/arXiv.2502.09597	2025	memory	Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs
+G0327	3b49ee933ce8773b46e4e65e0089559a05f479c3	2502.03358	10.48550/arXiv.2502.03358	2025	memory	Minerva: A Programmable Memory Test Benchmark for Language Models
+G0328	d1b3ab71bc0363fbc0f5b67abef42aaf43192bb5	2502.01562	10.48550/arXiv.2502.01562	2025	memory	Memento No More: Coaching AI Agents to Master Multiple Tasks via Hints Internalization
+G0329	5a99444924f20446c18f1549b84fd9d0db15c2ad	2501.12254	10.48550/arXiv.2501.12254	2025	memory	Memory Storyboard: Leveraging Temporal Segmentation for Streaming Self-Supervised Learning from Egocentric Videos
+G0330	53d5d595b263f54c9a5c4d51e298413c450abb79	2501.11463	10.48550/arXiv.2501.11463	2025	memory	Curiosity-Driven Reinforcement Learning from Human Feedback
+G0331	12407be490a4e4633da7f25a93af000be573a288	2501.13956	10.48550/arXiv.2501.13956	2025	memory;operations	Zep: A Temporal Knowledge Graph Architecture for Agent Memory
+G0332	1d3de3a8eaac916f4eca09930ed8b593a10f5a46	2501.06322	10.48550/arXiv.2501.06322	2025	memory	Multi-Agent Collaboration Mechanisms: A Survey of LLMs
+G0333	6946078dc0fa801139f23168b4e3d62b5848c46b	2501.01702	10.48550/arXiv.2501.01702	2025	memory	AgentRefine: Enhancing Agent Generalization through Refinement Tuning
+G0334	5e7a795d89910634f001cc3a631023f1dd4e2e23	2501.00663	10.48550/arXiv.2501.00663	2024	memory	Titans: Learning to Memorize at Test Time
+G0335	06796ca506bb28419a734f777f069ea2f42c1eb9	2412.15204	10.48550/arXiv.2412.15204	2024	memory	LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks
+G0336	429cd723201b9e53c47d407fa7373a7925e4ba39	2411.19500	10.48550/arXiv.2411.19500	2024	memory	COLD: Causal reasOning in cLosed Daily activities
+G0337	bde841b0dbbf7a15ee69966a828c7fe2cf532ad9	2411.02337	10.48550/arXiv.2411.02337	2024	memory	WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning
+G0338	74abb1a62b70e7f9019c7209ea4e65b72867a574	2410.23022	10.48550/arXiv.2410.23022	2024	memory	Online Intrinsic Rewards for Decision Making Agents from Large Language Model Feedback
+G0339	3a9a1ed125ce64bf4c3f59da7c2477b387f65f4b	2410.20682	10.48550/arXiv.2410.20682	2024	memory	SHARE: Shared Memory-Aware Open-Domain Long-Term Dialogue Dataset Constructed from Movie Script
+G0340	a7531c3d6f808ba882ad3d78714b57536e104951	2409.15240	10.18653/v1/2025.naacl-long.499	2024	memory	MADial-Bench: Towards Real-world Evaluation of Memory-Augmented Dialogue Generation
+G0341	e0b3b35d92aa0a1e03687446767203e5af6d94d4	2408.13654	10.48550/arXiv.2408.13654	2024	memory	Symbolic Working Memory Enhances Language Models for Complex Rule Application
+G0342	0288769cd4d7777441449b9d379eea08fcc58dd7	2408.10455	10.18653/v1/2025.findings-acl.698	2024	memory	IDEA: Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction
+G0343	b73f66e19be7859f01478f49e1c031bc9a9f02ca	2407.17695	10.48550/arXiv.2407.17695	2024	memory	Enhancing Agent Learning through World Dynamics Modeling
+G0344	e2687f80077e8466918e4aeb2ea52e591bfe7e81	2407.04363	10.48550/arXiv.2407.04363	2024	memory	AriGraph: Learning Knowledge Graph World Models with Episodic Memory for LLM Agents
+G0345	1c7db9fb18246787fbe3de6e0eaa370ae749e795	2406.10774	10.48550/arXiv.2406.10774	2024	memory	Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference
+G0346	b47507f12a8b7d26f78a484e32a08d61d3f87358	2406.10149	10.48550/arXiv.2406.10149	2024	memory	BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack
+G0347	5a7d1102cadd21d5c53b760b93b67d68e2f5e0f0	2406.05606	10.48550/arXiv.2406.05606	2024	memory	GrowOVER: How Can LLMs Adapt to Growing Real-World Knowledge?
+G0348	09a6e95e87e569dca187f86ce3b155c8be145a9e	2406.04784	10.48550/arXiv.2406.04784	2024	memory	SelfGoal: Your Language Agents Already Know How to Achieve High-level Goals
+G0349	643e596ba6c95e9dfc3bc952f4dc874fc0e9e9fb	2405.00253	10.1609/aaai.v39i24.34717	2024	memory	CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification
+G0350	ac5824e9ff924a937d9eef379d0b581de2417678	2404.06654	10.48550/arXiv.2404.06654	2024	memory	RULER: What's the Real Context Size of Your Long-Context Language Models?
+G0351	f32b5b59fc4a988c49b112e4d4a06d684d4f117a	2404.05726	10.1109/CVPR52733.2024.01282	2024	memory	MA-LMM: Memory-Augmented Large Multimodal Model for Long-Term Video Understanding
+G0352	5372f4364fe5b7991c81ea19ee944c717afe6e0a	2403.11901	10.48550/arXiv.2403.11901	2024	memory	Larimar: Large Language Models with Episodic Memory Control
+G0353	567157a4722d79f5ac019142e5fb1ad10b4e86cb	2403.10517	10.48550/arXiv.2403.10517	2024	memory	VideoAgent: Long-form Video Understanding with Large Language Model as Agent
+G0354	dbb9312f9d4d773e92b99030eeed055a63eaf1bf	2402.16288	10.48550/arXiv.2402.16288	2024	memory	PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering
+G0355	e6100eb9dc6667b24c26fcea683c139451e89652	2402.15057	10.48550/arXiv.2402.15057	2024	memory	On the Multi-turn Instruction Following for Conversational Web Agents
+G0356	fbf18a32422798077ccc4a5fba8cf88a7203d7b2	2402.14034	10.48550/arXiv.2402.14034	2024	memory	AgentScope: A Flexible yet Robust Multi-Agent Platform
+G0357	1243ccec1a27112bd37d1891b152ad68be8e4777	2402.12275	10.48550/arXiv.2402.12275	2024	memory	WorldCoder, a Model-Based LLM Agent: Building World Models by Writing Code and Interacting with the Environment
+G0358	26e13e1da4f47c93c9ad0daf9cc9e2bb4ffd063d	2402.04617	10.52202/079017-3801	2024	memory	InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory
+G0359	7e281e8ab380affd3c5724feae038274df378511	2402.02716	10.48550/arXiv.2402.02716	2024	memory;multiagent	Understanding the planning of LLM agents: A survey
+G0360	a9468d8bfa6bd016dfd3128c4e8408e30eb8549b	2401.01325	10.48550/arXiv.2401.01325	2024	memory	LLM Maybe LongLM: Self-Extend LLM Context Window Without Tuning
+G0361	f02338170805907e25ed7e0156d1004108002f79	2312.17257		2023	memory	Personalized Large Language Model Assistant with Evolving Conditional Memory
+G0362	4ea5ca620122e6a9a2b000444d36491cebf49c7c	2311.12351	10.48550/arXiv.2311.12351	2023	memory	Advancing Transformer Architecture in Long-Context Large Language Models: A Comprehensive Survey
+G0363	767a7e949ba4520888e7442ee01e6a37c254fc53	2310.10134	10.48550/arXiv.2310.10134	2023	memory	CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization
+G0364	fdc53c2c10742464087c0525f77e32604827a21d	2309.17453	10.48550/arXiv.2309.17453	2023	memory	Efficient Streaming Language Models with Attention Sinks
+G0365	0c72450890a54b68d63baa99376131fda8f06cf9	2309.07864	10.48550/arXiv.2309.07864	2023	memory;multiagent	The Rise and Potential of Large Language Model Based Agents: A Survey
+G0366	b31a5884a8ebe96b6300839b28608b97f8f8ef76	2308.14508	10.48550/arXiv.2308.14508	2023	memory	LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding
+G0367	fd712e06f87124dedc771526f797555c432cec42	2308.08239	10.48550/arXiv.2308.08239	2023	memory	MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation
+G0368	50f44ef10335d59cec145b15effae20ff22c1fdb	2306.03901	10.48550/arXiv.2306.03901	2023	memory	ChatDB: Augmenting LLMs with Databases as Their Symbolic Memory
+G0369	d671d62a1eb4d57343e4a0928297266dffc0c118	2305.17390	10.48550/arXiv.2305.17390	2023	memory	SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks
+G0370	6825ba09383bc758f9a2feaebabe35a6cd4adc4c	2305.13534	10.48550/arXiv.2305.13534	2023	memory	How Language Model Hallucinations Can Snowball
+G0371	57e849d0de13ed5f91d086936296721d4ff75a75	2302.13971		2023	memory	LLaMA: Open and Efficient Foundation Language Models
+G0372	dc5518e1db565a8c52084f27353461df474403d8	2207.13332	10.48550/arXiv.2207.13332	2022	memory	RealTime QA: What's the Answer Right Now?
+G0373	a3ba7fdf789bcef381acd0d277a086428153bb9f	2204.14211	10.48550/arXiv.2204.14211	2022	memory	TemporalWiki: A Lifelong Benchmark for Training and Evaluating Ever-Evolving Language Models
+G0374	cb5e3f085caefd1f3d5e08637ab55d39e61234fc	2204.01691		2022	memory	Do As I Can, Not As I Say: Grounding Language in Robotic Affordances
+G0375	9153d4c1649cee34479a58e59bd48a399d0d2edb		10.1007/978-981-92-1468-6_10	2026	memory	Memory in LLM-Based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence
+G0376	a3138d2b184f9e24cbe1668e6918f5654cb1e354		10.18653/v1/2025.findings-emnlp.167	2025	memory	MRAG: A Modular Retrieval Framework for Time-Sensitive Question Answering
+G0377	5f8987c83fee7ae64869dca2a99e4c9540146e40		10.48550/arXiv.2508.01415	2025	memory	RoboMemory: A Brain-inspired Multi-memory Agentic Framework for Lifelong Learning in Physical Embodied Systems
+G0378	28465e669bd6722a74c3c9c7f0880d2663c07ddd		10.48550/arXiv.2507.16784	2025	memory	Beyond Context Limits: Subconscious Threads for Long-Horizon Reasoning
+G0379	25d2c50c05e9109f56b275f13948b0965edd103b		10.48550/arXiv.2508.04903	2025	memory	RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Systems with Structured Memory
+G0380	3a74772a6011675ce2bdc87100fffcf4d18f5907		10.48550/arXiv.2403.09606	2025	memory	Large Language Models and Causal Inference in Collaboration: A Comprehensive Survey
+G0381	474e0ebf8f8fa6cbb5b7317dafff2ea7e24b8611		10.18653/v1/2025.acl-long.396	2025	memory	Uncertainty in Causality: A New Frontier
+G0382	e7074f3b686a2b3f76478e205627a639900aa9eb		10.48550/arXiv.2512.11470	2025	memory	Rethinking Expert Trajectory Utilization in LLM Post-training
+G0383	82a91a873fbd0fe3c8ce1359f7c57dd867cc132b		10.18653/v1/2025.findings-acl.1191	2025	memory	M2PA: A Multi-Memory Planning Agent for Open Worlds Inspired by Cognitive Theory
+G0384	ba3ef3c9e2a7178b6414f9e71cfdc537c75ec62d		10.18653/v1/2024.emnlp-main.927	2024	memory	Explicit Memory Learning with Expectation Maximization
+G0385	32062fd1fdd2868d610b6fd7ef038ded630d907b		10.48550/arXiv.2406.13144	2024	memory	DialSim: A Real-Time Simulator for Evaluating Long-Term Dialogue Understanding of Conversational Agents
+G0386	dd2f0eecc866131df9bb017d4c9334e1f1a00108	2507.14227	10.48550/arXiv.2507.14227	2025	multiagent	Domain Generalization via Pareto Optimal Gradient Matching
+G0387	6a09de6750eb692a09440c54164cfed9bdfc2be5		10.1109/TCCN.2024.3482354	2025	multiagent	Semantic Information Extraction and Multi-Agent Communication Optimization Based on Generative Pre-Trained Transformer
+G0388	8b3d0ca15acca6911d7a45bce3f18ba8b03622cc		10.5194/esd-16-423-2025	2025	multiagent	Exploring the opportunities and challenges of using large language models to represent institutional agency in land system modelling
+G0389	780d62e77c222718535e2247677481942e5af851		10.1109/TVT.2024.3395748	2025	multiagent	LLM Enhanced Reconfigurable Intelligent Surface for Energy-Efficient and Reliable 6G IoV
+G0390	588acd25da239d93cec7944c1c025d1264f02fd5		10.1109/JIOT.2024.3471904	2025	multiagent	AIoT Smart Home via Autonomous LLM Agents
+G0391	8fcd8b4b4ee7ad7762b54657d1b268eb87ff078c	2501.14653		2025	multiagent	Federated Domain Generalization with Data-free On-server Matching Gradient
+G0392	d8ccf6263d94a921d3e89b815beb5e654598e010		10.1109/IOTM.001.2400047	2025	multiagent	Large-Scale Traffic Flow Forecast with Lightweight LLM in Edge Intelligence
+G0393	af659592c2bc43309aaf856eacfeadebeb421427	2412.04984	10.48550/arXiv.2412.04984	2024	multiagent	Frontier Models are Capable of In-context Scheming
+G0394	2d6a444dadec734259817cd7abd9c0e42dad00b3	2412.04036	10.1145/3712286	2024	multiagent	SocialMind: LLM-based Proactive AR Social Assistive System with Human-like Perception for In-situ Live Interactions
+G0395	174af4e666a23ce868b31245d7e0ea25f1d3618b		10.1109/TCCN.2024.3401712	2024	multiagent	LaMoSC: Large Language Model-Driven Semantic Communication System for Visual Transmission
+G0396	36e87fcc7289e03f5a306e4bb95830e45b82ccd3	2411.04468	10.48550/arXiv.2411.04468	2024	multiagent;operations	Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks
+G0397	0d90ff59895aafe287ebcdafa114319428a44af2	2410.23851	10.1109/WI-IAT62293.2024.00058	2024	multiagent	Leveraging Large Language Models for Medical Information Extraction and Query Generation
+G0398	3daa3f34dbd43776ad41df533002dbdc2edecf70	2410.23252	10.48550/arXiv.2410.23252	2024	multiagent	Evaluating Cultural and Social Awareness of LLM Web Agents
+G0399	0ffbe1ac31c6da094c679622effd3f16ed4e71f9	2410.22457	10.48550/arXiv.2410.22457	2024	multiagent	Advancing Agentic Systems: Dynamic Task Decomposition, Tool Integration and Evaluation using Novel Metrics and Dataset
+G0400	2787130200766f799773b4435f86524b3082c45c	2410.19346	10.48550/arXiv.2410.19346	2024	multiagent	AgentSense: Benchmarking Social Intelligence of Language Agents through Interactive Scenarios
+G0401	fce4da5b0945da11135976862e56cf53be861442		10.1609/aies.v7i1.31613	2024	multiagent	All Too Human? Mapping and Mitigating the Risk from Anthropomorphic AI
+G0402	17f221b39186643e259ae01462d1ddbb174fc699	2410.02845	10.48550/arXiv.2410.02845	2024	multiagent	Towards Layer-Wise Personalized Federated Learning: Adaptive Layer Disentanglement via Conflicting Gradients
+G0403	52c4802d5096cac1795a2ac2c5b59bb0e122f906		10.1145/3697350	2024	multiagent	The Role of Multi-Agents in Digital Twin Implementation: Short Survey
+G0404	0e5153c239bf6958a70acfa06c383d6968e28b8f	2409.11864	10.1145/3704806	2024	multiagent	Motivations, Challenges, Best Practices, and Benefits for Bots and Conversational Agents in Software Engineering: A Multivocal Literature Review
+G0405	12b073694ad8cf460d1e74a34b68d07536e0db14	2408.03475	10.48550/arXiv.2408.03475	2024	multiagent	Can LLMs Serve As Time Series Anomaly Detectors?
+G0406	6065a9c8535f0cee4f1aa4bedb7ac62ef4d13a73	2407.14112	10.3390/app15137227	2024	multiagent	Large-Language-Model-Enabled Text Semantic Communication Systems
+G0407	809911e5238a84a8f8a9d96d6be2879c198edfde	2407.03502	10.48550/arXiv.2407.03502	2024	multiagent	AgentInstruct: Toward Generative Teaching with Agentic Flows
+G0408	a44aecb0006005adee018a1b2e16b3c1261fa20d		10.1109/JPROC.2024.3437730	2024	multiagent	AI Empowered Wireless Communications: From Bits to Semantics
+G0409	b778fd5f23b91499e4186539e66596a0ac67a13b	2407.06204	10.1109/TKDE.2025.3554028	2024	multiagent	A Survey on Mixture of Experts in Large Language Models
+G0410	325b74b629e60115c9ef50f07efd6b15818dc0c0	2406.17055	10.48550/arXiv.2406.17055	2024	multiagent	Large Language Models Assume People are More Rational than We Really are
+G0411	ead701babc67e1d03777339e31d163f1d3f26362	2406.10382	10.1109/JIOT.2024.3470210	2024	multiagent	Efficient Prompting for LLM-Based Generative Internet of Things
+G0412	ba161b037e72447506c1b0ed68e53fb60190b20d	2406.08305	10.1109/TMC.2026.3668817	2024	multiagent	MSADM: Large Language Model (LLM) Assisted End-to-End Network Health Management Based on Multi-Scale Semanticization
+G0413	76804a75be77959394307a80f3a33065b0a5ec9d	2406.05720	10.48550/arXiv.2406.05720	2024	multiagent	VillagerAgent: A Graph-Based Multi-Agent Framework for Coordinating Complex Task Dependencies in Minecraft
+G0414	4906654ecb2d42cfee13f46bebe2ec02bb6442b1	2406.00936	10.48550/arXiv.2406.00936	2024	multiagent	A Survey of Useful LLM Evaluation
+G0415	cd7ce144bd0082ecb579bf03a3f03a05ed525a53	2405.11804	10.48550/arXiv.2405.11804	2024	multiagent	(Perhaps) Beyond Human Translation: Harnessing Multi-Agent Collaboration for Translating Ultra-Long Literary Texts
+G0416	e81c707040ce604c7102cfe14d78b72385c17b68	2405.11403	10.48550/arXiv.2405.11403	2024	multiagent	MapCoder: Multi-Agent Code Generation for Competitive Problem Solving
+G0417	9e0e253a7f71f6702f40b083080232989c482464		10.1073/pnas.2314021121	2024	multiagent	Can Generative AI improve social science?
+G0418	64d3318c755d7e6a58790d5971d52ed56c6f8811	2404.17833	10.48550/arXiv.2404.17833	2024	multiagent	Testing and Understanding Erroneous Planning in LLM Agents through Synthesized User Inputs
+G0419	273b72d9998e06a7ceb1bf9405a0d274cd088800	2404.11943	10.48550/arXiv.2404.11943	2024	multiagent	AgentCoord: Visually Exploring Coordination Strategy for LLM-based Multi-Agent Collaboration
+G0420	394c3a0cc908918a55195e762e1923a7b94f06b4	2404.01713	10.1109/MCOM.001.2400199	2024	multiagent	Generative AI for Immersive Communication: The Next Frontier in Internet-of-Senses Through 6G
+G0421	c5cb68ac59f98fafc7cb96b86fca27e662e0cba8	2404.02183	10.48550/arXiv.2404.02183	2024	multiagent	Self-Organized Agents: A LLM Multi-Agent Framework toward Ultra Large-Scale Code Generation and Optimization
+G0422	fbbb3fcb8b52a58108ca4d836038a1a0e2e8ba32	2403.16517	10.48550/arXiv.2403.16517	2024	multiagent	Norm Violation Detection in Multi-Agent Systems using Large Language Models: A Pilot Study
+G0423	bfc2aee63d20fb19c9a851da9e97fec40c454124	2403.05020	10.48550/arXiv.2403.05020	2024	multiagent	Is this the real life? Is this just fantasy? The Misleading Success of Simulating Social Interactions With LLMs
+G0424	53f4fb0e9972989194368faf288ff8e3cba5bd60	2403.04132	10.48550/arXiv.2403.04132	2024	multiagent	Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference
+G0425	e89ee3f84f1f07229a7ba211bad3465d2c80a325	2402.18272	10.48550/arXiv.2402.18272	2024	multiagent	Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?
+G0426	a8e436b36fda67d8e4ee9e9170d2b3e7956f1884	2402.15235	10.1145/3626772.3657669	2024	multiagent	MACRec: A Multi-Agent Collaboration Framework for Recommendation
+G0427	b93ac10de176c4a7aaa2cc652b90bb25636532cd	2402.11443	10.48550/arXiv.2402.11443	2024	multiagent	Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation
+G0428	81e1ec6b6155523655772826dd39f32a44d59cbd	2402.10689	10.1145/3627673.3679768	2024	multiagent	Cultural Commonsense Knowledge for Intercultural Dialogues
+G0429	77179e5ff669452b9bea479a4236a6e2009ee422	2401.14887	10.1145/3626772.3657834	2024	multiagent	The Power of Noise: Redefining Retrieval for RAG Systems
+G0430	59eeb8a259ef2a9c981868470480f53b67854060	2401.12954	10.48550/arXiv.2401.12954	2024	multiagent	Meta-Prompting: Enhancing Language Models with Task-Agnostic Scaffolding
+G0431	f5b077e01f6e3d91f58cb4ed7158fa61eec5a1f8	2401.05268	10.18653/v1/2024.acl-long.165	2024	multiagent	AutoAct: Automatic Agent Learning from Scratch for QA via Self-Planning
+G0432	d0cc57eccbc9b2ee027cff4813701ae3e61aedbc	2401.04536	10.48550/arXiv.2401.04536	2024	multiagent	Evaluating Language Model Agency through Negotiations
+G0433	c890b28a001c885d1f7aa05f5d24ead9bf6ae058	2401.04259	10.48550/arXiv.2401.04259	2024	multiagent	MARG: Multi-Agent Review Generation for Scientific Papers
+G0434	d183cca56404f09653ba14f952597235dc37c387	2312.07850	10.1109/MWC.016.2300600	2023	multiagent	Large Language Model Enhanced Multi-Agent Systems for 6G Communications
+G0435	a9e78765a4d49a50d67d0dacb033fb47f8d9f8c9	2312.01823	10.48550/arXiv.2312.01823	2023	multiagent	Exchange-of-Thought: Enhancing Large Language Model Capabilities through Cross-Model Communication
+G0436	44d16a076c00ecada3d425203377e4ec951c4ed0	2311.10537	10.48550/arXiv.2311.10537	2023	multiagent	MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning
+G0437	72273f7a050529fc71c7d45c0256d2b9754f56bb	2311.08562	10.48550/arXiv.2311.08562	2023	multiagent	MAgIC: Investigation of Large Language Model Powered Multi-Agent in Cognition, Adaptability, Rationality and Collaboration
+G0438	4014253368133c01bfc0383660c518d11afccad2	2311.08152	10.48550/arXiv.2311.08152	2023	multiagent	Towards Reasoning in Large Language Models via Multi-Agent Peer Review Collaboration
+G0439	99da2f941c0a606278463f1e5e60a2bdbaf8eb99		10.1109/CIC58953.2023.00021	2023	multiagent	Enabling Synergistic Knowledge Sharing and Reasoning in Large Language Models with Collaborative Multi-Agents
+G0440	e5cd93d7d9f0542a2e670778394417aa773452ae	2310.17512		2023	multiagent	CompeteAI: Understanding the Competition Dynamics of Large Language Model-based Agents
+G0441	4f63c5a89c7299a864c6c48aa1844fb0fe8c9437	2310.10844	10.48550/arXiv.2310.10844	2023	multiagent	Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks
+G0442	44576a2c6337f41019f29b055d8c7f7f5891be92	2310.09233	10.1145/3589334.3645537	2023	multiagent	AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems
+G0443	9fcdbfdf28245010c875ce85502351fe05c04b49	2310.02124	10.48550/arXiv.2310.02124	2023	multiagent	Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View
+G0444	5c002fd415b0284fe188dbd5d57a0acbed06de55	2310.02170		2023	multiagent	A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration
+G0445	e5ca92aa893b4eb2ddb1310ddb8e30a187ee4f97	2309.17234	10.52202/079017-2658	2023	multiagent	Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation
+G0446	63fb7814c6257158ecb20f390be51d5bb8969be3	2309.17288	10.48550/arXiv.2309.17288	2023	multiagent	AutoAgents: A Framework for Automatic Agent Generation
+G0447	c23854efd0183f0d8017ac4b3695637c610b21b6		10.3233/JIFS-232397	2023	multiagent	Runtime verification of self-adaptive multi-agent system using probabilistic timed automata
+G0448	cab457fb2a9db431173bf744b273bcd7df543365	2309.01249	10.1109/MCOM.001.2300575	2023	multiagent	Large AI Model Empowered Multimodal Semantic Communications
+G0449	9ea0757c750ab1222a7442d3485a74d1c526b04c	2308.08155		2023	multiagent	AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
+G0450				2023	multiagent	MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework
+G0451	2277c979700c82c9e6ad8de648d5fbf02755f501	2307.15337		2023	multiagent	Skeleton-of-Thought: Prompting LLMs for Efficient Parallel Generation
+G0452	104b0bb1da562d53cbda87aec79ef6a2827d191a	2307.09288		2023	multiagent	Llama 2: Open Foundation and Fine-Tuned Chat Models
+G0453	9474b463654fd92a62c103b21f95aed94b087907	2307.07924	10.18653/v1/2024.acl-long.810	2023	multiagent	ChatDev: Communicative Agents for Software Development
+G0454	1f9822022f586e375461660db792f23e891c7123	2307.06187	10.1109/ACSOS-C58168.2023.00048	2023	multiagent	Self-Adaptive Large Language Model (LLM)-Based Multiagent Systems
+G0455	434b9f9bc71c935e4a46a1aff36a8cc4c22d9afa	2307.05300	10.18653/v1/2024.naacl-long.15	2023	multiagent	Unleashing the Emergent Cognitive Synergy in Large Language Models: A Task-Solving Agent through Multi-Persona Self-Collaboration
+G0456	4c55dd37ab4c41565226a3c8194166d7412b0a02	2307.02779	10.1109/MCOM.001.2300550	2023	multiagent	Large Language Models Empowered Autonomous Edge AI for Connected Intelligence
+G0457	d1a1ae892e2227d892ea30f931c8e1092dc0575b		10.30935/cedtech/13123	2023	multiagent	Collaborative learning and skill development for educational growth of artificial intelligence: A systematic review
+G0458	f709ab376f88a50f0f09508f0b3933b7b0f489f6	2306.16207	10.48550/arXiv.2306.16207	2023	multiagent	Inferring the Goals of Communicating Agents from Actions and Instructions
+G0459	993df7df129f8d18816877d69923d7df7b347d85	2306.02561	10.48550/arXiv.2306.02561	2023	multiagent	LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generative Fusion
+G0460	385c74957858e7d6856d48e72b5a902b4c1aa28c	2305.19118	10.48550/arXiv.2305.19118	2023	multiagent	Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate
+G0461	1d2967d96b5e2daa172cb052b22c094beeec3068	2305.18465	10.48550/arXiv.2305.18465	2023	multiagent	Federated Learning of Gboard Language Models with Differential Privacy
+G0462	038057d2a0a52976dbcc9ad75ac9bbc747e42eec	2305.17066	10.26599/CVM.2025.9450460	2023	multiagent	Mindstorms in Natural Language-Based Societies of Mind
+G0463	f8cbcb106a48524edc39df23e2a95f1e6d4c739a	2305.11595	10.18653/v1/2023.findings-emnlp.508	2023	multiagent	Examining Inter-Consistency of Large Language Models Collaboration: An In-depth Analysis via Debate
+G0464	2ff8ff6e79652ec4eda5c6892e03f307d2b29175		10.1016/j.tics.2023.04.008	2023	multiagent	Can AI language models replace human participants?
+G0465	07f07d4d59fdbc3596284f51057cb006779d42c1	2304.02020	10.1145/3664930	2023	multiagent	A Bibliometric Review of Large Language Models Research from 2017 to 2023
+G0466	25d4ffc9fb1b320137ea51612ad4fdb1fdfcee19	2302.10329	10.1145/3593013.3594033	2023	multiagent	Harms from Increasingly Agentic Algorithmic Systems
+G0467	2b04a0c88f4533c12d107e1c06234a95120bb0e0	2301.09604	10.48550/arXiv.2301.09604	2023	multiagent	FedExP: Speeding up Federated Averaging Via Extrapolation
+G0468	c70ce1627b8511139da75337d6c7a102277b0f4e	2212.08659	10.1109/MPRV.2022.3208321	2022	multiagent	A Hierarchical Framework for Collaborative Artificial Intelligence
+G0469	0bfc05adcddd4fe5d1335d96cc313c41526d4558	2212.05206	10.1038/s43588-023-00527-x	2022	multiagent	Human-like intuitive behavior and reasoning biases emerged in large language models but disappeared in ChatGPT
+G0470	d8e9f8c8a37cb4cd26b92ad0d942d641cd512644	2211.17192	10.48550/arXiv.2211.17192	2022	multiagent	Fast Inference from Transformers via Speculative Decoding
+G0471	67e93eda13bbfb1671d5385be51ca92b31838a73	2210.02260	10.3233/AIC-220127	2022	multiagent	From intelligent agents to trustworthy human-centred multiagent systems
+G0472	59b3fbf146b29b581b677ec4384f14cee87997a4	2208.10264		2022	multiagent	Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies
+G0473	d5e80f507bd11f86f26f69ffe249dc142ab2bafa			2024	multiagent	Enhancing Human-AI Collaboration Through Logic-Guided Reasoning
+G0474	b5280ed2f9b3880fa505d93fbf140b9be8572d03			2024	multiagent	Chain-of-Experts: When LLMs Meet Complex Operations Research Problems
+G0475	9c826066719e64ddb0ae8822207648c184c80817		10.48550/arXiv.2408.08765	2024	multiagent	Rethinking Generative Semantic Communication for Multi-User Systems with Multi-Modal LLM
+G0476	58b8d19d7dc6fc730da97f231a84ecc4cd571701		10.18653/v1/2024.loresmt-1.20	2024	multiagent	Irish-based Large Language Model with Extreme Low-Resource Settings in Machine Translation
+G0477				2024	multiagent	2024. Tool Learning with Foundation Models
+G0478	c556d606a20c3de39249f825690de67ee6bb7b30		10.18653/v1/2023.findings-emnlp.613	2023	multiagent	LEGO: A Multi-agent Collaborative Framework with Role-playing and Iterative Feedback for Causality Explanation Generation
+G0479	29c7f009df21d0112c48dec254ff80cc45fac3af	2304.15004	10.48550/arXiv.2304.15004	2023	multiagent	Are Emergent Abilities of Large Language Models a Mirage?
+G0480	1a2adf430cf21fcbd90b740a3008e2d75297cf22		10.18653/v1/2023.emnlp-industry.70	2023	multiagent	ViGPTQA - State-of-the-Art LLMs for Vietnamese Question Answering: System Overview, Core Models Training, and Evaluations
+G0481	986e813f4c4f36786c3642cb9c8718586e47bdcf	2505.10468	10.1016/j.inffus.2025.103599	2025	operations	AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges
+G0482	a82d54e2938b57fcbc90a425b4c7009eaa75c0f9	2505.10609	10.1109/ICAIC67076.2026.11395757	2025	operations	Agent Name Service (ANS): A Universal Directory for Secure AI Agent Discovery and Interoperability
+G0483	601fdf3e2f6bf0d8bc970954fca28cf8c5f22322	2505.08842	10.48550/arXiv.2505.08842	2025	operations	LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries
+G0484	cd7b0abc420904b470350b9845066dca189d6003		10.30560/les.v1n1p156	2025	operations	Strategic Integration of Generative AI: Opportunities, Challenges, and Organizational Impacts
+G0485	8fe91a7ef6cc2a226e5bf96f68d537798a467f1b		10.55640/ijiot-05-01-05	2025	operations	AI-Driven Identity and Access Management in Enterprise Systems
+G0486	f82335f4c3f9f99e8f7266173f08faa7e0d4bcd2	2505.06409	10.48550/arXiv.2505.06409	2025	operations	Engineering Risk-Aware, Security-by-Design Frameworks for Assurance of Large-Scale Autonomous AI Models
+G0487	984085f6b05941d65e6080be315c30cf4c547c48	2505.05428	10.1109/IPDPS65963.2026.00114	2025	operations	Empowering Scientific Workflows with Federated Agents
+G0488	74254877ea83a83afe73606a3aa2f985242a1530	2505.05177	10.48550/arXiv.2505.05177	2025	operations	MARK: Memory Augmented Refinement of Knowledge
+G0489	3b7032d50f4807638dc5adafe241e9bf1c846222		10.52783/jisem.v10i43s.8308	2025	operations	AI Governance via Explainable Reinforcement Learning (XRL) for Adaptive Cyber Deception in Zero-Trust Networks
+G0490	7e26d75295a8cb3252e27903a4eae9d741291efc	2505.03570	10.48550/arXiv.2505.03570	2025	operations	OSUniverse: Benchmark for Multimodal GUI-navigation AI Agents
+G0491	b7d5e709ae7123b6e160b31268328663f1a8fecd		10.3390/smartcities8030080	2025	operations	A Systematic Roadmap for Energy Transition: Bridging Governance and Community Engagement in Ecuador
+G0492	bfbc4873584f1daec31589d58a53607db6e2e170	2505.02077	10.48550/arXiv.2505.02077	2025	operations	Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents
+G0493	87f70e0727e0eede0c5168bbe068ce000d78d5ee	2505.01181	10.1145/3712255.3726576	2025	operations	Explainable AI Based Diagnosis of Poisoning Attacks in Evolutionary Swarms
+G0494	7116a62b27c8007219bd00d7dff910494daf0ee7		10.32996/jcsts.2025.7.3.18	2025	operations	Security Implications of Fully Autonomous Process Agents in Enterprise Workflows
+G0495	6ca105afd69663ba61053df3995e1b95e2f93053	2505.00472	10.48550/arXiv.2505.00472	2025	operations	UserCentrix: An Agentic Memory-augmented AI Framework for Smart Spaces
+G0496	b7509c85fd5978b771a9b00e8331f1f23e061789		10.1109/TDSC.2024.3521437	2025	operations	SharHSC: A Sharding-Based Hybrid State Channel to Realize Blockchain Scalability and Security
+G0497	2d3cc04e02bf7d6627faf5608d37ed35e8741c8a		10.30574/wjarr.2025.26.1.1173	2025	operations	Zero trust architecture for AI-powered cloud systems: Securing the future of automated workloads
+G0498	aab92c95008f085ee8db103409c8f1846d6e2180		10.30574/wjarr.2025.26.1.1081	2025	operations	Securing the cloud with AI: The future of autonomous threat defense
+G0499	5739446325682c209773501ef0cd17ce53be9797	2504.21848	10.48550/arXiv.2504.21848	2025	operations	Characterizing AI Agents for Alignment and Governance
+G0500	3f246ce54a54d99faad00f9ae074bd8f6a6eaeb7		10.55041/ijsrem46662	2025	operations	AI Alignment: Ensuring AI Objectives Match Human Values
+G0501	8523d33b269b1bc6f94786ffb192f24a7961b18a	2504.21239	10.48550/arXiv.2504.21239	2025	operations	Memorization and Knowledge Injection in Gated LLMs
+G0502	622fcd6d5dc915e91ca278f845ed65ef31fc91f1		10.30574/wjaets.2025.15.1.0504	2025	operations	Generative AI for enhanced cybersecurity: building a zero-trust architecture with agentic AI
+G0503	eb6cbd2b06a980d8fabc1d7615575498385b35c8	2504.19793	10.48550/arXiv.2504.19793	2025	operations	Prompt Injection Attack to Tool Selection in LLM Agents
+G0504	37fb42965ba19effd9e5d3c700b672a196a43a73	2504.19951	10.1109/AIxDKE67294.2026.00022	2025	operations	Securing GenAI Multi-Agent Systems Against Tool Squatting: A Zero Trust Registry-Based Approach
+G0505	9202c1bfbf620f9f760d96003ff5f13c20163537	2504.19956	10.1109/ACAI68217.2025.11406310	2025	operations	Securing Agentic AI: A Comprehensive Threat Model and Mitigation Framework for Generative AI Agents
+G0506	305bc1d53011fc8db612bc14239fbddc820b83fc		10.5121/ijdms.2025.17202	2025	operations	Architecting Intelligent Decentralized Data Systems to Enable Analytics with Entropy-Aware Governance, Quantum Readiness and LLM-Driven Federation
+G0507	643e64fd77cb9a2b2defd63769af75a92365a6c7	2504.21034	10.48550/arXiv.2504.21034	2025	operations	SAGA: A Security Architecture for Governing AI Agentic Systems
+G0508	d5fb9e4b4abaea81d2ece5b5167ed3564074bae2		10.36948/ijfmr.2025.v07i02.43075	2025	operations	Adversarial Machine Learning Defenses in AI-Enabled Cybersecurity Systems
+G0509	b5dc5551da8cc22def5b7109ccee29b611b3561b		10.1145/3706598.3713850	2025	operations	"""Who is running it?"" Towards Equitable AI Deployment in Home Care Work"
+G0510	4748ea7d15bbca20028b464aecb763f74e5c773b		10.1145/3706599.3720158	2025	operations	Users' Expectations and Practices with Agent Memory
+G0511	613e49e7a373d4976bdf7bbaa9853609647fb15c		10.1145/3706599.3706713	2025	operations	New Frontiers of Human-centered Explainable AI (HCXAI): Participatory Civic AI, Benchmarking LLMs, XAI Hallucinations, and Responsible AI Audits
+G0512	3ec595d7cff207c171d9c73bc498de4dbfbf185a		10.32996/jcsts.2025.7.2.49	2025	operations	Revolutionizing Financial Management: The Role of Agentic AI in SAP Finance
+G0513	33b44995a89e36de671e541a4931da639c07a4f7		10.53762/grjnst.03.02.07	2025	operations	Adversarial Machine Learning for Cyber security Defense: Detecting Model Evasion, Poisoning Attacks, and Enhancing the Robustness of AI Systems
+G0514	6e5f59a26427f075cf9d487007be187b958b7516		10.21275/sr25417074844	2025	operations	Adversarial Attacks on Agentic AI Systems: Mechanisms, Impacts, and Defense Strategies
+G0515	c9adfbfca4203a32f5a1874b0498af6acec3afca		10.36948/ijfmr.2025.v07i02.42035	2025	operations	S-AI: A Sparse Artificial Intelligence System Orchestrated by a Hormonal MetaAgent and Context-Aware Specialized Agents
+G0516	1d143545dd6c4a86a097c4663199beeac85f1312	2504.16108	10.48550/arXiv.2504.16108	2025	operations	Trusted Identities for AI Agents: Leveraging Telco-Hosted eSIM Infrastructure
+G0517	f14640ba730fb06b911bd0ae42c5f1b79ed8a320	2504.10277	10.48550/arXiv.2504.10277	2025	operations	RealHarm: A Collection of Real-World Language Model Application Failures
+G0518	a0b805ff8c0a112f35dd9869d39f30d072b5466f	2504.09283	10.1145/3746059.3747778	2025	operations	Semantic Commit: Helping Users Update Intent Specifications for AI Memory at Scale
+G0519	c1262162bf8e7aab1ca7076b16e99d30e8425794	2504.06135	10.48550/arXiv.2504.06135	2025	operations	Decentralizing AI Memory: SHIMI, a Semantic Hierarchical Memory Index for Scalable Agent Reasoning
+G0520	305a7422a34a89fb79a84a9cdbecbae5021d6d83	2504.01990	10.48550/arXiv.2504.01990	2025	operations	Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems
+G0521	7dc2f0b79f0cde0e330aa45887a6dd959623fd45		10.30574/wjarr.2025.25.3.0751	2025	operations	AI-Powered Cyberattacks: Impacts and Defense Strategies
+G0522	9cd18a6b499e6953a315d7491e6eb4b31c0470b6		10.30574/ijsra.2025.14.3.0633	2025	operations	Decentralized AI at the Edge: Federated Learning, Quantum Optimization and IoT Scalability
+G0523	e9bfb844960e114734c551f8c0634db9cc36dcf1		10.30574/ijsra.2025.14.3.0645	2025	operations	AI-driven adaptive authentication for zero trust security architectures
+G0524	bed22e4fda3856d51440af3f9fcbcc956c6a02f1	2503.22772	10.48550/arXiv.2503.22772	2025	operations	AI Family Integration Index (AFII): Benchmarking a New Global Readiness for AI as Family
+G0525	83a1ed7d89065a81b1244bf998d84d8e61dfd819	2503.16248		2025	operations	Real AI Agents with Fake Memories: Fatal Context Manipulation Attacks on Web3 Agents
+G0526	ed849b37a487944c4efee3c614c26dae94d288c1		10.62311/nesx/rrv225	2025	operations	Securing AI-driven Infrastructure: Advanced Cybersecurity Frameworks for Cloud and Edge Computing Environments
+G0527	d6f60f468656ac357314388b0239112d03304ae1		10.32996/jcsts.2025.7.1.28	2025	operations	Enterprise API & Platform Strategy in the era of Agentic AI
+G0528	c15a4bc3dcd97f1bd0ddb3017b3fb30f5af7a6df	2503.06745	10.48550/arXiv.2503.06745	2025	operations	Beyond Black-Box Benchmarking: Observability, Analytics, and Optimization of Agentic Systems
+G0529	4a85c6ee274b0891bd2e07792a79a378c744b1fc		10.3390/bdcc9030062	2025	operations	Trustworthy AI for Whom? GenAI Detection Techniques of Trust Through Decentralized Web3 Ecosystems
+G0530	0fa90be6622424c74191ef8be3105b865ae1f39a		10.1109/MIS.2025.3544940	2025	operations	The Rise of Agentic AI: Implications, Concerns, and the Path Forward
+G0531	c760a5e2152d61996d215b0f072a378eb975f6cd	2503.00164	10.48550/arXiv.2503.00164	2025	operations	Transforming Cyber Defense: Harnessing Agentic and Frontier AI for Proactive, Ethical Threat Intelligence
+G0532	0ad50aa8e57901e59e959e2f2c0b6d221a0cf8cd		10.30574/wjaets.2025.14.2.0071	2025	operations	Advancing innovation in financial stability: A comprehensive review of ai agent frameworks, challenges and applications
+G0533	7c314d2b13969f491b9592decf888a3f229a2190	2503.05748	10.48550/arXiv.2503.05748	2025	operations	Alignment, Agency and Autonomy in Frontier AI: A Systems Engineering Perspective
+G0534	3f6328855356818d7ad6b7e1fc3e98e73346e665	2502.13476	10.48550/arXiv.2502.13476	2025	operations	Integration of Agentic AI with 6G Networks for Mission-Critical Applications: Use-case and Challenges
+G0535	653570067f0e36f691f6731932a70fa86a9ac6b5	2502.13053	10.1145/3746027.3755646	2025	operations	Evaluating the Robustness of Multimodal Agents Against Active Environmental Injection Attacks
+G0536	830cb22483595ec0421398af195842d788e4ea6e	2502.05174		2025	operations	MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents
+G0537	2c8425d09d5297eed0eae1d1c0776884c6824cd0	2502.01635	10.48550/arXiv.2502.01635	2025	operations	The AI Agent Index
+G0538	45f7128f74d21871ba7f9142596bc95fb193d1b6		10.3390/fi17020057	2025	operations	AI Agents Meet Blockchain: A Survey on Secure and Scalable Collaboration for Multi-Agents
+G0539	bc1f78f625f0561dfb78a73ac963b19700bdf186	2502.00289	10.48550/arXiv.2502.00289	2025	operations	Agentic AI: Autonomy, Accountability, and the Algorithmic Society
+G0540	d7738658f16f17592dd6ebb0dc0b1e809988eac8		10.55927/ijar.v4i1.13682	2025	operations	Understanding the Capabilities and Implications of Agentic AI in Surveillance Systems
+G0541	28b1aad4c3ad81d348927ce19af3bd968ac4a0ba		10.48185/smhs.v2i1.1447	2025	operations	A Hybrid Framework for Securing 5G-Enabled Healthcare Systems
+G0542	a1d83a9c46f3e5f55a36991e0846ef8a90e4e786		10.1007/s13347-024-00820-1	2025	operations	Can We Trust Artificial Intelligence?
+G0543	d2a8503db6ce102f3ce1d87e23c95d0d9863d6b9		10.32628/cseit25111249	2025	operations	Understanding Agentic Frameworks in AI Development: A Technical Analysis
+G0544	ecff0dd6a70fae551a76b945bc7483d72a9ec321		10.1016/j.hlpt.2025.100981	2025	operations	Navigating ASEAN Region Artificial Intelligence (AI) Governance Readiness in Healthcare
+G0545	dc49e19beab2f3d422af910c9f3de109358f70f4	2501.00881	10.48550/arXiv.2501.00881	2025	operations	Agentic Systems: A Guide to Transforming Industries with Vertical AI Agents
+G0546	cfcf57a976f3bc00e19a0813c452a07d85080119		10.3126/amcj.v5i1.75960	2024	operations	Governance Models in Education: Insights for Nepal’s Federal Education System
+G0547	e65e366ac4c8a2e21809a5fb126e2583833c95c9		10.32890/aseanli2024.1.5	2024	operations	THE ARTIFICIAL INTELLIGENCE (AI) READINESS IN ASEAN COUNTRIES: THE GOVERNMENT POLICIES AND FRAMEWORKS
+G0548	7faf83c215f9654de564d2b7386c01cf8cce50ec		10.30574/wjarr.2024.24.3.3883	2024	operations	Zero trust and AI: A synergistic approach to next-generation cyber threat mitigation
+G0549	6621c463636db8376303f8a14ef74339846d91ab		10.30574/ijsra.2024.13.2.2583	2024	operations	Zero trust architecture and AI: A synergistic approach to next-generation cybersecurity frameworks
+G0550	5bdf006b70841e9dd22dd09af4241bd067c80d15		10.38124/ijsrmt.v3i12.408	2024	operations	Analyzing Edge AI Deployment Challenges with in Hybrid IT Systems Utilizing Containerization and Blockchain-Based Data Provenance Solutions
+G0551	a9d37fc465cb9aca4489dca2f9755a691a63b3f7		10.55041/ijsrem40091	2024	operations	Securing the Autonomous Future A Comprehensive Analysis of Security Challenges and Mitigation Strategies for AI Agents
+G0552	c5b79fce2c000097e19750732db03f28ef19cbf1	2412.15348	10.48550/arXiv.2412.15348	2024	operations	Autonomous Vehicle Security: A Deep Dive into Threat Modeling
+G0553	8f9877d765301ab496df44788a1b7aa5340379fe		10.1016/j.websem.2024.100849	2024	operations	Leveraging Knowledge Graphs for AI System Auditing and Transparency
+G0554	c7a1b32166be152535855656678620b3bf0b8282		10.2478/slgr-2024-0029	2024	operations	Chinese Chat Room: AI Hallucinations, Epistemology and Cognition
+G0555	c09384951641edebc2e6177be5bb1ee20b031658		10.1145/3722237.3722268	2024	operations	Agent4EDU: Advancing AI for Education with Agentic Workflows
+G0556	5c779fdeecf519b05bf99efa1ba22c5ac4309743		10.1109/CSITSS64042.2024.10816746	2024	operations	AI-Driven Zero Trust Architecture: Enhancing Cyber-Security Resilience
+G0557	5c6aec58d589e3de49dabc3d2b705239da84a14b		10.1007/s13347-024-00808-x	2024	operations	Reactive Attitudes and AI-Agents – Making Sense of Responsibility and Control Gaps
+G0558	6424243734d098460777049e1f11705d1b5d85c8	2410.16950	10.48550/arXiv.2410.16950	2024	operations	Breaking ReAct Agents: Foot-in-the-Door Attack Will Get You In
+G0559	e7591f03a86bf559a8f05a4ba5ccfb01a285eca2		10.3126/nprcjmr.v1i4.70951	2024	operations	An Overview of AI Applications in Cybersecurity for IT Management
+G0560	3948a98222de7123ddc155db6a9791ef7d759897		10.1007/s00146-024-02082-z	2024	operations	Towards trustworthy medical AI ecosystems – a proposal for supporting responsible innovation practices in AI-based medical innovation
+G0561	8e6dbac6f283bf02507679659d54c0cd672e310b		10.1609/aies.v7i1.31700	2024	operations	Habemus a Right to an Explanation: so What? - A Framework on Transparency-Explainability Functionality and Tensions in the EU AI Act
+G0562	1e104776d40622473eaff0537964ef8507de7814	2410.19749	10.48550/arXiv.2410.19749	2024	operations	Using AI Alignment Theory to understand the potential pitfalls of regulatory frameworks
+G0563	165921d2aa4f1d110d25d488ea8b205d134b16e6	2410.07283	10.48550/arXiv.2410.07283	2024	operations	Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems
+G0564	2a5f1ba6668849d4b79512c3ea1f0ac018f774d3		10.55041/ijsrem37791	2024	operations	Federated Learning in Healthcare: A Path Towards Decentralized and Secure Medical Insights
+G0565	fe51c71a94a26b280e20fd5315da588aa3137c7d	2410.01927	10.48550/arXiv.2410.01927	2024	operations	Risk Alignment in Agentic AI Systems
+G0566	bbf488370300ef2551be6bf91449bf601b667992	2410.00081		2024	operations	From homeostasis to resource sharing: Biologically and economically aligned multi-objective multi-agent gridworld-based AI safety benchmarks
+G0567	b9ab12fa07fb1ada32c7fb3ba00c7eb5fdaca1f6		10.70088/6fmynz86	2024	operations	Future Trends and Technological Innovations of Private AI Deployment
+G0568	557643d102f198097775863d69f74dbdfa20f464		10.1038/s41598-024-71761-0	2024	operations	Trust, trustworthiness and AI governance
+G0569	b4b0a1c9d0eeb3c16e252e4b53e6023ee2db970a		10.69554/xehz1946	2024	operations	Agentic AI: The building blocks of sophisticated AI business applications
+G0570	ccaa4dcd3c56f2bce5551901cc8d4100416f39db	2407.18074		2024	operations	Principal-Agent Reinforcement Learning: Orchestrating AI Agents with Contracts
+G0571	57df29b968000f60ed9d8fe6a0c5ec7ed8c5a0b9		10.54254/2755-2721/69/20241458	2024	operations	AI and big data in economic regulation: A comparative analysis of China and the United States
+G0572	83445828ccca99b80cc8016dc06ab6007d52c9d9		10.1016/j.iot.2024.101291	2024	operations	The EU's AI act: A framework for collaborative governance
+G0573	8cce0b76602c43558d40ad2aedd705d5da1e7492		10.29121/shodhkosh.v5.i6.2024.4144	2024	operations	ARTIFICIAL INTELLIGENCE (AI) AND CYBERSECURITY LAW: LEGAL ISSUES IN AI-DRIVEN CYBER DEFENSE AND OFFENSE
+G0574	b2de62fa4fd9fe1f60a63040110046f3335e260c	2406.17172	10.1145/3672200.3673878	2024	operations	Robust Zero Trust Architecture: Joint Blockchain based Federated learning and Anomaly Detection based Framework
+G0575	defd7eceb5646578c2aa0f837efbf317cf19ae95	2406.06987		2024	operations	Position: Technical Research and Talent is Needed for Effective AI Governance
+G0576	45df0fa97c8b1feb727e786cae31595ce6616d90		10.1007/s13347-024-00760-w	2024	operations	No Agent in the Machine: Being Trustworthy and Responsible about AI
+G0577	3bc1d69fd6b8010e220f2dbb53f01f14bac3dfcc		10.53022/oarjst.2024.11.1.0060	2024	operations	Harnessing adversarial machine learning for advanced threat detection: AI-driven strategies in cybersecurity risk assessment and fraud prevention
+G0578	e4eee21ef4e11d3d0ad444b049c6c758b5240187	2405.17713	10.48550/arXiv.2405.17713	2024	operations	AI Alignment with Changing and Influenceable Reward Functions
+G0579	85fe670df8b056520eb747277d70769f9a532816	2405.20774		2024	operations	Can We Trust Embodied Agents? Exploring Backdoor Attacks against Embodied LLM-Based Decision-Making Systems
+G0580	08a1d497b63f2d5e6b8eca7317d6e827afef6022	2405.12261	10.48550/arXiv.2405.12261	2024	operations	EXACT: Towards a platform for empirically benchmarking Machine Learning model explanation methods
+G0581	5d64050bd6ad24b2853079af619c434898ce7740	2407.01557	10.48550/arXiv.2407.01557	2024	operations	AI Governance and Accountability: An Analysis of Anthropic's Claude
+G0582	7136ef490cc2e0e032c7c0d95a6926cef400ce34	2404.08791	10.52202/079017-1997	2024	operations	Expectation Alignment: Handling Reward Misspecification in the Presence of Expectation Mismatch
+G0583	97fb717ac43c5438989791236e1a9a94275ec087	2404.08511	10.48550/arXiv.2404.08511	2024	operations	Leveraging Multi-AI Agents for Cross-Domain Knowledge Discovery
+G0584	6e601a1a94df6f5d6fa7a6ea669aac5434affc5a		10.48084/etasr.6911	2024	operations	Unveiling Shadows: Harnessing Artificial Intelligence for Insider Threat Detection
+G0585	f0eb55a172546ca542767068ced5532af0e23524		10.2139/ssrn.3897704	2024	operations	Artificial Intelligence, Trust, and Perceptions of Agency
+G0586	207ea1c4cf6ad3daa19ed849c55428967f49d112	2403.14680	10.1057/s41599-024-04044-8	2024	operations	Trust in AI: progress, challenges, and future directions
+G0587	a196b9c85702330df6cc4e0a0b2fe1edf251ac3e		10.36948/ijfmr.2024.v06i02.14064	2024	operations	Integrating Artificial Intelligence (AI) in Teaching and Learning
+G0588	78fa00a8cdd113e63ed18285fcd1bb6e8b042785	2402.00898	10.48550/arXiv.2402.00898	2024	operations	An Early Categorization of Prompt Injection Attacks on Large Language Models
+G0589	c5863049d707b2c3ae5869c0a9be6ba99d34eb87		10.1145/3643137	2024	operations	RAMPART: Reinforcing Autonomous Multi-Agent Protection through Adversarial Resistance in Transportation
+G0590	7f9b026ab286b426afccd5d44e09714b4949741e		10.1016/j.ins.2024.120216	2024	operations	Bayesian and stochastic game joint approach for Cross-Layer optimal defensive Decision-Making in industrial Cyber-Physical systems
+G0591	47feadf7b6d9fdc2a9f2339173e967c21554c746		10.30574/wjaets.2023.10.2.0294	2023	operations	Adversarial machine learning in cybersecurity: Mitigating evolving threats in AI-powered defense systems
+G0592	4cd4b49c181cc68a3ffc2ae394a8ec39b2237d2c		10.71265/pztsvw73	2023	operations	Trustworthy AI
+G0593	47eaaa5e6f1e345284e1f06687dfebb255a55909		10.1007/s00417-023-06245-4	2023	operations	Behind the mask: a critical perspective on the ethical, moral, and legal implications of AI in ophthalmology
+G0594	b3d0871705f246045d58b77bdb9574d5bc3d949f	2309.14365	10.48550/arXiv.2309.14365	2023	operations	An In-depth Survey of Large Language Model-based Artificial Intelligence Agents
+G0595	485b75aca69f8091ae4f251da5e80aee5ba39845		10.46287/fhev4889	2023	operations	Application of AI on Human Resource Management: A Review
+G0596	3a35fe7cb64b4fa230c5f36ae62e54960d9e4660		10.3390/info14080441	2023	operations	Modeling Theory of Mind in Dyadic Games Using Adaptive Feedback Control
+G0597	c524b16d98ccee9b433ed9364704426e235da1fe		10.1108/intr-01-2022-0042	2023	operations	AI governance: themes, knowledge gaps and future agendas
+G0598	e5e47c368317b903908e0b326bb6b785c458ce2c	2306.11748	10.48550/arXiv.2306.11748	2023	operations	The Manipulation Problem: Conversational AI as a Threat to Epistemic Agency
+G0599	ce418052f47bf1821ed4503f2aab43844c060ab2		10.1145/3594536.3595153	2023	operations	Do agents dream of abiding by the rules?: Learning norms via behavioral exploration and sparse human supervision
+G0600	566b2df0992efc60a8c9925b8cc1bd02cc78fa54		10.1126/science.adj1627	2023	operations	An EU landmark for AI governance
+G0601	63423bb24257de3c305996cf361d211ce9891621		10.1016/j.infsof.2023.107197	2023	operations	Transparency and explainability of AI systems: From ethical guidelines to requirements
+G0602	042d45468609d396be99ae1c4cc787fa7eae2260		10.30574/wjaets.2023.8.1.0042	2023	operations	Agentic AI in the Age of Hyper-Automation
+G0603	1133fc07667b1313ab86d2a0d292fe09fd5d7cdb		10.1787/2448f04b-en	2023	operations	Advancing accountability in AI
+G0604	c42985f6e3287ac56bcdc00642986c97943c8d63	2302.00813	10.48550/arXiv.2302.00813	2023	operations	Goal Alignment: A Human-Aware Account of Value Alignment Problem
+G0605	3c129390bc1888ec3ce499734f1dd6933c7afc49		10.30574/wjaets.2022.7.2.0144	2022	operations	Serverless architectures for agentic AI deployment
+G0606	667334b2268919f74059da70edadeb68dfe0e19f		10.1007/s43681-022-00241-w	2022	operations	Making sense of the conceptual nonsense ‘trustworthy AI’
+G0607	47f103985d566bc9dc06c974783a268a951a0481		10.1007/s10458-022-09590-6	2022	operations	Accountability in multi-agent organizations: from conceptual design to agent programming
+G0608	719bf7ef0bc6fc2c89839f0f3dd5bddbf32820e9		10.63125/sdz8km60	2022	operations	NATIONAL RESILIENCE THROUGH AI-DRIVEN DATA ANALYTICS AND CYBERSECURITY FOR REAL-TIME CRISIS RESPONSE AND INFRASTRUCTURE PROTECTION
+G0609	df07d3823e9ace8610acd7a46109cf1d0e0e183d		10.1787/cb6d9eca-en	2022	operations	OECD Framework for the Classification of AI systems
+G0610	99fa47fc7540f5830c5e12cb19ac49aa6584a368		10.1109/ACCESS.2025.3532800	2025	operations	Optimizing Security in IoT Ecosystems Using Hybrid Artificial Intelligence and Blockchain Models: A Scalable and Efficient Approach for Threat Detection
+G0611	6c95f855ff603763229cd705b40c15944ae630db		10.48550/arXiv.2503.19887	2025	operations	A proposal for an incident regime that tracks and counters threats to national security posed by AI systems
+G0612	09d8841eeb362a2c04f055f70f16d634093c83bc		10.1109/ACCESS.2025.3532853	2025	operations	Agentic AI: Autonomous Intelligence for Complex Goals—A Comprehensive Survey
+G0613	c168252086fd6e4ec8f286fd70c75e074fe01c65		10.5220/0013160300003890	2025	operations	Stateful Monitoring and Responsible Deployment of AI Agents
+G0614	e92f67658a27bab61306f64d270cb7a059cd512b		10.48550/arXiv.2502.18836	2025	operations	REALM-Bench: A Real-World Planning Benchmark for LLMs and Multi-Agent Systems
+G0615	bbd733acc6b8927383e5991d3c7cd50f9e315f89		10.48550/arXiv.2412.10807	2024	operations	Towards Action Hijacking of Large Language Model-based Agent
+G0616	0f887a799a821d7fb72272ab93ed09dd5d446cb5		10.54660/.ijmrge.2024.5.6-1523-1531	2024	operations	Proactive fraud detection: Safeguarding customers with agentic AI
+G0617	2ca768ee14634807daed063f01adcb67d5e255ed		10.48550/arXiv.2412.17114	2024	operations	On the ETHOS of AI Agents: An Ethical Technology and Holistic Oversight System
+G0618	dec3bd112ff0ab4a33dc6e757e6a11540c6dbbcf		10.18034/ei.v12i1.743	2024	operations	Artificial Intelligence in Zero-Knowledge Proofs: Transforming Privacy in Cryptographic Protocols
+G0619	dde1e175bc4f4f34ab5908577b30f9945739eb33		10.54941/ahfe1004712	2024	operations	Explainability as a means for transparency? Lay users' requirements towards transparent AI
+G0620	2ceea61ffc0c46a8bd0e9a40db8b9ddcc29706de		10.2139/ssrn.4840769	2024	operations	Artificial Intelligence (AI) Governance: An Overview
+G0621	00b9cead4ffc66c9b1282058dbd65f780cdf37e8		10.1109/ojcoms.2024.3438264	2024	operations	Trustworthy Federated Learning: A Comprehensive Review, Architecture, Key Challenges, and Future Research Prospects
+G0622	76455567dcc850dc16c61aa4750fd5fec237aa95		10.2139/ssrn.4528712	2023	operations	On the Governance of Federated Platforms
+G0623	a2e22e78f9b21ace1b04aba78a8c9ee6cf1c806c		10.2139/ssrn.4494272	2023	operations	Gracenote.ai: Legal Generative AI for Regulatory Compliance
+G0624	0fa1aae344e6e05756cedf5141ca0e8f590fe73c			2023	operations	On the risks and benefits of episodic memory in AI agents
+G0625	5f7a4afdd149c9873fbaa23204a31eb928f7bfdb		10.2139/ssrn.4617662	2023	operations	Exploring the Synergy of Generative and Distributed AI in Multi-agent Systems
+G0626	de608eac7c1979179c96c99ddd56a85436427e13		10.1007/978-3-031-74627-7_19	2023	operations	Exploring the Risks of General-Purpose AI: The Role of the Brain's Reward Mechanism and Nearsighted Goals in Processes of Decision-Makings
+G0627	2a41b10ed052c92d967e94a6f06af0c705a6128f			2023	operations	Multi-agent Online Planning Architecture for Real-time Compliance

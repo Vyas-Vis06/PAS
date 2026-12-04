@@ -1,0 +1,1093 @@
+{
+ "2410.01929": {
+  "paperId": "8ce4b9851f2f4d7c055767ac3f3af9294442b077",
+  "externalIds": {
+   "ArXiv": "2410.01929",
+   "DBLP": "journals/corr/abs-2410-01929",
+   "DOI": "10.48550/arXiv.2410.01929",
+   "CorpusId": 273098683
+  },
+  "title": "LLM-Augmented Symbolic Reinforcement Learning with Landmark-Based Task Decomposition",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 274.38983
+ },
+ "2410.05821": {
+  "paperId": "9bfd467056084614237620ed2181ac1ff7ac2dc0",
+  "externalIds": {
+   "ArXiv": "2410.05821",
+   "CorpusId": 273229481
+  },
+  "title": "Towards Zero-Shot, Controllable Dialog Planning with LLMs",
+  "venue": "",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 251.3841
+ },
+ "2311.15649": null,
+ "2506.09696": {
+  "paperId": "de7e0f161aa2f6226b57e7d85d2ef8b3dcc3c701",
+  "externalIds": {
+   "ArXiv": "2506.09696",
+   "DOI": "10.64346/plop2025p24",
+   "CorpusId": 279306057
+  },
+  "title": "Patterns for a New Generation: AI and Agents",
+  "venue": "Proceedings of the 32nd Conference on Pattern Languages of Programs, People, and Practices",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 154.00916
+ },
+ "2506.03520": {
+  "paperId": "19530544dd06a419c2fa1f7c336c8e4d52f35b5e",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-03520",
+   "ArXiv": "2506.03520",
+   "DOI": "10.48550/arXiv.2506.03520",
+   "CorpusId": 282625863
+  },
+  "title": "VChatter: Exploring Generative Conversational Agents for Simulating Exposure Therapy to Reduce Social Anxiety",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 289.0936
+ },
+ "2505.14079": null,
+ "2505.10749": {
+  "paperId": "8c53f14a6c72ab862b56d61e71c360b8283c9673",
+  "externalIds": {
+   "PubMedCentral": "13682874",
+   "DOI": "10.1098/rsos.260255",
+   "CorpusId": 278714837,
+   "PubMed": "42904277"
+  },
+  "title": "Code-driven planning in grid worlds with large language models",
+  "venue": "Royal Society Open Science",
+  "year": 2026,
+  "citationCount": 3,
+  "matchScore": 227.26308
+ },
+ "2505.07500": {
+  "paperId": "04b4fdd7f8e8a23390afc8ff64fbb0f68a3d6c54",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2505-07500",
+   "ArXiv": "2505.07500",
+   "DOI": "10.48550/arXiv.2505.07500",
+   "CorpusId": 278501514
+  },
+  "title": "Learning to Reason and Navigate: Parameter Efficient Action Planning with Large Language Models",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 248.55942
+ },
+ "2504.15280": {
+  "paperId": "22cb569525194d67e964f61fa102506429cf85f4",
+  "externalIds": {
+   "DBLP": "conf/aaai/YehWTCWCZCGM26",
+   "DOI": "10.1609/aaai.v40i14.38188",
+   "CorpusId": 277955366
+  },
+  "title": "Seeing from Another Perspective: Evaluating Multi-View Understanding in MLLMs",
+  "venue": "AAAI Conference on Artificial Intelligence",
+  "year": 2026,
+  "citationCount": 94,
+  "matchScore": 284.78336
+ },
+ "2504.14336": {
+  "paperId": "eaaec49f0cebf6fbaf684f29778cca43e8e2778c",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2504-14336",
+   "ArXiv": "2504.14336",
+   "DOI": "10.48550/arXiv.2504.14336",
+   "CorpusId": 277954711
+  },
+  "title": "Toward Generation of Test Cases from Task Descriptions via History-aware Planning",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 274.76236
+ },
+ "2503.17822": {
+  "paperId": "cd6b99efc0a88f6d638ea557cb033e0fd44a8738",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2503-17822",
+   "ArXiv": "2503.17822",
+   "DOI": "10.48550/arXiv.2503.17822",
+   "CorpusId": 277272404
+  },
+  "title": "Metacognition in Content-Centric Computational Cognitive C4 Modeling",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 265.37253
+ },
+ "2501.09913": {
+  "paperId": "321deeee9a9093ef5bace3c1b251056bd39496a5",
+  "externalIds": {
+   "ArXiv": "2501.09913",
+   "DBLP": "journals/corr/abs-2501-09913",
+   "DOI": "10.48550/arXiv.2501.09913",
+   "CorpusId": 275606337
+  },
+  "title": "Towards A Litmus Test for Common Sense",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 180.09654
+ },
+ "2412.18093": null,
+ "2501.06189": {
+  "paperId": "4f45c80f3285ee6dc180bce3280fa05baac01ce1",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2501-06189",
+   "ArXiv": "2501.06189",
+   "DOI": "10.48550/arXiv.2501.06189",
+   "CorpusId": 275471280
+  },
+  "title": "A Multimodal Social Agent",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 118.45448
+ },
+ "2409.10553": {
+  "paperId": "d034262087b54ad0b6b42e706003864ec4e545e1",
+  "externalIds": {
+   "DBLP": "conf/iconip/KrinkinB24",
+   "ArXiv": "2409.10553",
+   "DOI": "10.48550/arXiv.2409.10553",
+   "CorpusId": 272694506
+  },
+  "title": "\"Flipped\" University: LLM-Assisted Lifelong Learning Environment",
+  "venue": "International Conference on Neural Information Processing",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 229.96895
+ },
+ "2403.10482": {
+  "paperId": "0da1183abf5aa6357991286605e9ec2d6f380f3c",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2403-10482",
+   "ArXiv": "2403.10482",
+   "DOI": "10.48550/arXiv.2403.10482",
+   "CorpusId": 268510030
+  },
+  "title": "Can a GPT4-Powered AI Agent Be a Good Enough Performance Attribution Analyst?",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 298.90314
+ },
+ "2401.15688": null,
+ "2310.08535": {
+  "paperId": "e7bd70b43c54de2b228784b9ff9b1e8cc7c598c0",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2310-08535",
+   "ArXiv": "2310.08535",
+   "DOI": "10.48550/arXiv.2310.08535",
+   "CorpusId": 267095172
+  },
+  "title": "Formally Specifying the High-Level Behavior of LLM-Based Agents",
+  "venue": "arXiv.org",
+  "year": 2023,
+  "citationCount": 24,
+  "matchScore": 233.76028
+ },
+ "2305.16338": {
+  "paperId": "26794d92b563088f18f52ecdbe08d3309bdf6dd5",
+  "externalIds": {
+   "DBLP": "conf/icml/KangLYT0F24",
+   "ArXiv": "2305.16338",
+   "CorpusId": 270063779
+  },
+  "title": "Think Before You Act: Decision Transformers with Working Memory",
+  "venue": "International Conference on Machine Learning",
+  "year": 2023,
+  "citationCount": 0,
+  "matchScore": 246.06332
+ },
+ "2506.21536": {
+  "paperId": "1bdf4c3145953a6e432f7f82a75b0a384143d6eb",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-21536",
+   "ArXiv": "2506.21536",
+   "DOI": "10.48550/arXiv.2506.21536",
+   "CorpusId": 280011084
+  },
+  "title": "PsyLite Technical Report",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 106.1311
+ },
+ "2506.04042": null,
+ "2504.20552": {
+  "paperId": "f2046da455bda667af324f256dd0549b188675f2",
+  "externalIds": {
+   "ArXiv": "2504.20552",
+   "DBLP": "journals/corr/abs-2504-20552",
+   "DOI": "10.48550/arXiv.2504.20552",
+   "CorpusId": 273799541
+  },
+  "title": "BrAIcht, a theatrical agent that speaks like Bertolt Brecht's characters",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 313.4455
+ },
+ "2410.16285": {
+  "paperId": "535c0e99687dcc1189b9b1808538c63b20bcd468",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2410-16285",
+   "ArXiv": "2410.16285",
+   "DOI": "10.48550/arXiv.2410.16285",
+   "CorpusId": 273507329
+  },
+  "title": "Assessing the Performance of Human-Capable LLMs - Are LLMs Coming for Your Job?",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 267.6532
+ },
+ "2410.15285": {
+  "paperId": "6cb7842cf6d82bbfc10a8abaa50ac5c57ad87cd3",
+  "externalIds": {
+   "ArXiv": "2410.15285",
+   "DBLP": "journals/corr/abs-2410-15285",
+   "DOI": "10.48550/arXiv.2410.15285",
+   "CorpusId": 273502215
+  },
+  "title": "Contextual Augmented Multi-Model Programming (CAMP): A Hybrid Local-Cloud Copilot Framework",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 295.21872
+ },
+ "2411.11532": {
+  "paperId": "23b41a14d8d3496f000bfe01a7f0fdee3fdbc7b4",
+  "externalIds": {
+   "DBLP": "conf/icse/XuMZZCHLW25",
+   "DOI": "10.1109/ICSE-Companion66252.2025.00079",
+   "CorpusId": 279323510
+  },
+  "title": "CKGFuzzer: LLM-Based Fuzz Driver Generation Enhanced By Code Knowledge Graph",
+  "venue": "2025 IEEE/ACM 47th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "year": 2025,
+  "citationCount": 40,
+  "matchScore": 324.09924
+ },
+ "2504.03343": {
+  "paperId": "556b3c566f0e886232ca4ce46e3377ee8400ac54",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2504-03343",
+   "ArXiv": "2504.03343",
+   "DOI": "10.48550/arXiv.2504.03343",
+   "CorpusId": 277595743
+  },
+  "title": "Talk2X - An Open-Source Toolkit Facilitating Deployment of LLM-Powered Chatbots on the Web",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 308.45892
+ },
+ "2504.18083": null,
+ "2505.21741": {
+  "paperId": "a4a421a46cd2ec0ff4bb88b464f8ab4bf6571046",
+  "externalIds": {
+   "ArXiv": "2505.21741",
+   "DBLP": "journals/corr/abs-2505-21741",
+   "DOI": "10.48550/arXiv.2505.21741",
+   "CorpusId": 278960043
+  },
+  "title": "AI-Supported Platform for System Monitoring and Decision-Making in Nuclear Waste Management with Large Language Models",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 281.00943
+ },
+ "2506.05560": {
+  "paperId": "8c19a68c61404587fde3685c1c13287c0a0869c6",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-05560",
+   "ArXiv": "2506.05560",
+   "DOI": "10.48550/arXiv.2506.05560",
+   "CorpusId": 279244700
+  },
+  "title": "Improving LLMs with a knowledge from databases",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 171.32164
+ },
+ "2506.00197": {
+  "paperId": "9b50d0129b2fa4a8d8a5b0a45aa1cd40a4f69917",
+  "externalIds": {
+   "ArXiv": "2506.00197",
+   "DBLP": "journals/corr/abs-2506-00197",
+   "DOI": "10.48550/arXiv.2506.00197",
+   "CorpusId": 279075813
+  },
+  "title": "When GPT Spills the Tea: Comprehensive Assessment of Knowledge File Leakage in GPTs",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 319.08624
+ },
+ "2505.09436": {
+  "paperId": "147eed202c166c1922f34f2f070ee72d4c5db2a0",
+  "externalIds": {
+   "DBLP": "conf/icpr/GargSG26",
+   "ArXiv": "2505.09436",
+   "DOI": "10.48550/arXiv.2505.09436",
+   "CorpusId": 278602847
+  },
+  "title": "CXMArena: Unified Dataset to benchmark performance in realistic CXM Scenarios",
+  "venue": "International Conference on Pattern Recognition",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 291.59045
+ },
+ "2502.10916": {
+  "paperId": "27983630048256315a25a7bbbf65b960e0c2d8cb",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2502-10916",
+   "ArXiv": "2502.10916",
+   "DOI": "10.48550/arXiv.2502.10916",
+   "CorpusId": 276408332
+  },
+  "title": "An Open-Source Web-Based Tool for Evaluating Open-Source Large Language Models Leveraging Information Retrieval from Custom Documents",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 362.53705
+ },
+ "2502.05407": {
+  "paperId": "e33ce172e6b917cdb240d3e7c8cc0649e7c6ed35",
+  "externalIds": {
+   "ArXiv": "2502.05407",
+   "CorpusId": 276250598
+  },
+  "title": "Dictionary Learning: The Complexity of Learning Sparse Superposed Features with Feedback",
+  "venue": "",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 262.8747
+ },
+ "2412.12961": {
+  "paperId": "b2231890a8c2de5af9895dee4586bd846092b8eb",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2412-12961",
+   "ArXiv": "2412.12961",
+   "DOI": "10.48550/arXiv.2412.12961",
+   "CorpusId": 274788707
+  },
+  "title": "Adaptations of AI models for querying the LandMatrix database in natural language",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 231.36948
+ },
+ "2409.15806": {
+  "paperId": "4f42fe9fd364342154b6c64bc53dd0f3e72b0575",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2409-15806",
+   "ArXiv": "2409.15806",
+   "DOI": "10.48550/arXiv.2409.15806",
+   "CorpusId": 272832561
+  },
+  "title": "CLSP: High-Fidelity Contrastive Language-State Pre-training for Agent State Representation",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 290.27737
+ },
+ "2408.12333": {
+  "paperId": "29b1c740a4e22209cdb44b153deea54e211b176b",
+  "externalIds": {
+   "ArXiv": "2408.12333",
+   "CorpusId": 271924076
+  },
+  "title": "GRATR: Zero-Shot Evidence Graph Retrieval-Augmented Trustworthiness Reasoning",
+  "venue": "",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 303.4949
+ },
+ "2312.13264": null,
+ "2506.23342": {
+  "paperId": "80ef061a79656d22b3b4a8969baa6d5f6e7807c7",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-23342",
+   "ArXiv": "2506.23342",
+   "DOI": "10.48550/arXiv.2506.23342",
+   "CorpusId": 280011934
+  },
+  "title": "ATGen: A Framework for Active Text Generation",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 187.82208
+ },
+ "2506.20409": {
+  "paperId": "c92d1d8f0e9a4748f16635ac7774da10bc87ff38",
+  "externalIds": {
+   "DBLP": "conf/emnlp/TaktashevaD25",
+   "ArXiv": "2506.20409",
+   "DOI": "10.48550/arXiv.2506.20409",
+   "CorpusId": 279999525
+  },
+  "title": "TAPS: Tool-Augmented Personalisation via Structured Tagging",
+  "venue": "Conference on Empirical Methods in Natural Language Processing",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 259.74072
+ },
+ "2506.22485": {
+  "paperId": "c4aeec3d19b8dff7922cfc2b8b26bd0eac7bf150",
+  "externalIds": {
+   "ArXiv": "2506.22485",
+   "DBLP": "journals/corr/abs-2506-22485",
+   "DOI": "10.48550/arXiv.2506.22485",
+   "CorpusId": 280010748
+  },
+  "title": "AI Agents-as-Judge: Automated Assessment of Accuracy, Consistency, Completeness and Clarity for Enterprise Documents",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 320.25854
+ },
+ "2506.14842": {
+  "paperId": "2caac500049f55ffad0c99afa5e677bd72a1a9a2",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-14842",
+   "ArXiv": "2506.14842",
+   "DOI": "10.48550/arXiv.2506.14842",
+   "CorpusId": 279448101
+  },
+  "title": "PictSure: Pretraining Embeddings Matters for In-Context Learning Image Classifiers",
+  "venue": "Deutsche Jahrestagung für Künstliche Intelligenz",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 258.1893
+ },
+ "2506.12083": null,
+ "2505.19047": {
+  "paperId": "6f674edcfbbde3dcab9cca744b3557df72e2dd8a",
+  "externalIds": {
+   "ArXiv": "2505.19047",
+   "DBLP": "journals/corr/abs-2505-19047",
+   "DOI": "10.48550/arXiv.2505.19047",
+   "CorpusId": 278904375
+  },
+  "title": "A Systematic Classification of Vulnerabilities in MoveEVM Smart Contracts (MWC)",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 273.81943
+ },
+ "2504.15719": {
+  "paperId": "eede51c5bdc08fd9f67d4a52ec5fc81b04907bec",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2504-15719",
+   "ArXiv": "2504.15719",
+   "DOI": "10.48550/arXiv.2504.15719",
+   "CorpusId": 277993612
+  },
+  "title": "Implementing Rational Choice Functions with LLMs and Measuring their Alignment with User Preferences",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 251.67575
+ },
+ "2504.11986": {
+  "paperId": "b3c9f6d25588f2f783d49bd428b18ef46f53a903",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2504-11986",
+   "ArXiv": "2504.11986",
+   "DOI": "10.48550/arXiv.2504.11986",
+   "CorpusId": 277824283
+  },
+  "title": "Large Language Models as Quasi-crystals: Coherence Without Repetition in Generative Text",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 261.9241
+ },
+ "2504.13871": {
+  "paperId": "41fc962b9614c2f19f20e3dd5d302fc9807281be",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2504-13871",
+   "ArXiv": "2504.13871",
+   "DOI": "10.48550/arXiv.2504.13871",
+   "CorpusId": 277955864
+  },
+  "title": "Human aversion? Do AI Agents Judge Identity More Harshly Than Performance",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 352.39032
+ },
+ "2502.20301": null,
+ "2501.00642": null,
+ "2412.11025": {
+  "paperId": "fc36e30b112c2198c7ed807000f01dcc6e3757f3",
+  "externalIds": {
+   "ArXiv": "2412.11025",
+   "DBLP": "journals/corr/abs-2412-11025",
+   "DOI": "10.48550/arXiv.2412.11025",
+   "CorpusId": 274776904
+  },
+  "title": "From Simple to Professional: A Combinatorial Controllable Image Captioning Agent",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 256.83188
+ },
+ "2412.04485": {
+  "paperId": "fef3845f9150899416f107d91bf5bdbec2b8c496",
+  "externalIds": {
+   "DBLP": "conf/date/IslamSGT25",
+   "DOI": "10.23919/DATE64628.2025.10992789",
+   "CorpusId": 274581437
+  },
+  "title": "EDA-Aware RTL Generation with Large Language Models",
+  "venue": "Design, Automation and Test in Europe",
+  "year": 2025,
+  "citationCount": 17,
+  "matchScore": 229.73859
+ },
+ "2410.14989": {
+  "paperId": "3186bf24cfbc91a715de10c9d5ab3789a6da5a37",
+  "externalIds": {
+   "DBLP": "journals/tits/ZhuYSMZJR26",
+   "DOI": "10.1109/TITS.2025.3631667",
+   "CorpusId": 283625325
+  },
+  "title": "AutoFPDesigner: Automated Flight Procedure Design Based on Multi-Agent Large Language Model",
+  "venue": "IEEE transactions on intelligent transportation systems (Print)",
+  "year": 2026,
+  "citationCount": 0,
+  "matchScore": 248.07906
+ },
+ "2410.08345": {
+  "paperId": "18316fae31eff543911a239d9658be0fe0c9ab0e",
+  "externalIds": {
+   "ArXiv": "2410.08345",
+   "DBLP": "journals/corr/abs-2410-08345",
+   "DOI": "10.48550/arXiv.2410.08345",
+   "CorpusId": 273323801
+  },
+  "title": "Large Legislative Models: Towards Efficient AI Policymaking in Economic Simulations",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 288.49008
+ },
+ "2406.10937": {
+  "paperId": "d74fcfdcfcedc5a0f18cdf3bb54faa830c11b937",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2406-10937",
+   "ArXiv": "2406.10937",
+   "DOI": "10.48550/arXiv.2406.10937",
+   "CorpusId": 270561173
+  },
+  "title": "Understanding Understanding: A Pragmatic Framework Motivated by Large Language Models",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 243.37695
+ },
+ "2310.10586": {
+  "paperId": "1b2e20da5120b1681fc0c6dccd37302d32662c5c",
+  "externalIds": {
+   "ArXiv": "2310.10586",
+   "CorpusId": 264145902
+  },
+  "title": "VidCoM: Fast Video Comprehension through Large Language Models with Multimodal Tools",
+  "venue": "",
+  "year": 2023,
+  "citationCount": 0,
+  "matchScore": 300.94302
+ },
+ "2505.11010": {
+  "paperId": "6d2ee1d934c0016c3ccec3ca07f62869dc1d06b6",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2505-11010",
+   "ArXiv": "2505.11010",
+   "DOI": "10.48550/arXiv.2505.11010",
+   "CorpusId": 278714961
+  },
+  "title": "Review-Instruct: A Review-Driven Multi-Turn Conversations Generation Method for Large Language Models",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 233.12607
+ },
+ "2504.10497": null,
+ "2506.17375": {
+  "paperId": "a2234cee94e547858b4f70bcaddbb587a03ec1e4",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-17375",
+   "ArXiv": "2506.17375",
+   "DOI": "10.48550/arXiv.2506.17375",
+   "CorpusId": 280016725
+  },
+  "title": "Challenges in Grounding Language in the Real World",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 162.35638
+ },
+ "2506.12453": {
+  "paperId": "c7bed0b1f7d3d121838fcac10c11acddeff88e2d",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-12453",
+   "ArXiv": "2506.12453",
+   "DOI": "10.48550/arXiv.2506.12453",
+   "CorpusId": 279402691
+  },
+  "title": "Topology-Assisted Spatio-Temporal Pattern Disentangling for Scalable MARL in Large-scale Autonomous Traffic Control",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 350.86807
+ },
+ "2506.13790": {
+  "paperId": "0feddb3151c2a1d807df145dd1a1a61715f25a1e",
+  "externalIds": {
+   "DBLP": "conf/chira/Pitkaranta25a",
+   "ArXiv": "2506.13790",
+   "DOI": "10.48550/arXiv.2506.13790",
+   "CorpusId": 279410006
+  },
+  "title": "The NordDRG AI Benchmark for Large Language Models",
+  "venue": "International Conference on Computer-Human Interaction Research and Applications",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 226.59274
+ },
+ "2506.03038": null,
+ "2505.10083": null,
+ "2505.02489": {
+  "paperId": "be13d6d6fccbb33ec285c12365dd23385c1a4486",
+  "externalIds": {
+   "ArXiv": "2505.02489",
+   "DBLP": "journals/corr/abs-2505-02489",
+   "DOI": "10.30574/wjarr.2025.26.1.1295",
+   "CorpusId": 278026850
+  },
+  "title": "Beyond the model: Key differentiators in large language models and multi-agent services",
+  "venue": "World Journal of Advanced Research and Reviews",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 229.38693
+ },
+ "2504.04711": {
+  "paperId": "2c5beb9ce726958c4346eb2550dc8d985bd0985b",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2504-04711",
+   "ArXiv": "2504.04711",
+   "DOI": "10.48550/arXiv.2504.04711",
+   "CorpusId": 277622324
+  },
+  "title": "Generalising from Self-Produced Data: Model Training Beyond Human Constraints",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 297.9013
+ },
+ "2502.07307": {
+  "paperId": "c5fa68855e5e77afedfd5932ab1106a4a8c598eb",
+  "externalIds": {
+   "ArXiv": "2502.07307",
+   "DBLP": "journals/corr/abs-2502-07307",
+   "DOI": "10.48550/arXiv.2502.07307",
+   "CorpusId": 276259319
+  },
+  "title": "CreAgent: Towards Long-Term Evaluation of Recommender System under Platform-Creator Information Asymmetry",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 288.5973
+ },
+ "2501.14205": {
+  "paperId": "75665bdbd0162478c2e92c107ca2b0bdbac7b8e5",
+  "externalIds": {
+   "DBLP": "conf/globecom/XuNB25",
+   "ArXiv": "2501.14205",
+   "DOI": "10.1109/GLOBECOM59602.2025.11432543",
+   "CorpusId": 275906957
+  },
+  "title": "Serving Long-Context LLMs at the Mobile Edge: Test-Time Reinforcement Learning-based Model Caching and Inference Offloading",
+  "venue": "Global Communications Conference",
+  "year": 2025,
+  "citationCount": 24,
+  "matchScore": 381.82434
+ },
+ "2412.14210": {
+  "paperId": "29b416e5e751c4450920fd38408b956481d3fa41",
+  "externalIds": {
+   "ArXiv": "2412.14210",
+   "DBLP": "journals/corr/abs-2412-14210",
+   "DOI": "10.48550/arXiv.2412.14210",
+   "CorpusId": 274859999
+  },
+  "title": "Mobilizing Waldo: Evaluating Multimodal AI for Public Mobilization",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 257.15668
+ },
+ "2411.06159": {
+  "paperId": "484e4198925ca8b415facf3bdb9d7735ab633621",
+  "externalIds": {
+   "DBLP": "conf/aaai/ZhangLZCY025",
+   "DOI": "10.1609/aaai.v39i24.34796",
+   "CorpusId": 273963834
+  },
+  "title": "Mixture of Knowledge Minigraph Agents for Literature Review Generation",
+  "venue": "AAAI Conference on Artificial Intelligence",
+  "year": 2025,
+  "citationCount": 8,
+  "matchScore": 222.0841
+ },
+ "2410.24096": {
+  "paperId": "dadd77729c73770f0d9ba4402201429f3006665b",
+  "externalIds": {
+   "ArXiv": "2410.24096",
+   "DBLP": "journals/corr/abs-2410-24096",
+   "DOI": "10.48550/arXiv.2410.24096",
+   "CorpusId": 273707071
+  },
+  "title": "Progressive Safeguards for Safe and Model-Agnostic Reinforcement Learning",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 226.49617
+ },
+ "2410.23558": {
+  "paperId": "96b97d5c806e0c7460fd60a7d61f60b374f41c47",
+  "externalIds": {
+   "ArXiv": "2410.23558",
+   "CorpusId": 273707755
+  },
+  "title": "Transferable&Stealthy Ensemble Attacks: A Black-Box Jailbreaking Framework for Large Language Models",
+  "venue": "",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 283.2989
+ },
+ "2410.16237": null,
+ "2410.14145": null,
+ "2407.08213": {
+  "paperId": "ae843221017d8b8941d4ea11a883c52240f8ce07",
+  "externalIds": {
+   "DBLP": "journals/ral/WangZYOM25",
+   "DOI": "10.1109/LRA.2025.3528663",
+   "CorpusId": 271097378
+  },
+  "title": "PrefCLM: Enhancing Preference-Based Reinforcement Learning With Crowdsourced Large Language Models",
+  "venue": "IEEE Robotics and Automation Letters",
+  "year": 2025,
+  "citationCount": 16,
+  "matchScore": 289.22064
+ },
+ "2407.10978": {
+  "paperId": "6c5cc30312ecc2eef56886cfe3ddbfd345096963",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2407-10978",
+   "ArXiv": "2407.10978",
+   "DOI": "10.48550/arXiv.2407.10978",
+   "CorpusId": 271218099
+  },
+  "title": "Building Artificial Intelligence with Creative Agency and Self-hood",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 220.65375
+ },
+ "2403.10824": {
+  "paperId": "c44366b834fbe7fe295ce220825d4744152ec692",
+  "externalIds": {
+   "ArXiv": "2403.10824",
+   "DBLP": "journals/corr/abs-2403-10824",
+   "DOI": "10.48550/arXiv.2403.10824",
+   "CorpusId": 268513137
+  },
+  "title": "LookALike: Human Mimicry based collaborative decision making",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 227.57156
+ },
+ "2402.16910": {
+  "paperId": "bb6fbcc3d89c0b064769278a2cbdd60aa44ac11a",
+  "externalIds": {
+   "ArXiv": "2402.16910",
+   "DBLP": "journals/corr/abs-2402-16910",
+   "DOI": "10.48550/arXiv.2402.16910",
+   "CorpusId": 268032153
+  },
+  "title": "NeSy is alive and well: A LLM-driven symbolic approach for better code comment data generation and classification",
+  "venue": "ESWC Workshops",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 342.3821
+ },
+ "2503.17963": {
+  "paperId": "4142deeb6fe31bede2d96d890a3622496a2b4699",
+  "externalIds": {
+   "ArXiv": "2503.17963",
+   "DBLP": "journals/corr/abs-2503-17963",
+   "DOI": "10.48550/arXiv.2503.17963",
+   "CorpusId": 277271617
+  },
+  "title": "Won: Establishing Best Practices for Korean Financial NLP",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 249.60669
+ },
+ "2506.12841": {
+  "paperId": "ab6817dbb492f1367fa9790854f36556ed99b9bc",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-12841",
+   "ArXiv": "2506.12841",
+   "DOI": "10.48550/arXiv.2506.12841",
+   "CorpusId": 279402668
+  },
+  "title": "WereWolf-Plus: An Update of Werewolf Game setting Based on DSGBench",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 321.2824
+ },
+ "2506.12801": null,
+ "2505.08058": {
+  "paperId": "c716aaf7eb01ab1107834d66e0367664cea10b57",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2505-08058",
+   "ArXiv": "2505.08058",
+   "DOI": "10.48550/arXiv.2505.08058",
+   "CorpusId": 278535393
+  },
+  "title": "Hypernym Mercury: Token Optimization Through Semantic Field Constriction And Reconstruction From Hypernyms. A New Text Compression Method",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 433.4071
+ },
+ "2505.03553": {
+  "paperId": "5fca274ab7babf1b83f6a518c8933b79119199ac",
+  "externalIds": {
+   "ArXiv": "2505.03553",
+   "DBLP": "journals/corr/abs-2505-03553",
+   "DOI": "10.48550/arXiv.2505.03553",
+   "CorpusId": 278339317
+  },
+  "title": "A Hashgraph-Inspired Consensus Mechanism for Reliable Multi-Model Reasoning",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 286.1936
+ },
+ "2505.03818": null,
+ "2412.12166": {
+  "paperId": "a60e44dfff856114d557b4ec8291350e7e6d9c1b",
+  "externalIds": {
+   "ArXiv": "2412.12166",
+   "DBLP": "journals/corr/abs-2412-12166",
+   "DOI": "10.48550/arXiv.2412.12166",
+   "CorpusId": 274789615
+  },
+  "title": "Performance of a large language model-Artificial Intelligence based chatbot for counseling patients with sexually transmitted infections and genital diseases",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 310.48877
+ },
+ "2411.15891": null,
+ "2409.17204": null,
+ "2409.12984": {
+  "paperId": "c919f48a6c33229839a2c1f65c7b594fb67be270",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2409-12984",
+   "ArXiv": "2409.12984",
+   "DOI": "10.48550/arXiv.2409.12984",
+   "CorpusId": 272770631
+  },
+  "title": "Large Language Model-Enhanced Interactive Agent for Public Education on Newborn Auricular Deformities",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 263.2595
+ },
+ "2409.00826": {
+  "paperId": "ad416524ff9ec736dde1c95b31a72b48c9cce5ab",
+  "externalIds": {
+   "ArXiv": "2409.00826",
+   "CorpusId": 272368123
+  },
+  "title": "Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck",
+  "venue": "",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 282.69336
+ },
+ "2407.20360": {
+  "paperId": "a9f5a261bacb4b32083d6ad158c0716f225de3f3",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2407-20360",
+   "ArXiv": "2407.20360",
+   "DOI": "10.48550/arXiv.2407.20360",
+   "CorpusId": 271544050
+  },
+  "title": "Evaluating Large Language Models for automatic analysis of teacher simulations",
+  "venue": "Heliyon",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 197.78702
+ },
+ "2406.14051": null,
+ "2405.13352": {
+  "paperId": "a73ca9c6812e10545e4185656ddb6afa1d356350",
+  "externalIds": {
+   "ArXiv": "2405.13352",
+   "DBLP": "journals/corr/abs-2405-13352",
+   "DOI": "10.48550/arXiv.2405.13352",
+   "CorpusId": 269983772
+  },
+  "title": "\"Turing Tests\" For An AI Scientist",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 148.72534
+ },
+ "2405.04909": {
+  "paperId": "27acd33efb03849a54382b9e913a97b4abffa2fc",
+  "externalIds": {
+   "DBLP": "journals/tiv/LanLFLRC25",
+   "DOI": "10.1109/TIV.2024.3418522",
+   "CorpusId": 269626370
+  },
+  "title": "Traj-LLM: A New Exploration for Empowering Trajectory Prediction With Pre-Trained Large Language Models",
+  "venue": "IEEE Transactions on Intelligent Vehicles",
+  "year": 2025,
+  "citationCount": 110,
+  "matchScore": 300.71127
+ },
+ "2404.10508": null,
+ "2506.01624": {
+  "paperId": "30aa2377026c1951ebabc7a733de095d51b7c508",
+  "externalIds": {
+   "ArXiv": "2506.01624",
+   "DBLP": "journals/corr/abs-2506-01624",
+   "DOI": "10.48550/arXiv.2506.01624",
+   "CorpusId": 279118507
+  },
+  "title": "Social Cooperation in Conversational AI Agents",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 0,
+  "matchScore": 182.22322
+ },
+ "2501.05171": {
+  "paperId": "4f28985ff6c9c90a48bfa6f73655da6fe1efb689",
+  "externalIds": {
+   "PubMedCentral": "13740318",
+   "DOI": "10.1038/s41467-026-78228-y",
+   "CorpusId": 275405906,
+   "PubMed": "42988794"
+  },
+  "title": "Emergence of polarization in networks of large language model agents",
+  "venue": "Nature Communications",
+  "year": 2026,
+  "citationCount": 29,
+  "matchScore": 193.55505
+ },
+ "2411.14009": {
+  "paperId": "bd76ff13935310381b036750508916839b7fb678",
+  "externalIds": {
+   "ArXiv": "2411.14009",
+   "DBLP": "journals/corr/abs-2411-14009",
+   "DOI": "10.48550/arXiv.2411.14009",
+   "CorpusId": 274166027
+  },
+  "title": "GPT versus Humans: Uncovering Ethical Concerns in Conversational Generative AI-empowered Multi-Robot Systems",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 341.0418
+ },
+ "2407.10989": {
+  "paperId": "eb1a24f88fb3c0fe2b852c5dfa8829d49a527f99",
+  "externalIds": {
+   "ArXiv": "2407.10989",
+   "CorpusId": 271217880
+  },
+  "title": "Can Large Language Models Detect Verbal Indicators of Romantic Attraction?",
+  "venue": "",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 274.10297
+ },
+ "2503.12499": null,
+ "2412.19638": {
+  "paperId": "b78ac95d2960182c9e5d13833e1a01b95e8247c5",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2412-19638",
+   "ArXiv": "2412.19638",
+   "DOI": "10.48550/arXiv.2412.19638",
+   "CorpusId": 275119251
+  },
+  "title": "Xmodel-2 Technical Report",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 141.03088
+ },
+ "2407.10580": {
+  "paperId": "744438fd0761134997f347c1964922c7ac6e72b2",
+  "externalIds": {
+   "ArXiv": "2407.10580",
+   "DBLP": "journals/corr/abs-2407-10580",
+   "DOI": "10.48550/arXiv.2407.10580",
+   "CorpusId": 271212926
+  },
+  "title": "Leveraging Hybrid Intelligence Towards Sustainable and Energy-Efficient Machine Learning",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 239.12286
+ },
+ "2407.00039": {
+  "paperId": "8e1a4871f419a55d633e4becd21807a303a9eb2e",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2407-00039",
+   "ArXiv": "2407.00039",
+   "DOI": "10.3217/978-3-99161-014-4-001",
+   "CorpusId": 270870019
+  },
+  "title": "Decoding moral judgement from text: a pilot study",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 0,
+  "matchScore": 226.61757
+ },
+ "2305.04411": {
+  "paperId": "8f975994c4d52b9d2893bba091f562ff5cc48396",
+  "externalIds": {
+   "ArXiv": "2305.04411",
+   "CorpusId": 272827690,
+   "PubMed": "40502224"
+  },
+  "title": "SmartState: An Automated Research Protocol Adherence System.",
+  "venue": "AMIA Joint Summits on Translational Science proceedings. AMIA Joint Summits on Translational Science",
+  "year": 2023,
+  "citationCount": 0,
+  "matchScore": 232.78934
+ },
+ "2402.06654": null
+}

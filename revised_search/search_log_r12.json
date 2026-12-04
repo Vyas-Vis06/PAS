@@ -1,0 +1,552 @@
+{
+ "runs": [
+  {
+   "db": "Semantic Scholar",
+   "layer": "planning",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"task planning\" | \"task decomposition\" | \"tree search\" | \"self-reflection\" | \"plan generation\" | \"reasoning and acting\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22task+planning%22+%7C+%22task+decomposition%22+%7C+%22tree+search%22+%7C+%22self-reflection%22+%7C+%22plan+generation%22+%7C+%22reasoning+and+acting%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:13:43Z",
+   "reported_total": 243,
+   "retrieved": 243
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "planning",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"task planning\" | \"task decomposition\" | \"tree search\" | \"self-reflection\" | \"plan generation\" | \"reasoning and acting\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22task+planning%22+%7C+%22task+decomposition%22+%7C+%22tree+search%22+%7C+%22self-reflection%22+%7C+%22plan+generation%22+%7C+%22reasoning+and+acting%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:13:50Z",
+   "reported_total": 993,
+   "retrieved": 993
+  },
+  {
+   "db": "arXiv",
+   "layer": "planning",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:planning OR abs:planning) OR (ti:\"task decomposition\" OR abs:\"task decomposition\") OR (ti:\"tree search\" OR abs:\"tree search\") OR (ti:reflection OR abs:reflection)) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Aplanning+OR+abs%3Aplanning%29+OR+%28ti%3A%22task+decomposition%22+OR+abs%3A%22task+decomposition%22%29+OR+%28ti%3A%22tree+search%22+OR+abs%3A%22tree+search%22%29+OR+%28ti%3Areflection+OR+abs%3Areflection%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:38:08Z",
+   "reported_total": 4686,
+   "retrieved": 4686,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 4686
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "memory",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"long-term memory\" | \"memory mechanism\" | \"agent memory\" | \"episodic memory\" | \"memory management\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22long-term+memory%22+%7C+%22memory+mechanism%22+%7C+%22agent+memory%22+%7C+%22episodic+memory%22+%7C+%22memory+management%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:15:07Z",
+   "reported_total": 71,
+   "retrieved": 71
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "memory",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"long-term memory\" | \"memory mechanism\" | \"agent memory\" | \"episodic memory\" | \"memory management\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22long-term+memory%22+%7C+%22memory+mechanism%22+%7C+%22agent+memory%22+%7C+%22episodic+memory%22+%7C+%22memory+management%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:15:13Z",
+   "reported_total": 1051,
+   "retrieved": 1051
+  },
+  {
+   "db": "arXiv",
+   "layer": "memory",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:memory OR abs:memory)) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Amemory+OR+abs%3Amemory%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:38:09Z",
+   "reported_total": 3097,
+   "retrieved": 3097,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 3097
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "knowledge",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"retrieval-augmented generation\" | \"retrieval augmented generation\" | \"knowledge graph\" | \"agentic RAG\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22retrieval-augmented+generation%22+%7C+%22retrieval+augmented+generation%22+%7C+%22knowledge+graph%22+%7C+%22agentic+RAG%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:18:53Z",
+   "reported_total": 364,
+   "retrieved": 364
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "knowledge",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"retrieval-augmented generation\" | \"retrieval augmented generation\" | \"knowledge graph\" | \"agentic RAG\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22retrieval-augmented+generation%22+%7C+%22retrieval+augmented+generation%22+%7C+%22knowledge+graph%22+%7C+%22agentic+RAG%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:28:32Z",
+   "reported_total": 3237,
+   "retrieved": 3237
+  },
+  {
+   "db": "arXiv",
+   "layer": "knowledge",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:retrieval OR abs:retrieval) OR (ti:RAG OR abs:RAG) OR (ti:\"knowledge graph\" OR abs:\"knowledge graph\")) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Aretrieval+OR+abs%3Aretrieval%29+OR+%28ti%3ARAG+OR+abs%3ARAG%29+OR+%28ti%3A%22knowledge+graph%22+OR+abs%3A%22knowledge+graph%22%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:38:09Z",
+   "reported_total": 4389,
+   "retrieved": 4389,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 4389
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "tools",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"tool use\" | \"tool learning\" | \"function calling\" | \"API calls\" | \"model context protocol\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22tool+use%22+%7C+%22tool+learning%22+%7C+%22function+calling%22+%7C+%22API+calls%22+%7C+%22model+context+protocol%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:35:16Z",
+   "reported_total": 129,
+   "retrieved": 129
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "tools",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"tool use\" | \"tool learning\" | \"function calling\" | \"API calls\" | \"model context protocol\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22tool+use%22+%7C+%22tool+learning%22+%7C+%22function+calling%22+%7C+%22API+calls%22+%7C+%22model+context+protocol%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:35:22Z",
+   "reported_total": 2603,
+   "retrieved": 2603
+  },
+  {
+   "db": "arXiv",
+   "layer": "tools",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:tool OR abs:tool) OR (ti:tools OR abs:tools) OR (ti:\"function calling\" OR abs:\"function calling\") OR (ti:\"model context protocol\" OR abs:\"model context protocol\")) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Atool+OR+abs%3Atool%29+OR+%28ti%3Atools+OR+abs%3Atools%29+OR+%28ti%3A%22function+calling%22+OR+abs%3A%22function+calling%22%29+OR+%28ti%3A%22model+context+protocol%22+OR+abs%3A%22model+context+protocol%22%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:38:10Z",
+   "reported_total": 6215,
+   "retrieved": 6215,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 6215
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "orchestration",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"multi-agent framework\" | \"multi-agent collaboration\" | orchestration | \"agent workflow\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22multi-agent+framework%22+%7C+%22multi-agent+collaboration%22+%7C+orchestration+%7C+%22agent+workflow%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:40:22Z",
+   "reported_total": 391,
+   "retrieved": 391
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "orchestration",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"multi-agent framework\" | \"multi-agent collaboration\" | orchestration | \"agent workflow\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22multi-agent+framework%22+%7C+%22multi-agent+collaboration%22+%7C+orchestration+%7C+%22agent+workflow%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T07:40:28Z",
+   "reported_total": 5680,
+   "retrieved": 5680
+  },
+  {
+   "db": "arXiv",
+   "layer": "orchestration",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:orchestration OR abs:orchestration) OR (ti:framework OR abs:framework) OR (ti:workflow OR abs:workflow) OR (ti:collaboration OR abs:collaboration)) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Aorchestration+OR+abs%3Aorchestration%29+OR+%28ti%3Aframework+OR+abs%3Aframework%29+OR+%28ti%3Aworkflow+OR+abs%3Aworkflow%29+OR+%28ti%3Acollaboration+OR+abs%3Acollaboration%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:38:12Z",
+   "reported_total": 13767,
+   "retrieved": 13767,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 13767
+    },
+    {
+     "upto": "202508211108",
+     "reported": 3767
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "evaluation",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"agent benchmark\" | \"evaluating LLM agents\" | \"evaluation of LLM agents\" | \"agentic tasks\" | \"interactive environments\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22agent+benchmark%22+%7C+%22evaluating+LLM+agents%22+%7C+%22evaluation+of+LLM+agents%22+%7C+%22agentic+tasks%22+%7C+%22interactive+environments%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:39:24Z",
+   "reported_total": 126,
+   "retrieved": 126
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "evaluation",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"agent benchmark\" | \"evaluating LLM agents\" | \"evaluation of LLM agents\" | \"agentic tasks\" | \"interactive environments\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22agent+benchmark%22+%7C+%22evaluating+LLM+agents%22+%7C+%22evaluation+of+LLM+agents%22+%7C+%22agentic+tasks%22+%7C+%22interactive+environments%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:39:29Z",
+   "reported_total": 1208,
+   "retrieved": 1208
+  },
+  {
+   "db": "arXiv",
+   "layer": "evaluation",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:benchmark OR abs:benchmark) OR (ti:benchmarking OR abs:benchmarking) OR (ti:evaluating OR abs:evaluating) OR (ti:evaluation OR abs:evaluation)) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Abenchmark+OR+abs%3Abenchmark%29+OR+%28ti%3Abenchmarking+OR+abs%3Abenchmarking%29+OR+%28ti%3Aevaluating+OR+abs%3Aevaluating%29+OR+%28ti%3Aevaluation+OR+abs%3Aevaluation%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:39:46Z",
+   "reported_total": 15059,
+   "retrieved": 15059,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 15059
+    },
+    {
+     "upto": "202511151552",
+     "reported": 5059
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "observability",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (observability | tracing | telemetry | \"failure analysis\" | debugging)",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28observability+%7C+tracing+%7C+telemetry+%7C+%22failure+analysis%22+%7C+debugging%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:43:43Z",
+   "reported_total": 99,
+   "retrieved": 99
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "observability",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (observability | tracing | telemetry | \"failure analysis\" | debugging)",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28observability+%7C+tracing+%7C+telemetry+%7C+%22failure+analysis%22+%7C+debugging%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:43:47Z",
+   "reported_total": 1792,
+   "retrieved": 1792
+  },
+  {
+   "db": "arXiv",
+   "layer": "observability",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:observability OR abs:observability) OR (ti:tracing OR abs:tracing) OR (ti:telemetry OR abs:telemetry) OR (ti:monitoring OR abs:monitoring) OR (ti:debugging OR abs:debugging) OR (ti:failures OR abs:failures)) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Aobservability+OR+abs%3Aobservability%29+OR+%28ti%3Atracing+OR+abs%3Atracing%29+OR+%28ti%3Atelemetry+OR+abs%3Atelemetry%29+OR+%28ti%3Amonitoring+OR+abs%3Amonitoring%29+OR+%28ti%3Adebugging+OR+abs%3Adebugging%29+OR+%28ti%3Afailures+OR+abs%3Afailures%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:44:04Z",
+   "reported_total": 6902,
+   "retrieved": 6902,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 6902
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "production",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (production | deployment | \"fault tolerance\" | reliability | \"inference serving\" | \"cost-efficient\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28production+%7C+deployment+%7C+%22fault+tolerance%22+%7C+reliability+%7C+%22inference+serving%22+%7C+%22cost-efficient%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:45:41Z",
+   "reported_total": 626,
+   "retrieved": 626
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "production",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (production | deployment | \"fault tolerance\" | reliability | \"inference serving\" | \"cost-efficient\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28production+%7C+deployment+%7C+%22fault+tolerance%22+%7C+reliability+%7C+%22inference+serving%22+%7C+%22cost-efficient%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:46:18Z",
+   "reported_total": 9205,
+   "retrieved": 9205
+  },
+  {
+   "db": "arXiv",
+   "layer": "production",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:production OR abs:production) OR (ti:deployment OR abs:deployment) OR (ti:reliability OR abs:reliability) OR (ti:reliable OR abs:reliable) OR (ti:serving OR abs:serving) OR (ti:efficient OR abs:efficient)) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Aproduction+OR+abs%3Aproduction%29+OR+%28ti%3Adeployment+OR+abs%3Adeployment%29+OR+%28ti%3Areliability+OR+abs%3Areliability%29+OR+%28ti%3Areliable+OR+abs%3Areliable%29+OR+%28ti%3Aserving+OR+abs%3Aserving%29+OR+%28ti%3Aefficient+OR+abs%3Aefficient%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:54:44Z",
+   "reported_total": 10203,
+   "retrieved": 10203,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 10203
+    },
+    {
+     "upto": "202312111850",
+     "reported": 203
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "governance",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"prompt injection\" | guardrail | governance | \"agent security\" | \"agent safety\" | jailbreak)",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22prompt+injection%22+%7C+guardrail+%7C+governance+%7C+%22agent+security%22+%7C+%22agent+safety%22+%7C+jailbreak%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:57:04Z",
+   "reported_total": 114,
+   "retrieved": 114
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "governance",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"prompt injection\" | guardrail | governance | \"agent security\" | \"agent safety\" | jailbreak)",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22prompt+injection%22+%7C+guardrail+%7C+governance+%7C+%22agent+security%22+%7C+%22agent+safety%22+%7C+jailbreak%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:57:09Z",
+   "reported_total": 2664,
+   "retrieved": 2664
+  },
+  {
+   "db": "arXiv",
+   "layer": "governance",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:security OR abs:security) OR (ti:safety OR abs:safety) OR (ti:\"prompt injection\" OR abs:\"prompt injection\") OR (ti:guardrail OR abs:guardrail) OR (ti:governance OR abs:governance) OR (ti:attack OR abs:attack) OR (ti:attacks OR abs:attacks)) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Asecurity+OR+abs%3Asecurity%29+OR+%28ti%3Asafety+OR+abs%3Asafety%29+OR+%28ti%3A%22prompt+injection%22+OR+abs%3A%22prompt+injection%22%29+OR+%28ti%3Aguardrail+OR+abs%3Aguardrail%29+OR+%28ti%3Agovernance+OR+abs%3Agovernance%29+OR+%28ti%3Aattack+OR+abs%3Aattack%29+OR+%28ti%3Aattacks+OR+abs%3Aattacks%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T08:57:33Z",
+   "reported_total": 4409,
+   "retrieved": 4409,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 4409
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "interaction",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (streaming | \"agent session\" | \"session management\" | \"human-agent interaction\" | \"human-agent interface\" | interruption | \"human-in-the-loop\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28streaming+%7C+%22agent+session%22+%7C+%22session+management%22+%7C+%22human-agent+interaction%22+%7C+%22human-agent+interface%22+%7C+interruption+%7C+%22human-in-the-loop%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T08:58:39Z",
+   "reported_total": 102,
+   "retrieved": 102
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "interaction",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (streaming | \"agent session\" | \"session management\" | \"human-agent interaction\" | \"human-agent interface\" | interruption | \"human-in-the-loop\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28streaming+%7C+%22agent+session%22+%7C+%22session+management%22+%7C+%22human-agent+interaction%22+%7C+%22human-agent+interface%22+%7C+interruption+%7C+%22human-in-the-loop%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T09:01:50Z",
+   "reported_total": 1599,
+   "retrieved": 1599
+  },
+  {
+   "db": "arXiv",
+   "layer": "interaction",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:streaming OR abs:streaming) OR (ti:session OR abs:session) OR (ti:sessions OR abs:sessions) OR (ti:\"human-agent\" OR abs:\"human-agent\") OR (ti:interruption OR abs:interruption) OR (ti:\"human-in-the-loop\" OR abs:\"human-in-the-loop\")) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Astreaming+OR+abs%3Astreaming%29+OR+%28ti%3Asession+OR+abs%3Asession%29+OR+%28ti%3Asessions+OR+abs%3Asessions%29+OR+%28ti%3A%22human-agent%22+OR+abs%3A%22human-agent%22%29+OR+%28ti%3Ainterruption+OR+abs%3Ainterruption%29+OR+%28ti%3A%22human-in-the-loop%22+OR+abs%3A%22human-in-the-loop%22%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T09:02:14Z",
+   "reported_total": 1621,
+   "retrieved": 1621,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 1621
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "execution",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"agent runtime\" | sandbox | sandboxing | checkpointing | retry | \"durable execution\")",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22agent+runtime%22+%7C+sandbox+%7C+sandboxing+%7C+checkpointing+%7C+retry+%7C+%22durable+execution%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T09:02:46Z",
+   "reported_total": 43,
+   "retrieved": 43
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "execution",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"agent runtime\" | sandbox | sandboxing | checkpointing | retry | \"durable execution\")",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22agent+runtime%22+%7C+sandbox+%7C+sandboxing+%7C+checkpointing+%7C+retry+%7C+%22durable+execution%22%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T09:02:51Z",
+   "reported_total": 1066,
+   "retrieved": 1066
+  },
+  {
+   "db": "arXiv",
+   "layer": "execution",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:runtime OR abs:runtime) OR (ti:sandbox OR abs:sandbox) OR (ti:sandboxing OR abs:sandboxing) OR (ti:checkpointing OR abs:checkpointing) OR (ti:retry OR abs:retry) OR (ti:\"durable execution\" OR abs:\"durable execution\")) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Aruntime+OR+abs%3Aruntime%29+OR+%28ti%3Asandbox+OR+abs%3Asandbox%29+OR+%28ti%3Asandboxing+OR+abs%3Asandboxing%29+OR+%28ti%3Acheckpointing+OR+abs%3Acheckpointing%29+OR+%28ti%3Aretry+OR+abs%3Aretry%29+OR+%28ti%3A%22durable+execution%22+OR+abs%3A%22durable+execution%22%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T09:04:50Z",
+   "reported_total": 1741,
+   "retrieved": 1741,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 1741
+    }
+   ]
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "infrastructure",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"LLM serving\" | \"inference serving\" | \"inference engine\" | \"KV cache\" | scheduling | GPU)",
+   "filters": {
+    "year": "2022-2024",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22LLM+serving%22+%7C+%22inference+serving%22+%7C+%22inference+engine%22+%7C+%22KV+cache%22+%7C+scheduling+%7C+GPU%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2022-2024&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T09:05:17Z",
+   "reported_total": 83,
+   "retrieved": 83
+  },
+  {
+   "db": "Semantic Scholar",
+   "layer": "infrastructure",
+   "query": "(\"large language model\" | \"large language models\" | LLM | LLMs) + (agent | agents | agentic | \"multi-agent\") + (\"LLM serving\" | \"inference serving\" | \"inference engine\" | \"KV cache\" | scheduling | GPU)",
+   "filters": {
+    "year": "2025-2026",
+    "minCitationCount": null,
+    "fieldsOfStudy": "Computer Science"
+   },
+   "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22large+language+model%22+%7C+%22large+language+models%22+%7C+LLM+%7C+LLMs%29+%2B+%28agent+%7C+agents+%7C+agentic+%7C+%22multi-agent%22%29+%2B+%28%22LLM+serving%22+%7C+%22inference+serving%22+%7C+%22inference+engine%22+%7C+%22KV+cache%22+%7C+scheduling+%7C+GPU%29&fields=paperId%2CexternalIds%2Ctitle%2Cabstract%2Cyear%2Cvenue%2CpublicationVenue%2CpublicationTypes%2CcitationCount%2Cauthors%2Cjournal%2CpublicationDate&year=2025-2026&fieldsOfStudy=Computer+Science",
+   "executed_utc": "2026-12-03T09:05:22Z",
+   "reported_total": 1758,
+   "retrieved": 1758
+  },
+  {
+   "db": "arXiv",
+   "layer": "infrastructure",
+   "query": "(abs:\"large language model\" OR abs:\"large language models\" OR abs:LLM OR abs:LLMs) AND ((ti:agent OR abs:agent) OR (ti:agents OR abs:agents) OR (ti:agentic OR abs:agentic) OR (ti:\"multi-agent\" OR abs:\"multi-agent\")) AND ((ti:serving OR abs:serving) OR (ti:\"inference engine\" OR abs:\"inference engine\") OR (ti:\"KV cache\" OR abs:\"KV cache\") OR (ti:scheduling OR abs:scheduling) OR (ti:GPU OR abs:GPU)) AND cat:cs.* AND submittedDate:[202201010000 TO 202611302359]",
+   "filters": "cs.* categories; submitted 2022-01-01 to 2026-11-30; blocks B and C in title OR abstract",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3A%22large+language+models%22+OR+abs%3ALLM+OR+abs%3ALLMs%29+AND+%28%28ti%3Aagent+OR+abs%3Aagent%29+OR+%28ti%3Aagents+OR+abs%3Aagents%29+OR+%28ti%3Aagentic+OR+abs%3Aagentic%29+OR+%28ti%3A%22multi-agent%22+OR+abs%3A%22multi-agent%22%29%29+AND+%28%28ti%3Aserving+OR+abs%3Aserving%29+OR+%28ti%3A%22inference+engine%22+OR+abs%3A%22inference+engine%22%29+OR+%28ti%3A%22KV+cache%22+OR+abs%3A%22KV+cache%22%29+OR+%28ti%3Ascheduling+OR+abs%3Ascheduling%29+OR+%28ti%3AGPU+OR+abs%3AGPU%29%29+AND+cat%3Acs.%2A+AND+submittedDate%3A%5B202201010000+TO+202611302359%5D&sortBy=submittedDate&sortOrder=descending",
+   "executed_utc": "2026-12-03T09:06:22Z",
+   "reported_total": 2458,
+   "retrieved": 2458,
+   "date_windows": [
+    {
+     "upto": null,
+     "reported": 2458
+    }
+   ]
+  }
+ ],
+ "records_raw": 109794,
+ "overlap_with_original": 31807,
+ "duplicates_within_new": 52596,
+ "unique_new": 25391,
+ "above_floor": 597,
+ "below_floor": 24794,
+ "no_s2_metadata": 39,
+ "finished_utc": "2026-12-03T09:33:24Z"
+}

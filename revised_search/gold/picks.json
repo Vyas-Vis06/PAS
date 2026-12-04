@@ -1,0 +1,108 @@
+[
+ {
+  "paperId": "1ac6b0d31ad221a6fb6b505585ccdb107d8b92cb",
+  "externalIds": {
+   "ArXiv": "2503.16416",
+   "DBLP": "journals/corr/abs-2503-16416",
+   "DOI": "10.48550/arXiv.2503.16416",
+   "CorpusId": 277150776
+  },
+  "title": "Survey on Evaluation of LLM-based Agents",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "referenceCount": 172,
+  "citationCount": 280,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2025-03-20",
+  "verdict": "PASS",
+  "concern": "evaluation"
+ },
+ {
+  "paperId": "4166938d9659161b31e7c04662bfb0b419d5f44d",
+  "externalIds": {
+   "DBLP": "conf/kdd/YuMZ0MP00L00W25",
+   "ArXiv": "2503.09648",
+   "DOI": "10.1145/3711896.3736561",
+   "CorpusId": 276960878
+  },
+  "title": "A Survey on Trustworthy LLM Agents: Threats and Countermeasures",
+  "venue": "Knowledge Discovery and Data Mining",
+  "year": 2025,
+  "referenceCount": 148,
+  "citationCount": 165,
+  "publicationTypes": [
+   "Book",
+   "JournalArticle",
+   "Conference",
+   "Review"
+  ],
+  "publicationDate": "2025-03-12",
+  "verdict": "PASS",
+  "concern": "security"
+ },
+ {
+  "paperId": "1c89de35696bf695378dc9a734e6e1848c754cee",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2605-06716",
+   "ArXiv": "2605.06716",
+   "DOI": "10.18653/v1/2026.findings-acl.2069",
+   "CorpusId": 288111157
+  },
+  "title": "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2026,
+  "referenceCount": 217,
+  "citationCount": 52,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference",
+   "Review"
+  ],
+  "publicationDate": "2026-05-07",
+  "verdict": "PASS",
+  "concern": "memory"
+ },
+ {
+  "paperId": "1d3de3a8eaac916f4eca09930ed8b593a10f5a46",
+  "externalIds": {
+   "ArXiv": "2501.06322",
+   "DBLP": "journals/corr/abs-2501-06322",
+   "DOI": "10.48550/arXiv.2501.06322",
+   "CorpusId": 275471465
+  },
+  "title": "Multi-Agent Collaboration Mechanisms: A Survey of LLMs",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "referenceCount": 141,
+  "citationCount": 693,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2025-01-10",
+  "verdict": "PASS",
+  "concern": "multiagent"
+ },
+ {
+  "paperId": "b4578b31671f32a11e47b0f4870b885f55900153",
+  "externalIds": {
+   "DOI": "10.12688/f1000research.169927.1",
+   "CorpusId": 281271600
+  },
+  "title": "Trustworthy agentic AI systems: a cross-layer review of architectures, threat models, and governance strategies for real-world deployment",
+  "venue": "F1000Research",
+  "year": 2025,
+  "referenceCount": 182,
+  "citationCount": 54,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2025-09-11",
+  "verdict": "PASS",
+  "concern": "operations"
+ }
+]

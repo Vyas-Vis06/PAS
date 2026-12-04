@@ -1,0 +1,345 @@
+{
+ "metrics": {
+  "NMI": {
+   "obs": 0.7681,
+   "null_mean": 0.0901,
+   "null_p95": 0.1076,
+   "null_max": 0.1219,
+   "p": 0.001
+  },
+  "ARI": {
+   "obs": 0.6374,
+   "null_mean": -0.0003,
+   "null_p95": 0.0121,
+   "null_max": 0.031,
+   "p": 0.001
+  },
+  "purity": {
+   "obs": 0.7258,
+   "null_mean": 0.1801,
+   "null_p95": 0.2007,
+   "null_max": 0.2207,
+   "p": 0.001
+  }
+ },
+ "layers": [
+  "EV",
+  "EX",
+  "GV",
+  "IN",
+  "KN",
+  "ME",
+  "OB",
+  "OR",
+  "PL",
+  "TO"
+ ],
+ "clusters": [
+  "Agent frameworks, platforms and runtimes",
+  "Cost-aware model selection and compute allocation",
+  "Defenses, guardrails and governance",
+  "Domain-specific agent applications",
+  "Evaluation: benchmarks, environments and judges",
+  "Memory and context management",
+  "Multi-agent design and coordination",
+  "Reasoning and planning methods",
+  "Reliability, debugging and production practice",
+  "Retrieval and knowledge grounding",
+  "Serving and inference systems",
+  "Threats and safety benchmarks",
+  "Tool use and tool ecosystems"
+ ],
+ "contingency": [
+  [
+   0,
+   0,
+   0,
+   1,
+   44,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   5,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   35,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   49,
+   0
+  ],
+  [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   15,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   30,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   1,
+   0,
+   1,
+   0,
+   0,
+   18,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   1,
+   0,
+   1,
+   0,
+   21,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   4,
+   12,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   12
+  ]
+ ],
+ "verdicts": {
+  "EV": {
+   "verdict": "recovered",
+   "n": 47,
+   "main_topic": "Evaluation: benchmarks, environments and judges",
+   "p_main": 0.936,
+   "q_main": 0.733,
+   "max_lift": 4.67,
+   "top_clusters": {
+    "Evaluation: benchmarks, environments and judges": 0.936,
+    "Reliability, debugging and production practice": 0.043,
+    "Domain-specific agent applications": 0.021
+   }
+  },
+  "EX": {
+   "verdict": "split",
+   "n": 11,
+   "main_topic": "Cost-aware model selection and compute allocation",
+   "p_main": 0.455,
+   "q_main": 0.556,
+   "max_lift": 15.1,
+   "top_clusters": {
+    "Cost-aware model selection and compute allocation": 0.455,
+    "Agent frameworks, platforms and runtimes": 0.182,
+    "Domain-specific agent applications": 0.091
+   }
+  },
+  "GV": {
+   "verdict": "recovered",
+   "n": 86,
+   "main_topic": "Threats and safety benchmarks",
+   "p_main": 0.57,
+   "q_main": 1.0,
+   "max_lift": 3.48,
+   "top_clusters": {
+    "Threats and safety benchmarks": 0.57,
+    "Defenses, guardrails and governance": 0.407,
+    "Evaluation: benchmarks, environments and judges": 0.012
+   }
+  },
+  "IN": {
+   "verdict": "recovered",
+   "n": 17,
+   "main_topic": "Serving and inference systems",
+   "p_main": 0.882,
+   "q_main": 0.938,
+   "max_lift": 16.49,
+   "top_clusters": {
+    "Serving and inference systems": 0.882,
+    "Agent frameworks, platforms and runtimes": 0.059,
+    "Cost-aware model selection and compute allocation": 0.059
+   }
+  },
+  "KN": {
+   "verdict": "recovered",
+   "n": 23,
+   "main_topic": "Retrieval and knowledge grounding",
+   "p_main": 0.739,
+   "q_main": 0.944,
+   "max_lift": 12.28,
+   "top_clusters": {
+    "Retrieval and knowledge grounding": 0.739,
+    "Domain-specific agent applications": 0.13,
+    "Evaluation: benchmarks, environments and judges": 0.13
+   }
+  },
+  "ME": {
+   "verdict": "recovered",
+   "n": 31,
+   "main_topic": "Memory and context management",
+   "p_main": 0.968,
+   "q_main": 0.968,
+   "max_lift": 9.33,
+   "top_clusters": {
+    "Memory and context management": 0.968,
+    "Retrieval and knowledge grounding": 0.032,
+    "Defenses, guardrails and governance": 0.0
+   }
+  },
+  "OB": {
+   "verdict": "recovered",
+   "n": 8,
+   "main_topic": "Reliability, debugging and production practice",
+   "p_main": 0.75,
+   "q_main": 0.667,
+   "max_lift": 24.92,
+   "top_clusters": {
+    "Reliability, debugging and production practice": 0.75,
+    "Domain-specific agent applications": 0.25,
+    "Cost-aware model selection and compute allocation": 0.0
+   }
+  },
+  "OR": {
+   "verdict": "recovered",
+   "n": 22,
+   "main_topic": "Multi-agent design and coordination",
+   "p_main": 0.818,
+   "q_main": 1.0,
+   "max_lift": 13.59,
+   "top_clusters": {
+    "Multi-agent design and coordination": 0.818,
+    "Agent frameworks, platforms and runtimes": 0.091,
+    "Domain-specific agent applications": 0.045
+   }
+  },
+  "PL": {
+   "verdict": "recovered",
+   "n": 26,
+   "main_topic": "Reasoning and planning methods",
+   "p_main": 0.808,
+   "q_main": 1.0,
+   "max_lift": 11.5,
+   "top_clusters": {
+    "Reasoning and planning methods": 0.808,
+    "Cost-aware model selection and compute allocation": 0.077,
+    "Memory and context management": 0.038
+   }
+  },
+  "TO": {
+   "verdict": "split",
+   "n": 28,
+   "main_topic": "Evaluation: benchmarks, environments and judges",
+   "p_main": 0.429,
+   "q_main": 0.2,
+   "max_lift": 9.15,
+   "top_clusters": {
+    "Evaluation: benchmarks, environments and judges": 0.429,
+    "Tool use and tool ecosystems": 0.429,
+    "Domain-specific agent applications": 0.143
+   }
+  }
+ },
+ "emergent_clusters": [
+  "Agent frameworks, platforms and runtimes",
+  "Domain-specific agent applications"
+ ],
+ "n": 299,
+ "n_perm": 1000,
+ "n_categories": 13,
+ "missing_ids": [],
+ "unknown_ids": []
+}

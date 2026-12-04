@@ -1,0 +1,27 @@
+Semantic Scholar planning 2022-2024 48 48
+Semantic Scholar planning 2025-2026 24 24
+arXiv planning 464 464
+Semantic Scholar memory 2022-2024 15 15
+Semantic Scholar memory 2025-2026 49 49
+arXiv memory 669 669
+Semantic Scholar knowledge 2022-2024 22 22
+Semantic Scholar knowledge 2025-2026 51 51
+arXiv knowledge 491 491
+Semantic Scholar tools 2022-2024 25 25
+Semantic Scholar tools 2025-2026 90 90
+arXiv tools 554 554
+Semantic Scholar orchestration 2022-2024 41 41
+Semantic Scholar orchestration 2025-2026 99 99
+arXiv orchestration 2042 2042
+Semantic Scholar evaluation 2022-2024 28 28
+Semantic Scholar evaluation 2025-2026 77 77
+arXiv evaluation 1477 1477
+Semantic Scholar observability 2022-2024 10 10
+Semantic Scholar observability 2025-2026 27 27
+arXiv observability 347 347
+Semantic Scholar production 2022-2024 66 66
+Semantic Scholar production 2025-2026 144 144
+arXiv production 649 649
+Semantic Scholar governance 2022-2024 16 16
+Semantic Scholar governance 2025-2026 63 63
+arXiv governance 813 813

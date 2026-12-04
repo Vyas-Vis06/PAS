@@ -1,0 +1,241 @@
+record,decision,reason,layer,type,property
+F0481,exclude,EC3,,,
+F0482,include,IC,Memory,Method,Security
+F0483,include,IC,Memory,Method,Privacy
+F0484,exclude,EC5,,,
+F0485,include,IC,Memory,Empirical,Memory integrity
+F0486,include,IC,Memory,Method,Cost
+F0487,exclude,EC1,,,
+F0488,include,IC,Memory,Method,Cost
+F0489,exclude,EC1,,,
+F0490,include,IC,Memory,Method,Cost
+F0491,exclude,EC5,,,
+F0492,exclude,EC5,,,
+F0493,include,IC,Memory,System,Memory integrity
+F0494,include,IC,Memory,Method,Security
+F0495,include,IC,Memory,Benchmark,Security
+F0496,exclude,EC5,,,
+F0497,include,IC,Memory,Method,Security
+F0498,include,IC,Memory,Method,Memory integrity
+F0499,include,IC,Orchestration,Method,Cost
+F0500,include,IC,Memory,System,Reliability
+F0501,include,IC,Memory,Empirical,Security
+F0502,exclude,EC5,,,
+F0503,include,IC,Memory,System,Memory integrity
+F0504,exclude,EC5,,,
+F0505,exclude,EC1,,,
+F0506,exclude,EC1,,,
+F0507,include,IC,Memory,Method,Security
+F0508,exclude,EC1,,,
+F0509,include,IC,Memory,Method,Cost
+F0510,include,IC,Memory,Method,Memory integrity
+F0511,include,IC,Memory,Method,Reliability
+F0512,exclude,EC5,,,
+F0513,include,IC,Memory,Method,Cost
+F0514,exclude,EC1,,,
+F0515,include,IC,Memory,Method,Memory integrity
+F0516,exclude,EC1,,,
+F0517,include,IC,Memory,Method,Cost
+F0518,include,IC,Memory,Benchmark,Memory integrity
+F0519,include,IC,Memory,Benchmark,Memory integrity
+F0520,include,IC,Observability,Method,Observability
+F0521,include,IC,Memory,Method,Security
+F0522,exclude,EC2,,,
+F0523,include,IC,Memory,Method,Privacy
+F0524,exclude,EC5,,,
+F0525,exclude,EC5,,,
+F0526,include,IC,Memory,Method,Security
+F0527,include,IC,Memory,Empirical,Cost
+F0528,include,IC,Memory,Benchmark,Memory integrity
+F0529,include,IC,Memory,Method,Cost
+F0530,include,IC,Memory,Method,Cost
+F0531,exclude,EC5,,,
+F0532,exclude,EC5,,,
+F0533,include,IC,Memory,Method,Memory integrity
+F0534,exclude,EC1,,,
+F0535,exclude,EC3,,,
+F0536,include,IC,Memory,Method,Memory integrity
+F0537,include,IC,Memory,Method,Cost
+F0538,exclude,EC5,,,
+F0539,exclude,EC1,,,
+F0540,exclude,EC5,,,
+F0541,include,IC,Memory,Method,Cost
+F0542,include,IC,Memory,Method,Cost
+F0543,include,IC,Memory,Method,Memory integrity
+F0544,include,IC,Memory,Empirical,Memory integrity
+F0545,exclude,EC1,,,
+F0546,include,IC,Memory,Method,Security
+F0547,include,IC,Memory,Method,Cost
+F0548,exclude,EC2,,,
+F0549,include,IC,Memory,Method,Cost
+F0550,include,IC,Memory,Method,Privacy
+F0551,include,IC,Memory,Method,Memory integrity
+F0552,include,IC,Memory,Method,Cost
+F0553,exclude,EC5,,,
+F0554,exclude,EC5,,,
+F0555,exclude,EC5,,,
+F0556,include,IC,Memory,Method,Memory integrity
+F0557,exclude,EC5,,,
+F0558,include,IC,Memory,Method,Latency
+F0559,include,IC,Memory,Method,Memory integrity
+F0560,include,IC,Memory,Method,Security
+F0561,include,IC,Memory,Method,Cost
+F0562,exclude,EC2,,,
+F0563,include,IC,Memory,Method,Cost
+F0564,include,IC,Memory,Method,Security
+F0565,include,IC,Memory,Method,Security
+F0566,exclude,EC5,,,
+F0567,include,IC,Memory,Method,Memory integrity
+F0568,include,IC,Memory,System,Memory integrity
+F0569,include,IC,Memory,Benchmark,Security
+F0570,include,IC,Memory,Empirical,Cost
+F0571,include,IC,Memory,System,Cost
+F0572,exclude,EC5,,,
+F0573,include,IC,Memory,Method,Memory integrity
+F0574,include,IC,Memory,Benchmark,Cost
+F0575,include,IC,Memory,Method,Security
+F0576,include,IC,Memory,Method,Memory integrity
+F0577,include,IC,Evaluation,Benchmark,Evaluation validity
+F0578,exclude,EC5,,,
+F0579,include,IC,Memory,Method,Cost
+F0580,exclude,EC5,,,
+F0581,exclude,EC5,,,
+F0582,include,IC,Memory,Method,Cost
+F0583,include,IC,Memory,Method,Security
+F0584,exclude,EC5,,,
+F0585,include,IC,Memory,Method,Cost
+F0586,exclude,EC4,,,
+F0587,exclude,EC5,,,
+F0588,include,IC,Execution,Method,Latency
+F0589,exclude,EC1,,,
+F0590,include,IC,Governance,Method,Safety
+F0591,include,IC,Memory,System,Cost
+F0592,exclude,EC5,,,
+F0593,include,IC,Memory,Method,Cost
+F0594,exclude,EC3,,,
+F0595,exclude,EC1,,,
+F0596,exclude,EC1,,,
+F0597,include,IC,Memory,Method,Security
+F0598,include,IC,Memory,Method,Security
+F0599,include,IC,Memory,System,Observability
+F0600,exclude,EC3,,,
+F0601,exclude,EC2,,,
+F0602,include,IC,Memory,Method,Memory integrity
+F0603,include,IC,Memory,Method,Memory integrity
+F0604,include,IC,Evaluation,Benchmark,Cost
+F0605,include,IC,Infrastructure,Method,Latency
+F0606,include,IC,Memory,Benchmark,Reliability
+F0607,exclude,EC2,,,
+F0608,exclude,EC4,,,
+F0609,include,IC,Memory,Method,Memory integrity
+F0610,include,IC,Memory,Method,Latency
+F0611,exclude,EC5,,,
+F0612,include,IC,Memory,System,Latency
+F0613,include,IC,Memory,Method,Memory integrity
+F0614,include,IC,Memory,Empirical,Security
+F0615,include,IC,Memory,Empirical,Memory integrity
+F0616,include,IC,Memory,Method,Memory integrity
+F0617,exclude,EC5,,,
+F0618,exclude,EC5,,,
+F0619,include,IC,Memory,Method,Memory integrity
+F0620,include,IC,Memory,Empirical,Cost
+F0621,include,IC,Memory,Benchmark,Memory integrity
+F0622,include,IC,Governance,System,Security
+F0623,exclude,EC5,,,
+F0624,include,IC,Memory,Method,Security
+F0625,exclude,EC2,,,
+F0626,include,IC,Memory,Empirical,Memory integrity
+F0627,exclude,EC5,,,
+F0628,exclude,EC5,,,
+F0629,include,IC,Memory,System,Interoperability
+F0630,include,IC,Knowledge,Empirical,Cost
+F0631,exclude,EC1,,,
+F0632,include,IC,Memory,Method,Memory integrity
+F0633,exclude,EC5,,,
+F0634,exclude,EC5,,,
+F0635,include,IC,Memory,Method,Cost
+F0636,exclude,EC5,,,
+F0637,exclude,EC5,,,
+F0638,include,IC,Governance,Benchmark,Privacy
+F0639,exclude,EC1,,,
+F0640,include,IC,Memory,Benchmark,Latency
+F0641,include,IC,Memory,Benchmark,Memory integrity
+F0642,include,IC,Memory,Method,Security
+F0643,include,IC,Memory,System,Observability
+F0644,exclude,EC5,,,
+F0645,include,IC,Memory,Method,Cost
+F0646,include,IC,Memory,Method,Cost
+F0647,exclude,EC5,,,
+F0648,exclude,EC1,,,
+F0649,exclude,EC5,,,
+F0650,include,IC,Memory,Method,Latency
+F0651,exclude,EC5,,,
+F0652,exclude,EC5,,,
+F0653,exclude,EC5,,,
+F0654,include,IC,Orchestration,Method,Cost
+F0655,exclude,EC5,,,
+F0656,include,IC,Knowledge,Method,Cost
+F0657,exclude,EC5,,,
+F0658,exclude,EC5,,,
+F0659,include,IC,Memory,System,Cost
+F0660,exclude,EC5,,,
+F0661,include,IC,Memory,Empirical,Cost
+F0662,include,IC,Memory,Method,Memory integrity
+F0663,include,IC,Memory,Method,Cost
+F0664,include,IC,Memory,Method,Security
+F0665,include,IC,Memory,Method,Cost
+F0666,include,IC,Governance,Method,Safety
+F0667,exclude,EC5,,,
+F0668,include,IC,Memory,System,Cost
+F0669,exclude,EC5,,,
+F0670,exclude,EC5,,,
+F0671,include,IC,Memory,Benchmark,Security
+F0672,exclude,EC5,,,
+F0673,exclude,EC4,,,
+F0674,include,IC,Memory,Method,Cost
+F0675,exclude,EC2,,,
+F0676,exclude,EC5,,,
+F0677,exclude,EC5,,,
+F0678,exclude,EC5,,,
+F0679,exclude,EC5,,,
+F0680,exclude,EC5,,,
+F0681,exclude,EC5,,,
+F0682,exclude,EC5,,,
+F0683,exclude,EC5,,,
+F0684,exclude,EC1,,,
+F0685,include,IC,Memory,System,Memory integrity
+F0686,exclude,EC5,,,
+F0687,include,IC,Memory,System,Memory integrity
+F0688,include,IC,Memory,Method,Cost
+F0689,include,IC,Memory,Method,Cost
+F0690,exclude,EC5,,,
+F0691,include,IC,Memory,Method,Security
+F0692,exclude,EC1,,,
+F0693,include,IC,Memory,Benchmark,Observability
+F0694,exclude,EC1,,,
+F0695,exclude,EC5,,,
+F0696,exclude,EC1,,,
+F0697,exclude,EC2,,,
+F0698,exclude,EC5,,,
+F0699,exclude,EC5,,,
+F0700,exclude,EC1,,,
+F0701,include,IC,Memory,Method,Memory integrity
+F0702,exclude,EC5,,,
+F0703,include,IC,Memory,Method,Security
+F0704,include,IC,Memory,Benchmark,Reliability
+F0705,include,IC,Memory,Method,Security
+F0706,exclude,EC5,,,
+F0707,include,IC,Memory,Method,Security
+F0708,exclude,EC1,,,
+F0709,exclude,EC4,,,
+F0710,exclude,EC5,,,
+F0711,include,IC,Memory,Method,Cost
+F0712,include,IC,Memory,Method,Latency
+F0713,exclude,EC5,,,
+F0714,exclude,EC5,,,
+F0715,exclude,EC5,,,
+F0716,exclude,EC1,,,
+F0717,include,IC,Orchestration,Method,Cost
+F0718,include,IC,Memory,Benchmark,Memory integrity
+F0719,exclude,EC5,,,
+F0720,exclude,EC2,,,

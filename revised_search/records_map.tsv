@@ -1,0 +1,598 @@
+rid	arxiv	s2	title	year	cites	queries	abstract
+N0001	2407.05890	5e6130e2be220c86f9792335ab41fd5b49834ddb	Affordances-Oriented Planning using Foundation Models for Continuous Vision-Language Navigation	2024	118	arxiv:infrastructure;arxiv:planning;arxiv:production;s2:planning	
+N0002	2402.01586	c9db4ccaf91d0d2e44cb6c6b5b77e25b887739c8	TrustAgent: Towards Safe and Trustworthy LLM-based Agents	2024	101	arxiv:governance;arxiv:orchestration;arxiv:planning;arxiv:production;s2:governance;s2:planning;s2:production	
+N0003	2512.23880	09bcf0235d2aa604bf1b52bae4b61a64db84eacc	CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution	2025	41	arxiv:evaluation;arxiv:interaction;arxiv:knowledge;arxiv:memory;arxiv:orchestration;arxiv:planning;arxiv:tools;s2:knowledge;s2:planning;s2:tools	
+N0004		327a6479baa3497d4ebfc21cce43e7008ae9990a	A feasibility study of automating radiotherapy planning with large language model agents	2025	45	s2:planning	
+N0005	2507.18165	495ff871fc1e8f940bf641d2370741d9fd2b3fd9	ProactiveVA: Proactive Visual Analytics with LLM-Based UI Agent	2025	41	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:tools;s2:planning	
+N0006		517e378c0e044d3d26040412e86922f389b37125	BioMaster: Multi-agent System for Automated Bioinformatics Analysis Workflow	2025	40	s2:knowledge;s2:memory;s2:observability;s2:orchestration;s2:planning;s2:production	
+N0007		a5142334483ec274323bc1bcd977d9a231196860	Atelier: An Automated Analog Circuit Design Framework via Multiple Large Language Model-Based Agents	2026	49	s2:planning	
+N0008		bdf1ba0fdf9d4edb44018efb66525deb43234689	Multiagent AI Systems in Health Care: Envisioning Next-Generation Intelligence.	2025	43	s2:governance;s2:planning	
+N0009	2509.23045	cd968cd9a072ed4771999c061b943ba0062a71e7	Kimi-Dev: Agentless Training as Skill Prior for SWE-Agents	2025	47	arxiv:evaluation;arxiv:orchestration;arxiv:planning;arxiv:production;s2:planning	
+N0010	2504.14603	d6215119bf99859669235b5007779265cdde7057	UFO2: The Desktop AgentOS	2025	45	arxiv:evaluation;arxiv:execution;arxiv:orchestration;arxiv:planning;arxiv:production;s2:planning	
+N0011	2607.07946	f6d7e917a781793918642fe626490257cabdd441	DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks	2026	125	arxiv:evaluation;arxiv:planning	
+N0012	2606.16458	56f2a76a6a85b054e99010c8fa3b8758d9e946d9	RHO: Your Coding Agent is Secretly a Roboticist	2026	46	arxiv:evaluation;arxiv:planning;arxiv:production;arxiv:tools;s2:production	
+N0013	2604.04804	24566e0b5989b1b32951ff9a10b6d6b0162683f5	SkillX: Automatically Constructing Skill Knowledge Bases for Agents	2026	96	arxiv:evaluation;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0014	2604.01658	0f1156bdeaf34f37853f331dab1a2b1736ba60f2	CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery	2026	75	arxiv:evaluation;arxiv:interaction;arxiv:memory;arxiv:orchestration;arxiv:planning;s2:interaction	
+N0015	2603.22455	f055a7c2b303b4331106b4dd9dc0b25facc7c85b	SkillRouter: Skill Routing for LLM Agents at Scale	2026	86	arxiv:evaluation;arxiv:knowledge;arxiv:planning;arxiv:tools	
+N0016	2603.18743	2859af8b7e04397e65e78bf77ad7651e02a8726a	Memento-Skills: Let Agents Design Agents	2026	83	arxiv:evaluation;arxiv:infrastructure;arxiv:memory;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0017	2601.21557	42ef10da6e0e29a210ee30c003fa8958d5306068	Meta Context Engineering via Agentic Skill Evolution	2026	67	arxiv:evaluation;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0018	2512.15163	50bc6725b958e720005da3f383daae71fff20647	MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers	2025	49	arxiv:evaluation;arxiv:governance;arxiv:orchestration;arxiv:planning;arxiv:production;arxiv:tools;s2:production;s2:tools	
+N0019	2512.02393	90e5939670bdc1927606dbd8f04df0ca1fc5360d	Process-Centric Analysis of Agentic Software Systems	2025	43	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:planning;s2:orchestration;s2:production	
+N0020	2511.18258	f036fc1c47158d21efad85dcf17f4e4cf77ac369	Hybrid Agentic AI and Multi-Agent Systems in Smart Manufacturing	2025	41	arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production;arxiv:tools;s2:infrastructure;s2:orchestration;s2:production	
+N0021	2510.13900	3b5a3a14a745a16423a54cd8ca969208a3590869	Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences	2025	45	arxiv:governance;arxiv:observability;arxiv:planning;arxiv:tools	
+N0022	2510.12399	90c95b497fa38b500af600e48d74f131d1767f8d	A Survey of Vibe Coding with Large Language Models	2025	47	arxiv:interaction;arxiv:observability;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0023	2510.02387	c771d6b56d4ec553c7a8b424026c17a8392a23fb	CWM: An Open-Weights LLM for Research on Code Generation with World Models	2025	92	arxiv:execution;arxiv:observability;arxiv:planning;s2:execution	
+N0024	2509.24765	592d58afc4aedfd2fe137eb8465b79c4260c58c1	Semantic-Aware Logical Reasoning via a Semiotic Framework	2025	42	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0025	2508.12752	2782c7b38c6ecbef00c9fb94ccf33f89be5665c5	Deep Research: A Survey of Autonomous Research Agents	2025	84	arxiv:evaluation;arxiv:knowledge;arxiv:planning	
+N0026	2508.10833	50fdb40b7865528754b5b516de9cc6e48597b646	UI-Venus Technical Report: Building High-performance UI Agents with RFT	2025	103	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0027	2508.08228	dfabdf96c18f535d4a55012d91c6cab213d2b28f	LL3M: Large Language 3D Modelers	2025	40	arxiv:knowledge;arxiv:observability;arxiv:orchestration;arxiv:planning;s2:knowledge;s2:observability	
+N0028	2508.04482	a33c1095a4202ec1333062f49026f5d9ab945f31	OS Agents: A Survey on MLLM-based Agents for General Computing Devices Use	2025	63	arxiv:evaluation;arxiv:governance;arxiv:observability;arxiv:orchestration;arxiv:planning	
+N0029	2507.22827	3aa4a9184a2787b4a26a4f32949a868157c065ae	ScreenCoder: Advancing Visual-to-Code Generation for Front-End Automation via Modular Multimodal Agents	2025	44	arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production;s2:orchestration	
+N0030	2507.16815	996f5d92e6c6a6b88a98657e7a664bcc29cb5c14	ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning	2025	205	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0031	2507.07984	6ff2a279e93fc74e7975a100c6a5dd0a466ab695	OST-Bench: Evaluating the Capabilities of MLLMs in Online Spatio-temporal Scene Understanding	2025	51	arxiv:evaluation;arxiv:knowledge;arxiv:memory;arxiv:observability;arxiv:planning;arxiv:production;s2:memory	
+N0032	2507.00432	99d9293e91abce69918aa7c9db8ba2c6ad646cba	Does Math Reasoning Improve General LLM Capabilities? Understanding Transferability of LLM Reasoning	2025	124	arxiv:evaluation;arxiv:planning	
+N0033	2506.21805	fc598b2b076ae74d1889878207439e84ffe75303	CitySim: Modeling Urban Behaviors and City Dynamics with Large-Scale LLM-Driven Agent Simulation	2025	49	arxiv:evaluation;arxiv:infrastructure;arxiv:memory;arxiv:planning;s2:infrastructure	
+N0034	2506.18959	65d9884f1ac6ed2ae809690afc8f1c8ebcfcf59c	From Web Search towards Agentic Deep Research: Incentivizing Search with Reasoning Agents	2025	53	arxiv:evaluation;arxiv:knowledge;arxiv:observability;arxiv:planning;arxiv:production	
+N0035	2506.17221	c0769f42c71a091546bc1c8966e50e9b8efae476	VLN-R1: Vision-Language Navigation via Reinforcement Fine-Tuning	2025	91	arxiv:evaluation;arxiv:interaction;arxiv:memory;arxiv:observability;arxiv:orchestration;arxiv:planning;arxiv:production;s2:interaction	
+N0036	2506.13206	26820cd27f5861eeca207f2e9db94ffd44da647c	Thought Crime: Backdoors and Emergent Misalignment in Reasoning Models	2025	79	arxiv:evaluation;arxiv:governance;arxiv:observability;arxiv:planning	
+N0037	2506.11425	6f385038c0ab31215974e77dc63dea4127a89b08	Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards	2025	50	arxiv:observability;arxiv:orchestration;arxiv:planning	
+N0038	2506.09050	dc197a0ff87bbbf86d7b15fd917525b9417d4560	ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering	2025	60	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production;s2:infrastructure;s2:production	
+N0039	2506.08292	461d8c01e6cc8ab11930adb44215768de8502d1a	From Debate to Equilibrium: Belief-Driven Multi-Agent LLM Reasoning via Bayesian Nash Equilibrium	2025	43	arxiv:evaluation;arxiv:orchestration;arxiv:planning;arxiv:production;s2:orchestration	
+N0040	2506.07468	21251d14f97926bf4c19b8cfaab8a3d101f7fa71	Chasing Moving Targets with Online Self-Play Reinforcement Learning for Safer Language Models	2025	52	arxiv:evaluation;arxiv:governance;arxiv:planning	
+N0041	2505.23189	49c94fc0a94ae51bfb4fe99765ea1a95940c46a0	TrackVLA: Embodied Visual Tracking in the Wild	2025	87	arxiv:evaluation;arxiv:planning	
+N0042	2505.22657	3d78432d20f0f285abce701b713b7ede54d0cd9c	3DLLM-Mem: Long-Term Spatial-Temporal Memory for Embodied 3D Large Language Model	2025	41	arxiv:evaluation;arxiv:memory;arxiv:observability;arxiv:planning;arxiv:production;s2:memory	
+N0043	2506.06487	45d26a68c5531ce83624ed1c1ec7f3dfaca03236	BeliefMapNav: 3D Voxel-Based Belief Map for Zero-Shot Object Navigation	2025	42	arxiv:evaluation;arxiv:observability;arxiv:planning;arxiv:production	
+N0044	2505.19683	ac9fbe3af000a2f09099cf282afdac0aeb68e859	Large Language Models for Planning: A Comprehensive and Systematic Survey	2025	48	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0045	2505.15146	51b733cc81f0ec5cfbd8d4e6ea901dcf7b27b8d9	lmgame-Bench: How Good are LLMs at Playing Games?	2025	73	arxiv:evaluation;arxiv:memory;arxiv:planning;arxiv:production	
+N0046	2505.07782	13b3a820b0d8cf00d20ce647761e736db5c9876c	MLE-Dojo: Interactive Environments for Empowering LLM Agents in Machine Learning Engineering	2025	43	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:planning;arxiv:production;arxiv:tools;s2:evaluation;s2:observability	
+N0047	2505.04921	01e81cc79e5f4e0f056e5df2562a6c5ed81cdfd4	Perception, Reason, Think, and Plan: A Survey on Large Multimodal Reasoning Models	2025	109	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0048	2505.02024	d6e5f457fb90dddd643c9b6fc63176c404cc37c9	From Mind to Machine: The Rise of Manus AI as a Fully Autonomous Digital Agent	2025	55	arxiv:orchestration;arxiv:planning	
+N0049	2504.19838	e81979f38cc5e764a587ca0f66af7b9b33466909	LLM-Powered GUI Agents in Phone Automation: Surveying Progress and Prospects	2025	47	arxiv:evaluation;arxiv:governance;arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production;s2:production	
+N0050	2504.17192	a8329e25e98d426641581f92757fdb0b2cee5db3	Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning	2025	104	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0051	2504.15280	abf495840db5406c0cc2384d64cbd30e1fa6bf9a	Seeing from Another Perspective: Evaluating Multi-View Understanding in MLLMs	2025	94	arxiv:evaluation;arxiv:planning	
+N0052	2504.14239	b7c5ad386f20954334a539c0558309a5a5bc311d	InfiGUI-R1: Advancing Multimodal GUI Agents from Reactive Actors to Deliberative Reasoners	2025	147	arxiv:observability;arxiv:orchestration;arxiv:planning	
+N0053	2504.12943	a4b5e544c8bb18f844f2c8836d3a8c5f8fc9ffc7	Customizing Emotional Support: How Do Individuals Construct and Interact With LLM-Powered Chatbots	2025	93	arxiv:memory;arxiv:planning	
+N0054	2504.10157	8445acec53b5668d6fe0701513e99590be4233bb	SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users	2025	83	arxiv:orchestration;arxiv:planning	
+N0055	2504.05370	40be890101fa46d9cddfcd5b0c099a820d2cd541	EduPlanner: LLM-Based Multiagent Systems for Customized and Intelligent Instructional Design	2025	75	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0056	2504.04348	5241c00ab2ea086c5159ba9a7958c20225f22c27	OmniDrive: A Holistic Vision-Language Dataset for Autonomous Driving with Counterfactual Reasoning	2024	244	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0057	2503.23463	b357a791b8a1e97846b094679f5f8aab462081ab	OpenDriveVLA: Towards End-to-end Autonomous Driving with Large Vision Language Action Model	2025	268	arxiv:planning;arxiv:production	
+N0058	2503.19213	79f2dcea1f249c62230f5483d0b08ebb775d6ca5	A Survey of Large Language Model Agents for Question Answering	2025	71	arxiv:knowledge;arxiv:planning	
+N0059	2503.18596	4e2f748e1cf7e67f3d3400a5dcc2569b56eebf5a	LinkAlign: Scalable Schema Linking for Real-World Large-Scale Multi-Database Text-to-SQL	2025	53	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0060	2503.16734	a49cd99baf36ef2304f4b91109bda1528035f136	Towards Agentic Recommender Systems in the Era of Multimodal Large Language Models	2025	43	arxiv:evaluation;arxiv:governance;arxiv:memory;arxiv:orchestration;arxiv:planning;arxiv:production;arxiv:tools	
+N0061	2503.10069	0ae4ce4004321dcc110e678f41e8685c914691c8	SmartWay: Enhanced Waypoint Prediction and Backtracking for Zero-Shot Vision-and-Language Navigation	2025	51	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0062	2503.09501	9ebd1f44afd407011e167ed6090ccb6b3c3e637b	ReMA: Learning to Meta-think for LLMs with Multi-Agent Reinforcement Learning	2025	82	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0063	2503.02197	6e15f76e13756478975bb20adfa1e0b9351d6758	ATLaS: Agent Tuning via Learning Critical Steps	2025	40	arxiv:planning;arxiv:production;s2:evaluation	
+N0064	2502.19400	ee1167847e35d185bdf0fd8906b80d1a4ff8648b	TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding	2025	48	arxiv:evaluation;arxiv:planning	
+N0065	2502.14276	ab8fa7da998c45770079359c62eb34f762739ebd	STeCa: Step-level Trajectory Calibration for LLM Agent Learning	2025	47	arxiv:orchestration;arxiv:planning	
+N0066	2502.13092	2c0b8042723d5b7454be1bcfe12053801c9b1bf8	Text2World: Benchmarking Large Language Models for Symbolic World Model Generation	2025	40	arxiv:evaluation;arxiv:infrastructure;arxiv:planning;arxiv:production	
+N0067	2502.11211	a7c6ab6ce4aef57bb1c046627a0fdf3c53901cb4	A Survey of LLM-based Agents in Medicine: How far are we from Baymax?	2025	167	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0068	2502.05368	a05961ed3f195fc4d5b0ef48da7dfd316e40b533	Otter: Generating Tests from Issues to Validate SWE Patches	2025	43	arxiv:evaluation;arxiv:planning;arxiv:production	
+N0069	2502.02780	fe074404ac5e1377fabcc0cc8bf1cda2382ff289	Classroom Simulacra: Building Contextual Student Generative Agents in Online Education for Learning Behavioral Simulation	2025	45	arxiv:planning	
+N0070	2502.00675	ae2ff25cd2d20ff177a1de70285730580be6e39a	ReFoRCE: A Text-to-SQL Agent with Self-Refinement, Consensus Enforcement, and Column Exploration	2025	48	arxiv:evaluation;arxiv:planning;s2:production	
+N0071	2501.16466	45459f44b27c3dbdae0a339e85b1c996224d244e	Incalmo: an Autonomous Llm-Assisted System for Red Teaming Multi-Host Networks	2025	44	arxiv:evaluation;arxiv:governance;arxiv:observability;arxiv:planning;arxiv:production	
+N0072	2501.13381	d6b5452d5dfc0bdc3e571166ebafc1d86a544bd0	Do as We Do, Not as You Think: the Conformity of Large Language Models	2025	79	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0073	2501.10332	b886a700f07ae9763fc7c3589960b957d92f9cd6	Agent4Edu: Generating Learner Response Data by Generative Agents for Intelligent Education Systems	2025	73	arxiv:evaluation;arxiv:memory;arxiv:planning;arxiv:production	
+N0074	2412.03563	11a6d66791e244b01bf1a23a98158be789854876	From Individual to Society: A Survey on Social Simulation Driven by Large Language Model-based Agents	2024	133	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0075	2411.12924	36dd0509f4f14cc0643d37d5a89e1ff6063bcdcc	Human-In-The-Loop Software Development Agents	2024	102	arxiv:evaluation;arxiv:interaction;arxiv:orchestration;arxiv:planning;s2:interaction;s2:production	
+N0076	2411.02305	0d73f0f5cfa58b96c023dd0dc1940faf3451c0ce	CRMArena: Understanding the Capacity of LLM Agents to Perform Professional CRM Tasks in Realistic Environments	2024	104	arxiv:evaluation;arxiv:planning;arxiv:production;arxiv:tools;s2:production;s2:tools	
+N0077	2411.00816	92c82a51ad13c361d052987694cf93d6a72d5789	CycleResearcher: Improving Automated Research via Automated Review	2024	197	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0078	2410.01943	c5bf84f715eb9a80fe0b5809649ff03a4cfd2cd7	CHASE-SQL: Multi-Path Reasoning and Preference Optimized Candidate Selection in Text-to-SQL	2024	264	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0079	2409.17515	32bee919a779c601881e8257988e6dabe10383c1	From News to Forecast: Integrating Event Analysis in LLM-Based Time Series Forecasting with Reflection	2024	206	arxiv:evaluation;arxiv:planning	
+N0080	2409.00899	59071b1d99b6fa15dffc45de782f634d274a2c45	MarsCode Agent: AI-native Automated Bug Fixing	2024	106	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0081	2407.10362	2a87cbb8179f537dc1fa811b83e0b06323223c1f	LAB-Bench: Measuring Capabilities of Language Models for Biology Research	2024	228	arxiv:evaluation;arxiv:infrastructure;arxiv:planning;arxiv:production;arxiv:tools	
+N0082	2407.05600	76f76324483cb16f046af17f7f1f5b95e82e92ed	GenArtist: Multimodal LLM as an Agent for Unified Image Generation and Editing	2024	184	arxiv:planning;arxiv:tools	
+N0083	2407.05291	be57ec6664b5600810c534f7cc50a9325e9d4f3f	WorkArena++: Towards Compositional Planning and Reasoning-based Common Knowledge Work Tasks	2024	129	arxiv:evaluation;arxiv:infrastructure;arxiv:knowledge;arxiv:observability;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0084	2407.01489	ae50c8e255ba55bdbbb05ea470aa63437534438e	Agentless: Demystifying LLM-based Software Engineering Agents	2024	609	arxiv:evaluation;arxiv:observability;arxiv:planning;arxiv:tools	
+N0085	2407.01603	cac8c4f79077c74aa059d1c58c021be1c89f1178	A review of large language models and autonomous agents in chemistry	2024	318	arxiv:evaluation;arxiv:orchestration;arxiv:planning;arxiv:tools	
+N0086	2406.11903	8663871588271b4f20645fefcc7d25d9bd1547cf	A Survey of Large Language Models for Financial Applications: Progress, Prospects and Challenges	2024	191	arxiv:planning	
+N0087	2406.01637	69a86c7bd84f16137b743381441ec5ca9c026151	Teams of LLM Agents can Exploit Zero-Day Vulnerabilities	2024	174	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0088	2405.16247	6d1f2974c60761c518f0122bf451fe6671f49663	AutoManual: Constructing Instruction Manuals by LLM Agents via Interactive Environmental Learning	2024	103	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0089	2405.02957	0d69f44a47babaa522dee90baf632d9a8419bca3	Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents	2024	346	arxiv:evaluation;arxiv:planning;arxiv:tools	
+N0090	2405.01534	e3116a5d5784392d9190ca35997f65a252291032	Plan-Seq-Learn: Language Model Guided RL for Solving Long Horizon Robotics Tasks	2024	117	arxiv:evaluation;arxiv:planning;arxiv:production	
+N0091	2404.18231	7f575e1a8e4c465b31f8928ffd13ad48aa961789	From Persona to Personalization: A Survey on Role-Playing Language Agents	2024	320	arxiv:evaluation;arxiv:planning	
+N0092	2404.17605	e4eb81ad222ba047770d5a90bdd7406c138c6126	Autonomous LLM-driven research from data to human-verifiable research papers	2024	110	arxiv:observability;arxiv:planning;s2:observability	
+N0093	2404.04834	027d9a3371c13ea567bca75e675db295022a300b	LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision, and the Road Ahead	2024	473	arxiv:orchestration;arxiv:planning	
+N0094	2404.00405	e9d7b6a0d8e1160a1b557bff9bd86d94d3c38bc0	A Taxonomy for Human-LLM Interaction Modes: An Initial Exploration	2024	127	arxiv:evaluation;arxiv:planning	
+N0095	2403.12482	7c1adf2bcff5d7ed1cf330680a100060f278e2a3	Embodied LLM Agents Learn to Cooperate in Organized Teams	2024	115	arxiv:interaction;arxiv:orchestration;arxiv:planning;arxiv:production;arxiv:tools	
+N0096	2403.11401	e3c2c4104ca8923fd58508ab6cb52f5c579a77c9	Scene-LLM: Extending Language Model for 3D Visual Understanding and Reasoning	2024	217	arxiv:planning;arxiv:production	
+N0097	2403.10517	567157a4722d79f5ac019142e5fb1ad10b4e86cb	VideoAgent: Long-form Video Understanding with Large Language Model as Agent	2024	551	arxiv:evaluation;arxiv:infrastructure;arxiv:knowledge;arxiv:planning;arxiv:production;arxiv:tools	
+N0098	2403.01248	ecd3091debcd2f393379508df70bceb94db0be3b	SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code	2024	235	arxiv:evaluation;arxiv:planning	
+N0099	2402.10294	3012a19ca9b0038bf24acb26dc107a51b170b65b	LAVE: LLM-Powered Agent Assistance and Language Augmentation for Video Editing	2024	137	arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0100	2402.07945	eb38dcd79e2738daae3f3516d67e85969a2477fa	ScreenAgent: A Vision Language Model-driven Computer Control Agent	2024	132	arxiv:observability;arxiv:planning;arxiv:tools	
+N0101	2401.17167	5a9f79660472e894e482bae011c122f35f9a5095	Planning, Creation, Usage: Benchmarking LLMs for Comprehensive Tool Utilization in Real-World Complex Scenarios	2024	108	arxiv:evaluation;arxiv:planning;arxiv:tools	
+N0102	2401.16158	c5db6c2726911b72d534f97bd4d1ed63f6431340	Mobile-Agent: Autonomous Multi-Modal Mobile Device Agent with Visual Perception	2024	391	arxiv:evaluation;arxiv:planning;arxiv:tools	
+N0103	2401.14423	835e01d1b660bb9c096d8162e141460f0f2908e5	Prompt Design and Engineering: Introduction and Advanced Methods	2024	137	arxiv:planning;arxiv:tools	
+N0104	2402.01680	8f070e301979732e0dd73f6aa6170309cf73aa7d	Large Language Model based Multi-Agents: A Survey of Progress and Challenges	2024	1422	arxiv:evaluation;arxiv:planning	
+N0105	2401.02695	2653cf21108048bdc9300e7c8daf27461b91f98c	VoroNav: Voronoi-based Zero-shot Object Navigation with Large Language Model	2024	137	arxiv:evaluation;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0106	2401.01614	c844694387a89a477e7a8bbf918171cdc3b85672	GPT-4V(ision) is a Generalist Web Agent, if Grounded	2024	757	arxiv:evaluation;arxiv:planning;arxiv:tools	
+N0107	2312.11865	9f22f66cacac8eebc5728cd0a28513b5e75a9a58	Large Language Models Play StarCraft II: Benchmarks and A Chain of Summarization Approach	2023	131	arxiv:evaluation;arxiv:observability;arxiv:planning	
+N0108	2312.09245	6d2ab31aa75468f5458b9d96192c3f4a28f55d73	DriveMLM: aligning multi-modal large language models with behavioral planning states for autonomous driving	2023	339	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0109	2312.07850	d183cca56404f09653ba14f952597235dc37c387	Large Language Model Enhanced Multi-Agent Systems for 6G Communications	2023	219	arxiv:evaluation;arxiv:knowledge;arxiv:memory;arxiv:orchestration;arxiv:planning;arxiv:tools	
+N0110	2311.16714	425f1edd88fe3539c40ddd93c3e07c95de67ba00	Embodied Multi-Modal Agent trained by an LLM from a Parallel TextWorld	2023	116	arxiv:evaluation;arxiv:planning	
+N0111	2311.05772	0725b276e351bba6b2a52ecb64f3c964b9acc2f9	ADaPT: As-Needed Decomposition and Planning with Language Models	2023	267	arxiv:observability;arxiv:planning	
+N0112	2311.00262	debe978e02b664fb7254b6c7b58a74c09ce897e3	Plug-and-Play Policy Planner for Large Language Model Powered Dialogue Agents	2023	122	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0113	2310.10436	9b3cc162df43bc999d6cba219e8d9871c28fbdcc	EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities	2023	261	arxiv:memory;arxiv:planning	
+N0114	2310.10108	a9afa75c120abed2eb74dc869c9e5189174312a9	On Generative Agents in Recommendation	2023	221	arxiv:evaluation;arxiv:memory;arxiv:orchestration;arxiv:planning	
+N0115	2310.08560	908dad62c0e43d80e3e3cb3c0402f7c71c70499c	MemGPT: Towards LLMs as Operating Systems	2023	2022	arxiv:evaluation;arxiv:interaction;arxiv:memory;arxiv:planning;s2:interaction	
+N0116	2310.06155	b4db5c8d8f3f0cb3e37305314fb7edbabaca43f1	How AI Processing Delays Foster Creativity: Exploring Research Question Co-Creation with an LLM-based Agent	2023	118	arxiv:evaluation;arxiv:planning	
+N0117	2309.17234	e5ca92aa893b4eb2ddb1310ddb8e30a187ee4f97	Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation	2023	153	arxiv:evaluation;arxiv:governance;arxiv:orchestration;arxiv:planning	
+N0118	2309.15943	1ad735714ad2e4ee5b94ce26c976e5ee5c7cde3b	Scalable Multi-Robot Collaboration with Large Language Models: Centralized or Decentralized Systems?	2023	237	arxiv:orchestration;arxiv:planning;arxiv:production	
+N0119	2309.11436	6ab33b17cd45e7cbd2cb9b0c5a2d56e5eac1c814	You Only Look at Screens: Multimodal Chain-of-Action Agents	2023	226	arxiv:evaluation;arxiv:execution;arxiv:planning;arxiv:tools;s2:execution	
+N0120	2309.11382	0455999a91507f77781b3a5a125aec0cf31398a5	Discuss Before Moving: Visual Language Navigation via Multi-expert Discussions	2023	195	arxiv:infrastructure;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0121	2309.04077	5a9d4bcffa9989cac4139b2844358884ae023e8d	SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments	2023	143	arxiv:evaluation;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0122	2309.02427	e4bb1b1f97711a7634bf4bff72c56891be2222e6	Cognitive Architectures for Language Agents	2023	636	arxiv:memory;arxiv:orchestration;arxiv:planning	
+N0123	2308.14296	26059f871eea2ef9aeeda228ebd40a69b61ab65c	RecMind: Large Language Model Powered Agent For Recommendation	2023	269	arxiv:evaluation;arxiv:planning;arxiv:tools	
+N0124	2308.02151	81b10e64133e775dab53153cc82277d276efe1f7	Retroformer: Retrospective Large Language Agents with Policy Gradient Optimization	2023	154	arxiv:orchestration;arxiv:planning	
+N0125	2307.05973	1cd8373490efc2d74c2796f4b2aa27c7d4415ec9	VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models	2023	1479	arxiv:observability;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0126	2307.02485	587352c3b95c90de6d37f061c8e117f42be0b575	Building Cooperative Embodied Agents Modularly with Large Language Models	2023	375	arxiv:interaction;arxiv:memory;arxiv:observability;arxiv:orchestration;arxiv:planning;arxiv:production;s2:interaction	
+N0127	2306.07863	eaa7853facb9b49444b48a96192cb4be66b62671	Synapse: Trajectory-as-Exemplar Prompting with Memory for Computer Control	2023	241	arxiv:evaluation;arxiv:knowledge;arxiv:memory;arxiv:planning	
+N0128	2305.17390	d671d62a1eb4d57343e4a0928297266dffc0c118	SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks	2023	280	arxiv:evaluation;arxiv:orchestration;arxiv:planning;arxiv:production	
+N0129	2305.16986	8199c9d55dd998f69f703e0ad250ca0697e3ad27	NavGPT: Explicit Reasoning in Vision-and-Language Navigation with Large Language Models	2023	566	arxiv:observability;arxiv:planning	
+N0130	2305.13626	13c85adfa950651ffcd91ef3018fa30801b74472	Prompting and Evaluating Large Language Models for Proactive Dialogues: Clarification, Target-guided, and Non-collaboration	2023	220	arxiv:evaluation;arxiv:orchestration;arxiv:planning	
+N0131	2305.10142	2e6b6de08f459e2165b11ed8d2103916966b0fcf	Improving Language Model Negotiation with Self-Play and In-Context Learning from AI Feedback	2023	286	arxiv:evaluation;arxiv:planning	
+N0132	2305.02547	f81d85025b349694a57607c5b0c58e0be70bf22f	PersonaLLM: Investigating the Ability of Large Language Models to Express Personality Traits	2023	416	arxiv:evaluation;arxiv:observability;arxiv:planning	
+N0133	2304.05332	ae6a4cd221684be6ca3082b6f526a7901281490b	Emergent autonomous scientific research capabilities of large language models	2023	202	arxiv:governance;arxiv:planning	
+N0134	2304.03442	5278a8eb2ba2429d4029745caf4e661080073c81	Generative Agents: Interactive Simulacra of Human Behavior	2023	6795	arxiv:evaluation;arxiv:execution;arxiv:knowledge;arxiv:memory;arxiv:observability;arxiv:planning;arxiv:tools;s2:execution	
+N0135	2302.06706	85996f9fc312777f487dd51bf9e96bb3704c2fb7	On the Planning Abilities of Large Language Models (A Critical Investigation with a Proposed Benchmark)	2023	121	arxiv:evaluation;arxiv:interaction;arxiv:planning;arxiv:tools;s2:interaction	
+N0136	2301.12050	fc918d6f8e2523696c34fa1be5aabdb42e9648d2	Do Embodied Agents Dream of Pixelated Sheep?: Embodied Decision Making using Language Guided World Modelling	2023	127	arxiv:planning;arxiv:production	
+N0137	2207.05608	f3cf71c51b882fe3111d71c4bf104297d38197f8	Inner Monologue: Embodied Reasoning through Planning with Language Models	2022	1942	arxiv:planning	
+N0138	2509.25911	06e8d3341eae132dfb07f2253c6dea6ec357e8c5	Mem-α: Learning Memory Construction via Reinforcement Learning	2025	49	arxiv:evaluation;arxiv:memory;arxiv:orchestration;arxiv:tools;s2:memory	
+N0139	2505.13941	4a7bee9c6b631091a827ca3c1760311e36598d26	MLZero: A Multi-Agent System for End-to-end Machine Learning Automation	2025	41	arxiv:evaluation;arxiv:governance;arxiv:memory;arxiv:orchestration;s2:evaluation;s2:memory;s2:orchestration	
+N0140	2609.24972	7f0b04778b3e2d8c5ec8b90451f8a9b38ee72cbb	RRSI: Regularized Recursive Self-Improvement of Agent Harnesses	2026	60	arxiv:evaluation;arxiv:memory;arxiv:tools	
+N0141	2606.13392	f67a29537aa3f04aae5aac40f6b4e02972b4be27	MiniMax Sparse Attention	2026	60	arxiv:infrastructure;arxiv:knowledge;arxiv:memory;arxiv:orchestration;arxiv:production;s2:infrastructure;s2:orchestration;s2:production	
+N0142	2605.30621	c5c1607d44b3a08187367a1a77fee0effb8307db	Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents	2026	59	arxiv:memory;arxiv:observability;arxiv:tools;s2:production	
+N0143	2603.25158	8b02872a17028c037e214fef695304494c809411	Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills	2026	241	arxiv:knowledge;arxiv:memory;arxiv:observability;arxiv:orchestration	
+N0144	2603.08127	143a2e1a8fc27f4f523597aa45cb8f2cf5137020	EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery	2026	70	arxiv:evaluation;arxiv:knowledge;arxiv:memory;arxiv:orchestration	
+N0145	2603.01145	2f1f09543f5d0e5e4a2fd99bba5b5d46a572ebda	AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution	2026	149	arxiv:interaction;arxiv:knowledge;arxiv:memory;arxiv:observability;arxiv:orchestration	
+N0146	2602.22817	7cc1bebaeb6ba70b1d68d7c48e9ca89d8c9b3b47	Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks	2026	71	arxiv:evaluation;arxiv:memory;s2:evaluation	
+N0147	2602.11598	a06d27aa66483cca708e0e924438b62d415172e8	ABot-N0: Technical Report on the VLA Foundation Model for Versatile Embodied Navigation	2026	49	arxiv:evaluation;arxiv:memory	
+N0148	2602.08234	370193afcb842f88f725af2e9fd0bfaeee1bf452	SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning	2026	356	arxiv:knowledge;arxiv:memory;arxiv:orchestration	
+N0149	2602.01869	28f0b6f57e57337c7db267ae4ac52c12cbb5d376	Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents	2026	70	arxiv:memory;arxiv:orchestration;arxiv:production	
+N0150	2511.15915	f9e3416f5cb2f207f35d0b372c94d453e7c41e23	AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization	2025	43	arxiv:evaluation;arxiv:memory	
+N0151	2509.26354	adf7a79bb91c25440c0e309a2db80cd32fc70bb6	Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents	2025	82	arxiv:evaluation;arxiv:governance;arxiv:memory;arxiv:observability;arxiv:orchestration;arxiv:tools	
+N0152	2509.22548	743473c549534d70e9d30332fede05fdceae6f78	JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation	2025	157	arxiv:interaction;arxiv:memory;arxiv:orchestration;arxiv:production;s2:interaction	
+N0153	2509.13313	055f039761d570658146e34dbe512d8671493887	ReSum: Unlocking Long-Horizon Search Intelligence via Context Summarization	2025	181	arxiv:memory;arxiv:tools	
+N0154	2508.09303	ef0e33fa685c8dc6b8199b199fd03e482089f5e7	ParallelSearch: Train your LLMs to Decompose Query and Search Sub-queries in Parallel with Reinforcement Learning	2025	40	arxiv:evaluation;arxiv:knowledge;arxiv:memory;arxiv:orchestration;arxiv:production	
+N0155	2507.21378	86be1cb3058d2494446e2b9e09340fad719869ba	ProMemAssist: Exploring Timely Proactive Assistance Through Working Memory Modeling in Multi-Modal Wearable Devices	2025	40	arxiv:interaction;arxiv:memory;s2:interaction	
+N0156	2506.06698	204246f01e8870d7244450e5042a32c560263089	Contextual Experience Replay for Self-Improvement of Language Agents	2025	67	arxiv:evaluation;arxiv:knowledge;arxiv:memory;arxiv:orchestration;arxiv:production	
+N0157	2505.18286	13dccbc774a9e234b3da329f03917256998ed362	Single-agent or Multi-agent Systems? Why Not Both?	2025	46	arxiv:execution;arxiv:memory;arxiv:production;arxiv:tools;s2:production	
+N0158	2505.12786	0340e56133173dd60135e4d20bab1c3c8f84f25d	Forewarned is Forearmed: A Survey on Large Language Model-based Agents in Autonomous Cyberattacks	2025	45	arxiv:governance;arxiv:memory;arxiv:orchestration;s2:orchestration	
+N0159	2503.23077	2f066326c0d5e5ecd7dc646224272f1e13948579	Efficient Inference for Large Reasoning Models: A Survey	2025	82	arxiv:governance;arxiv:infrastructure;arxiv:memory;arxiv:production	
+N0160	2503.15754	ce2b4434dc651a4e187bec16aa694941ec87af96	AutoRedTeamer: Autonomous Red Teaming with Lifelong Attack Integration	2025	58	arxiv:evaluation;arxiv:governance;arxiv:memory;arxiv:orchestration	
+N0161	2503.09648	4166938d9659161b31e7c04662bfb0b419d5f44d	A Survey on Trustworthy LLM Agents: Threats and Countermeasures	2025	165	arxiv:evaluation;arxiv:governance;arxiv:memory;arxiv:orchestration;arxiv:tools	
+N0162	2503.04629	235992701c6e70872f5292fd5818d5c5719063de	SurveyForge: On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing	2025	63	arxiv:evaluation;arxiv:knowledge;arxiv:memory;arxiv:production	
+N0163	2501.07278	76aebf01bdfeaf743ac83ac231384a861f7b69ca	Lifelong Learning of Large Language Model Based Agents: A Roadmap	2025	118	arxiv:evaluation;arxiv:knowledge;arxiv:memory	
+N0164	2501.14794	31f9e1c15db6dda3b76d55064c5cd70645156b91	Characterizing Mobile SoC for Accelerating Heterogeneous LLM Inference	2025	64	arxiv:evaluation;arxiv:infrastructure;arxiv:memory;arxiv:observability;s2:infrastructure	
+N0165	2501.02341	e83182f9edc47fc4856cecb888cde56a92511a31	UAVs Meet LLMs: Overviews and Perspectives Toward Agentic Low-Altitude Mobility	2025	143	arxiv:evaluation;arxiv:memory;arxiv:tools	
+N0166	2501.03262	8e150319d2dfb5aaf8e84d61e05fcfd8151cfcbe	REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization	2025	144	arxiv:evaluation;arxiv:memory;arxiv:orchestration;arxiv:production	
+N0167	2410.17236	f7a6bad51fa4041b4ef075c03da0b46a8384c810	Large Language Models Empowered Personalized Web Agents	2024	106	arxiv:evaluation;arxiv:knowledge;arxiv:memory;arxiv:orchestration;s2:evaluation	
+N0168	2409.09030	7d1885e41bf556d191629580e7943d038513d9c1	Agents in software engineering: survey, landscape, and vision	2024	102	arxiv:memory;arxiv:orchestration	
+N0169	2406.05925	9e5e96f78f4e5f53fa0dc8f090d189ceae5bac7b	Hello Again! LLM-powered Personalized Agent for Long-term Dialogue	2024	190	arxiv:evaluation;arxiv:interaction;arxiv:knowledge;arxiv:memory;arxiv:orchestration	
+N0170	2405.04324	d40dc2dc3c3d84a7fec4d4ebad06a04a8b4c5651	Granite Code Models: A Family of Open Foundation Models for Code Intelligence	2024	172	arxiv:evaluation;arxiv:memory;arxiv:orchestration;arxiv:production	
+N0171	2404.02039	c35b8dad08e11a77c249c0aed2b2f7f9ba853acd	A Survey on Large Language Model-Based Game Agents	2024	154	arxiv:execution;arxiv:memory;s2:execution	
+N0172	2402.04617	26e13e1da4f47c93c9ad0daf9cc9e2bb4ffd063d	InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory	2024	275	arxiv:interaction;arxiv:memory;arxiv:production;s2:interaction	
+N0173	2310.05029	1266477120913d274346b044b4cc72ea893b1382	Walking Down the Memory Maze: Beyond Context Limit through Interactive Reading	2023	174	arxiv:knowledge;arxiv:memory	
+N0174	2305.08291	bda605928d6ebe4db906e69ab5d343df75918727	Large Language Model Guided Tree-of-Thought	2023	356	arxiv:memory;arxiv:orchestration	
+N0175	2305.04533	700da3f3758e053c379f905bebee261ba69f1073	Prompted LLMs as Chatbot Modules for Long Open-domain Conversation	2023	100	arxiv:evaluation;arxiv:memory	
+N0176	2407.07791	3d814347e382fc3fcc071876744f139d2c101be7	Flooding spread of manipulated knowledge in LLM-based multi-agent communities	2024	103	arxiv:governance;arxiv:knowledge;arxiv:orchestration;arxiv:production;arxiv:tools;s2:knowledge;s2:production	
+N0177	2410.13080	9ef5f1c54f254589541ae63c33408ea1d3ad899a	Graph-constrained Reasoning: Faithful Reasoning on Knowledge Graphs with Large Language Models	2024	103	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:production;s2:knowledge	
+N0178	2312.17264	ee074ced021d04ad73223758f476fa00cedac15b	ESGReveal: An LLM-based approach for extracting structured data from ESG reports	2023	104	arxiv:evaluation;arxiv:governance;arxiv:knowledge;arxiv:orchestration;arxiv:production;arxiv:tools;s2:governance;s2:knowledge	
+N0179		5b373d8565443bcb806fe2ed6cd7185d45c2bca2	A Current Review of Generative AI in Medicine: Core Concepts, Applications, and Current Limitations	2025	44	s2:knowledge	
+N0180		7215c7382de7800c038787235fa4305e2e6af4ad	Improving Large Language Model Applications in the Medical and Nursing Domains With Retrieval-Augmented Generation: Scoping Review	2025	49	s2:knowledge	
+N0181		779b1e365cfb15076632c547c5daa5d24fc71066	Conversational Large-Language-Model Artificial Intelligence Agent for Accelerated Synthesis of Metal-Organic Frameworks Catalysts in Olefin Hydrogenation.	2025	40	s2:knowledge	
+N0182	2501.00826	a6a37ffea5e18af91dd9b9196133eba5a15d9274	LLM-Powered Multi-Agent System for Automated Crypto Portfolio Management	2025	40	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;s2:knowledge	
+N0183		b1bd1c379202891d8e80080cc7d0734b15aba2a3	The Interpretable Reasoning and Intelligent Decision-Making Based on Event Knowledge Graph With LLMs in Fault Diagnosis Scenarios	2025	44	s2:knowledge;s2:observability;s2:production	
+N0184		cccdcd0f457bb6d60bf8d673e5636359744b7a3f	Beyond Detection: Large Language Models and Next-Generation Cybersecurity	2025	41	s2:knowledge	
+N0185	2510.04905	dd9ccffa36cf0f628466bbe43318079a72d7111b	Retrieval-Augmented Code Generation: A Survey with Focus on Repository-Level Approaches	2025	41	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:production;s2:knowledge;s2:production	
+N0186	2606.09498	4dec5269852e0efd76770601dc96271ab8dfb24c	Self-Harness: Harnesses That Improve Themselves	2026	160	arxiv:evaluation;arxiv:execution;arxiv:knowledge;arxiv:observability	
+N0187	2605.15155	83bfc166f49c7ac38ad11f294c77500cb2aa0a98	Self-Distilled Agentic Reinforcement Learning	2026	73	arxiv:knowledge	
+N0188	2604.17870	928d9ff76efd60f7f028673d31a50feb51de04d7	GraSP: Graph-Structured Skill Compositions for LLM Agents	2026	41	arxiv:infrastructure;arxiv:knowledge;arxiv:production;s2:production	
+N0189	2604.02268	b16bc9288eb1fbab626271b4df8fca4055d69327	SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization	2026	113	arxiv:evaluation;arxiv:execution;arxiv:knowledge;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0190	2603.28052	64cd8a551607d5d004e37bb0c6cbd6d65241fbfb	Meta-Harness: End-to-End Optimization of Model Harnesses	2026	437	arxiv:knowledge;arxiv:observability	
+N0191	2603.08655	1d6fa97c119b595958398013d4e573d32573f2b7	OfficeQA Pro: An Enterprise Benchmark for End-to-End Grounded Reasoning	2026	56	arxiv:evaluation;arxiv:knowledge;arxiv:production	
+N0192	2602.08004	4599ac88745282b67902586acdf8530ed4a8e2cc	Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality	2026	84	arxiv:governance;arxiv:knowledge;arxiv:observability;arxiv:orchestration;arxiv:tools	
+N0193	2511.12159	12e95e8fceb284798e05bbb7f8802831e3819432	CriticSearch: Fine-Grained Credit Assignment for Search Agents via a Retrospective Critic	2025	43	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:tools	
+N0194	2510.18821	7e231b33fc1a6c2938a9e50264710733772c3202	Search Self-play: Pushing the Frontier of Agent Capability without Supervision	2025	46	arxiv:evaluation;arxiv:knowledge;s2:evaluation	
+N0195	2509.06501	4a0c2e84b11b4ef997ca047b42b6ca3a778ff292	WebExplorer: Explore and Evolve for Training Long-Horizon Web Agents	2025	103	arxiv:evaluation;arxiv:knowledge;arxiv:tools	
+N0196	2507.15061	52f36c2d1f109db3ff7efd862571e563150a0c9b	WebShaper: Agentically Data Synthesizing via Information-Seeking Formalization	2025	139	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:tools	
+N0197	2506.06541	80ef8f88487dadb5573e16af7d75fec35695955b	KramaBench: A Benchmark for AI Systems on Data-to-Insight Pipelines over Data Lakes	2025	60	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;s2:orchestration	
+N0198	2506.15692	5eb5ec8c4e4ed42a7133616c4dea8a4101453ef5	MLE-STAR: Machine Learning Engineering Agent via Search and Targeted Refinement	2025	79	arxiv:knowledge	
+N0199	2505.19253	d44ff975b27dbfbf748ebb8fa815cb423c6fe53f	DeepResearchGym: A Free, Transparent, and Reproducible Evaluation Sandbox for Deep Research	2025	61	arxiv:evaluation;arxiv:execution;arxiv:knowledge;arxiv:orchestration;s2:execution	
+N0200	2505.16901	13b3bb88f7f28b76214e13e4792c159b8b75cedf	Code Graph Model (CGM): A Graph-Integrated Large Language Model for Repository-Level Software Engineering Tasks	2025	49	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration	
+N0201	2505.15117	c4adaa35132733efc484b50fcd867a7da86b3f82	An Empirical Study on Reinforcement Learning for Reasoning-Search Interleaved LLM Agents	2025	45	arxiv:knowledge;s2:production	
+N0202	2505.15107	53662e87ba9fc22011472ab78f49792a9ebd53c7	StepSearch: Igniting LLMs Search Ability via Step-Wise Proximal Policy Optimization	2025	101	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:production	
+N0203	2504.14493	056e4171d92f99a3776342da58c0a194405f17f7	FinSage: A Multi-aspect RAG System for Financial Filings Question Answering	2025	45	arxiv:infrastructure;arxiv:knowledge;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0204	2503.22678	1867b7072f357e2ecee3ec7d84b7b05c525a1d67	Self-Evolving Multi-Agent Simulations for Realistic Clinical Interactions	2025	60	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:tools	
+N0205	2502.14822	1015ed24519e3272f96c8a47f779dd9e5d0546eb	A Survey of Model Architectures in Information Retrieval	2025	41	arxiv:knowledge;arxiv:observability;arxiv:production	
+N0206	2502.09565	e244a179a5bbe39438c41beff07a0852d24ef8b5	MDCrow: automating molecular dynamics workflows with large language models	2025	60	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:tools	
+N0207	2502.04426	988ebfe1714f16dc541ce5803b06d8cd3019ffe6	The simulation of judgment in LLMs	2025	93	arxiv:evaluation;arxiv:knowledge;arxiv:observability;arxiv:orchestration;arxiv:production	
+N0208	2410.03439	b6aca622200ad7f722c667058d1dd664946d241b	ToolGen: Unified Tool Retrieval and Calling via Generation	2024	106	arxiv:knowledge;arxiv:orchestration;arxiv:production;arxiv:tools;s2:tools	
+N0209	2409.00135	a970be54c4df5f04c3fe65b7414e0c2879c55909	HoneyComb: A Flexible LLM-Based Agent System for Materials Science	2024	107	arxiv:knowledge;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0210	2408.03910	514e4e91e0fbddaa85857760d4f206a18228d614	CodexGraph: Bridging Large Language Models and Code Repositories via Code Graph Databases	2024	127	arxiv:evaluation;arxiv:knowledge;arxiv:tools	
+N0211	2406.12846	61a521d47d2ea646a447d50f6a6a64ada8ea62ea	DrVideo: Document Retrieval Based Long Video Understanding	2024	113	arxiv:evaluation;arxiv:knowledge	
+N0212	2405.14062	a3326a57275d3f36794ec71bf2722a06904bb785	ChatScene: Knowledge-Enabled Safety-Critical Scenario Generation for Autonomous Vehicles	2024	204	arxiv:governance;arxiv:knowledge;arxiv:production	
+N0213	2404.07738	51b7b3ad7645a69e3c1c80cae69473b8bd472f67	ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models	2024	309	arxiv:evaluation;arxiv:knowledge;arxiv:orchestration;arxiv:production	
+N0214	2404.05427	38c90416352d35cbbffa4ba7486cabd04f21e951	AutoCodeRover: Autonomous Program Improvement	2024	586	arxiv:knowledge;arxiv:orchestration	
+N0215	2404.02838	54088622a4d5dd367a4b1532c7a10af9198348b1	I-Design: Personalized LLM Interior Designer	2024	127	arxiv:evaluation;arxiv:knowledge	
+N0216	2402.13718	f05e84702562cb693dd68d3d1c88072519a7bd71	∞Bench: Extending Long Context Evaluation Beyond 100K Tokens	2024	480	arxiv:evaluation;arxiv:knowledge	
+N0217	2402.06627	a39f5d6fdfd88c9afb9bd04537d1085aa4b63c80	Feedback Loops With Language Models Drive In-Context Reward Hacking	2024	112	arxiv:evaluation;arxiv:knowledge;s2:production	
+N0218	2402.05930	4dd1b575a6ac74bfe9fab2e40c2cf1567c82fc6e	WebLINX: Real-World Website Navigation with Multi-Turn Dialogue	2024	215	arxiv:evaluation;arxiv:knowledge;arxiv:production	
+N0219	2310.04353	ee71447d68f3d8666c974b8199e330e19aebf263	An In-Context Learning Agent for Formal Theorem-Proving	2023	122	arxiv:evaluation;arxiv:knowledge	
+N0220	2308.07107	0b220041eb83c23b7b10d32a5d08c0309d528071	Large Language Models for Information Retrieval: A Survey	2023	723	arxiv:infrastructure;arxiv:knowledge;arxiv:production	
+N0221	2305.17066	038057d2a0a52976dbcc9ad75ac9bbc747e42eec	Mindstorms in Natural Language-Based Societies of Mind	2023	130	arxiv:knowledge	
+N0222	2305.16291	f197bf0fc2f228483f6af3285000d54d8d97f9eb	Voyager: An Open-Ended Embodied Agent with Large Language Models	2023	3069	arxiv:knowledge	
+N0223	2304.09542	459c82205d2a27a8542bba7a4d478a8a23be2f5d	Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agent	2023	753	arxiv:evaluation;arxiv:knowledge;arxiv:production	
+N0224		10909904d007c96fefc9a398af8a457d65a2d930	A Survey of the Model Context Protocol (MCP): Standardizing Context to Enhance Large Language Models (LLMs)	2025	41	s2:tools	
+N0225	2507.12621	156b48a7a937fce1d66120c7bec47b218cbc50fa	NLI4VolVis: Natural Language Interaction for Volume Visualization via LLM Multi-Agents and Editable 3D Gaussian Splatting	2025	40	arxiv:production;arxiv:tools;s2:tools	
+N0226	2512.15431	24938d4513355954691e43f2795328ff2c88c273	Step-GUI Technical Report	2025	45	arxiv:evaluation;arxiv:production;arxiv:tools;s2:production;s2:tools	
+N0227	2504.06260	5887eadbdd376fffc2dcd870353b2ff76fd0d123	FEABench: Evaluating Language Models on Multiphysics Reasoning Ability	2025	45	arxiv:evaluation;arxiv:tools;s2:tools	
+N0228	2607.14777	666a1fdf86c0d8bfaa2fe93043a992778b4138a0	SEED: Self-Evolving On-Policy Distillation for Agentic Reinforcement Learning	2026	53	arxiv:infrastructure;arxiv:observability;arxiv:orchestration;arxiv:production;arxiv:tools;s2:evaluation;s2:tools	
+N0229	2601.07055	6caa4069887098d40bb38009c6c94d3188e2256e	Dr. Zero: Self-Evolving Search Agents without Training Data	2026	52	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools;s2:tools	
+N0230	2502.14815	c0c8134a9df6bfdca23e2f26cb7bc72c3b97a7d5	Optimizing Model Selection for Compound AI Systems	2025	40	arxiv:orchestration;arxiv:production;s2:tools	
+N0231		c3002e13d993019503065e11d1e169c9602e7629	AgentClinic: a multimodal benchmark for tool-using clinical AI agents	2026	81	s2:evaluation;s2:tools	
+N0232		c8e734f0ce83464ecb8564d25287abac6e163af8	Beyond the Protocol: Unveiling Attack Vectors in the Model Context Protocol Ecosystem	2025	40	s2:production;s2:tools	
+N0233	2510.14967	d47836f456b8e420e16d675f931119f3844575e1	Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents	2025	64	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools;s2:tools	
+N0234	2604.18292	d9a21887951d95f8a4923f10e8b4815a073f8d35	Agent-World: Scaling Real-World Environment Synthesis for Evolving General Agent Intelligence	2026	71	arxiv:evaluation;arxiv:infrastructure;arxiv:production;arxiv:tools;s2:evaluation;s2:tools	
+N0235	2605.02964	e9e72fe5ad755537e7abaa2fb26a302e09beb2e7	Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use	2026	54	s2:production;s2:tools	
+N0236	2507.11407	fd8641f1a7c0ef30d6fb312cddd047d8bc492942	EXAONE 4.0: Unified Large Language Models Integrating Non-reasoning and Reasoning Modes	2025	40	s2:tools	
+N0237	2610.01939	86cf3e5b3dddeeec91a477662183eb6ee5087d07	Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens	2026	44	arxiv:execution;arxiv:observability;arxiv:orchestration;arxiv:tools;s2:execution	
+N0238	2605.23950	09d1abb38bdba3a5c1bb8e8a646b2a1cab513512	Stop Comparing LLM Agents Without Disclosing the Harness	2026	52	arxiv:evaluation;arxiv:governance;arxiv:orchestration;arxiv:production;arxiv:tools;s2:orchestration;s2:production	
+N0239	2604.01687	ad672be7b481422a99eac7ecfcb95c4877da2767	CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification	2026	167	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0240	2602.03794	67ac33080ba5d7de5d77d1b11dfde6ce3521359f	Understanding Agent Scaling in LLM-Based Multi-Agent Systems via Diversity	2026	43	arxiv:orchestration;arxiv:production;arxiv:tools	
+N0241	2601.18341	31e8e900a0f2fdc5be3c8119109fed1bb6fd1e6d	Agentic Much? Adoption of Coding Agents on GitHub	2026	76	arxiv:observability;arxiv:tools	
+N0242	2512.23738	333e29db6a9e9e69e1eb58d3ca32383e97c54845	Enforcing Temporal Constraints for LLM Agents	2025	50	arxiv:evaluation;arxiv:governance;arxiv:observability;arxiv:orchestration;arxiv:production;arxiv:tools;s2:governance;s2:production	
+N0243	2512.17260	044845081231b6efb18351dbd14085d97edbb9b9	Seed-Prover 1.5: Mastering Undergraduate-Level Theorem Proving via Learning from Experience	2025	44	arxiv:orchestration;arxiv:production;arxiv:tools	
+N0244	2511.13646	b1b1a4595b3cc97606dce0791bd02e82cd1380d1	Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?	2025	124	arxiv:evaluation;arxiv:execution;arxiv:tools	
+N0245	2511.11793	4a5bee77f190dd23125bad78be2676a8489cdc09	MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling	2025	87	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0246	2511.08798	1e02e08d5a70b12b915eedc742801bc64ca8c240	Structured Uncertainty guided Clarification for LLM Agents	2025	58	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0247	2511.04427	4f0502a3c85d6e3da3b8f17d48c1c0199c157e58	Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects	2025	49	arxiv:orchestration;arxiv:production;arxiv:tools	
+N0248	2511.01824	b33a7c28565e2382d30b75e0ae78c8d61a931c5a	Simulating Environments with Reasoning Models for Agent Training	2025	60	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0249	2511.02864	9761e9c0f5651200924a844d999dd802f8a2f37b	Mathematical exploration and discovery at scale	2025	116	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0250	2510.11661	d67342f68572058b67bb368a13ede7eebce1a916	SR-Scientist: Scientific Equation Discovery With Agentic AI	2025	51	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0251	2509.24002	028f0b8c02e54cea02e9299d640cd8a615adaa3e	MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use	2025	59	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0252	2509.14745	92ac4787d5b9798ee292da70abb7a55d85b16cf3	On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub	2025	133	arxiv:tools	
+N0253	2509.14635	ee2554c32f5694c5abc7daad20dfac1e8b2e015e	SWE-QA: Can Language Models Answer Repository-level Code Questions?	2025	57	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0254	2509.02494	bacc1eead62db8ef8100e84c26fc16fb26c4c352	GridMind: LLMs-Powered Agents for Power System Analysis and Operations	2025	44	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools;s2:infrastructure	
+N0255	2508.14111	3f266c2fb86424574aaf70213e44f39d67b58e99	From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery	2025	113	arxiv:observability;arxiv:orchestration;arxiv:tools	
+N0256	2508.07976	10ab7d6caefec453d36640c7a839ed2080a2d060	Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with Large-Scale Asynchronous RL	2025	174	arxiv:production;arxiv:tools	
+N0257	2508.04416	cac217dee3a84a7e6a6c97b6f310d8479e92792c	Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning	2025	109	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:tools	
+N0258	2507.17774	1c45b37a8f386762134e53c98672a90f44afc64a	Human-AI Co-Creation: A Framework for Collaborative Design in Intelligent Systems	2025	48	arxiv:orchestration;arxiv:production;arxiv:tools	
+N0259	2506.22554	f045c472c59ae2aa6a8b52a5038a8b2bf456e7fd	Seamless Interaction: Dyadic Audiovisual Motion Modeling and Large-Scale Dataset	2025	60	arxiv:tools	
+N0260	2506.20430	74378536ba092d6a770969837690bd48628377d3	An agentic system for rare disease diagnosis with traceable reasoning	2025	132	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0261	2506.18824	20f14fa5cd4f3bdd4cdd9395a569322dd4d60105	Understanding Software Engineering Agents: A Study of Thought-Action-Result Trajectories	2025	134	arxiv:observability;arxiv:orchestration;arxiv:tools	
+N0262	2506.01062	841cdba14696a6490db0a27858495fa73c601ab3	SealQA: Raising the Bar for Reasoning in Search-Augmented Language Models	2025	93	arxiv:evaluation;arxiv:production;arxiv:tools	
+N0263	2505.24785	dbb844e79c0d00c8a2ec2f786457616c1ff7c91d	EXP-Bench: Can AI Conduct AI Research Experiments?	2025	51	arxiv:evaluation;arxiv:infrastructure;arxiv:production;arxiv:tools	
+N0264	2506.04245	1f327e612a863ac5ad6ad9b382991819347d3b07	Contextual Integrity in LLMs via Reasoning and Reinforcement Learning	2025	64	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0265	2505.14668	8f2e8c783f0338dac22224fe05030d744eda3b00	ContextAgent: Context-Aware Proactive LLM Agents with Open-World Sensory Perceptions	2025	80	arxiv:evaluation;arxiv:observability;arxiv:tools	
+N0266	2506.06299	b1c63b2cc33f9040c68a213d567d7670bcc16f5b	How Malicious AI Swarms Can Threaten Democracy	2025	79	arxiv:governance;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0267	2505.07473	78d91e51ce50e20139a132aefbe374e6e1125996	Web-Bench: A LLM Code Benchmark Based on Web Standards and Frameworks	2025	50	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0268	2504.20068	397943692234b4d0959dd1c4b33a4ef630f16738	JITServe: SLO-aware LLM Serving with Imprecise Request Information	2025	42	arxiv:evaluation;arxiv:infrastructure;arxiv:interaction;arxiv:production;arxiv:tools;s2:infrastructure;s2:interaction	
+N0269	2504.09689	110ab0beb74ffb7ab1efe55ad36b4732835fa5c9	EmoAgent: Assessing and Safeguarding Human-AI Interaction for Mental Health Safety	2025	43	arxiv:evaluation;arxiv:governance;arxiv:infrastructure;arxiv:observability;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0270	2504.05559	5b3e4513796d86ddf6ae8dfee6793af3d45cffe8	SciSciGPT: advancing human–AI collaboration in the science of science	2025	66	arxiv:orchestration;arxiv:tools	
+N0271	2503.24047	95154330d74be6c79ac45e97b38ef0038e2b8e2a	Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents	2025	134	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0272	2503.21460	56fc00881e8d854f3cdecb2d072c369ac818c3ef	Large Language Model Agent: A Survey on Methodology, Applications and Challenges	2025	263	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0273	2503.15129	ec9575d326ce92f2fa0815fc178f8d9739a48e2c	Aligning Crowd-sourced Human Feedback for Reinforcement Learning on Code Generation by Large Language Models	2025	53	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0274	2503.06911	4d39f2bde5621e8e8a50b891fcc2b251412dd561	Beyond Code Generation: LLM-supported Exploration of the Program Design Space	2025	78	arxiv:tools	
+N0275	2503.05242	f7c6f0b9a181f999fb25b164e5961ac8336d4b64	MM-StoryAgent: Immersive Narrated Storybook Video Generation with a Multi-Agent Paradigm across Text, Image and Audio	2025	44	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools;s2:orchestration;s2:production	
+N0276	2503.04149	ce2cda821b4c6a28c9477aac03ca918f7319b9cb	Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination	2025	42	arxiv:evaluation;arxiv:production;arxiv:tools	
+N0277	2503.00724	52b4c3288dc23a97dab9a9b0040a88affa2402f8	Unmasking Digital Falsehoods: A Comparative Analysis of LLM-Based Misinformation Detection Strategies	2025	44	arxiv:evaluation;arxiv:governance;arxiv:tools	
+N0278	2502.18658	be1f1270b429e2e4b6cd2bdf1f9886716e72608f	Assistance or Disruption? Exploring and Evaluating the Design and Trade-offs of Proactive AI Programming Support	2025	101	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0279	2502.14074	5997e69e637ba532b287124af85e48e02b98f432	Investigating Non-Transitivity in LLM-as-a-Judge	2025	48	arxiv:evaluation;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0280	2502.13923	f61cc9b5583c6295d5cd756ec0f34e4c003aab29	Qwen2.5-VL Technical Report	2025	6994	arxiv:tools	
+N0281	2502.13767	6dab4595e6beae6c33ae09ea2bb7057cc66763a9	Agentic AI Software Engineers: Programming with Trust	2025	51	arxiv:orchestration;arxiv:tools	
+N0282	2502.13069	3c6516b970f908f2d67f23489a3c5b4c2f63b1c6	Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering	2025	68	arxiv:evaluation;arxiv:governance;arxiv:tools;s2:production	
+N0283	2501.12851	6360743823ac1a551a417585ca3a8b223c678a23	ACEBench: Who Wins the Match Point in Tool Usage?	2025	71	arxiv:evaluation;arxiv:tools	
+N0284	2501.10120	5e5bca8f0b203785d371d265371ac88a2390c014	PaSa: An LLM Agent for Comprehensive Academic Paper Search	2025	97	arxiv:evaluation;arxiv:tools	
+N0285	2412.10133	8649d522b3b7466474ef5db6cf592031ec979ad8	You Name It, I Run It: An LLM Agent to Execute Tests of Arbitrary Projects	2024	107	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:production;arxiv:tools	
+N0286	2411.15100	274ca059ee4997f1e008bc8962aef3d22897f17a	XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models	2024	134	arxiv:evaluation;arxiv:execution;arxiv:infrastructure;arxiv:production;arxiv:tools;s2:infrastructure	
+N0287	2411.11581	9a6206f4ea5a809132c1df7697c37a53b88aeff3	OASIS: Open Agent Social Interaction Simulations with One Million Agents	2024	190	arxiv:observability;arxiv:tools	
+N0288	2411.03205	a1cea74d534f08e7fd543c008c192560af939eb3	GIS Copilot: towards an autonomous GIS agent for spatial analysis	2024	107	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0289	2410.09403	2e2b5d3589f31cdc5ca0bcd918b22794eb4fe5e4	Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System	2024	102	arxiv:evaluation;arxiv:orchestration;arxiv:tools	
+N0290	2409.13082	749534d09a30a0b69fce63b1e304638791a596df	AutoVerus: Automated Proof Generation for Rust Code	2024	118	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:tools;s2:observability;s2:orchestration	
+N0291	2409.02977	335589d44ca3067758822d84f83f7d3e194cb61e	Large Language Model-Based Agents for Software Engineering: A Survey	2024	324	arxiv:tools	
+N0292	2407.16741	1d07e5b6f978cf69c0186f3d5f434fa92d471e46	OpenHands: An Open Platform for AI Software Developers as Generalist Agents	2024	1468	arxiv:evaluation;arxiv:execution;arxiv:tools;s2:execution	
+N0293	2405.17631	bba1d4de76b8330bea5f73ddeb99da4e01c02e16	BioDiscoveryAgent: An AI Agent for Designing Genetic Perturbation Experiments	2024	112	arxiv:evaluation;arxiv:production;arxiv:tools	
+N0294	2405.14918	bcfd6404ad1c913b915d1f7731d3bc69564d98e7	AnalogCoder: Analog Circuit Design via Training-Free Code Generation	2024	205	arxiv:evaluation;arxiv:production;arxiv:tools	
+N0295	2401.13919	19261c6ad20c6c1e5585a8afcb88196173cbc8a6	WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models	2024	567	arxiv:evaluation;arxiv:production;arxiv:tools	
+N0296	2401.11839	3a9b43368a09d07657abe0e62a6c4a1d2428d40c	AI for social science and social science of AI: A Survey	2024	155	arxiv:orchestration;arxiv:tools	
+N0297	2312.13771	61c723e7d91ca308b9eeacab35a2fce7548ef9fc	AppAgent: Multimodal Agents as Smartphone Users	2023	617	arxiv:observability;arxiv:orchestration;arxiv:tools	
+N0298	2312.11970	592ac35991e583fc37c26ee6659d2deb85142ad9	Large language models empowered agent-based modeling and simulation: a survey and perspectives	2023	615	arxiv:evaluation;arxiv:tools	
+N0299	2309.12311	9db0247728950788a2b42097d81dc0e24eed6bb2	LLM-Grounder: Open-Vocabulary 3D Visual Grounding with Large Language Model as an Agent	2023	212	arxiv:evaluation;arxiv:tools	
+N0300	2304.04370	38179848e2d6a3ad373b1793848816111428ac36	OpenAGI: When LLM Meets Domain Experts	2023	396	arxiv:evaluation;arxiv:tools	
+N0301	2302.03287	c1014f86c8d801c93b37eed58311da5f9c9da2e4	ChatGPT and Software Testing Education: Promises & Perils	2023	245	arxiv:tools	
+N0302	2212.09292	8822357efe500caded16e603d21239be3a39547c	ChatGPT: The End of Online Exam Integrity?	2022	651	arxiv:evaluation;arxiv:tools	
+N0303	2206.14576	fa3609e00f9f422a309c621a35394c4a38f88687	Using cognitive psychology to understand GPT-3	2022	915	arxiv:tools	
+N0304	2508.16859	1369266ca4e06c998c8859c041102664087c3456	Beyond Emotion Recognition: A Multi-Turn Multimodal Emotion Understanding and Reasoning Benchmark	2025	44	arxiv:evaluation;arxiv:orchestration;s2:orchestration	
+N0305		1a740078036fc3b3cc63e2b523929a582b71380f	Modular large language model agents for multi-task computational materials science	2026	46	s2:orchestration	
+N0306		1e01b418c8de46468f2d27bf3821aa7ee01811cf	Agentic AI systems in the age of generative models: architectures, cloud scalability, and real-world applications	2026	57	s2:governance;s2:interaction;s2:orchestration;s2:production	
+N0307	2508.20148	26b62ff8ecc4f32d7d791a57d4ce38fa5910d903	The anatomy of a personal health agent	2026	42	arxiv:evaluation;arxiv:orchestration;s2:orchestration	
+N0308	2504.08725	571651fdb83e1dee26bf3340e23afb83e699bfad	DocAgent: A Multi-Agent System for Automated Code Documentation Generation	2025	41	arxiv:evaluation;arxiv:orchestration;arxiv:production;s2:orchestration	
+N0309		6ae3555856f803d0a652cc47b061badf854fb1ac	Empowering AI data scientists using a multi-agent LLM framework with self-evolving capabilities for autonomous, tool-aware biomedical data analyses.	2026	43	s2:orchestration	
+N0310	2603.12201	a20bd9440355e845bb7200e9ca440041bf7e570d	IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse	2026	56	arxiv:infrastructure;arxiv:orchestration;arxiv:production;s2:orchestration;s2:production	
+N0311	2503.13444	ae74b5838282b6be8730c3879f79df0976051a7b	VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning	2025	44	arxiv:evaluation;arxiv:orchestration;arxiv:production;s2:orchestration	
+N0312	2508.17778	c6a1db97eb88a635d8b13d2696b362d1a6bd6f09	AgentRAN: An Agentic AI Architecture for Autonomous Control of Open 6G Networks	2025	52	arxiv:infrastructure;arxiv:orchestration;arxiv:production;s2:infrastructure;s2:orchestration;s2:production	
+N0313	2502.13920	ce1565008dfa7d25261eae16df6e31e2c897788f	Exploring Personalized Health Support through Data-Driven, Theory-Guided LLMs: A Case Study in Sleep Health	2025	54	arxiv:orchestration;arxiv:production;s2:orchestration;s2:production	
+N0314		e7ddd2860c4ba982671c4c992d580f0c59b056ca	Automation of Systematic Reviews with Large Language Models	2025	42	s2:orchestration	
+N0315		eb4d637199d57b95ec097fe5a4a243d153b1214d	Generative AI and English language teaching: A global Englishes perspective	2025	42	s2:orchestration	
+N0316	2607.07508	7cfc9f7c4f80aea149bff5f95a5c8d1b01a9ce1e	Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning	2026	52	arxiv:evaluation;arxiv:orchestration;arxiv:production;s2:evaluation;s2:production	
+N0317	2607.05391	c4ac9ca79a2b3baf78db3ec99d16d359bc946a66	LLM-as-a-Verifier: A General-Purpose Verification Framework	2026	52	arxiv:evaluation;arxiv:infrastructure;arxiv:observability;arxiv:orchestration;arxiv:production;s2:evaluation;s2:production	
+N0318	2604.22750	dfef1ec051c5757a3b59aff029ee95a705e6ba0a	How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks	2026	63	arxiv:evaluation;arxiv:orchestration;arxiv:production;s2:evaluation;s2:production	
+N0319	2604.13602	54eeb6a98ac558bebd39475c38604c4b54dbeaa2	Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges	2026	47	arxiv:evaluation;arxiv:orchestration	
+N0320	2603.16204	5fdca75da86e4332257bb1067bc3eabb3d06bb34	A Scoping Review of AI-Driven Digital Interventions in Mental Health Care: Mapping Applications Across Screening, Support, Monitoring, Prevention, and Clinical Education	2025	124	arxiv:observability;arxiv:orchestration	
+N0321	2603.15594	0458b2009ea75f21113daa0d43220dec0d47eab7	OpenSeeker: Democratizing Frontier Search Agents by Fully Open-Sourcing Training Data	2026	49	arxiv:evaluation;arxiv:orchestration	
+N0322	2603.08754	0e7f7aeba98f4d1922c538f3fb4b185e1c353d79	Hindsight Credit Assignment for Long-Horizon LLM Agents	2026	86	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0323	2601.04748	2b6e7604490343e5d1c34a1f4ff920d1231111cf	When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail	2026	42	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:production	
+N0324	2601.00227	645723b529122e6e68cc6a094d9e0a144b495957	FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems	2026	45	arxiv:evaluation;arxiv:infrastructure;arxiv:observability;arxiv:orchestration;arxiv:production;s2:infrastructure;s2:production	
+N0325	2512.19682	c7b96bb6306b01778711a1cbc488e9900f3a122a	GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators	2025	49	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0326	2512.18832	3b26e50d87678738505579f374873a3ad8abd96d	From Word to World: Can Large Language Models be Implicit Text-based World Models?	2025	55	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:production	
+N0327	2511.19046	556ce9d15023a883e64a684063de9529a85716a3	MedSAM3: Delving into Segment Anything with Medical Concepts	2025	54	arxiv:orchestration	
+N0328	2511.17826	025fd38dc51055f39f7d47aa8087cefad25e5af9	Deterministic Inference across Tensor Parallel Sizes That Eliminates Training-Inference Mismatch	2025	41	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:production;s2:infrastructure	
+N0329	2511.09149	4eb8bc3a1253cd54650156fd3a600aec5065aa0a	Enabling Agents to Communicate Entirely in Latent Space	2025	57	arxiv:orchestration;arxiv:production	
+N0330	2511.07784	8f05bac54b47e4ab8a035e36731764165fe857a3	Can LLM Agents Really Debate? A Controlled Study of Multi-Agent Debate in Logical Reasoning	2025	45	arxiv:evaluation;arxiv:orchestration	
+N0331	2511.00222	a02bd5f3e7e4bfc8af62ab7da19ee6cc1d14db74	Consistently Simulating Human Personas with Multi-Turn Reinforcement Learning	2025	62	arxiv:evaluation;arxiv:orchestration	
+N0332	2510.23595	94c37b23cd55ea3ac152c22bc9c6e973f5e96135	Multi-Agent Evolve: LLM Self-Improve through Co-evolution	2025	67	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0333	2510.16872	04c987757c27c9da9e9ccd4c114bbe1d142a46cf	DeepAnalyze: Agentic Large Language Models for Autonomous Data Science	2025	70	arxiv:orchestration	
+N0334	2510.14150	8073ab786aaf78b33d74b9c9899e465ca539876f	CodeEvolve: an open-source evolutionary framework for algorithmic discovery and optimization	2025	47	arxiv:evaluation;arxiv:orchestration	
+N0335	2510.04721	5a342615a31ed812f58406d43188603a5358a205	BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs	2025	41	arxiv:evaluation;arxiv:orchestration	
+N0336	2510.01499	908e7c7780e267ae81a107ffc99ba32ad197c0dc	Beyond Majority Voting: LLM Aggregation by Leveraging Higher-Order Information	2025	42	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0337	2509.25541	b5eeff55c73861fec39e6b02019dd76a32bb698c	Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play	2025	44	arxiv:orchestration	
+N0338	2509.23055	1c90ed01f7d948aae45110e990fd24a8257ada17	Peacemaker or Troublemaker: How Sycophancy Shapes Multi-Agent Debate	2025	42	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:production	
+N0339	2509.19349	58bccfcd425a9d45ce96c3b3e21c33e290b1ee2d	ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution	2025	250	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0340	2509.08755	30da58c425d4e2a5e3c0b774cf8302d2fcf9ce51	AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning	2025	87	arxiv:orchestration	
+N0341	2508.17536	c56be4f1ee454f491470976c3f1dc859e0c668e8	Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?	2025	134	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0342	2507.21524	2311a1c7c514f78705aa574deb1ed92351a98705	Large Language Models for Wireless Communications: From Adaptation to Autonomy	2025	41	arxiv:orchestration;arxiv:production	
+N0343	2507.20536	0f2771433c2fc4948769d0d905c8753608d33bc3	T2I-Copilot: A Training-Free Multi-Agent Text-to-Image System for Enhanced Prompt Interpretation and Interactive Generation	2025	48	arxiv:evaluation;arxiv:interaction;arxiv:orchestration;s2:interaction	
+N0344	2507.18224	2b941c5142d76054f2a753e6928345c28d3d4aaa	Assemble Your Crew: Automatic Multi-agent Communication Topology Design via Autoregressive Graph Generation	2025	87	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0345	2506.24119	6ac8d8bfc7cf6dd6ad6cbc764cedffe673aef346	SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning	2025	116	arxiv:evaluation;arxiv:observability;arxiv:orchestration	
+N0346	2506.17419	86d6037456b63cbf5d20cc4e8b77f375f72fcf0c	UProp: Investigating the Uncertainty Propagation of LLMs in Multi-Step Agentic Decision-Making	2025	53	arxiv:evaluation;arxiv:governance;arxiv:orchestration;arxiv:production	
+N0347	2505.23419	ad6482acfc6678be76068a5476bf096b73c8bcb6	SWE-bench Goes Live!	2025	113	arxiv:evaluation;arxiv:orchestration	
+N0348	2505.23352	86fcbae58aa690dde38665fff09c700ae18a8386	Understanding the Information Propagation Effects of Communication Topologies in LLM-based Multi-Agent Systems	2025	68	arxiv:governance;arxiv:orchestration;arxiv:production	
+N0349	2505.21457	aae1df4156ae2088e9abb5905902b1da7eb7b6bf	ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning	2025	43	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:production	
+N0350	2505.21298	d70edc125027bcd3fac3afde765b1280bf39e898	Large Language Models Miss the Multi-Agent Mark	2025	41	arxiv:orchestration	
+N0351	2505.21116	488e40965e2e4c1fe58340717f405fa0897c91eb	Creativity in LLM-based Multi-Agent Systems: A Survey	2025	45	arxiv:evaluation;arxiv:orchestration	
+N0352	2505.18878	994dbc15a4b2e92d0cea50a063813038b9b94ffe	CRMArena-Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions	2025	77	arxiv:evaluation;arxiv:orchestration	
+N0353	2505.16997	d91c317c87bc03349d63abfab8b596e2a3272119	X-MAS: Towards Building Multi-Agent Systems with Heterogeneous LLMs	2025	45	arxiv:evaluation;arxiv:orchestration	
+N0354	2505.16421	a343a24a0d47e0acf4d71bfd0215924bc76d0256	WebAgent-R1: Training Web Agents via End-to-End Multi-Turn Reinforcement Learning	2025	202	arxiv:evaluation;arxiv:orchestration	
+N0355	2505.08783	78a31e6b7c12ab21dd4b2e355b68daa8a45f94cc	CodePDE: An Inference Framework for LLM-driven PDE Solver Generation	2025	50	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:production;s2:observability;s2:production	
+N0356	2505.08054	cfec89b9edf847625cc9064ed8aacec948f0c83f	FalseReject: A Resource for Improving Contextual Safety and Mitigating Over-Refusals in LLMs via Structured Reasoning	2025	70	arxiv:evaluation;arxiv:governance;arxiv:orchestration	
+N0357	2505.07078	6d6354a0168e3d91c539032c28793ceb77f8092c	Can LLM-based Financial Investing Strategies Outperform the Market in Long Run?	2025	43	arxiv:evaluation;arxiv:orchestration	
+N0358	2505.05758	ec6a8bc007ba9573809ff9a972f6ed300dfd89ce	APOLLO: Automated LLM and Lean Collaboration for Advanced Formal Reasoning	2025	61	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0359	2505.05108	d653af97a808ce0b6594a543d5dc80cabdf6d562	Multi-agent Embodied AI: Advances and Future Directions	2025	85	arxiv:orchestration	
+N0360	2505.03733	f48b6e503ab68a50a77af89c9d6d4d22422a2a3d	WebGen-Bench: Evaluating LLMs on Generating Interactive and Functional Websites from Scratch	2025	106	arxiv:evaluation;arxiv:observability;arxiv:orchestration	
+N0361	2504.21024	076f059aa724619ad346503623c5ee57d4625c9d	WebEvolver: Enhancing Web Agent Self-Improvement with Coevolving World Model	2025	74	arxiv:infrastructure;arxiv:observability;arxiv:orchestration;arxiv:production	
+N0362	2504.07830	cc7d423fd51ed55699f648c349db9afa2e80e190	MOSAIC: Modeling Social AI for Content Dissemination and Regulation in Multi-Agent Simulations	2025	49	arxiv:evaluation;arxiv:orchestration	
+N0363	2504.03601	fb122b2e27f70844d0ef3d3a60abcb52d0d53ec0	APIGen-MT: Agentic Pipeline for Multi-Turn Data Generation via Simulated Agent-Human Interplay	2025	207	arxiv:evaluation;arxiv:interaction;arxiv:orchestration;arxiv:production	
+N0364	2504.07981	df7b286e53d66c6881966b5e6904f7fa5e6d774b	ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use	2025	353	arxiv:evaluation;arxiv:orchestration	
+N0365	2503.23434	95d7d51c97a491f2ad4f9fa81753f22d6ce41953	Towards Trustworthy GUI Agents: A Survey	2025	43	arxiv:evaluation;arxiv:governance;arxiv:observability;arxiv:orchestration;arxiv:production;s2:observability;s2:production	
+N0366	2503.17523	eba71aee2eef29c43687dae24f6dbba1397ca0c4	Bayesian teaching enables probabilistic reasoning in large language models	2025	54	arxiv:orchestration	
+N0367	2503.13657	c83b6a023a5c5ec71b44920a41b41fc007266c44	Why Do Multi-Agent LLM Systems Fail?	2025	957	arxiv:evaluation;arxiv:observability;arxiv:orchestration	
+N0368	2503.13399	466c7118d3070a1f88a0cd45108a9640e3013eda	MicroVQA: A Multimodal Reasoning Benchmark for Microscopy-Based Scientific Research	2025	57	arxiv:evaluation;arxiv:orchestration	
+N0369	2503.11069	de11048798a3a2f1752d95ca79fcccf7f6cfa9a5	API Agents vs. GUI Agents: Divergence and Convergence	2025	40	arxiv:orchestration	
+N0370	2503.10630	01bde49e75eaa46baa2619fb239fdcde9dc47a31	UniGoal: Towards Universal Zero-shot Goal-oriented Navigation	2025	143	arxiv:evaluation;arxiv:observability;arxiv:orchestration	
+N0371	2503.09089	97b2ba5dc2e90b45a8d8a0aa9f3ec200fbf4e668	LocAgent: Graph-Guided LLM Agents for Code Localization	2025	159	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0372	2503.02390	499979b1347c53cc3cadedf66575623cc0d6a727	ReSo: A Reward-driven Self-organizing LLM-based Multi-Agent System for Reasoning Tasks	2025	42	arxiv:evaluation;arxiv:orchestration	
+N0373	2502.16804	71614e7ab17c9a79beeed2b2e302c030085bb6a1	Multi-Agent Autonomous Driving Systems with Large Language Models: A Survey of Recent Advances	2025	47	arxiv:governance;arxiv:orchestration;arxiv:production	
+N0374	2502.16789	aa7d10e820e607f7af146d2ee7a03d41841ff2cb	AlphaAgent: LLM-Driven Alpha Mining with Regularized Exploration to Counteract Alpha Decay	2025	84	arxiv:evaluation;arxiv:orchestration	
+N0375	2502.18509	ca48d808bec775c2504d72799debf30e2a4f1639	Protecting Users From Themselves: Safeguarding Contextual Privacy in Interactions with Conversational Agents	2025	45	arxiv:evaluation;arxiv:observability;arxiv:orchestration;arxiv:production;s2:production	
+N0376	2502.16069	4155072db4186e6f5d171507f3a1225c76188949	Curie: Toward Rigorous and Automated Scientific Experimentation with AI Agents	2025	50	arxiv:evaluation;arxiv:orchestration;arxiv:production;s2:production	
+N0377	2502.14846	958ed97f74f49cd1e6eb3b958d454096a1aef147	Scaling Text-Rich Image Understanding via Code-Guided Synthetic Multimodal Data Generation	2025	72	arxiv:evaluation;arxiv:orchestration	
+N0378	2502.14662	d513024a7a1b376e1099cc925c35f08ca917a766	iAgent: LLM Agent as a Shield between User and Recommender Systems	2025	52	arxiv:infrastructure;arxiv:orchestration;arxiv:production	
+N0379	2502.14913	e498334381851aa17e4999a4486129768024a224	OpenSearch-SQL: Enhancing Text-to-SQL with Dynamic Few-shot and Consistency Alignment	2025	115	arxiv:observability;arxiv:orchestration;arxiv:production	
+N0380	2502.12504	df8bdc7d4c35c19b81728fbd15019c5458a8a48e	Simulating Cooperative Prosocial Behavior with Multi-Agent LLMs: Evidence and Mechanisms for AI Agents to Inform Policy Decisions	2025	42	arxiv:orchestration	
+N0381	2502.11433	c6e145e7e9e6a6e82e898d6e96997461cd5ec608	FLAG-Trader: Fusion LLM-Agent with Gradient-based Reinforcement Learning for Financial Trading	2025	44	arxiv:orchestration;arxiv:production	
+N0382	2502.11418	c1b55449e740b6c806db0bf37f70043f3e6a3f13	TimeCAP: Learning to Contextualize, Augment, and Predict Time Series Events with Large Language Model Agents	2025	75	arxiv:observability;arxiv:orchestration;arxiv:production	
+N0383	2502.13165	701cd738cbdeb49b9cd9f2de3ee90d61d066faf5	HedgeAgents: A Balanced-aware Multi-agent Financial Trading System	2025	48	arxiv:observability;arxiv:orchestration	
+N0384	2502.11133	086830da14fbf4fccfb3197d97b7b01adf7014a6	MasRouter: Learning to Route LLMs for Multi-Agent Systems	2025	135	arxiv:orchestration;arxiv:production	
+N0385	2502.09858	1601699d52b474efe80ea9a41e66b3fc9d6ac3ad	Automated Hypothesis Validation with Agentic Sequential Falsifications	2025	74	arxiv:observability;arxiv:orchestration	
+N0386	2502.08640	06446d1f549799d234ba780830549284e2d627f0	Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs	2025	101	arxiv:governance;arxiv:orchestration	
+N0387	2502.07350	6f560c72a36ecd6a4faeb345efdff1fc856e60a9	KABB: Knowledge-Aware Bayesian Bandits for Dynamic Expert Coordination in Multi-Agent Systems	2025	50	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0388	2502.06787	6c59e77510d434623c21df3a1807f2b643bb2f94	Visual Agentic AI for Spatial Reasoning with a Dynamic API	2025	85	arxiv:evaluation;arxiv:orchestration	
+N0389	2502.06039	900c054f3e50f1cc183125b063e2ecf60eec41e0	Benchmarking Prompt Engineering Techniques for Secure Code Generation with GPT Models	2025	45	arxiv:evaluation;arxiv:governance;arxiv:orchestration	
+N0390	2502.04780	76f93c2b16af5e838e1631cd9e00bb253b2fd1ea	SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning	2025	57	arxiv:orchestration	
+N0391	2501.17546	e9d57c1a320356112347054cf154fb7f0691db2a	Is Conversational XAI All You Need? Human-AI Decision Making With a Conversational XAI Assistant	2025	96	arxiv:orchestration	
+N0392	2501.13299	38d45590794eda4d6d3bb1f15c293dd6911fac50	Hypothesis Generation for Materials Discovery and Design Using Goal-Driven and Constraint-Guided LLM Agents	2025	42	arxiv:evaluation;arxiv:orchestration	
+N0393	2501.10604	dfe2c7a35d9423ccd8c79566e52a91834ea21e93	When language and vision meet road safety: leveraging multimodal large language models for video-based traffic accident analysis	2025	73	arxiv:evaluation;arxiv:governance;arxiv:orchestration	
+N0394	2501.01821	dcd7e42e655713402207acecb842e0b6424bfb8c	SDPO: Segment-Level Direct Preference Optimization for Social Agents	2025	40	arxiv:evaluation;arxiv:interaction;arxiv:orchestration;s2:evaluation	
+N0395	2412.18194	93657d550dd636b5bc284d9803b20646aafc37bf	VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks	2024	311	arxiv:evaluation;arxiv:orchestration	
+N0396	2411.18279	0663fea61d9fec219f3f84dd2e4aa716edc4223a	Large Language Model-Brained GUI Agents: A Survey	2024	228	arxiv:evaluation;arxiv:orchestration	
+N0397	2411.04890	84fc28aba83502dafb6be68ca2e46fbbada03029	GUI Agents with Foundation Models: A Comprehensive Survey	2024	129	arxiv:evaluation;arxiv:orchestration	
+N0398	2411.02337	bde841b0dbbf7a15ee69966a828c7fe2cf532ad9	WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning	2024	327	arxiv:orchestration	
+N0399	2410.12361	fbed2564c89622cbe6c75a5df4aab037965c0bc3	Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance	2024	134	arxiv:evaluation;arxiv:infrastructure;arxiv:interaction;arxiv:orchestration;arxiv:production	
+N0400	2410.10347	05e3853b121aa8ca0dfac15abade8dd1537d886a	A Unified Approach to Routing and Cascading for LLMs	2024	133	arxiv:orchestration	
+N0401	2408.06292	33161a5a9b5dcb635b5a97475e6a6209a69ada7d	The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery	2024	1493	arxiv:evaluation;arxiv:orchestration	
+N0402	2408.05517	e76567345cb4f1cb0f83f2c20bf849066a7e8346	SWIFT:A Scalable lightWeight Infrastructure for Fine-Tuning	2024	553	arxiv:evaluation;arxiv:orchestration	
+N0403	2406.19226	a7a4aafe038f0c78b8b5320b537bdd3fb8c2b28d	Simulating Classroom Education with LLM-Empowered Agents	2024	246	arxiv:observability;arxiv:orchestration	
+N0404	2406.16218	df10728e349ac97ce1e9cb64b6807bf9a660b07a	Trace is the Next AutoDiff: Generative Optimization with Rich Feedback, Execution Traces, and LLMs	2024	105	arxiv:observability;arxiv:orchestration;arxiv:production;s2:observability	
+N0405	2406.14228	b031522b71df27dac92c1c62b97ac1685cefd732	EvoAgent: Towards Automatic Multi-Agent Generation via Evolutionary Algorithms	2024	152	arxiv:orchestration	
+N0406	2406.12708	9348b7b95982d0a675a767e92c23647aa6915a94	AgentReview: Exploring Peer Review Dynamics with LLM Agents	2024	143	arxiv:orchestration	
+N0407	2406.11776	c04e6bab808c0d5f0344159190ed21a20039c4e9	Improving Multi-Agent Debate with Sparse Communication Topology	2024	173	arxiv:orchestration;arxiv:production	
+N0408	2406.04151	3072ad4982cd916606ac88ea1883d4d725c4eda4	AgentGym: Evolving Large Language Model-based Agents across Diverse Environments	2024	123	arxiv:evaluation;arxiv:execution;arxiv:orchestration;s2:execution	
+N0409	2405.19888	6fc96ad9fd3613de70a7a877fe9a9205c5af1bdf	Parrot: Efficient Serving of LLM-based Applications with Semantic Variable	2024	216	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:production	
+N0410	2405.09783	e51dff31f56847c16de3a2f2682d16109537b96e	LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery	2024	123	arxiv:observability;arxiv:orchestration	
+N0411	2405.05175	50a78ce0151b551ca7287ce946e44b2cd5b8a684	AirGapAgent: Protecting Privacy-Conscious Conversational Agents	2024	165	arxiv:governance;arxiv:orchestration	
+N0412	2404.14387	1b2e2a355916f61eea1f30fba1135509950118ba	A Survey on Self-Evolution of Large Language Models	2024	100	arxiv:evaluation;arxiv:orchestration	
+N0413	2403.16073	43ad3f33c8b4196ee61ae6cbf596c17df5755501	Combining Fine-Tuning and LLM-Based Agents for Intuitive Smart Contract Auditing with Justifications	2024	141	arxiv:evaluation;arxiv:observability;arxiv:orchestration	
+N0414	2403.08978	788a8c36f2638091905f50090f9191da908bd08a	AutoGuide: Automated Generation and Selection of Context-Aware Guidelines for Large Language Model Agents	2024	103	arxiv:evaluation;arxiv:orchestration	
+N0415	2403.06845	93ec628fec45d1c7d856b7e751f9232f35b1e1a3	DriveDreamer-2: LLM-Enhanced World Models for Diverse Driving Video Generation	2024	268	arxiv:orchestration	
+N0416	2403.02502	f95da5b7be2fac2381eb5dfe26dc7dc5bc2d9a90	Trial and Error: Exploration-Based Trajectory Optimization for LLM Agents	2024	235	arxiv:observability;arxiv:orchestration;arxiv:production	
+N0417	2402.18679	01e863776846ebd1a9a7acc4a9ca24217f953aa2	Data Interpreter: An LLM Agent For Data Science	2024	339	arxiv:orchestration	
+N0418	2402.18667	5ec2aa6c84e4b7ee51c6cc3e4cd74ed3b21c2df1	FOFO: A Benchmark to Evaluate LLMs' Format-Following Capability	2024	101	arxiv:evaluation;arxiv:orchestration	
+N0419	2402.18272	e89ee3f84f1f07229a7ba211bad3465d2c80a325	Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?	2024	259	arxiv:observability;arxiv:orchestration	
+N0420	2402.16333	4cebc2cff69642ed9f0d847d7c01f050703b0856	Unveiling the Truth and Facilitating Change: Towards Agent-based Large-scale Social Movement Simulation	2024	128	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0421	2402.15116	2cea424c7dce71042c24d43317521abdc4c0ffb4	Large multimodal agents: a survey	2024	148	arxiv:evaluation;arxiv:orchestration	
+N0422	2402.10670	e3ca1f399ed5ee21d0b73422f8837fba0985665f	OpenFMNav: Towards Open-Set Zero-Shot Object Navigation via Vision-Language Foundation Models	2024	157	arxiv:evaluation;arxiv:orchestration	
+N0423	2402.07510	5483b66f0e941be3e3382a97961773551d5ae563	Secret Collusion among AI Agents: Multi-Agent Deception via Steganography	2024	184	arxiv:evaluation;arxiv:governance;arxiv:observability;arxiv:orchestration	
+N0424	2402.07456	8acdc5c7cb5913dab1ceed71c4750838f5cd8cca	OS-Copilot: Towards Generalist Computer Agents with Self-Improvement	2024	228	arxiv:evaluation;arxiv:orchestration	
+N0425	2402.05863	b92d30286e7984a54cf1f537b4b72b2dd1b168a7	How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis	2024	154	arxiv:evaluation;arxiv:orchestration	
+N0426	2402.04247	136f0681a26ceb5644612e07ba9abd44d971b3de	Risks of AI scientists: prioritizing safeguarding over autonomy	2024	110	arxiv:evaluation;arxiv:governance;arxiv:orchestration	
+N0427	2402.03620	d2a01f9b2a565070ce64ff38eb7cdc26f3ed992a	Self-Discover: Large Language Models Self-Compose Reasoning Structures	2024	165	arxiv:evaluation;arxiv:orchestration	
+N0428	2401.05799	be4468df16aacad6dbb74f1d98ada26ddbd7dba5	Designing Heterogeneous LLM Agents for Financial Sentiment Analysis	2024	151	arxiv:evaluation;arxiv:orchestration	
+N0429	2312.16044	5609bde8e191eb61a304047d2434868e243df5be	LLMLight: Large Language Models as Traffic Signal Control Agents	2023	141	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0430	2312.15523	386dffd631673a57fcf11f6d89f9cc29c39a9cc9	The Persuasive Power of Large Language Models	2023	106	arxiv:evaluation;arxiv:orchestration	
+N0431	2311.12351	4ea5ca620122e6a9a2b000444d36491cebf49c7c	Advancing Transformer Architecture in Long-Context Large Language Models: A Comprehensive Survey	2023	142	arxiv:evaluation;arxiv:execution;arxiv:orchestration	
+N0432	2311.10537	44d16a076c00ecada3d425203377e4ec951c4ed0	MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning	2023	620	arxiv:orchestration	
+N0433	2310.18940	ac258100ebe178287ae4ae3dc7ac78f8c27e017d	Language Agents with Reinforcement Learning for Strategic Play in the Werewolf Game	2023	186	arxiv:interaction;arxiv:orchestration	
+N0434	2310.13132	a5b499835d1781acb58e19b571a95b31e1b3f088	Better to Ask in English: Cross-Lingual Evaluation of Large Language Models for Healthcare Queries	2023	187	arxiv:evaluation;arxiv:governance;arxiv:orchestration	
+N0435	2310.12945	588930cdd801f335b5e524d13f99aa94136a20a0	3D-GPT: Procedural 3D Modeling with Large Language Models	2023	168	arxiv:orchestration;arxiv:production	
+N0436	2310.06500	680f2cf76602b9e90cb54fc661ff58beac3f0df4	MetaAgents: Large Language Model Based Agents for Decision-Making on Teaming	2023	126	arxiv:evaluation;arxiv:infrastructure;arxiv:orchestration;arxiv:production	
+N0437	2310.01320	b783168c885ecbae0fccdb46ec8e9afd0ef99b7f	Avalon's Game of Thoughts: Battle Against Deception through Recursive Contemplation	2023	111	arxiv:governance;arxiv:orchestration	
+N0438	2309.16021	cbbe989337706934f2c15512fb6398e52eae6e90	HuntGPT: Integrating Machine Learning-Based Anomaly Detection and Explainable AI with Large Language Models (LLMs)	2023	122	arxiv:evaluation;arxiv:governance;arxiv:orchestration;arxiv:production	
+N0439	2308.11432	28c6ac721f54544162865f41c5692e70d61bccab	A survey on large language model based autonomous agents	2023	4671	arxiv:evaluation;arxiv:orchestration	
+N0440	2308.11339	9fbde8d0315f52e598c5b4a1409ed2aee215ace9	ProAgent: Building Proactive Cooperative Agents with Large Language Models	2023	186	arxiv:evaluation;arxiv:observability;arxiv:orchestration	
+N0441	2307.04964	548278897d46a54958909bb23bcaecf63e24fadf	Secrets of RLHF in Large Language Models Part I: PPO	2023	299	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0442	2306.06687	fd755dc7b5b206c17fd953db04e1c888d45b6e4e	LAMM: Language-Assisted Multi-Modal Instruction-Tuning Dataset, Framework, and Benchmark	2023	246	arxiv:evaluation;arxiv:infrastructure;arxiv:observability;arxiv:orchestration	
+N0443	2306.05424	bf7025a2e5dbb3c09deae02a1aa98a256ca559e2	Video-ChatGPT: Towards Detailed Video Understanding via Large Vision and Language Models	2023	1447	arxiv:evaluation;arxiv:orchestration	
+N0444	2306.02552	729d4e0db88583d1add8681a34b28d1b1e84eb5d	User Behavior Simulation with Large Language Model-based Agents	2023	275	arxiv:execution;arxiv:orchestration;s2:execution	
+N0445	2304.07590	ba2f935d2578fbf77ec1aa79e26e3db396771e38	Self-Collaboration Code Generation via ChatGPT	2023	610	arxiv:evaluation;arxiv:orchestration;arxiv:production	
+N0446	2304.07297	bd05f81167ca3f77460f4a1da3bf5ade9febb15b	Language Instructed Reinforcement Learning for Human-AI Coordination	2023	110	arxiv:evaluation;arxiv:orchestration	
+N0447	2303.00001	d318e0169f649656c71f02a1f84194a734fe1962	Reward Design with Language Models	2023	370	arxiv:evaluation;arxiv:orchestration	
+N0448	2605.26684	11a0353dcb76348715d0a1b2cb87b9280464787e	Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning	2026	41	arxiv:evaluation;arxiv:production;s2:evaluation	
+N0449		7407f752cf650dbe0a7714d6eb9b8d584e73587a	MedAgentBench: A Virtual EHR Environment to Benchmark Medical LLM Agents.	2025	159	s2:evaluation;s2:production	
+N0450	2502.18407	8d8ed23be9525cf54a6defb889983abefc2de252	AgentRM: Enhancing Agent Generalization with Reward Modeling	2025	41	s2:evaluation	
+N0451	2607.25886	a9b0531a7b0732fdd2a762db51e976b4bff6209a	RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement	2026	42	arxiv:evaluation;arxiv:execution;arxiv:infrastructure;arxiv:observability;arxiv:production;s2:execution	
+N0452	2606.01249	e7eaf95303eeafdfd3662e893f51941a7b75f78a	Trust Region On-Policy Distillation	2026	40	arxiv:evaluation;arxiv:observability;arxiv:production	
+N0453	2605.22763	b8a1eb2c23320ab56567d8c407bb8f7eb4c51c3b	Advancing Mathematics Research with AI-Driven Formal Proof Search	2026	47	arxiv:evaluation;s2:production	
+N0454	2604.02460	a9bba78d6a7441ed43d05a0343518eeac3ac0c7e	Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets	2026	56	arxiv:evaluation;arxiv:production	
+N0455	2603.25562	727028cfc4acdc13a400945fc4eb1b713a67e32e	Revisiting On-Policy Distillation: Empirical Failure Modes and Simple Fixes	2026	180	arxiv:evaluation;arxiv:observability	
+N0456	2603.19220	2a119aa94ea1f0b7a9f48fb2718eaa1f1f821bf8	Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distillation	2026	72	arxiv:evaluation;arxiv:execution;arxiv:production;s2:execution	
+N0457	2603.08640	b3f8c326cc560af2e3a39f94a8e8e1e38f2d1df1	PostTrainBench: Can LLM Agents Automate LLM Post-Training?	2026	97	arxiv:evaluation;arxiv:execution;arxiv:infrastructure;arxiv:observability;s2:execution;s2:infrastructure	
+N0458	2602.23866	8bff3fa8e598b9d0d48aec015965a0c752327792	SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale	2026	47	arxiv:evaluation;arxiv:production	
+N0459	2602.06053	afaf6879042a57d87c6d28bd0563165e62eb83bc	PersonaPlex: Voice and Role Control for Full Duplex Conversational Speech Models	2026	114	arxiv:evaluation	
+N0460	2601.08536	5b22355ffe8731534d50270d6df3a1fac4fda00e	DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Report	2026	42	arxiv:evaluation	
+N0461	2512.18552	5904da1e73c4c093e4d4e580782d01cb332a89c5	Toward Training Superintelligent Software Agents through Self-Play SWE-RL	2025	47	arxiv:evaluation;arxiv:execution;arxiv:production;s2:execution	
+N0462	2511.21654	f1c5b64556a94287e75ad3c0be3b252d66d80237	EvilGenie: A Reward Hacking Benchmark	2025	41	arxiv:evaluation;arxiv:observability	
+N0463	2510.26125	258f99c0979a6036e8bedc3d9119b9e175fbb965	WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios	2025	109	arxiv:evaluation	
+N0464	2510.24699	d61dea1dcdf159f226b90287f8899bb9c98d2ef4	AgentFold: Long-Horizon Web Agents with Proactive Context Management	2025	117	arxiv:evaluation	
+N0465	2510.21614	991517aa43d12f015bd7e80d8142e15337ede8d7	Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine	2025	80	arxiv:evaluation	
+N0466	2510.09462	c1806ad7d9201e05ca0f5a7e9baac485ce4051cd	Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols	2025	44	arxiv:evaluation;arxiv:governance;arxiv:infrastructure;arxiv:observability;arxiv:production;s2:governance;s2:production	
+N0467	2510.04885	c0956166abdc1c330f56a4b5fdb09d05d659a453	RL Is a Hammer and LLMs Are Nails: A Simple Reinforcement Learning Recipe for Strong Prompt Injection	2025	47	arxiv:evaluation;arxiv:governance;arxiv:production;s2:governance;s2:production	
+N0468	2509.23586	82af1ea4ab04d86a2562cbffb368f904f7c219b0	Reducing Cost of LLM Agents with Trajectory Reduction	2025	85	arxiv:evaluation;arxiv:production	
+N0469	2509.16533	10570d4aee2d2a9030735f6935ec7c09695dfcfc	Challenging the Evaluator: LLM Sycophancy Under User Rebuttal	2025	41	arxiv:evaluation	
+N0470	2509.13305	8ea85716c8a1d539be28148c3b11cf8d32cb8609	WebSailor-V2: Bridging the Chasm to Proprietary Agents via Synthetic Data and Scalable Reinforcement Learning	2025	69	arxiv:evaluation;arxiv:production	
+N0471	2507.23370	15a9b53dc8313eb0542dac00e1ea6e3dad2bbf51	Trae Agent: An LLM-based Agent for Software Engineering with Test-time Scaling	2025	127	arxiv:evaluation	
+N0472	2507.22352	3e71b7b480899d726993af824e09bff285ec6ac9	Mitigating Response Delays in Free-Form Conversations with LLM-powered Intelligent Virtual Agents	2025	49	arxiv:evaluation;s2:production	
+N0473	2507.02592	216fd8b8b8f5e7947f6bf1b121a394598934145c	WebSailor: Navigating Super-human Reasoning for Web Agent	2025	258	arxiv:evaluation;arxiv:production	
+N0474	2506.20964	da8b90bc8030fd143455ae70b7f64f03af8cece1	Evidence-based diagnostic reasoning with multi-agent copilot for human pathology	2025	42	arxiv:evaluation	
+N0475	2506.14205	d3944d49c26173e17c7ae05694e15d968f7bde16	AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents	2025	51	arxiv:evaluation;arxiv:production;s2:production	
+N0476	2506.12699	7d52e2da2d773587b1f6b9f57edfc06946b89d6d	SoK: The Privacy Paradox of Large Language Models: Advancements, Privacy Risks, and Mitigation	2025	48	arxiv:evaluation	
+N0477	2506.09902	08d1200a2b9436ab7f5a77b0fcf44f325823f8c5	PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants	2025	75	arxiv:evaluation	
+N0478	2506.09513	bddb021ee854256c521d1076d200f17b49052982	ReasonMed: A 370K Multi-Agent Generated Dataset for Advancing Medical Reasoning	2025	46	arxiv:evaluation;arxiv:production;s2:production	
+N0479	2506.05817	f521648e8025667a81ce70ba5adbfc3634ab3fcb	CodeContests+: High-Quality Test Case Generation for Competitive Programming	2025	57	arxiv:evaluation	
+N0480	2506.05606	be0ddf343f51de9effc566d17de2ca255cdcf806	OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation	2025	48	arxiv:evaluation;arxiv:interaction;arxiv:observability;s2:observability	
+N0481	2505.19828	715225ca1be7b99c92c47b059f3835ae575257c1	SecVulEval: Benchmarking LLMs for Real-World C/C++ Vulnerability Detection	2025	46	arxiv:evaluation;arxiv:governance	
+N0482	2505.16120	e041a0f7e3e5a9de96c5afdaea23cb3b8fb27ab4	LLM-Powered AI Agent Systems and Their Applications in Industry	2025	43	arxiv:evaluation;arxiv:governance	
+N0483	2505.15277	8318e006ce79aba1759d1faafd4f75df89f73ce8	Web-Shepherd: Advancing PRMs for Reinforcing Web Agents	2025	51	arxiv:evaluation;arxiv:observability;arxiv:production;s2:production	
+N0484	2505.13938	1b6d9b4899d196be6bd9d244ec6fbcfadfb4aee9	CLEVER: A Curated Benchmark for Formally Verified Code Generation	2025	55	arxiv:evaluation	
+N0485	2505.08532	877b1e2d6d7866af16b947abe7a9087e02d37d7f	The Truth Becomes Clearer Through Debate! Multi-Agent Systems with Large Language Models Unmask Fake News	2025	63	arxiv:evaluation	
+N0486	2505.07062	29473ef9269b24d742e1234245f805fab9d405bf	Seed1.5-VL Technical Report	2025	408	arxiv:evaluation	
+N0487	2505.04016	6a806214b1b1c722ed162f39ce7fe70c014c692a	SLOT: Structuring the Output of Large Language Models	2025	52	arxiv:evaluation;arxiv:production	
+N0488	2505.01658	119b6cc86eced3d3a37ab40390875a44d49818a0	A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency	2025	46	arxiv:evaluation;arxiv:governance;arxiv:infrastructure;arxiv:production;s2:infrastructure;s2:production	
+N0489	2504.13837	143e18bfd7c356592e7c1439738a3525d3e16279	Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?	2025	1295	arxiv:evaluation;arxiv:observability	
+N0490	2504.08863	705288166e516196bbab5998c82cbe3bd609fe19	An Evaluation of Cultural Value Alignment in LLM	2025	49	arxiv:evaluation	
+N0491	2504.06958	ec3456950811ceb0bcb97601af57f812ece01744	VideoChat-R1: Enhancing Spatio-Temporal Perception via Reinforcement Fine-Tuning	2025	308	arxiv:evaluation;arxiv:production	
+N0492	2504.01848	52be71605c60d326381a4ddfa1fb476912709504	PaperBench: Evaluating AI's Ability to Replicate AI Research	2025	433	arxiv:evaluation	
+N0493	2504.01382	e17d67990721add9597890e777cb337ef9a20973	An Illusion of Progress? Assessing the Current State of Web Agents	2025	223	arxiv:evaluation;arxiv:observability	
+N0494	2503.23989	8956c7efb38f65e77812c2eb0bc453698ce79826	Rubric Is All You Need: Improving LLM-Based Code Evaluation With Question-Specific Rubrics	2025	68	arxiv:evaluation	
+N0495	2503.20749	9675410ebfb3e1f3fa3d5331556a3c217510bd39	Can LLM Agents Simulate Multi-Turn Human Behavior? Evidence from Real Online Customer Behavior Data	2025	41	arxiv:evaluation;arxiv:interaction;arxiv:observability	
+N0496	2503.03750	547f4b9a751bd502ab13bed7299d7dae039a6022	The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems	2025	87	arxiv:evaluation	
+N0497	2503.03686	ad07189387af46e5d5636c0e8d3a7bf81124cc7e	MAS-GPT: Training LLMs to Build LLM-based Multi-Agent Systems	2025	59	arxiv:evaluation;arxiv:production	
+N0498	2502.20379	89002efea1f669b82215dd7cff4d16287f62d891	Multi-Agent Verification: Scaling Test-Time Compute with Multiple Verifiers	2025	74	arxiv:evaluation	
+N0499	2502.13681	0b8321b6b218e52ff2050d6f0c4ef39d7e75d7a2	Repo2Run: Automated Building Executable Environment for Code Repository at Scale	2025	62	arxiv:evaluation	
+N0500	2502.13295	1b60a0e943e9e737e8dce93a06ba59945d3b66e6	Demonstrating specification gaming in reasoning models	2025	74	arxiv:evaluation;arxiv:observability	
+N0501	2502.12904	40d8e46e117013f3e3143bb2ad03b3fb5c58f00b	Fraud-R1 : A Multi-Round Benchmark for Assessing the Robustness of LLM Against Augmented Fraud and Phishing Inducements	2025	50	arxiv:evaluation;arxiv:observability	
+N0502	2502.00674	755d79556085d841398de808d3c84e5c4f59eb4a	Rethinking Mixture-of-Agents: Is Mixing Different Large Language Models Beneficial?	2025	70	arxiv:evaluation	
+N0503	2501.17315	a8c3fd9cdffe9660d4b38765e81ba8bc7fd47f96	A sketch of an AI control safety case	2025	43	arxiv:evaluation;arxiv:governance;arxiv:observability;arxiv:production;s2:production	
+N0504	2501.17202	73aca61e00f57c95fc6dc421f349e80e6d606cad	Audio Large Language Models Can Be Descriptive Speech Quality Evaluators	2025	52	arxiv:evaluation	
+N0505	2501.09959	bdf88d2ba449600946fc5d23beadd572c5f231d5	A Survey on Multi-Turn Interaction Capabilities of Large Language Models	2025	45	arxiv:evaluation	
+N0506	2501.01163	055a5bb273aef22e40485746531c08b6fee2d2f7	3D-LLaVA: Towards Generalist 3D LMMs with Omni Superpoint Transformer	2025	106	arxiv:evaluation;arxiv:interaction;s2:interaction	
+N0507	2501.00599	f7b7100a3bfe345906fa5ebe0641315efe3d7a23	VideoRefer Suite: Advancing Spatial-Temporal Object Understanding with Video LLM	2024	105	arxiv:evaluation	
+N0508	2412.03104	2899e6782bb83d23f89e2a69499c4ca78dfe71ab	ChatTS: Aligning Time Series with LLMs via Synthetic Data for Enhanced Understanding and Reasoning	2024	156	arxiv:evaluation;arxiv:execution;s2:execution	
+N0509	2410.13825	2d80b8305ac9297d35d085895f8b8d3984731dce	AgentOccam: A Simple Yet Strong Baseline for LLM-Based Web Agents	2024	156	arxiv:evaluation;arxiv:infrastructure;arxiv:observability;arxiv:production	
+N0510	2410.13185	63aa9598da11da04d044ecf7211b2055b7a1775c	Chain of Ideas: Revolutionizing Research Via Novel Idea Development with LLM Agents	2024	144	arxiv:evaluation	
+N0511	2410.07087	ba414d17cb05f1b6fee6aae02fd20d99c2b5dff6	Towards Realistic UAV Vision-Language Navigation: Platform, Benchmark, and Methodology	2024	177	arxiv:evaluation;arxiv:infrastructure;arxiv:production	
+N0512	2410.06992	05f4f076a8f277f46dff9b6abc3feff1fcf31ff5	SWE-Bench+: Enhanced Coding Benchmark for LLMs	2024	149	arxiv:evaluation;arxiv:observability	
+N0513	2410.05243	a15a4cabe7653a87efc3302552fbc88b25d19dc1	Navigating the Digital World as Humans Do: Universal Visual Grounding for GUI Agents	2024	498	arxiv:evaluation	
+N0514	2409.07703	395c978221a21ee47c84a40a2ef11fb4d012fca1	DSBench: How Far Are Data Science Agents from Becoming Data Science Experts?	2024	159	arxiv:evaluation	
+N0515	2409.04109	110f5dc6d5bfe67138d64c261d6851c727021d1f	Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers	2024	561	arxiv:evaluation;arxiv:observability	
+N0516	2408.07055	14ba95d4344aea719be0425f4b214d5bd42aabfb	LongWriter: Unleashing 10,000+ Word Generation from Long Context LLMs	2024	190	arxiv:evaluation	
+N0517	2408.03314	8292083dd8f6ae898ea0ee54a6b97997d1a51c9d	Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters	2024	2494	arxiv:evaluation;arxiv:observability;arxiv:production	
+N0518	2408.02479	987c5ab507b2fce644a9b73a8f8338c80cba944d	From LLMs to LLM-based Agents for Software Engineering: A Survey of Current, Challenges and Future	2024	155	arxiv:evaluation	
+N0519	2407.04622	e4a5d94e72f7ef540b98991f5e01b8ae022cc8d7	On scalable oversight with weak LLMs judging strong LLMs	2024	134	arxiv:evaluation	
+N0520	2407.03103	378702db60e4e9761dcdb0b73f0b9a1549bbbb58	Cactus: Towards Psychological Counseling Conversations using Cognitive Behavioral Theory	2024	102	arxiv:evaluation;arxiv:interaction	
+N0521	2406.12952	81f16a255718a9750e450c1d3738647b3bafa9e1	SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents	2024	217	arxiv:evaluation	
+N0522	2405.14093	ae9a2bcd460354c706aaea8797b1c2c15841a6b6	A Survey on Vision--Language--Action Models for Embodied AI	2024	465	arxiv:evaluation	
+N0523	2405.04909	6f65cec2102a99e098432ddef37bd419bc9f2021	Traj-LLM: A New Exploration for Empowering Trajectory Prediction with Pre-trained Large Language Models	2024	110	arxiv:evaluation;arxiv:observability	
+N0524	2404.01230	ac8bc36c253c8593492afc2db620c01b152dc778	LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models	2024	134	arxiv:evaluation	
+N0525	2403.18802	58e194695187fe4daeb04ea694e0f59af2441177	Long-form factuality in large language models	2024	207	arxiv:evaluation	
+N0526	2403.08715	77e3b253c2deeb2661ffcb9fb9f952ceb700c4db	SOTOPIA-π: Interactive Learning of Socially Intelligent Language Agents	2024	141	arxiv:evaluation;arxiv:governance	
+N0527	2403.07718	fa96417f8766568ba570088513940bbf14e3b356	WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?	2024	474	arxiv:evaluation;arxiv:observability	
+N0528	2403.07376	1772de89a739b3abedd5ade49aa82eb378cec3c0	NavCoT: Boosting LLM-Based Vision-and-Language Navigation via Learning Disentangled Reasoning	2024	169	arxiv:evaluation;arxiv:observability;arxiv:production	
+N0529	2403.04960	5bc2e0fde74a0d48d0e56da4f077dee4bd282cfb	IsolateGPT: An Execution Isolation Architecture for LLM-Based Agentic Systems	2024	229	arxiv:evaluation;arxiv:governance	
+N0530	2402.17644	83ed094e60c16abae2f1eb6a1be25934dc83648d	Are LLMs Capable of Data-based Statistical and Causal Reasoning? Benchmarking Advanced Quantitative Reasoning with Data	2024	109	arxiv:evaluation	
+N0531	2402.05120	6d8efe141ead5e397ca9a49814d049290292e974	More Agents Is All You Need	2024	260	arxiv:evaluation	
+N0532	2401.02415	c3d1832ed0444f75d44116fabbdda891aebc4b01	LLaMA Pro: Progressive LLaMA with Block Expansion	2024	137	arxiv:evaluation;arxiv:production	
+N0533	2312.09067	1dbc2cdcae3e17c3d721d12a5a2d98ced727681a	Holodeck: Language Guided Generation of 3D Embodied AI Environments	2023	468	arxiv:evaluation	
+N0534	2312.08914	e50583008fe4ec049e42fdc01727ce98f6d86a35	CogAgent: A Visual Language Model for GUI Agents	2023	999	arxiv:evaluation	
+N0535	2312.02010	d8aca097ddc0062828948655d3a97e4204881582	Towards Learning a Generalist Model for Embodied Navigation	2023	240	arxiv:evaluation	
+N0536	2311.17371	fce6367bb0a97efe1baded2ff311947e696caab2	Should we be going MAD? A Look at Multi-Agent Debate Strategies for LLMs	2023	219	arxiv:evaluation;arxiv:production	
+N0537	2311.17227	9ad3edeea4732cb44a26f39652a668d1a562b0cf	War and Peace (WarAgent): Large Language Model-based Multi-Agent Simulation of World Wars	2023	182	arxiv:evaluation	
+N0538	2310.10158	6628f9ee35e36cdfdcac8a46cef4dba8d529a83b	Character-LLM: A Trainable Agent for Role-Playing	2023	569	arxiv:evaluation;arxiv:infrastructure;arxiv:observability;arxiv:production	
+N0539	2310.04373	af7669dc48c70d8cf6fccdf1322d6056a6b39dc8	Confronting Reward Model Overoptimization with Constrained RLHF	2023	120	arxiv:evaluation	
+N0540	2310.05984	aefa4aeaaa8802be7559e39c9176e9857ec526ad	Simulating Social Media Using Large Language Models to Evaluate Alternative News Feed Algorithms	2023	120	arxiv:evaluation	
+N0541	2310.02255	8946891e94831adc8cddb0d32311cce2445c96d2	MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts	2023	2162	arxiv:evaluation	
+N0542	2310.01957	f01ff5acf9e086030c01beda6f433f99013ebbd4	Driving with LLMs: Fusing Object-Level Vector Modality for Explainable Autonomous Driving	2023	404	arxiv:evaluation	
+N0543	2310.00166	c3e2bec83b9105b7925aa76c0f38b88d2e337b31	Motif: Intrinsic Motivation from Artificial Intelligence Feedback	2023	125	arxiv:evaluation	
+N0544	2309.14534	99eb15cfdf57115e691bc57ee25666a32f8e403a	Teach AI How to Code: Using Large Language Models as Teachable Agents for Programming Education	2023	156	arxiv:evaluation;arxiv:observability;arxiv:production	
+N0545	2307.15810	8b678b2716eff1a572d10046350db4c4a39299ca	Understanding the Benefits and Challenges of Using Large Language Model-based Conversational Agents for Mental Well-being Support	2023	210	arxiv:evaluation	
+N0546	2307.14984	221a72a3631ebf8b555c27bc864338390611feb1	S3: Social-network Simulation System with Large Language Model-Empowered Agents	2023	386	arxiv:evaluation;arxiv:infrastructure;arxiv:observability;arxiv:production	
+N0547	2307.03109	888728745dbb769e29ed475d4f7661eebe1a71cf	A Survey on Evaluation of Large Language Models	2023	4152	arxiv:evaluation;arxiv:infrastructure;arxiv:observability;arxiv:production	
+N0548	2306.06070	58f8925a8b87054ad0635a6398a7fe24935b1604	Mind2Web: Towards a Generalist Agent for the Web	2023	1742	arxiv:evaluation;arxiv:production	
+N0549	2306.02224	3b8871e4c25d3aaca2bee6606c07bc870337253c	Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions	2023	366	arxiv:evaluation	
+N0550	2305.14688	763eb8d43e2f8a5d9da26269a4985efd1c099a5b	ExpertPrompting: Instructing Large Language Models to be Distinguished Experts	2023	247	arxiv:evaluation	
+N0551	2304.11490	96d6bb5d6abdeda9b2db9af6296527200ba7aa32	Boosting Theory-of-Mind Performance in Large Language Models via Prompting	2023	120	arxiv:evaluation	
+N0552	2303.17491	9a75e23639bfcc3a51da57a3b682a984d1d8ac0b	Language Models can Solve Computer Tasks	2023	560	arxiv:evaluation;arxiv:production	
+N0553	2302.06692	89e184d2bc830af568e439db9476caa0c047e11a	Guiding Pretraining in Reinforcement Learning with Large Language Models	2023	305	arxiv:evaluation;arxiv:interaction;s2:interaction	
+N0554	2210.14986	2ed471dbf2eac410b344de1b00e0ad9671bc1967	The Goldilocks of Pragmatic Understanding: Fine-Tuning Strategy Matters for Implicature Resolution by LLMs	2022	100	arxiv:evaluation	
+N0555	2204.01691	cb5e3f085caefd1f3d5e08637ab55d39e61234fc	Do As I Can, Not As I Say: Grounding Language in Robotic Affordances	2022	4405	arxiv:evaluation	
+N0556		6eb842dc1959e8d0e481725e65cefaa39f423432	AI-Powered Building Ecosystems: A Narrative Mapping Review on the Integration of Digital Twins and LLMs for Proactive Comfort, IEQ, and Energy Management	2025	41	s2:observability;s2:production	
+N0557		f86ff64c3603229bdd06768c26f7dbbb899b7609	Natural Language to SQL: State of the Art and Open Problems	2025	41	s2:observability	
+N0558	2603.03329	f883b7e4d11da6dfd34c17cde0a7b55f10b546d6	AutoHarness: improving LLM agents by automatically synthesizing a code harness	2026	99	arxiv:observability	
+N0559	2602.06547	6ad4c8ea13a8a19614ef9b9413e2a442c4c326f0	"""Do Not Mention This to the User"": Detecting and Understanding Malicious Agent Skills in the Wild"	2026	69	arxiv:governance;arxiv:observability	
+N0560	2504.16078	a0233079180eaea0b5b43573a595864814a053b5	LLMs are Greedy Agents: Effects of RL Fine-tuning on Decision-Making Abilities	2025	54	arxiv:observability;arxiv:production	
+N0561	2504.11281	bd80d5fd20a65f6700695c8106f43e20e725be98	The Obvious Invisible Threat: LLM-Powered GUI Agents' Vulnerability to Fine-Print Injections	2025	80	arxiv:governance;arxiv:observability;arxiv:production	
+N0562	2504.05862	a84878025b6569857b6deb7eb2b9ae15eed347a4	Are Generative AI Agents Effective Personalized Financial Advisors?	2025	42	arxiv:observability	
+N0563	2504.00883	531a8f3c4d7cd5cedb082eaef03f94dae2bb71a0	Improved Visual-Spatial Reasoning via R1-Zero-Like Training	2025	54	arxiv:infrastructure;arxiv:observability;s2:infrastructure	
+N0564	2503.11926	5c33a1dade777d08f3d4ba8a761a4902dafd211a	Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation	2025	504	arxiv:observability	
+N0565	2407.12366	c2d858527df96e269f072e3dee37ec7bae281c0f	NavGPT-2: Unleashing Navigational Reasoning Capability for Large Vision-Language Models	2024	172	arxiv:observability;arxiv:production	
+N0566	2403.19646	6fa354b84660e8b4613903a96759d6ef2ff868ee	Change-Agent: Toward Interactive Comprehensive Remote Sensing Change Interpretation and Analysis	2024	179	arxiv:observability	
+N0567	2403.02713	2199a5ac145edbc46db9fcbf97b01461a2367cda	Android in the Zoo: Chain-of-Action-Thought for GUI Agents	2024	191	arxiv:observability	
+N0568	2402.04049	f503b95c0a64f6a84eb1d90e5ea1e094b1e1892b	Systematic Biases in LLM Simulations of Debates	2024	175	arxiv:observability	
+N0569	2402.01927	b89042e4994f2b8da5eddc920877253743c63d57	Mathemyths: Leveraging Large Language Models to Teach Mathematical Language through Child-AI Co-Creative Storytelling	2024	117	arxiv:observability	
+N0570	2311.09618	a607f5fa6b7f9606584eb93a2afd5225b71a88c8	Simulating Opinion Dynamics with Networks of LLM-based Agents	2023	252	arxiv:observability	
+N0571	2307.06082	66d41e0f894dda2c37dd5bacbdd7bfd418e3350f	VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View	2023	147	arxiv:observability	
+N0572	2303.00855	5d8a0a5c4a5ecdce0ff293d479803bc976ea2b0b	Grounded Decoding: Guiding Text Generation with Grounded Models for Embodied Agents	2023	112	arxiv:governance;arxiv:observability	
+N0573	2210.05714	c305ab1bdba79442bec72ec7f5c5ee7c49c2a566	Visual Language Maps for Robot Navigation	2022	781	arxiv:observability	
+N0574	2403.15371	d492c004b74dcbec9d5c0732d95bbd3588e30451	Can large language models explore in-context?	2024	109	s2:production	
+N0575		c00c7de94430c4edb34918fb7c30924d106d5e45	Reasoning with large language models in medicine: a systematic review of techniques, challenges and clinical integration	2025	43	s2:interaction;s2:production	
+N0576	2501.14417	d7fcb7044b03897479232d0cca8f2cf600543c6d	DEEPSERVE: Serverless Large Language Model Serving at Scale	2025	47	arxiv:infrastructure;arxiv:production;s2:infrastructure;s2:production	
+N0577	2602.24286	1fd0aa53188fd776bc230f18c59a0b757dc584dc	CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation	2026	75	arxiv:infrastructure;arxiv:production;s2:infrastructure	
+N0578	2505.15670	922bed560845f2f460738254496a94e68aa94f0a	SALM-Duplex: Efficient and Direct Duplex Modeling for Speech-to-Speech Language Model	2025	53	arxiv:interaction;arxiv:production;s2:interaction	
+N0579	2502.08691	84491b4d65c4cd0c641a4aedf9935ef829757e83	AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society	2025	266	arxiv:infrastructure;arxiv:production	
+N0580	2501.00881	dc49e19beab2f3d422af910c9f3de109358f70f4	Agentic Systems: A Guide to Transforming Industries with Vertical AI Agents	2025	48	arxiv:infrastructure;arxiv:production	
+N0581	2411.04905	28b37751fb70e82be14b7b9672559efe758a0117	OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models	2024	164	arxiv:infrastructure;arxiv:production	
+N0582	2402.05121	281b1099de129d188f99c8665115e911ffec8956	Large language model for table processing: a survey	2024	140	arxiv:infrastructure;arxiv:production	
+N0583	2402.01881	687397ab709d98476205ed36ecd3f1e01ee7dbae	Large Language Model Agent for Hyper-Parameter Optimization	2024	106	arxiv:production	
+N0584	2212.01488	4651f8deca3d571e8e683b243903fbf194b3b085	Event knowledge in large language models: the gap between the impossible and the unlikely	2022	110	arxiv:infrastructure;arxiv:production	
+N0585		1a6380d38230bce87cfab5bfa4c091876f083c65	Towards autonomous medical artificial intelligence agents	2026	59	s2:execution;s2:governance;s2:infrastructure	
+N0586		a0e26aa5000bdbb2027bcaf3f8c7021344093a4a	Cloak, Honey, Trap: Proactive Defenses Against LLM Agents	2025	59	s2:governance	
+N0587	2507.10695	a02a3315313b34b910b36cd909800094804d614f	Exploring User Security and Privacy Attitudes and Concerns Toward the Use of General-Purpose LLM Chatbots for Mental Health	2025	46	arxiv:governance	
+N0588	2505.18889	3c4ceccf9d7c70bd4d77f0ee566a15e9ed084cc1	Security Concerns for Large Language Models: A Survey	2025	88	arxiv:governance	
+N0589	2310.04276	12c13e35d3fea635f4f9b29df31b337ac882385f	From task structures to world models: What do LLMs know?	2023	135	arxiv:governance;arxiv:interaction	
+N0590	2409.15594	77c12b7565774bc18e420f91336d02ba5bd6309f	Beyond Turn-Based Interfaces: Synchronous LLMs as Full-Duplex Dialogue Agents	2024	133	arxiv:interaction;s2:interaction	
+N0591		1320f983a03f3fd3e61cf3366f91a9a1fc88f376	Generative AI Meets Service Robots	2025	80	s2:interaction	
+N0592		56cf2311379429120ba6d8fc6de5d799c8a9da38	Digital Cardiovascular Twins, AI Agents, and Sensor Data: A Narrative Review from System Architecture to Proactive Heart Health	2025	57	s2:interaction	
+N0593	2310.13289	f72be31de9f9a09d4410fd38bc717efe43444827	SALMONN: Towards Generic Hearing Abilities for Large Language Models	2023	808	arxiv:execution;s2:execution	
+N0594	2602.21193	24aa45a9d95530701963400e2aa27ca1c642587f	On Data Engineering for Scaling LLM Terminal Capabilities	2026	45	arxiv:execution;s2:execution	
+N0595		880c48200ec2b16129816fa91aa252f9c76598ef	AgentGym: Evaluating and Training Large Language Model-based Agents across Diverse Environments	2025	80	s2:execution	
+N0596	2411.00774	45b53401717decd82cea2068fa8b1c4947b70594	Freeze-Omni: A Smart and Low Latency Speech-to-speech Dialogue Model with Frozen LLM	2024	238	arxiv:infrastructure;s2:infrastructure	
+N0597		fa24e88e40ddf36926397026849050a7b99d2b8b	Multi-agent large language models as evolutionary optimizers for scheduling optimization	2025	45	s2:infrastructure	

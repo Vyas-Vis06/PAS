@@ -1,0 +1,172 @@
+key	status	short	layers	type	modality	bench_metric	contribution	props	Q2	Q3	Q5
+r1	BG	Transformer
+r2	BG	GPT-3
+r3	BG	Chinchilla
+r4	BG	InstructGPT
+r5	BG	DPO
+r6	BG	DeepSeek-R1
+r7	INC	Chain-of-thought	PL	M	T	GSM8K, StrategyQA; accuracy	Prompted intermediate reasoning steps	CIT	1	1	0
+r8	INC	Zero-shot CoT	PL	M	T	Arithmetic, symbolic; accuracy	Reasoning trigger without exemplars	CIT	1	1	0
+r9	BG	Emergent abilities
+r10	INC	RAG	KN	M	T	Open-domain QA; EM	Parametric generator with dense retriever	CIT	1	1	0
+r11	INC	DPR	KN	M	T	NQ, TriviaQA; top-k accuracy	Dual-encoder dense passage retrieval	CIT	1	1	0
+r12	INC	REALM	KN	M	T	Open-domain QA; EM	Retriever pre-trained with the LM	CIT	1	1	0
+r13	INC	RETRO	KN	M	T	Language modeling; bits per byte	Chunk cross-attention over trillions of tokens	CIT,COST	1	1	1
+r14	INC	Self-RAG	KN	M	T	QA, fact verification; accuracy	Reflection tokens decide when to retrieve	CIT	1	1	0
+r15	INC	FLARE	KN	M	T	Long-form QA; EM, ROUGE	Retrieval triggered by low-confidence tokens	CIT	1	1	0
+r16	TBD	RAPTOR	KN	M	T	QuALITY, NarrativeQA; accuracy	Recursive tree of cluster summaries	CIT	1	1	0
+r17	INC	HippoRAG	KN,ME	M	T	Multi-hop QA; recall, cost	KG with Personalized PageRank retrieval	COST	1	1	1
+r18	BG	RAG survey (AIGC)
+r19	INC	ReAct	PL	M	T	HotpotQA, ALFWorld, WebShop; success	Interleaved reasoning and acting	CIT	1	1	0
+r20	INC	Toolformer	TO	M	T	QA, math, translation; accuracy	Self-supervised API-call learning	CIT	1	1	0
+r21	INC	Tree of Thoughts	PL	M	T	Game of 24, crosswords; success	Search over a tree of partial solutions	CIT	1	1	0.5
+r22	INC	Graph of Thoughts	PL	M	T	Sorting, set operations; quality, cost	Thought graphs with merge and refine	CIT,COST	1	1	1
+r23	INC	Reflexion	PL,ME	M	T	HotPotQA, ALFWorld, HumanEval; success	Verbal self-reflection in episodic memory	CIT	1	1	0
+r24	INC	AutoGen	OR	S	T	Math, QA, coding; success	Multi-agent conversation framework	CIT	1	1	0
+r25	INC	Generative agents	ME,IA	S	T	Sandbox simulation; believability	Memory stream with reflection and planning	CIT	0.5	1	0
+r26	BG	Agent survey (Wang)
+r27	BG	MCP survey (Hou)
+r28	BG	CoALA
+r29	INC	CAMEL	OR	S	T	Role-play tasks; win rate	Role-playing cooperative agents	CIT	0.5	1	0
+r30	INC	MetaGPT	OR	S	C	HumanEval, MBPP; pass@1	SOP-encoded multi-agent pipeline	CIT	1	1	0.5
+r31	TBD	WebVoyager	TO	S	W	Live websites; success rate	End-to-end multimodal web agent	CIT	1	1	0
+r32	TBD	Plan-and-Solve	PL	M	T	Arithmetic, commonsense; accuracy	Plan before solving prompting	CIT	1	1	0
+r33	INC	HuggingGPT	TO,OR	S	MM	Model-zoo tasks; success	LLM controller routing to expert models	CIT	0.5	0.5	0
+r34	INC	LLMCompiler	EX,PL	M	T	HotpotQA, Movie Rec.; latency, cost	Parallel function calling via dependency DAG	LAT,COST	1	1	1
+r35	INC	AgentBench	EV	B	T	8 environments; success	Multi-environment agent benchmark	CIT	1	1	0
+r36	INC	GAIA	EV	B	MM	466 questions; accuracy	General-assistant benchmark	CIT	1	1	0
+r37	INC	SWE-bench	EV	B	C	2,294 issues; resolve rate	Real GitHub issue resolution	CIT	1	1	0
+r38	INC	WebArena	EV	B	W	812 tasks; functional success	Self-hosted realistic web environment	CIT	1	1	0
+r39	INC	OSWorld	EV	B	G	369 tasks; success	Real computer environment benchmark	CIT	1	1	0
+r40	INC	tau-bench	EV	B	T	Retail, airline; pass^k	Tool-agent-user benchmark with consistency	REL	1	1	1
+r41	INC	Indirect prompt injection	GV	E	T	Real LLM-integrated apps; attack demos	Indirect injection through retrieved content	SEC	0.5	0	0.5
+r42	INC	NeMo Guardrails	GV	S	T	Dialogue rails; coverage	Programmable rails independent of model	SAFE	0.5	0	0.5
+r43	BG	Lost in the middle
+r44	INC	ChatDev	OR	S	C	Software tasks; completeness	Chat-chain software company	CIT	0.5	1	0.5
+r45	INC	Self-consistency	PL	M	T	Arithmetic, commonsense; accuracy	Majority vote over sampled chains	CIT	1	1	0
+r46	INC	Least-to-most	PL	M	T	SCAN, GSM8K; accuracy	Ordered sub-problem decomposition	CIT	1	1	0
+r47	TBD	LATS	PL	M	T	HotpotQA, HumanEval, WebShop; pass@1	MCTS with value estimates and reflection	CIT	1	1	0
+r48	INC	RAP	PL	M	T	Blocksworld, GSM8K; success	LLM world model with MCTS	CIT	1	1	0
+r49	INC	Self-Refine	PL	M	T	7 tasks; human and automatic scores	Generate, critique, refine loop	CIT	1	1	0
+r50	INC	STaR	PL	M	T	GSM8K, CommonsenseQA; accuracy	Fine-tuning on self-generated rationales	CIT	1	1	0
+r51	INC	Skeleton-of-Thought	EX,PL	M	T	Vicuna-80; speedup, quality	Parallel expansion of answer skeleton	LAT	1	1	1
+r52	BG	ADaPT
+r53	BG	DEPS
+r54	TBD	CRITIC	PL	M	T	QA, math, toxicity; accuracy	Tool-grounded self-correction	CIT	1	1	0
+r55	INC	Let's verify step by step	PL,EV	M	T	MATH; solve rate	Process supervision for reward models	CIT	1	1	0
+r56	TBD	Chain-of-Verification	PL	M	T	List QA, long-form; precision	Independent verification questions	CIT	1	1	0
+r57	INC	Self-Discover	PL	M	T	BBH, MATH; accuracy, compute	Task-specific reasoning structures	COST	1	1	1
+r58	INC	Buffer of Thoughts	PL	M	T	Game of 24, math; accuracy, cost	Reusable thought templates	COST	1	1	1
+r59	BG	Quiet-STaR
+r60	BG	AgentTuning
+r61	INC	ExpeL	PL,ME	M	T	HotPotQA, ALFWorld, WebShop; success	Insights from experience without fine-tuning	CIT	1	1	0
+r62	BG	Agent Workflow Memory
+r63	INC	Large Language Monkeys	PL,EX	E	C	SWE-bench Lite, math; coverage, cost	Repeated sampling scales coverage	COST	1	1	1
+r64	INC	Test-time compute scaling	PL,EX	E	T	MATH; accuracy vs FLOPs	Compute-optimal test-time scaling	COST	1	1	1
+r65	BG	TravelPlanner
+r66	INC	MemoryBank	ME	M	T	Long-term dialogue; recall	Forgetting-curve memory updates	MEM	0.5	1	0.5
+r67	INC	A-MEM	ME	M	T	LoCoMo; F1, tokens	Evolving linked memory notes	CIT,MEM	1	1	0.5
+r68	BG	RULER
+r69	INC	MemoRAG	ME,KN	M	T	Long-context tasks; F1	Global memory guides retrieval	MEM	1	1	0.5
+r70	INC	LoCoMo	EV,ME	B	T	Very long dialogues; QA F1	Very long-term conversational memory benchmark	CIT,MEM	1	1	0
+r71	INC	LongMemEval	EV,ME	B	T	500 questions; accuracy	Five long-term memory abilities incl. abstention	MEM,EVAL	1	1	0.5
+r72	INC	ColBERT	KN	M	T	MS MARCO; MRR, latency	Late interaction for efficient retrieval	CIT,LAT	1	1	1
+r73	INC	Contriever	KN	M	T	BEIR; nDCG	Unsupervised contrastive dense retrieval	CIT	1	1	0
+r74	INC	Fusion-in-Decoder	KN	M	T	NQ, TriviaQA; EM	Reader fuses many passages	CIT	1	1	0
+r75	TBD	DIN-SQL	KN	M	D	Spider, BIRD; execution accuracy	Decomposed in-context text-to-SQL	CIT	1	1	0
+r76	INC	HyDE	KN	M	T	TREC DL, BEIR; nDCG	Hypothetical document embeddings	CIT	1	1	0
+r77	TBD	Chain-of-Note	KN	M	T	NQ, TriviaQA; EM, rejection rate	Reading notes under noisy retrieval	CIT	1	1	0
+r78	INC	Adaptive-RAG	KN	M	T	Single/multi-hop QA; F1, time	Complexity classifier selects retrieval strategy	COST,LAT	1	1	1
+r79	BG	RQ-RAG
+r80	INC	REPLUG	KN	M	T	MMLU, open QA; accuracy	Retrieval for black-box LMs	CIT	1	1	0
+r81	TBD	RA-DIT	KN	M	T	Knowledge-intensive tasks; accuracy	Dual instruction tuning of LM and retriever	CIT	1	1	0
+r82	TBD	Dense X Retrieval	KN	M	T	Open-domain QA; recall	Propositions as retrieval units	CIT	1	1	0
+r83	INC	M3-Embedding	KN	M	T	MIRACL, MKQA; nDCG	Multi-lingual, multi-granularity embeddings	CIT	1	1	0
+r84	INC	ColBERTv2	KN	M	T	BEIR, LoTTE; nDCG, index size	Residual compression for late interaction	CIT,COST	1	1	1
+r85	INC	Spider	KN,EV	B	D	10,181 questions; exact match	Cross-domain text-to-SQL dataset	CIT	1	1	0
+r86	INC	MTEB	KN,EV	B	T	56 datasets; task scores	Massive text embedding benchmark	CIT	1	1	0
+r87	INC	RAGAS	KN,EV	M	T	WikiEval; human agreement	Reference-free RAG evaluation	CIT,EVAL	1	1	1
+r88	TBD	CRAG benchmark	KN,EV	B	T	4,409 QA pairs; accuracy	Comprehensive RAG benchmark	CIT	1	1	0
+r89	TBD	API-Bank	TO,EV	B	T	73 APIs; accuracy	Runnable tool-use benchmark	CIT	1	1	0
+r90	INC	CodeAct	TO	M	C	API-Bank, M3ToolEval; success	Executable code as action space	CIT	1	1	0.5
+r91	INC	ToolLLM	TO	M	T	ToolBench; pass rate, win rate	Instruction tuning over 16k+ APIs	CIT	1	1	0
+r92	TBD	CogAgent	TO	M	G	Mind2Web, AITW; step success	High-resolution GUI visual model	CIT	1	1	0
+r93	INC	VisualWebArena	EV	B	W	910 tasks; success	Visually grounded web tasks	CIT	1	1	0
+r94	INC	AndroidWorld	EV	B	G	116 dynamic tasks; success	Reproducible dynamic Android benchmark	EVAL	1	1	0.5
+r95	TBD	ToolkenGPT	TO	M	T	Math, KBQA; accuracy	Tools as learned token embeddings	CIT	1	1	0
+r96	TBD	Chameleon	TO,PL	S	MM	ScienceQA, TabMWP; accuracy	LLM planner composing modules	CIT	1	1	0
+r97	BG	AppWorld
+r98	INC	ToolEmu	GV,EV	B	T	144 cases; failure rate	LM-emulated sandbox for risky tool use	SAFE	1	1	1
+r99	TBD	APIGen	TO	M	T	BFCL; accuracy	Verifiable function-calling data	CIT	1	1	0
+r100	INC	AgentVerse	OR	S	T	Reasoning, coding; accuracy	Dynamic group composition	CIT	1	1	0
+r101	INC	Mixture-of-Agents	OR	M	T	AlpacaEval, MT-Bench; win rate, cost	Layered agent refinement	COST	1	1	1
+r102	INC	ChatEval	EV	M	T	FairEval, Topical-Chat; agreement	Multi-agent debate referees	CIT	1	1	0
+r103	BG	DyLAN
+r104	BG	MacNet
+r105	INC	AgentBoard	EV	B	T	9 tasks; progress rate	Fine-grained progress-rate evaluation	EVAL	1	1	0
+r106	INC	LLM-as-a-judge	EV	M	T	MT-Bench, Chatbot Arena; agreement	Strong LLMs as judges, with biases	CIT,EVAL	1	1	1
+r107	INC	HELM	EV	B	T	42 scenarios; 7 metrics	Holistic multi-metric evaluation	CIT,EVAL	1	1	1
+r108	INC	AgentDojo	GV,EV	B	T	97 tasks, 629 cases; utility, attack success	Dynamic injection attack/defense environment	SEC	1	1	1
+r109	INC	Speculative decoding	IN	M	T	Translation, summarization; speedup	Draft-and-verify decoding, identical outputs	CIT,LAT	1	1	1
+r110	INC	FrugalGPT	EX	M	T	Several datasets; cost, accuracy	Cascades and prompt adaptation	COST	1	1	1
+r111	INC	RouteLLM	EX	M	T	MT-Bench, MMLU; cost at quality	Learned strong/weak routing	COST	1	1	1
+r112	INC	vLLM	IN	S	T	Serving traces; throughput	PagedAttention KV-cache management	CIT,THR	1	1	1
+r113	INC	FlashAttention	IN	M	T	BERT, GPT-2 training; speed, memory	IO-aware exact attention	CIT,LAT	1	1	1
+r114	INC	DistServe	IN	S	T	Serving workloads; goodput	Disaggregated prefill and decode	THR,LAT	1	1	1
+r115	INC	GPTQ	IN	M	T	Perplexity; model size	Post-training weight quantization	CIT,COST	1	1	1
+r116	INC	AWQ	IN	M	T	Perplexity; speedup	Activation-aware quantization	CIT,COST	1	1	1
+r117	INC	SGLang	IN,EX	S	T	Agent, RAG workloads; throughput	RadixAttention, FSM decoding	CIT,THR	1	1	1
+r118	INC	S-LoRA	IN	S	T	Adapter serving; throughput	Thousands of LoRA adapters on shared GPUs	THR	1	1	1
+r119	INC	Mooncake	IN	S	T	Production traces; throughput	KVCache-centric disaggregation	THR	1	1	1
+r120	INC	Sarathi-Serve	IN	S	T	Serving workloads; throughput, latency	Chunked prefill, stall-free batching	THR,LAT	1	1	1
+r121	INC	AutoMix	EX	M	T	Reasoning datasets; cost-quality	Self-verification-gated model mixing	COST	1	1	1
+r122	INC	PromptInject	GV	M	T	GPT-3; hijack and leak rate	Goal hijacking and prompt leaking	CIT,SEC	1	1	1
+r123	INC	GCG	GV	M	T	AdvBench; attack success	Transferable adversarial suffixes	CIT,SEC	1	1	1
+r124	INC	PoisonedRAG	GV,KN	M	T	NQ, HotpotQA; attack success	Knowledge-base poisoning	SEC	1	1	1
+r125	INC	AgentPoison	GV,ME	M	T	Three agents; attack success	Memory/RAG backdoor triggers	SEC	1	1	1
+r126	INC	SecAlign	GV	M	T	Injection benchmarks; attack success	Preference optimization against injection	SEC	1	1	1
+r127	INC	StruQ	GV	M	T	Injection attacks; attack success	Separate prompt and data channels	SEC	1	1	1
+r128	INC	InjecAgent	GV,EV	B	T	1,054 cases; attack success	Indirect injection benchmark	CIT,SEC	1	1	1
+r129	INC	SWE-agent	TO,EX	S	C	SWE-bench; resolve rate	Agent-computer interface design	CIT	1	1	0
+r130	INC	AutoCodeRover	KN,TO	S	C	SWE-bench Lite; resolve rate, cost	AST-aware code search with fault localization	COST	1	1	1
+r131	INC	Mind2Web	TO,EV	B	W	2,350 tasks; step success	Generalist web-agent dataset	CIT	1	1	0
+r132	INC	Agentless	OR,EV	E	C	SWE-bench Lite; resolve rate, cost	Simple pipeline matches complex agents	COST	1	1	1
+r133	INC	OpenHands	EX,GV	S	C	SWE-bench, WebArena; success	Sandboxed open agent platform	SEC	1	1	0.5
+r134	BG	Levels of AGI
+xi2023	BG	Agent survey (Xi)
+gao2023rag	BG	RAG survey (Gao)
+singh2025	BG	Agentic RAG survey
+yang2025protocols	BG	Protocol survey
+zhang2024memory	BG	Memory survey
+huang2024planning	BG	Planning survey
+guo2024mas	BG	Multi-agent survey
+edge2024graphrag	INC	GraphRAG	KN	M	T	Podcast, news corpora; comprehensiveness	Community summaries for global questions	CIT	1	1	0.5
+yan2024crag	TBD	CRAG (corrective)	KN	M	T	PopQA, Biography; accuracy	Retrieval evaluator with web fallback	CIT	1	1	0
+liu2023llmp	TBD	LLM+P	PL	M	T	PDDL domains; success	LLM translates to classical planner	CIT	1	1	0
+xu2023rewoo	INC	ReWOO	PL,EX	M	T	HotpotQA; accuracy, tokens	Plans tool calls without observations	COST	1	1	1
+liu2023tim	INC	Think-in-Memory	ME	M	T	Long-term dialogue; accuracy	Stores post-processed thoughts	MEM	0.5	1	0.5
+ridnik2024alphacodium	INC	AlphaCodium	PL,EX	M	C	CodeContests; pass@5, LLM calls	Test-driven flow engineering	COST	1	1	1
+rasmussen2025zep	INC	Zep	ME	S	T	DMR, LongMemEval; accuracy, latency	Temporal knowledge-graph memory	MEM,LAT	1	1	1
+mcp_spec	INC	MCP specification	TO	P	T			INTEROP
+a2a_spec	INC	A2A specification	TO,OR	P	T			INTEROP
+roman2026orchestral	INC	Orchestral	OR,EX	S	T	Case studies; none	Synchronous, provider-agnostic runtime	REL,OBS	0	0	0
+qin2026runtime	INC	Runtime governance	GV	S	MM	1,000 simulated trials; interception rate	Externalized runtime governance layer	SAFE	0.5	1	1
+liu2026claudecode	INC	Claude Code analysis	EX,GV	E	C	Source analysis; none	Design space of a production coding agent	SEC,MEM	0	0.5	0
+mohammadi2026atomix	INC	Atomix	EX	S	T	tau-bench, irreversible sends; success, leaks	Progress-aware transactions for tool effects	REL	1	1	1
+mou2026toolsafe	INC	ToolSafe	GV	M	T	TS-Bench, AgentDojo; harmful calls	Step-level guardrail with feedback	SEC	1	1	1
+chen2026polarmem	BG	PolarMem
+gupta2026reliabilitybench	INC	ReliabilityBench	EV	B	T	1,280 episodes; R(k, eps, lambda)	Reliability surface under faults	REL	0.5	1	1
+wu2026kair	BG	GraphAnchor/KAIR
+jia2025osworldmcp	INC	OSWorld-MCP	TO,EV	B	G	158 tools, 7 apps; success, invocation rate	Joint GUI and MCP tool benchmark	INTEROP	1	1	1
+awsbench	INC	aws-bench	EV	B	C	125 AWS tasks; verifier reward	Real cloud accounts, end-state checks	EVAL	1	1	0.5
+otel_genai	INC	OTel GenAI conventions	OB	P	T			OBS
+bedrock_guardrails	INC	Bedrock Guardrails	GV	P	T			SAFE
+promptfoo	INC	Promptfoo	GV,EV	P	T			SEC
+cutler2024cedar	BG	Cedar
+kwiatkowska2011prism	BG	PRISM
+honda2008mpst	BG	Session types
+page2021prisma	BG	PRISMA 2020
+kitchenham2007slr	BG	SLR guidelines
+wohlin2014snowballing	BG	Snowballing
+cohen1960kappa	BG	Cohen kappa
+tyndall2010aacods	BG	AACODS

@@ -1,0 +1,53 @@
+{
+ "n": 145,
+ "first_pass_includes": 45,
+ "passes": {
+  "haiku": {
+   "model": "Claude Haiku 5.5 (claude-haiku-5-5)",
+   "includes": 51,
+   "agreement": 0.8482758620689655,
+   "kappa": 0.6580921757770632,
+   "kappa_ci95": [
+    0.524989507844479,
+    0.7864926634451533
+   ],
+   "first_inc_model_exc": 8,
+   "first_exc_model_inc": 14
+  },
+  "sonnet": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+   "includes": 44,
+   "agreement": 0.9241379310344827,
+   "kappa": 0.8216880939072106,
+   "kappa_ci95": [
+    0.7099927427427428,
+    0.9199337382661514
+   ],
+   "first_inc_model_exc": 6,
+   "first_exc_model_inc": 5
+  },
+  "opus": {
+   "model": "Claude Opus 5.5 (claude-opus-5-5)",
+   "includes": 54,
+   "agreement": 0.8551724137931035,
+   "kappa": 0.679304897314376,
+   "kappa_ci95": [
+    0.5455561322101034,
+    0.8008872927009613
+   ],
+   "first_inc_model_exc": 6,
+   "first_exc_model_inc": 15
+  }
+ },
+ "majority": {
+  "agreement": 0.8827586206896552,
+  "kappa": 0.7342318059299191,
+  "kappa_ci95": [
+   0.6153805328521388,
+   0.8502087595768504
+  ]
+ },
+ "fleiss_automated": 0.8468813066128502,
+ "fleiss_all": 0.7831312429891566,
+ "unanimous_with_first": 119
+}

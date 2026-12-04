@@ -1,0 +1,32 @@
+mode_id,PAS_owners,note
+FM-1.1,PLAN;EVAL,plan fidelity; verification detects
+FM-1.2,PLAN;ORCH,role held in agent definition and routing
+FM-1.3,ORCH;EXEC,loop control and step dedup
+FM-1.4,MEM;INT,history persistence per session
+FM-1.5,ORCH;PLAN,stop rules in control flow
+FM-2.1,MEM;EXEC,state loss or restart
+FM-2.2,PLAN;INT,decide to ask user
+FM-2.3,PLAN;ORCH;EVAL,goal drift
+FM-2.4,ORCH;MEM,shared state between agents
+FM-2.5,ORCH;PLAN,message consumption
+FM-2.6,PLAN;TOOL;EVAL,chosen action vs stated reasoning
+FM-3.1,ORCH;EVAL,stop decision and completion check
+FM-3.2,EVAL;ORCH,verification step missing
+FM-3.3,EVAL,verifier itself wrong
+T1,MEM;KNOW;GOV,write validation on stores
+T2,GOV;TOOL,pre-call policy
+T3,GOV;INFRA,authz and identity
+T4,EXEC;INFRA;GOV,quotas and timeouts
+T5,EVAL;KNOW;GOV,grounding and output checks
+T6,GOV;PLAN,goal integrity
+T7,EVAL;GOV;OBS,behavior checks and monitoring
+T8,OBS;GOV,trace and audit
+T9,GOV;INFRA,agent identity
+T10,GOV;INT,approval load design
+T11,TOOL;GOV;EXEC,sandboxed code execution
+T12,ORCH;GOV;MEM,inter-agent message integrity
+T13,GOV;ORCH;OBS,agent admission and monitoring
+T14,INT;GOV,input admission
+T15,GOV;INT,output and user-facing safeguards
+T16,TOOL;GOV,protocol authentication
+T17,INFRA;GOV;TOOL,dependency provenance

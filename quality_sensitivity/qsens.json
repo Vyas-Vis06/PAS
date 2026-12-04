@@ -1,0 +1,1035 @@
+{
+ "subsets": {
+  "a": {
+   "label": "All included records (counts.json basis)",
+   "n_records": 304,
+   "n_primary": 299
+  },
+  "a0": {
+   "label": "Control: all primary studies, specifications dropped",
+   "n_records": 299,
+   "n_primary": 299
+  },
+  "b": {
+   "label": "Peer-reviewed only (Q1 = 1)",
+   "n_records": 200,
+   "n_primary": 200
+  },
+  "c": {
+   "label": "Quality total >= 4 of 5",
+   "n_records": 183,
+   "n_primary": 183
+  },
+  "d": {
+   "label": "Peer-reviewed and quality >= 4",
+   "n_records": 154,
+   "n_primary": 154
+  }
+ },
+ "counts_reproduced_by_a": [
+  "total",
+  "n_primary",
+  "specs",
+  "primary_layer",
+  "any_layer",
+  "type",
+  "modality",
+  "props",
+  "gov_props",
+  "peer_reviewed",
+  "workshop",
+  "preprint",
+  "q_mean",
+  "qa_mean",
+  "reports_cost",
+  "bench_cost",
+  "n_bench",
+  "gov_recent",
+  "mem_recent",
+  "reliability_props",
+  "metrics",
+  "metric_passk"
+ ],
+ "stats": {
+  "a": {
+   "total": 304,
+   "n_primary": 299,
+   "specs": 5,
+   "primary_layer": {
+    "Governance": 88,
+    "Orchestration": 22,
+    "Planning": 26,
+    "Tools": 30,
+    "Evaluation": 47,
+    "Execution": 11,
+    "Memory": 31,
+    "Infrastructure": 17,
+    "Observability": 9,
+    "Knowledge": 23
+   },
+   "any_layer": {
+    "Governance": 92,
+    "Orchestration": 33,
+    "Planning": 33,
+    "Tools": 43,
+    "Memory": 50,
+    "Evaluation": 87,
+    "Execution": 25,
+    "Infrastructure": 17,
+    "Interaction": 2,
+    "Observability": 10,
+    "Knowledge": 25
+   },
+   "type": {
+    "Method": 158,
+    "System": 46,
+    "Empirical": 26,
+    "Benchmark": 69,
+    "Specification": 5
+   },
+   "modality": {
+    "Text": 239,
+    "Multimodal": 9,
+    "Web": 16,
+    "GUI/OS": 9,
+    "Code": 28,
+    "Tabular": 3
+   },
+   "props": {
+    "Safety": 25,
+    "Foundational": 75,
+    "Cost": 66,
+    "Security": 64,
+    "Latency": 25,
+    "Memory integrity": 37,
+    "Interoperability": 15,
+    "Throughput": 10,
+    "Privacy": 7,
+    "Evaluation validity": 42,
+    "Reliability": 11,
+    "Observability": 9
+   },
+   "gov_props": {
+    "Safety": 23,
+    "Security": 61,
+    "Interoperability": 2,
+    "Privacy": 5,
+    "Evaluation validity": 1,
+    "Foundational": 3,
+    "Reliability": 1,
+    "Cost": 1
+   },
+   "peer_reviewed": 200,
+   "workshop": 2,
+   "preprint": 97,
+   "q_mean": {
+    "Q1": 0.67,
+    "Q2": 0.94,
+    "Q3": 0.97,
+    "Q4": 0.54,
+    "Q5": 0.69
+   },
+   "qa_mean": 3.82,
+   "reports_cost": 66,
+   "bench_cost": 3,
+   "n_bench": 69,
+   "gov_recent": 60,
+   "mem_recent": 24,
+   "reliability_props": 11,
+   "metrics": {
+    "accuracy": 84,
+    "attack success rate": 45,
+    "success rate": 43,
+    "cost": 24,
+    "tokens": 14,
+    "utility": 11,
+    "F1": 10,
+    "latency": 10,
+    "pass@k / pass^k": 8,
+    "throughput": 8,
+    "resolve rate": 8,
+    "progress rate": 1
+   },
+   "metric_passk": 8,
+   "pass_hat_k_literal": 1
+  },
+  "a0": {
+   "total": 299,
+   "n_primary": 299,
+   "specs": 0,
+   "primary_layer": {
+    "Governance": 86,
+    "Orchestration": 22,
+    "Planning": 26,
+    "Tools": 28,
+    "Evaluation": 47,
+    "Execution": 11,
+    "Memory": 31,
+    "Infrastructure": 17,
+    "Observability": 8,
+    "Knowledge": 23
+   },
+   "any_layer": {
+    "Governance": 90,
+    "Orchestration": 32,
+    "Planning": 33,
+    "Tools": 41,
+    "Memory": 50,
+    "Evaluation": 86,
+    "Execution": 25,
+    "Infrastructure": 17,
+    "Interaction": 2,
+    "Observability": 9,
+    "Knowledge": 25
+   },
+   "type": {
+    "Method": 158,
+    "System": 46,
+    "Empirical": 26,
+    "Benchmark": 69
+   },
+   "modality": {
+    "Text": 234,
+    "Multimodal": 9,
+    "Web": 16,
+    "GUI/OS": 9,
+    "Code": 28,
+    "Tabular": 3
+   },
+   "props": {
+    "Safety": 24,
+    "Foundational": 75,
+    "Cost": 66,
+    "Security": 63,
+    "Latency": 25,
+    "Memory integrity": 37,
+    "Interoperability": 13,
+    "Throughput": 10,
+    "Privacy": 7,
+    "Evaluation validity": 42,
+    "Reliability": 11,
+    "Observability": 8
+   },
+   "gov_props": {
+    "Safety": 22,
+    "Security": 60,
+    "Interoperability": 2,
+    "Privacy": 5,
+    "Evaluation validity": 1,
+    "Foundational": 3,
+    "Reliability": 1,
+    "Cost": 1
+   },
+   "peer_reviewed": 200,
+   "workshop": 2,
+   "preprint": 97,
+   "q_mean": {
+    "Q1": 0.67,
+    "Q2": 0.94,
+    "Q3": 0.97,
+    "Q4": 0.54,
+    "Q5": 0.69
+   },
+   "qa_mean": 3.82,
+   "reports_cost": 66,
+   "bench_cost": 3,
+   "n_bench": 69,
+   "gov_recent": 60,
+   "mem_recent": 24,
+   "reliability_props": 11,
+   "metrics": {
+    "accuracy": 84,
+    "attack success rate": 45,
+    "success rate": 43,
+    "cost": 24,
+    "tokens": 14,
+    "utility": 11,
+    "F1": 10,
+    "latency": 10,
+    "pass@k / pass^k": 8,
+    "throughput": 8,
+    "resolve rate": 8,
+    "progress rate": 1
+   },
+   "metric_passk": 8,
+   "pass_hat_k_literal": 1
+  },
+  "b": {
+   "total": 200,
+   "n_primary": 200,
+   "specs": 0,
+   "primary_layer": {
+    "Governance": 51,
+    "Orchestration": 17,
+    "Planning": 22,
+    "Tools": 14,
+    "Evaluation": 30,
+    "Execution": 9,
+    "Memory": 18,
+    "Infrastructure": 14,
+    "Observability": 4,
+    "Knowledge": 21
+   },
+   "any_layer": {
+    "Governance": 53,
+    "Orchestration": 25,
+    "Planning": 28,
+    "Memory": 28,
+    "Tools": 21,
+    "Evaluation": 54,
+    "Execution": 14,
+    "Infrastructure": 14,
+    "Observability": 4,
+    "Knowledge": 23,
+    "Interaction": 1
+   },
+   "type": {
+    "Method": 115,
+    "System": 33,
+    "Empirical": 11,
+    "Benchmark": 41
+   },
+   "modality": {
+    "Text": 160,
+    "Multimodal": 7,
+    "Web": 10,
+    "Code": 16,
+    "GUI/OS": 5,
+    "Tabular": 2
+   },
+   "props": {
+    "Safety": 15,
+    "Foundational": 71,
+    "Cost": 40,
+    "Security": 35,
+    "Latency": 15,
+    "Memory integrity": 21,
+    "Privacy": 5,
+    "Evaluation validity": 22,
+    "Interoperability": 5,
+    "Throughput": 7,
+    "Observability": 4,
+    "Reliability": 5
+   },
+   "gov_props": {
+    "Safety": 14,
+    "Security": 33,
+    "Privacy": 4,
+    "Evaluation validity": 1,
+    "Interoperability": 1,
+    "Foundational": 1,
+    "Reliability": 1,
+    "Cost": 1
+   },
+   "peer_reviewed": 200,
+   "workshop": 0,
+   "preprint": 0,
+   "q_mean": {
+    "Q1": 1.0,
+    "Q2": 0.95,
+    "Q3": 0.98,
+    "Q4": 0.57,
+    "Q5": 0.62
+   },
+   "qa_mean": 4.12,
+   "reports_cost": 40,
+   "bench_cost": 1,
+   "n_bench": 41,
+   "gov_recent": 32,
+   "mem_recent": 12,
+   "reliability_props": 5,
+   "metrics": {
+    "accuracy": 55,
+    "success rate": 29,
+    "attack success rate": 25,
+    "cost": 17,
+    "F1": 9,
+    "tokens": 8,
+    "utility": 8,
+    "throughput": 6,
+    "resolve rate": 6,
+    "pass@k / pass^k": 5,
+    "latency": 5,
+    "progress rate": 1
+   },
+   "metric_passk": 5,
+   "pass_hat_k_literal": 1
+  },
+  "c": {
+   "total": 183,
+   "n_primary": 183,
+   "specs": 0,
+   "primary_layer": {
+    "Governance": 57,
+    "Orchestration": 16,
+    "Planning": 18,
+    "Evaluation": 25,
+    "Execution": 10,
+    "Memory": 18,
+    "Infrastructure": 15,
+    "Tools": 9,
+    "Observability": 2,
+    "Knowledge": 13
+   },
+   "any_layer": {
+    "Governance": 58,
+    "Orchestration": 23,
+    "Planning": 24,
+    "Memory": 27,
+    "Evaluation": 46,
+    "Execution": 21,
+    "Tools": 17,
+    "Infrastructure": 15,
+    "Observability": 2,
+    "Knowledge": 14
+   },
+   "type": {
+    "Method": 107,
+    "Empirical": 11,
+    "Benchmark": 37,
+    "System": 28
+   },
+   "modality": {
+    "Text": 144,
+    "Web": 7,
+    "Multimodal": 4,
+    "Code": 22,
+    "GUI/OS": 5,
+    "Tabular": 1
+   },
+   "props": {
+    "Safety": 17,
+    "Cost": 51,
+    "Foundational": 45,
+    "Security": 40,
+    "Latency": 20,
+    "Interoperability": 4,
+    "Memory integrity": 20,
+    "Throughput": 8,
+    "Evaluation validity": 21,
+    "Privacy": 3,
+    "Reliability": 5,
+    "Observability": 2
+   },
+   "gov_props": {
+    "Safety": 16,
+    "Security": 38,
+    "Interoperability": 2,
+    "Evaluation validity": 1,
+    "Privacy": 3,
+    "Foundational": 3,
+    "Reliability": 1,
+    "Cost": 1
+   },
+   "peer_reviewed": 154,
+   "workshop": 1,
+   "preprint": 28,
+   "q_mean": {
+    "Q1": 0.84,
+    "Q2": 0.99,
+    "Q3": 1.0,
+    "Q4": 0.74,
+    "Q5": 0.79
+   },
+   "qa_mean": 4.36,
+   "reports_cost": 51,
+   "bench_cost": 1,
+   "n_bench": 37,
+   "gov_recent": 35,
+   "mem_recent": 15,
+   "reliability_props": 5,
+   "metrics": {
+    "accuracy": 45,
+    "attack success rate": 30,
+    "success rate": 24,
+    "cost": 20,
+    "tokens": 13,
+    "latency": 8,
+    "utility": 8,
+    "pass@k / pass^k": 7,
+    "throughput": 7,
+    "F1": 7,
+    "resolve rate": 6,
+    "progress rate": 1
+   },
+   "metric_passk": 7,
+   "pass_hat_k_literal": 1
+  },
+  "d": {
+   "total": 154,
+   "n_primary": 154,
+   "specs": 0,
+   "primary_layer": {
+    "Governance": 45,
+    "Orchestration": 15,
+    "Planning": 15,
+    "Evaluation": 23,
+    "Execution": 9,
+    "Memory": 12,
+    "Infrastructure": 14,
+    "Tools": 7,
+    "Observability": 1,
+    "Knowledge": 13
+   },
+   "any_layer": {
+    "Governance": 46,
+    "Orchestration": 22,
+    "Planning": 20,
+    "Memory": 20,
+    "Evaluation": 41,
+    "Execution": 14,
+    "Tools": 13,
+    "Infrastructure": 14,
+    "Observability": 1,
+    "Knowledge": 14
+   },
+   "type": {
+    "Method": 91,
+    "Empirical": 8,
+    "Benchmark": 31,
+    "System": 24
+   },
+   "modality": {
+    "Text": 124,
+    "Web": 7,
+    "Multimodal": 4,
+    "Code": 14,
+    "GUI/OS": 4,
+    "Tabular": 1
+   },
+   "props": {
+    "Safety": 14,
+    "Cost": 40,
+    "Foundational": 43,
+    "Security": 31,
+    "Latency": 15,
+    "Memory integrity": 15,
+    "Evaluation validity": 19,
+    "Interoperability": 3,
+    "Throughput": 7,
+    "Privacy": 3,
+    "Reliability": 4,
+    "Observability": 1
+   },
+   "gov_props": {
+    "Safety": 13,
+    "Security": 29,
+    "Evaluation validity": 1,
+    "Interoperability": 1,
+    "Privacy": 3,
+    "Foundational": 1,
+    "Reliability": 1,
+    "Cost": 1
+   },
+   "peer_reviewed": 154,
+   "workshop": 0,
+   "preprint": 0,
+   "q_mean": {
+    "Q1": 1.0,
+    "Q2": 0.99,
+    "Q3": 1.0,
+    "Q4": 0.69,
+    "Q5": 0.75
+   },
+   "qa_mean": 4.43,
+   "reports_cost": 40,
+   "bench_cost": 1,
+   "n_bench": 31,
+   "gov_recent": 27,
+   "mem_recent": 9,
+   "reliability_props": 4,
+   "metrics": {
+    "accuracy": 39,
+    "attack success rate": 23,
+    "success rate": 21,
+    "cost": 17,
+    "tokens": 8,
+    "utility": 8,
+    "F1": 6,
+    "throughput": 6,
+    "pass@k / pass^k": 5,
+    "latency": 5,
+    "resolve rate": 5,
+    "progress rate": 1
+   },
+   "metric_passk": 5,
+   "pass_hat_k_literal": 1
+  }
+ },
+ "findings": [
+  {
+   "id": "F01",
+   "source": "c13b RQ1",
+   "sentence": "Governance 88, evaluation 47, memory 31 ... observability 9 (descending order as listed)",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "88, 47, 31, 30, 26, 23, 22, 17, 11, 9"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "86, 47, 31, 28, 26, 23, 22, 17, 11, 8"
+    },
+    "b": {
+     "holds": false,
+     "detail": "51, 30, 18, 14, 22, 21, 17, 14, 9, 4; broken: Tools 14 < Planning 22"
+    },
+    "c": {
+     "holds": false,
+     "detail": "57, 25, 18, 9, 18, 13, 16, 15, 10, 2; broken: Tools 9 < Planning 18; Knowledge 13 < Orchestration 16"
+    },
+    "d": {
+     "holds": false,
+     "detail": "45, 23, 12, 7, 15, 13, 15, 14, 9, 1; broken: Tools 7 < Planning 15; Knowledge 13 < Orchestration 15"
+    }
+   },
+   "changes_vs_a": [
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "F02",
+   "source": "c13b RQ1",
+   "sentence": "Ten of the eleven layers are the primary layer of at least one included study; interaction is none",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "10 of 11 layers are a primary layer; Interaction 0"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "10 of 11 layers are a primary layer; Interaction 0"
+    },
+    "b": {
+     "holds": true,
+     "detail": "10 of 11 layers are a primary layer; Interaction 0"
+    },
+    "c": {
+     "holds": true,
+     "detail": "10 of 11 layers are a primary layer; Interaction 0"
+    },
+    "d": {
+     "holds": true,
+     "detail": "10 of 11 layers are a primary layer; Interaction 0"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F03",
+   "source": "c13b RQ4; c14 l.69",
+   "sentence": "Observability is the least studied layer (primary layer of 9 studies)",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "Observability 9, minimum over the 10 layers 9"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "Observability 8, minimum over the 10 layers 8"
+    },
+    "b": {
+     "holds": true,
+     "detail": "Observability 4, minimum over the 10 layers 4"
+    },
+    "c": {
+     "holds": true,
+     "detail": "Observability 2, minimum over the 10 layers 2"
+    },
+    "d": {
+     "holds": true,
+     "detail": "Observability 1, minimum over the 10 layers 1"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F04",
+   "source": "c13b RQ2",
+   "sentence": "Method studies outnumber system studies",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "Method 158, System 46"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "Method 158, System 46"
+    },
+    "b": {
+     "holds": true,
+     "detail": "Method 115, System 33"
+    },
+    "c": {
+     "holds": true,
+     "detail": "Method 107, System 28"
+    },
+    "d": {
+     "holds": true,
+     "detail": "Method 91, System 24"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F05",
+   "source": "c13b RQ2",
+   "sentence": "Cost is the production property most often targeted (66 studies, Foundational excluded)",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "top: Cost 66, Security 64, Evaluation validity 42, Memory integrity 37"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "top: Cost 66, Security 63, Evaluation validity 42, Memory integrity 37"
+    },
+    "b": {
+     "holds": true,
+     "detail": "top: Cost 40, Security 35, Evaluation validity 22, Memory integrity 21"
+    },
+    "c": {
+     "holds": true,
+     "detail": "top: Cost 51, Security 40, Evaluation validity 21, Latency 20"
+    },
+    "d": {
+     "holds": true,
+     "detail": "top: Cost 40, Security 31, Evaluation validity 19, Latency 15"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F06",
+   "source": "c13b RQ2",
+   "sentence": "Cost, then memory integrity, latency and throughput: these four are the most frequent properties",
+   "baseline_holds": false,
+   "per_subset": {
+    "a": {
+     "holds": false,
+     "detail": "top: Cost 66, Security 64, Evaluation validity 42, Memory integrity 37, Latency 25"
+    },
+    "a0": {
+     "holds": false,
+     "detail": "top: Cost 66, Security 63, Evaluation validity 42, Memory integrity 37, Latency 25"
+    },
+    "b": {
+     "holds": false,
+     "detail": "top: Cost 40, Security 35, Evaluation validity 22, Memory integrity 21, Latency 15"
+    },
+    "c": {
+     "holds": false,
+     "detail": "top: Cost 51, Security 40, Evaluation validity 21, Latency 20, Memory integrity 20"
+    },
+    "d": {
+     "holds": false,
+     "detail": "top: Cost 40, Security 31, Evaluation validity 19, Latency 15, Memory integrity 15"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F07",
+   "source": "c13b RQ3",
+   "sentence": "Accuracy and attack success rate dominate, then task success rate",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "accuracy 84, attack success rate 45, success rate 43, cost 24"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "accuracy 84, attack success rate 45, success rate 43, cost 24"
+    },
+    "b": {
+     "holds": false,
+     "detail": "accuracy 55, success rate 29, attack success rate 25, cost 17"
+    },
+    "c": {
+     "holds": true,
+     "detail": "accuracy 45, attack success rate 30, success rate 24, cost 20"
+    },
+    "d": {
+     "holds": true,
+     "detail": "accuracy 39, attack success rate 23, success rate 21, cost 17"
+    }
+   },
+   "changes_vs_a": [
+    "b"
+   ]
+  },
+  {
+   "id": "F08",
+   "source": "c13b RQ3",
+   "sentence": "Text is the modality of most studies, then code",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "Text 239, Code 28, Web 16"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "Text 234, Code 28, Web 16"
+    },
+    "b": {
+     "holds": true,
+     "detail": "Text 160, Code 16, Web 10"
+    },
+    "c": {
+     "holds": true,
+     "detail": "Text 144, Code 22, Web 7"
+    },
+    "d": {
+     "holds": true,
+     "detail": "Text 124, Code 14, Web 7"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F09",
+   "source": "c13b RQ3; c14 l.73",
+   "sentence": "Only a minority of benchmarks report cost",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "3 of 69 benchmarks report cost (4%)"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "3 of 69 benchmarks report cost (4%)"
+    },
+    "b": {
+     "holds": true,
+     "detail": "1 of 41 benchmarks report cost (2%)"
+    },
+    "c": {
+     "holds": true,
+     "detail": "1 of 37 benchmarks report cost (3%)"
+    },
+    "d": {
+     "holds": true,
+     "detail": "1 of 31 benchmarks report cost (3%)"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F10",
+   "source": "c13b RQ3; c14 l.73",
+   "sentence": "pass^k is rare (literal pass^k; the text gives 8, which is the pass-type label)",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "literal pass^k 1 of 304 (0.3%); pass-type label 8"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "literal pass^k 1 of 299 (0.3%); pass-type label 8"
+    },
+    "b": {
+     "holds": true,
+     "detail": "literal pass^k 1 of 200 (0.5%); pass-type label 5"
+    },
+    "c": {
+     "holds": true,
+     "detail": "literal pass^k 1 of 183 (0.5%); pass-type label 7"
+    },
+    "d": {
+     "holds": true,
+     "detail": "literal pass^k 1 of 154 (0.6%); pass-type label 5"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F11",
+   "source": "c13b RQ5; c14 l.61",
+   "sentence": "Governance is the largest area (primary layer of most studies)",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "Governance 88, next 47"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "Governance 86, next 47"
+    },
+    "b": {
+     "holds": true,
+     "detail": "Governance 51, next 30"
+    },
+    "c": {
+     "holds": true,
+     "detail": "Governance 57, next 25"
+    },
+    "d": {
+     "holds": true,
+     "detail": "Governance 45, next 23"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F12",
+   "source": "c13b RQ5",
+   "sentence": "Among governance-primary studies, security, then safety, then privacy",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "Security 61, Safety 23, Privacy 5, Interoperability 2"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "Security 60, Safety 22, Privacy 5, Interoperability 2"
+    },
+    "b": {
+     "holds": true,
+     "detail": "Security 33, Safety 14, Privacy 4, Cost 1"
+    },
+    "c": {
+     "holds": true,
+     "detail": "Security 38, Safety 16, Privacy 3, Interoperability 2"
+    },
+    "d": {
+     "holds": true,
+     "detail": "Security 29, Safety 13, Privacy 3, Cost 1"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F13",
+   "source": "c13b RQ5; c14 l.61",
+   "sentence": "Most governance-primary studies date from 2025-2026",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "60 of 88 governance-primary from 2025-26"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "60 of 86 governance-primary from 2025-26"
+    },
+    "b": {
+     "holds": true,
+     "detail": "32 of 51 governance-primary from 2025-26"
+    },
+    "c": {
+     "holds": true,
+     "detail": "35 of 57 governance-primary from 2025-26"
+    },
+    "d": {
+     "holds": true,
+     "detail": "27 of 45 governance-primary from 2025-26"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F14",
+   "source": "c14 l.53",
+   "sentence": "Memory is the functional layer with the most included studies",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "Memory 31, next Tools 30"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "Memory 31, next Tools 28"
+    },
+    "b": {
+     "holds": false,
+     "detail": "Memory 18, next Planning 22"
+    },
+    "c": {
+     "holds": false,
+     "detail": "Memory 18, next Planning 18"
+    },
+    "d": {
+     "holds": false,
+     "detail": "Memory 12, next Planning 15"
+    }
+   },
+   "changes_vs_a": [
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "F15",
+   "source": "c14 conclusion",
+   "sentence": "Reliability (11 studies) is the thinnest part of the evidence",
+   "baseline_holds": false,
+   "per_subset": {
+    "a": {
+     "holds": false,
+     "detail": "Reliability 11; smallest property Privacy 7"
+    },
+    "a0": {
+     "holds": false,
+     "detail": "Reliability 11; smallest property Privacy 7"
+    },
+    "b": {
+     "holds": false,
+     "detail": "Reliability 5; smallest property Observability 4"
+    },
+    "c": {
+     "holds": false,
+     "detail": "Reliability 5; smallest property Observability 2"
+    },
+    "d": {
+     "holds": false,
+     "detail": "Reliability 4; smallest property Observability 1"
+    }
+   },
+   "changes_vs_a": []
+  },
+  {
+   "id": "F16",
+   "source": "c13b RQ6",
+   "sentence": "Code or data release (Q4) is the weakest quality item",
+   "baseline_holds": true,
+   "per_subset": {
+    "a": {
+     "holds": true,
+     "detail": "means Q1 0.67, Q2 0.94, Q3 0.97, Q4 0.54, Q5 0.69"
+    },
+    "a0": {
+     "holds": true,
+     "detail": "means Q1 0.67, Q2 0.94, Q3 0.97, Q4 0.54, Q5 0.69"
+    },
+    "b": {
+     "holds": true,
+     "detail": "means Q1 1.0, Q2 0.95, Q3 0.98, Q4 0.57, Q5 0.62"
+    },
+    "c": {
+     "holds": true,
+     "detail": "means Q1 0.84, Q2 0.99, Q3 1.0, Q4 0.74, Q5 0.79"
+    },
+    "d": {
+     "holds": true,
+     "detail": "means Q1 1.0, Q2 0.99, Q3 1.0, Q4 0.69, Q5 0.75"
+    }
+   },
+   "changes_vs_a": []
+  }
+ ]
+}

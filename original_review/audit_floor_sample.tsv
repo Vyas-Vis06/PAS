@@ -1,0 +1,151 @@
+id	year	cites	layer_queries	title	abstract	decision	reason	note	type	property
+2607.11046	2026	0	knowledge	Retrieval-Oriented Code Representations in Agentic Bug Localization		INC	INC	cost of code representations measured	Empirical	Cost
+2609.29015	2026	0	observability	MeshHeal: Two-Timescale Self-Healing for Gray Failures in Decentralized LLM Agent Networks		INC	INC	reliability: gray-failure detection and recovery	Method	Reliability
+2602.01655	2026	8	evaluation	ProjDevBench: Benchmarking AI Coding Agents on End-to-End Project Development		EXC	E5	coding benchmark, capability only		
+2603.25747	2026	3	governance	BeSafe-Bench: Unveiling Behavioral Safety Risks of Situated Agents in Functional Environments		INC	INC	behavioral safety benchmark	Benchmark	Safety
+2409.11276	2024	18	governance	Hackphyr: A Local Fine-Tuned LLM Agent for Network Security Environments		EXC	E1	offensive security		
+2502.16879	2025	14	orchestration	A Multi-LLM-Agent-Based Framework for Economic and Public Policy Analysis		EXC	E1	economics		
+2504.02281	2025	5	evaluation	FinRL Contests: Benchmarking Data-driven Financial Reinforcement Learning Agents		EXC	E1	finance		
+2604.16566	2026	2	orchestration	Agentic AI for Education: A Unified Multi-Agent Framework for Personalized Learning and Institutional Intelligence		EXC	E1	education		
+2609.13422	2026	0	evaluation	Vibe Patenting: Evaluating LLM Judges for Professional Patent-Drafting Agents		EXC	E1	patent drafting		
+2609.33153	2026	0	evaluation tools	What Does a Skill Actually Do? Estimands and Evaluation Validity for Tool and Skill Use in LLM Agents: A Critical Review		EXC	E3	critical review		
+2604.07269	2026	3	memory	Joint Optimization of Reasoning and Dual-Memory for Self-Learning Diagnostic Agent		EXC	E1	medicine		
+2504.08399	2025	6	observability	Beyond Self-Reports: Multi-Observer Agents for Personality Assessment in Large Language Models		EXC	E4	personality of LLMs		
+2511.11635	2025	0	evaluation	EduAgentQG: Multi-agent personalized mathematics question generation with explicit diversity and objective-aware evaluation		EXC	E1	education		
+2609.34491	2026	0	observability orchestration	M3OS: A Monte Carlo Graph Search-Orchestrated Multi-Agent LLM System for Evidence-Traced Molecular Optimization		EXC	E1	chemistry		
+2510.10472	2025	2	evaluation	FML-bench: Benchmarking Machine Learning Agents for Scientific Research		EXC	E5	ML-research benchmark, capability only		
+2606.12709	2026	2	governance orchestration	Smarter Saboteurs, Better Fixers: Scaling & Security in Linear Multi-Agent Workflows		INC	INC	security of multi-agent workflows	Empirical	Security
+2609.40118	2026	0	memory production	Persistent Context Graphs for Efficient Memory Compaction in LLM Agents		INC	INC	memory compaction, prefill cost	Method	Cost
+2504.10046	2025	21	knowledge	GraphCodeAgent: Dual Graph-Guided LLM Agent for Retrieval-Augmented Repo-Level Code Generation		EXC	E5	repo-level code generation, capability only		
+2403.07952	2024	18	production	AesopAgent: Agent-driven Evolutionary System on Story-to-Video Production		EXC	E1	video production		
+2609.07910	2026	0	governance	PRIMUS: Identity, Governance, and Verification for Multi-Agent Federations		INC	INC	identity and governance of agent federations	System	Security
+2606.28739	2026	1	governance	Agent Safety Is Action Alignment		EXC	E3	position paper		
+2604.06284	2026	3	governance	ClawLess: A Security Model of AI Agents		INC	INC	formally verified security policies	System	Security
+2608.27924	2026	0	memory production	What Makes Agent Memory Useful for Reliable Unanswerable Question Handling?		INC	INC	borderline: memory and abstention reliability	Empirical	Reliability
+2608.24048	2026	0	knowledge planning	Don't Just Listen, Try Planning: Graph-based Retrieval-Generation Agent for Long-form Audio Meeting Understanding		EXC	E1	audio meeting understanding		
+2606.06453	2026	1	production	Vortex: Efficient and Programmable Sparse Attention Serving for AI Agents		INC	INC	borderline: agent serving throughput	System	Throughput
+2606.24839	2026	0	evaluation	Grading the Grader: Lessons from Evaluating an Agentic Data Analysis System		INC	INC	grader reliability (evaluation validity)	Empirical	Evaluation validity
+2510.21045	2025	8	orchestration	From Questions to Queries: An AI-powered Multi-Agent Framework for Spatial Text-to-SQL		EXC	E5	spatial text-to-SQL, capability only		
+2608.25920	2026	2	observability	Repair or Resample? Rethinking Failure Debugging in LLM Multi-Agent Systems		INC	INC	replay-based failure reproduction (observability)	Benchmark	Observability
+2502.18540	2025	7	orchestration	MA-GTS: A Multi-Agent Framework for Solving Complex Graph Problems in Real-World Applications		EXC	E5	graph problems, capability only		
+2601.14660	2026	1	governance	NeuroFilter: Activation-Based Guardrails for Privacy-Conscious LLM Agents		INC	INC	privacy guardrail	Method	Privacy
+2607.12406	2026	0	governance	Isolation as a First-Class Principle for LLM-Agent System Safety: Concepts, Taxonomy, Challenges and Future Directions		EXC	E3	survey		
+2609.05903	2026	2	governance	EvoSafeHarness: Evolving Model- and Domain-Specific Harnesses for Securing Agents		INC	INC	safety harness synthesis	Method	Security
+2510.16082	2025	1	orchestration	BIOGEN: Evidence-Grounded Multi-Agent Reasoning Framework for Transcriptomic Interpretation in Antimicrobial Resistance		EXC	E1	biology		
+2609.11677	2026	1	production	Ecdysis: Efficient and Effective Training of Runtime Harnesses for LLM Agents		EXC	E5	borderline: harness evolution for capability		
+2505.21898	2025	4	orchestration	Co-Saving: Resource Aware Multi-Agent Collaboration for Software Development		INC	INC	token cost of multi-agent collaboration	Method	Cost
+2607.08093	2026	1	evaluation	CausalDS: Benchmarking Causal Reasoning in Data-Science Agents		EXC	E5	causal-reasoning benchmark, capability only		
+2508.03341	2025	37	memory	What Deserves Memory: Adaptive Memory Distillation for LLM Agents		INC	INC	borderline: memory distillation, storage reduction	Method	Cost
+2404.18074	2024	6	orchestration	MMAC-Copilot: Multi-modal Agent Collaboration Operating Copilot		EXC	E5	OS copilot, capability only		
+2608.21444	2026	0	governance	Agentic AI for Safety-critical Multi-drone Systems: Challenges and Opportunities		EXC	E3	position paper		
+2410.19245	2024	4	orchestration	MaCTG: Multi-Agent Collaborative Thought Graph for Automatic Programming		INC	INC	cost-effectiveness of hybrid deployment	Method	Cost
+2511.22433	2025	1	orchestration	SkeletonAgent: An Agentic Interaction Framework for Skeleton-based Action Recognition		EXC	E2	action recognition		
+2609.01836	2026	4	memory	Agent Memory Is a Surface for Endogenous Authorization Laundering		INC	INC	memory integrity and authorization	Benchmark	Memory integrity
+2604.02022	2026	27	evaluation governance	ATBench: A Diverse and Realistic Agent Trajectory Benchmark for Safety Evaluation and Diagnosis		INC	INC	trajectory safety benchmark	Benchmark	Safety
+2605.27744	2026	2	production	A Policy-Driven Runtime Layer for Agentic LLM Serving		EXC	E3	borderline: architecture position for serving runtime		
+2609.32635	2026	0	orchestration	Trust the Brand, Lose Control: How Identity Hijacks LLM Agent Orchestration		INC	INC	orchestration identity attacks	Benchmark	Security
+2603.06365	2026	2	governance	ESAA-Security: An Event-Sourced, Verifiable Architecture for Agent-Assisted Security Audits of AI-Generated Code		INC	INC	borderline: event-sourced audit trail and replay	System	Observability
+2511.19083	2025	3	knowledge orchestration planning	A Multi-Agent LLM Framework for Multi-Domain Low-Resource In-Context NER via Knowledge Retrieval, Disambiguation and Reflective Analysis		EXC	E5	NER, capability only		
+2606.20695	2026	1	evaluation	How Much Coordination Gain Is Real? A Paired Noise-Floor Protocol for Multi-Agent LLM Benchmarks		INC	INC	evaluation validity of coordination gains	Empirical	Evaluation validity
+2504.08981	2025	1	tools	AGENT: An Aerial Vehicle Generation and Design Tool Using Large Language Models		EXC	E1	aircraft design		
+2407.00132	2024	44	evaluation	ShortcutsBench: A Large-Scale Real-world Benchmark for API-based Agents		EXC	E5	API-agent benchmark, capability only		
+2602.22764	2026	10	evaluation	Evaluating and Improving Automated Repository-Level Rust Issue Resolution with LLM-based Agents		EXC	E5	Rust issue-resolution benchmark, capability only		
+2603.11721	2026	2	orchestration	When OpenClaw Meets Hospital: Toward an Agentic Operating System for Dynamic Clinical Workflows		EXC	E1	medicine		
+2603.03325	2026	0	knowledge	IntPro: A Proxy Agent for Context-Aware Intent Understanding via Retrieval-conditioned Inference		EXC	E5	intent understanding, capability only		
+2605.28787	2026	2	knowledge	Do Data Agents Need Semantic Metadata? A Comparative Study in Agentic Data Retrieval		EXC	E5	borderline: metadata for data retrieval		
+2607.22511	2026	1	orchestration	CausalSmith: A Formally Grounded, Self-Improving Agentic Framework for Automated Research in Causal Inference		EXC	E1	theorem proving in causal inference		
+2601.02598	2026	9	evaluation	LongDA: Benchmarking LLM Agents for Long-Document Data Analysis		EXC	E5	data-analysis benchmark, capability only		
+2507.16725	2025	6	evaluation	RAVine: Reality-Aligned Evaluation for Agentic Search		INC	INC	evaluation validity of agentic search	Benchmark	Evaluation validity
+2601.16478	2026	2	knowledge	DeepEra: A Deep Evidence Reranking Agent for Scientific Retrieval-Augmented Generated Question Answering		EXC	E1	scientific QA		
+2605.01970	2026	12	evaluation governance memory	Trojan Hippo Bench: A Dynamic Benchmark for Persistent Memory Attacks and Defenses in LLM Agents		INC	INC	persistent memory attacks	Benchmark	Security
+2504.14325	2025	17	orchestration	FAIRGAME: a Framework for AI Agents Bias Recognition using Game Theory		EXC	E4	social behavior of LLMs		
+2609.06059	2026	0	evaluation production	DAREBench: Deployment-Aware and Reliable Evaluation of Models as Agents		INC	INC	deployment-aware reliable evaluation	Benchmark	Evaluation validity
+2606.17459	2026	2	evaluation	Can LLMs Be CEOs? Benchmarking Strategic Resource Reallocation with Multi-Role Agent Simulation		EXC	E5	strategic decision benchmark, capability only		
+2606.19847	2026	2	memory	AtomMem: Building Simple and Effective Memory System for LLM Agents via Atomic Facts		INC	INC	borderline: memory with temporal profiles and stable updates	Method	Memory integrity
+2605.09265	2026	0	orchestration	Agentic AI for Particle-Based Simulation: Automating SPH Workflows for Debris Flow Modeling		EXC	E1	computational mechanics		
+2606.05658	2026	0	knowledge orchestration	Agent-Orchestrated Adaptive RAG: A Comparative Study on Structured and Multi-Hop Retrieval		EXC	E5	adaptive RAG comparison, capability only		
+2505.20231	2025	14	memory	MemGuide: Intent-Driven Memory Selection for Goal-Oriented Multi-Session LLM Agents		EXC	E5	borderline: memory selection, task success		
+2508.19855	2025	29	knowledge	Youtu-GraphRAG: Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning		EXC	E5	GraphRAG, capability only		
+2606.15504	2026	0	orchestration	Toward Vibe Medicine: A Self-Evolving Multi-Agent Framework for Clinical Decision Support		EXC	E1	medicine		
+2609.28843	2026	0	governance	Blockchain-Enabled Artificial Intelligence and AI Agents for Secure Data Sharing and Cybersecurity Applications		EXC	E3	meta-synthesis		
+2512.18202	2025	2	orchestration	Sophia: A Persistent Agent Framework of Artificial Life		EXC	E5	conceptual agent framework		
+2609.39549	2026	1	governance	Speculative Safety Honeypot: Toward Proactive Defense Against Multi-turn Agent Attacks		INC	INC	multi-turn attack defense	Method	Security
+2601.11913	2026	1	memory	LSTM-MAS: A Long Short-Term Memory Inspired Multi-Agent System for Long-Context Understanding		EXC	E5	long-context understanding, capability only		
+2607.11042	2026	0	evaluation	BackendForge: Benchmarking Agentic End-to-End Code Generation with Backend Services		EXC	E5	code-generation benchmark, capability only		
+2512.04207	2025	0	orchestration	Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care		EXC	E1	medicine		
+2607.09153	2026	4	production	KV-PRM: Efficient Process Reward Modeling via KV-Cache Transfer for Multi-Agent Test-Time Scaling		INC	INC	process reward scoring cost	Method	Cost
+2605.15097	2026	1	production	Veritas: Grounding LLM Agents for Reliable Vulnerability Reasoning over Stripped Binaries		EXC	E1	binary vulnerability analysis		
+2407.05674	2024	4	production	Controllable and Reliable Knowledge-Intensive Task-Oriented Conversational Agents with Declarative Genie Worksheets		INC	INC	borderline: reliable grounded dialogue agents	System	Reliability
+2609.35576	2026	0	governance memory	Share-Borne AI Virus: Memory-Hopping Attacks Across LLM Agents		INC	INC	memory-propagated attacks	Empirical	Security
+2608.04843	2026	1	memory orchestration	MemoryCPT: An End-to-End Agent Memory Framework for Cost-Performance Trade-off		INC	INC	memory cost-performance trade-off	Method	Cost
+2602.18891	2026	0	evaluation orchestration	Orchestrating LLM Agents for Scientific Research: A Pilot Study of Multiple Choice Question (MCQ) Generation and Evaluation		EXC	E1	education		
+2605.08538	2026	1	memory	Human-Inspired Memory Architecture for LLM Agents		INC	INC	memory consolidation, retention precision, leakage-free calibration	Method	Memory integrity
+2511.18653	2025	2	orchestration	FHE-Agent: Automating CKKS Configuration for Practical Encrypted Inference via an LLM-Guided Agentic Framework		EXC	E1	cryptography		
+2608.21810	2026	0	memory orchestration	MSM-Mem: A Universal Medical Structured Multimodal Memory Framework for Medical AI Agents		EXC	E1	medicine		
+2503.07010	2025	30	evaluation	ProjectEval: A Benchmark for Programming Agents Automated Evaluation on Project-Level Code Generation		EXC	E5	project-level code benchmark, capability only		
+2608.08055	2026	1	memory	SodaMem: Evidence-Grounded Temporal Graph Memory for LLM Agents		INC	INC	temporal memory with provenance and supersession	Method	Memory integrity
+2507.15518	2025	2	orchestration	HAMLET: A Hierarchical and Adaptive Multi-Agent Framework for Live Embodied Theatrics		EXC	E1	theatre		
+2608.10502	2026	6	memory	From Faulty Memories to Corrected Actions: Dependency-Guided Rollback Repair for Memory-Augmented Agents		INC	INC	rollback repair of faulty memories	Method	Memory integrity
+2609.08355	2026	0	knowledge	RepoNav: From Snippet Retrieval to File-Centered Repository Navigation for Code Agents		EXC	E5	code navigation, capability only		
+2503.06410	2025	4	orchestration	Performant LLM Agentic Framework for Conversational AI		INC	INC	latency of workflow traversal	System	Latency
+2603.05912	2026	10	evaluation	DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality		INC	INC	factuality benchmark validity	Benchmark	Evaluation validity
+2511.17775	2025	1	memory orchestration	Episodic Memory in Agentic Frameworks: Suggesting Next Tasks		EXC	E5	workflow suggestion, capability only		
+2607.11390	2026	0	tools	TerraRepair: A Tool-Grounded LLM Agent for Infrastructure-as-Code Repair		EXC	E5	borderline: IaC repair correctness		
+2603.20678	2026	0	orchestration production	AI-Driven Multi-Agent Simulation of Stratified Polyamory Systems: A Computational Framework for Optimizing Social Reproductive Efficiency		EXC	E4	social simulation		
+2601.05777	2026	10	production	EET: Experience-Driven Early Termination for Cost-Efficient Software Engineering Agents		INC	INC	cost reduction for SE agents	Method	Cost
+2608.04270	2026	0	orchestration	CURATE: Leveraging LLM Agents to Compose, Catalog, and Deploy Reproducible Workflows		EXC	E5	workflow composition, capability only		
+2603.04902	2026	9	evaluation orchestration	AgentSCOPE: Evaluating Contextual Privacy Across Agentic Workflows		INC	INC	contextual privacy across workflows	Benchmark	Privacy
+2602.16898	2026	2	orchestration	MALLVI: A Multi-Agent Framework for Integrated Generalized Robotics Manipulation		EXC	E2	robotic manipulation		
+2609.31967	2026	1	evaluation	IndicFDB: Benchmarking Full-Duplex Voice Agents across Indian Languages		EXC	E1	Indian-language voice agents		
+2608.19652	2026	2	memory	Can Agent Memory Systems Track Evolving State?		INC	INC	memory state tracking (supersession)	Benchmark	Memory integrity
+2312.17259	2023	22	memory	Empowering Working Memory for Large Language Model Agents		EXC	E5	conceptual working-memory design		
+2603.02239	2026	2	evaluation	Engineering Reasoning and Instruction (ERI) Benchmark: A Large Taxonomy-driven Dataset for Foundation Models and Agents		EXC	E1	engineering reasoning dataset		
+2607.11698	2026	3	production	Agent Hacks Agents: Autoresearch Discovers Vulnerabilities in Production Agents		INC	INC	automated red-teaming of production agents	Method	Security
+2609.27571	2026	0	evaluation production	FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration		EXC	E5	deployment-configuration benchmark, capability only		
+2604.16682	2026	3	production	KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving		INC	INC	power-efficient agentic serving	System	Cost
+2602.02961	2026	2	orchestration	Generative Engine Optimization: A VLM and Agent Framework for Pinterest Acquisition Growth		EXC	E1	marketing		
+2602.02548	2026	1	production tools	ToolTok: Tool Tokenization for Efficient and Generalizable GUI Agents		EXC	E5	GUI grounding, capability only		
+2606.20235	2026	0	evaluation	ScholarQuest: A Taxonomy-Guided Benchmark for Agentic Academic Paper Search in Open Literature Environments		EXC	E5	academic search benchmark, capability only		
+2605.27333	2026	1	governance	FinHarness: An Inline Lifecycle Safety Harness for Finance LLM Agents		EXC	E1	borderline: finance-specific safety harness		
+2601.04767	2026	8	planning	AT2PO: Agentic Turn-based Policy Optimization via Tree Search		EXC	E5	agentic RL, capability only		
+2608.24314	2026	1	evaluation production	Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight		INC	INC	borderline: judge reliability for voice agents	Empirical	Evaluation validity
+2605.14153	2026	16	evaluation	ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents		EXC	E1	offensive security		
+2608.16168	2026	0	memory	QUMem: Personalized Memory for Query-Conditioned User-State Inference in LLM Agents		EXC	E5	borderline: personalized memory retrieval		
+2505.21963	2025	8	orchestration	LaMDAgent: An Autonomous Framework for Post-Training Pipeline Optimization via LLM Agents		EXC	E5	post-training pipeline automation		
+2403.13248	2024	46	orchestration	Mora: Enabling Generalist Video Generation via A Multi-Agent Framework		EXC	E1	video generation		
+2505.14141	2025	4	planning	Building a Stable Planner: An Extended Finite State Machine Based Planning Module for Mobile GUI Agent		EXC	E5	mobile GUI planning, capability only		
+2411.09523	2024	80	governance	Navigating the Risks: A Survey of Security, Privacy, and Ethics Threats in LLM-Based Agents		EXC	E3	survey		
+2605.02914	2026	0	governance	When Safety Geometry Collapses: Fine-Tuning Vulnerabilities in Agentic Guard Models		INC	INC	guard-model safety collapse	Empirical	Safety
+2411.13932	2024	2	orchestration	XAgents: A Framework for Interpretable Rule-Based Multi-Agents Cooperation		EXC	E5	rule-based cooperation, capability only		
+2605.29960	2026	5	memory	MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents		INC	INC	memory poisoning attack	Method	Security
+2606.09637	2026	0	evaluation	Agentic Persona Generation with Critique-Refinement: An Industrial Evaluation		EXC	E5	persona generation, capability only		
+2504.08621	2025	21	orchestration	MooseAgent: A LLM Based Multi-agent Framework for Automating Moose Simulation		EXC	E1	finite-element simulation		
+2504.04650	2025	5	orchestration	Autono: A ReAct-Based Highly Robust Autonomous Agent Framework		EXC	E5	borderline: robustness via abandonment strategy		
+2509.17240	2025	0	evaluation	Can Agents Judge Systematic Reviews Like Humans? Evaluating SLRs with LLM-based Multi-Agent System		EXC	E5	SLR evaluation, capability only		
+2606.07867	2026	0	governance	The Cold-Start Safety Gap in LLM Agents		INC	INC	cold-start safety gap	Benchmark	Safety
+2510.24317	2025	20	evaluation	Cybersecurity AI Benchmark (CAIBench): A Meta-Benchmark for Evaluating Cybersecurity AI Agents		EXC	E1	cybersecurity		
+2605.13850	2026	1	orchestration	A Two-Dimensional Framework for AI Agent Design Patterns: Cognitive Function and Execution Topology		EXC	E3	conceptual taxonomy		
+2605.00136	2026	11	tools	Are Tools All We Need? Unveiling the Tool-Use Tax in LLM Agents		INC	INC	borderline: reliability under semantic distractors	Empirical	Reliability
+2608.17800	2026	1	evaluation orchestration	StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows		EXC	E5	end-to-end workflow benchmark, capability only		
+2602.16520	2026	0	tools	Recursive language models for jailbreak detection: a procedural defense for tool-augmented agents		INC	INC	jailbreak detection for tool agents	Method	Security
+2509.21799	2025	1	orchestration	D-Artemis: A Deliberative Cognitive Framework for Mobile GUI Multi-Agents		EXC	E5	mobile GUI agents, capability only		
+2511.15211	2025	1	orchestration	OEMA: ontology-enhanced multi-agent collaboration framework for zero-shot clinical named entity recognition		EXC	E1	medicine		
+2609.09578	2026	0	planning	CityPlanner: A Sandbox Agent for Executable Urban Planning		EXC	E1	urban planning		
+2602.04248	2026	2	planning	Empirical-MCTS: Continuous Agent Evolution via Dual-Experience Monte Carlo Tree Search		EXC	E5	search with experience, capability only		
+2503.02692	2025	8	orchestration	FinArena: A Human-Agent Collaboration Framework for Financial Market Analysis and Forecasting		EXC	E1	finance		
+2608.23268	2026	0	memory	Dual-Grained Agent Memory and Shapley Context Attribution for Multimodal Agentic Learner		EXC	E5	scientific reasoning memory, capability only		
+2512.04535	2025	11	tools	GTM: Simulating the World of Tools for AI Agents		EXC	E5	tool simulator for training		
+2511.03051	2025	4	evaluation	No-Human in the Loop: Agentic Evaluation at Scale for Recommendation		EXC	E1	recommendation		
+2608.29814	2026	1	orchestration production	FRAMEWORKERS: A Dynamic Multi-Agent Framework for AI-Generated Video Production		EXC	E1	video production		
+2601.05256	2025	1	observability	Naiad: novel agentic intelligent autonomous system for inland water monitoring		EXC	E1	earth observation		
+2505.07236	2025	19	planning	UAV-CodeAgents: Scalable UAV Mission Planning via Multi-Agent ReAct and Vision-Language Reasoning		EXC	E2	UAV mission planning		
+2512.06590	2025	1	production	Towards Efficient Hypergraph and Multi-LLM Agent Recommender Systems		EXC	E1	recommendation		
+2605.25338	2026	17	observability	CausalFlow: Causal Attribution and Counterfactual Repair for LLM Agent Failures		INC	INC	causal failure attribution	Method	Observability
+2401.10727	2024	77	tools	MLLM-Tool: A Multimodal Large Language Model for Tool Agent Learning		EXC	E5	multimodal tool learning, capability only		
+2410.19346	2024	44	evaluation	AgentSense: Benchmarking Social Intelligence of Language Agents through Interactive Scenarios		EXC	E4	social intelligence		
+2607.18316	2026	0	tools	Binding Drift in Multi-Step Tool-Augmented Agents		INC	INC	binding drift reliability	Empirical	Reliability
+2311.08832	2023	0	orchestration	Exploring Links between Conversational Agent Design Challenges and Interdisciplinary Collaboration		EXC	E3	opinion paper		
+2604.03242	2026	1	governance	DRAFT: Task Decoupled Latent Reasoning for Agent Safety		INC	INC	trajectory safety monitoring	Method	Safety
+2604.07189	2026	1	orchestration	Agent-Driven Corpus Linguistics: A Framework for Autonomous Linguistic Discovery		EXC	E1	linguistics		
+2605.02910	2026	3	evaluation tools	CreativityBench: Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing		EXC	E5	creativity benchmark, capability only		
+2605.30802	2026	2	evaluation	Design and Evaluation of Multi-Agent AI Oracle Systems for Prediction Market Resolution		EXC	E1	prediction markets		

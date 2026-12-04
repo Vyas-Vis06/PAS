@@ -1,0 +1,5 @@
+You are an independent coder in an external-validation study of a layered reference architecture (the Production Agent Stack, PAS). Read protocol_first_coder.md sections 2-4 in this folder for the coding rules (layer definitions, tie rules, boundary violations). Do not open any file outside this systems_url/ folder.
+
+For each of the 44 rows of units_sample.tsv, you MUST open the documentation URL in the url column with WebFetch and base your coding on what that page says (the paraphrase is only a pointer). Code: layer (one of INT, PLAN, MEM, KNOW, TOOL, ORCH, EXEC, EVAL, OBS, GOV, INFRA, OPT, UNASSIGNABLE), second_layers (';'-separated, or empty), boundary_violation (1/0), unassignable_concern (short name if UNASSIGNABLE), confidence (high/med/low), url_opened (1 if the page loaded and described the unit, 0 if it failed or redirected elsewhere). If several rows share a URL, fetch it once.
+
+Write coder3_units.csv in this folder with header row_id,layer,second_layers,boundary_violation,unassignable_concern,confidence,url_opened using Python's csv module. Quote nothing longer than 15 words. Finish with a short report: rows coded, URLs that failed, uncertain rows.

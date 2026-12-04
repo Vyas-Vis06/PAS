@@ -1,0 +1,352 @@
+{
+ "screened": 597,
+ "eligible": 110,
+ "eligible_property_route": 106,
+ "eligible_citation_route": 4,
+ "reasons": {
+  "EC2": 44,
+  "IC": 106,
+  "EC1": 110,
+  "EC5": 179,
+  "EC4": 82,
+  "EC3": 76
+ },
+ "layers_property_route": {
+  "Governance": 12,
+  "Interaction": 8,
+  "Evaluation": 22,
+  "Memory": 10,
+  "Orchestration": 23,
+  "Tools": 8,
+  "Observability": 4,
+  "Infrastructure": 10,
+  "Planning": 2,
+  "Knowledge": 3,
+  "Execution": 4
+ },
+ "properties": {
+  "Safety": 8,
+  "Latency": 14,
+  "Evaluation validity": 16,
+  "Cost": 30,
+  "Security": 12,
+  "Observability": 3,
+  "Reliability": 13,
+  "Memory integrity": 5,
+  "Privacy": 5
+ },
+ "eligible_by_year": {
+  "2023": 11,
+  "2024": 22,
+  "2025": 51,
+  "2026": 26
+ },
+ "layer_mix_vs_core": {
+  "keys": [
+   "Governance",
+   "Evaluation",
+   "Memory",
+   "Tools",
+   "Planning",
+   "Knowledge",
+   "Orchestration",
+   "Infrastructure",
+   "Execution",
+   "Observability",
+   "Interaction"
+  ],
+  "base": [
+   88,
+   47,
+   31,
+   30,
+   26,
+   23,
+   22,
+   17,
+   11,
+   9,
+   0
+  ],
+  "new": [
+   12,
+   22,
+   10,
+   8,
+   2,
+   3,
+   23,
+   10,
+   4,
+   4,
+   8
+  ],
+  "chi2": 59.57,
+  "dof": 10,
+  "p": 4.378020619651244e-09,
+  "cramers_v": 0.381,
+  "holm_significant": {
+   "Governance": 0.0018,
+   "Orchestration": 0.0011,
+   "Interaction": 0.0002
+  },
+  "share_pct": {
+   "Governance": [
+    28.9,
+    11.3
+   ],
+   "Evaluation": [
+    15.5,
+    20.8
+   ],
+   "Memory": [
+    10.2,
+    9.4
+   ],
+   "Tools": [
+    9.9,
+    7.5
+   ],
+   "Planning": [
+    8.6,
+    1.9
+   ],
+   "Knowledge": [
+    7.6,
+    2.8
+   ],
+   "Orchestration": [
+    7.2,
+    21.7
+   ],
+   "Infrastructure": [
+    5.6,
+    9.4
+   ],
+   "Execution": [
+    3.6,
+    3.8
+   ],
+   "Observability": [
+    3.0,
+    3.8
+   ],
+   "Interaction": [
+    0.0,
+    7.5
+   ]
+  },
+  "core": [
+   88,
+   47,
+   31,
+   30,
+   26,
+   23,
+   22,
+   17,
+   11,
+   9,
+   0
+  ]
+ },
+ "layer_mix_vs_below_floor": {
+  "keys": [
+   "Planning",
+   "Orchestration",
+   "Execution",
+   "Knowledge",
+   "Memory",
+   "Governance",
+   "Observability",
+   "Evaluation",
+   "Infrastructure",
+   "Tools",
+   "Interaction"
+  ],
+  "base": [
+   61,
+   312,
+   106,
+   69,
+   312,
+   479,
+   144,
+   394,
+   147,
+   131,
+   36
+  ],
+  "new": [
+   2,
+   23,
+   4,
+   3,
+   10,
+   12,
+   4,
+   22,
+   10,
+   8,
+   8
+  ],
+  "chi2": 32.91,
+  "dof": 10,
+  "p": 0.0002816342709163104,
+  "cramers_v": 0.12,
+  "holm_significant": {
+   "Interaction": 0.0077
+  },
+  "share_pct": {
+   "Planning": [
+    2.8,
+    1.9
+   ],
+   "Orchestration": [
+    14.2,
+    21.7
+   ],
+   "Execution": [
+    4.8,
+    3.8
+   ],
+   "Knowledge": [
+    3.1,
+    2.8
+   ],
+   "Memory": [
+    14.2,
+    9.4
+   ],
+   "Governance": [
+    21.9,
+    11.3
+   ],
+   "Observability": [
+    6.6,
+    3.8
+   ],
+   "Evaluation": [
+    18.0,
+    20.8
+   ],
+   "Infrastructure": [
+    6.7,
+    9.4
+   ],
+   "Tools": [
+    6.0,
+    7.5
+   ],
+   "Interaction": [
+    1.6,
+    7.5
+   ]
+  },
+  "without_interaction": {
+   "chi2": 14.98,
+   "dof": 9,
+   "p": 0.09160527368613734
+  }
+ },
+ "core_pooled_with_new": {
+  "Governance": {
+   "core_pct": 28.9,
+   "pooled_pct": 24.4,
+   "core_rank": 1,
+   "pooled_rank": 1
+  },
+  "Evaluation": {
+   "core_pct": 15.5,
+   "pooled_pct": 16.8,
+   "core_rank": 2,
+   "pooled_rank": 2
+  },
+  "Memory": {
+   "core_pct": 10.2,
+   "pooled_pct": 10.0,
+   "core_rank": 3,
+   "pooled_rank": 4
+  },
+  "Tools": {
+   "core_pct": 9.9,
+   "pooled_pct": 9.3,
+   "core_rank": 4,
+   "pooled_rank": 5
+  },
+  "Planning": {
+   "core_pct": 8.6,
+   "pooled_pct": 6.8,
+   "core_rank": 5,
+   "pooled_rank": 6
+  },
+  "Knowledge": {
+   "core_pct": 7.6,
+   "pooled_pct": 6.3,
+   "core_rank": 6,
+   "pooled_rank": 8
+  },
+  "Orchestration": {
+   "core_pct": 7.2,
+   "pooled_pct": 11.0,
+   "core_rank": 7,
+   "pooled_rank": 3
+  },
+  "Infrastructure": {
+   "core_pct": 5.6,
+   "pooled_pct": 6.6,
+   "core_rank": 8,
+   "pooled_rank": 7
+  },
+  "Execution": {
+   "core_pct": 3.6,
+   "pooled_pct": 3.7,
+   "core_rank": 9,
+   "pooled_rank": 9
+  },
+  "Observability": {
+   "core_pct": 3.0,
+   "pooled_pct": 3.2,
+   "core_rank": 10,
+   "pooled_rank": 10
+  },
+  "Interaction": {
+   "core_pct": 0.0,
+   "pooled_pct": 2.0,
+   "core_rank": 11,
+   "pooled_rank": 11
+  }
+ },
+ "citation_route_titles": [
+  "Self-Collaboration Code Generation via ChatGPT",
+  "CogAgent: A Visual Language Model for GUI Agents",
+  "Mind2Web: Towards a Generalist Agent for the Web",
+  "Language Models can Solve Computer Tasks"
+ ],
+ "sentence": "Of the 597 records that the revised search added above the floor, 110 (18%) are eligible on title and abstract (106 by the production-property route, 4 by the citation route); the most common exclusions are capability-only studies (175) and domain-specific studies (110). The layer mix of the 106 property-route records differs from the cited core (chi-square 59.6, p < 0.001, V 0.38; Holm-significant: governance, orchestration, interaction), but against the eligible below-floor records, which were coded the same way from abstracts, only interaction differs after Holm correction (overall chi-square 32.9, p < 0.001, V 0.12); with interaction left out the two do not differ (chi-square 15.0, p = 0.09). Apart from interaction, which has a search block of its own only in the revised strings, the new records therefore resemble other recent eligible work. Added to the core, they would lower the governance share from 29% to 24% (it stays the largest layer) and move orchestration from rank 7 (7%) to rank 3 (11%). These records would go to full-text assessment in a further update; they are not added to the review pool. A blind re-screen of a stratified sample of 150 of these records by Claude Haiku (the screen itself was by Claude Sonnet) agrees on 91% of decisions (kappa 0.71 [0.56, 0.84], AC1 0.86; 31 against 31 inclusions), in line with the 0.66 of the Haiku re-screen of the main pool. Of the 26 reference-set studies among these records, the screen includes 10 and excludes 14 as capability-only, a criterion the reference-set judge did not apply; on the criteria both share it includes 10 of 12. ",
+ "recheck": {
+  "n": 150,
+  "agree": 0.907,
+  "kappa": 0.715,
+  "ci": [
+   0.561,
+   0.845
+  ],
+  "ac1": 0.861,
+  "first_includes": 31,
+  "second_includes": 31,
+  "layer_agree_on_joint_includes": [
+   20,
+   24
+  ]
+ },
+ "sensitivity_vs_reference_set": {
+  "n": 26,
+  "included": 10,
+  "excluded_reasons": {
+   "EC5": 14,
+   "EC2": 1,
+   "EC1": 1
+  }
+ }
+}

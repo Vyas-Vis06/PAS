@@ -1,0 +1,12 @@
+system	units	gov_units	unassignable_units	bv_total	bv_adjacent	bv_structural	low_conf_units	layers_present(of 11)	layers_absent	I1	I2	I3	I4	I5	I6	I7	gov_pre_tool_hook	gov_decision_recorded	gov_separable_unit	gov_note
+LangGraph	13	1	1	5	0	5	4	8	KNOW,TOOL,EVAL	P	P	P	P	M	P	P	partial	no	no	only interrupt(); no guardrail feature on pages read
+AutoGen	14	1	1	3	0	3	10	7	INT,KNOW,EXEC,EVAL	P	P	P	P	P	P	A	partial	no	unclear	intervention handler in navigation only
+MS Agent Framework	14	7	1	6	1	5	3	5	INT,KNOW,TOOL,EXEC,EVAL,OBS	M	M	M	P	P	M	A	yes	partial	yes	middleware, termination, Agent Hooks, approval mode
+CrewAI	14	3	1	0	0	0	3	9	INT,INFRA	A	P	M	P	P	P	A	no	no	partial	task-output guardrail and human review after output; no pre-tool hook documented
+OpenAI Agents SDK	14	3	0	2	1	1	4	10	KNOW	M	M	M	P	P	M	A	yes	yes	yes	guardrail spans traced; input/output guardrails limited to first/last agent; handoffs and hosted tools bypass tool guardrails
+Google ADK	25	7	2	5	1	4	4	10	EXEC	M	M	M	P	P	M	A	yes	not_stated	partial	Before Tool Callback and plugins separable; in-tool guardrails live inside tool code
+Bedrock AgentCore	13	2	0	5	0	5	1	7	INT,KNOW,ORCH,EXEC	M	M	M	P	M	M	P	yes	yes	yes	Policy at Gateway outside agent code; decisions in CloudWatch
+Semantic Kernel	12	2	2	2	0	2	3	7	INT,KNOW,EXEC,EVAL	P	M	P	P	P	M	A	yes	not_stated	yes	filters; skipping next() blocks
+LlamaIndex agents	11	1	1	3	1	2	4	9	KNOW,EXEC	P	M	P	P	P	P	A	partial	no	no	HITL event inside a tool, app decides
+OpenHands	12	2	1	3	0	3	2	7	INT,KNOW,EVAL,OBS	M	M	P	M	A	M	A	yes	not_stated	yes	analyzer + confirmation policy; execute_tool bypasses both
+Dify	12	2	1	3	0	3	3	9	EXEC,EVAL	M	M	M	P	P	P	A	no	no	no	Human Input node only; moderation not on pages read

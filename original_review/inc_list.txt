@@ -1,0 +1,217 @@
+R009 GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning
+R012 Encouraging Divergent Thinking in Large Language Models through Multi-Agent Deba
+R014 AFlow: Automating Agentic Workflow Generation
+R016 Reasoning with Language Model is Planning with World Model
+R018 PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and 
+R023 ToolChain*: Efficient Action Space Navigation in Large Language Models with A* S
+R033 AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases
+R041 HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face
+R042 Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web
+R043 On the Planning Abilities of Large Language Models - A Critical Investigation
+R045 WebArena: A Realistic Web Environment for Building Autonomous Agents
+R046 PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Plann
+R049 Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-
+R051 SagaLLM: Context Management, Validation, and Transaction Guarantees for Multi-Ag
+R055 Scaling Long-Horizon LLM Agent via Context-Folding
+R062 AgentVigil: Generic Black-Box Red-teaming for Indirect Prompt Injection against 
+R068 MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in
+R077 In Prospect and Retrospect: Reflective Memory Management for Long-term Personali
+R092 Reflexion: language agents with verbal reinforcement learning
+R093 Evaluating Very Long-Term Conversational Memory of LLM Agents
+R094 Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in
+R099 HiAgent: Hierarchical Working Memory Management for Solving Long-Horizon Agent T
+R101 A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts
+R103 SCM: Enhancing Large Language Model with Self-Controlled Memory Framework
+R104 AIOS: LLM Agent Operating System
+R105 Zep: A Temporal Knowledge Graph Architecture for Agent Memory
+R107 Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory
+R108 A-MEM: Agentic Memory for LLM Agents
+R110 Unveiling Privacy Risks in LLM Agent Memory
+R112 Memento: Fine-tuning LLM Agents without Fine-tuning LLMs
+R113 MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+R114 Hierarchical Memory for High-Efficiency Long-Term Reasoning in LLM Agents
+R118 Memory Injection Attacks on LLM Agents via Query-Only Interaction
+R119 Memory Poisoning Attack and Defense on Memory Based LLM-Agents
+R120 Zombie Agents: Persistent Control of Self-Evolving LLM Agents via Self-Reinforci
+R122 Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks
+R123 Memory OS of AI Agent
+R125 How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Follo
+R126 Agentic Context Engineering: Evolving Contexts for Self-Improving Language Model
+R128 Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories 
+R129 AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications
+R131 AgentSafe: Safeguarding Large Language Model-based Multi-agent Systems via Hiera
+R132 AppAgentX: Evolving GUI Agents as Proficient Smartphone Users
+R133 MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retriev
+R137 Mem-Gallery: Benchmarking Multimodal Long-Term Conversational Memory for MLLM Ag
+R138 MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agent
+R141 Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Dri
+R143 A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory
+R144 Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
+R145 Magentic-UI: Towards Human-in-the-loop Agentic Systems
+R147 The OpenHands Software Agent SDK: A Composable and Extensible Foundation for Pro
+R151 Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for 
+R154 SimpleMem: Efficient Lifelong Memory for LLM Agents
+R155 Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory
+R156 HaluMem: Evaluating Hallucinations in Memory Systems of Agents
+R157 Memp: Exploring Agent Procedural Memory
+R158 MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agen
+R159 Collaborative Memory: Multi-User Memory Sharing in LLM Agents with Dynamic Acces
+R169 Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Inte
+R178 SGLang: Efficient Execution of Structured Language Model Programs
+R181 AgentAuditor: Human-Level Safety and Security Evaluation for LLM Agents
+R189 KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Mult
+R202 AgentNet: Decentralized Evolutionary Coordination for LLM-based Multi-Agent Syst
+R221 SkillRet: A Large-Scale Benchmark for Skill Retrieval in LLM Agents
+R222 Skill Retrieval Augmentation for Agentic AI
+R223 Graph of Skills: Dependency-Aware Structural Retrieval for Massive Agent Skills
+R224 Distilling LLM Agent into Small Models with Retrieval and Code Tools
+R232 ExpeL: LLM Agents Are Experiential Learners
+R234 Agent-SafetyBench: Evaluating the Safety of LLM Agents
+R235 AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
+R243 MCP-RADAR: A Multi-Dimensional Benchmark for Evaluating Tool Use Capabilities in
+R247 MCPToolBench++: A Large Scale AI Agent Model Context Protocol MCP Tool Use Bench
+R253 ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration
+R254 LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?
+R257 Towards Verifiably Safe Tool Use for LLM Agents
+R261 MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers
+R264 The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summariza
+R267 MCP safety audit: LLMs with the model context protocol allow major security expl
+R270 MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via 
+R271 Acting Less is Reasoning More! Teaching Model to Act Efficiently
+R273 MCP-Universe: Benchmarking Large Language Models with Real-World Model Context P
+R275 Evaluating Agent-Based Program Repair at Google
+R280 PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Wor
+R286 Where LLM Agents Fail and How They can Learn From Failures
+R287 MCPWorld: A Unified Benchmarking Testbed for API, GUI, and Hybrid Computer Use A
+R292 MCP-Zero: Active Tool Discovery for Autonomous LLM Agents
+R293 MPMA: Preference Manipulation Attack Against Model Context Protocol
+R294 ScaleMCP: Dynamic and Auto-Synchronizing Model Context Protocol Tools for LLM Ag
+R299 MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers
+R301 MCPSecBench: A Systematic Security Benchmark and Playground for Testing Model Co
+R302 Retrieval Models Aren't Tool-Savvy: Benchmarking Tool Retrieval for Large Langua
+R303 The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evalu
+R305 MCPEval: Automatic MCP-based Deep Evaluation for AI Agent Models
+R307 SMART: Self-Aware Agent for Tool Overuse Mitigation
+R308 Privacy in Action: Towards Realistic Privacy Mitigation and Evaluation for LLM-P
+R316 Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Acce
+R317 TRAJECT-Bench:A Trajectory-Aware Benchmark for Evaluating Agentic Tool Use
+R319 AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribu
+R320 ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Ste
+R323 IPIGuard: A Novel Tool Dependency Graph-Based Defense Against Indirect Prompt In
+R325 Prompt Injection Attack to Tool Selection in LLM Agents
+R327 InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Lan
+R329 EASYTOOL: Enhancing LLM-based Agents with Concise Tool Instruction
+R330 RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Larg
+R336 MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation w
+R337 CHESS: Contextual Harnessing for Efficient SQL Synthesis
+R342 MetaGPT: Meta Programming for Multi-Agent Collaborative Framework
+R347 ChatDev: Communicative Agents for Software Development
+R352 AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behavi
+R353 Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Sys
+R354 On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents
+R366 Multi-agent Architecture Search via Agentic Supernet
+R368 LlamaFirewall: An open source guardrail system for building secure AI agents
+R369 Continuum: Efficient and Robust Multi-Turn LLM Agent Scheduling with KV Cache Ti
+R374 EvoFlow: Evolving Diverse Agentic Workflows On The Fly
+R377 Claw-Eval: Towards Trustworthy Evaluation of Autonomous Agents
+R382 Harness-Bench: Measuring Harness Effects across Models in Realistic Agent Workfl
+R393 Multi-Agent Systems Execute Arbitrary Malicious Code
+R398 AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?
+R399 MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent
+R407 Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation
+R410 TRAIL: Trace Reasoning and Agentic Issue Localization
+R413 Interactive Debugging and Steering of Multi-Agent AI Systems
+R416 The Cost of Dynamic Reasoning: Demystifying AI Agents and Test-Time Scaling from
+R417 GUARDIAN: Safeguarding LLM Multi-Agent Collaborations with Temporal Graph Modeli
+R418 AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clo
+R422 KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflow
+R423 Multi-Agent Collaboration via Evolving Orchestration
+R431 AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance
+R432 Latent Collaboration in Multi-Agent Systems
+R435 OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Sa
+R462 Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
+R464 R-Judge: Benchmarking Safety Risk Awareness for LLM Agents
+R469 AgentBench: Evaluating LLMs as Agents
+R471 AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents
+R475 The BrowserGym Ecosystem for Web Agent Research
+R476 AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents
+R477 AgentDojo: A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents
+R478 BadAgent: Inserting and Activating Backdoor Attacks in LLM Agents
+R480 OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer En
+R482 Scaling Test-time Compute for LLM Agents
+R490 FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction
+R492 Towards a Science of Scaling Agent Systems
+R493 SAGA: A Security Architecture for Governing AI Agentic Systems
+R494 ACON: Optimizing Context Compression for Long-horizon LLM Agents
+R505 AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents
+R514 AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection
+R515 SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents
+R518 Mind the Sim2Real Gap in User Simulation for Agentic Tasks
+R519 Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users i
+R522 Meta SecAlign: A Secure Foundation LLM Against Prompt Injection Attacks
+R525 Rethinking the Evaluation of Harness Evolution for Agents
+R532 BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Resear
+R534 OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents
+R535 SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents
+R536 UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench
+R537 SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evalua
+R539 REAL: Benchmarking Autonomous Agents on Deterministic Simulations of Real Websit
+R540 AgentRewardBench: Evaluating Automatic Evaluations of Web Agent Trajectories
+R545 AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents
+R546 SafeArena: Evaluating the Safety of Autonomous Web Agents
+R549 Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents
+R551 Stop Overvaluing Multi-Agent Debate -- We Must Rethink Evaluation and Embrace Mo
+R553 TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+R555 RedCode: Risky Code Execution and Generation Benchmark for Code Agents
+R558 Agent-as-a-Judge: Evaluate Agents with Agents
+R560 Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale
+R564 VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks
+R570 ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate
+R575 Executable Code Actions Elicit Better LLM Agents
+R580 Commercial LLM Agents Are Already Vulnerable to Simple Yet Dangerous Attacks
+R583 Which Agent Causes Task Failures and When? On Automated Failure Attribution of L
+R584 AgentRx: Diagnosing AI Agent Failures from Execution Trajectories
+R586 AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against 
+R588 JudgeBench: A Benchmark for Evaluating LLM-based Judges
+R589 G-Designer: Architecting Multi-agent Communication Topologies via Graph Neural N
+R608 The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Inje
+R610 Ignore Previous Prompt: Attack Techniques For Language Models
+R612 SpecRover: Code Intent Extraction via LLMs
+R614 Exploring LLM-Based Agents for Root Cause Analysis
+R616 Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplific
+R623 AgentScope: A Flexible yet Robust Multi-Agent Platform
+R626 Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM
+R651 Defending Against Prompt Injection with DataFilter
+R652 Advancing Mobile GUI Agents: A Verifier-Driven Approach to Practical Deployment
+R656 CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Inter
+R658 VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation
+R659 Measuring Agents in Production
+R662 AgentLeak: A Full-Stack Benchmark for Privacy Leakage in Multi-Agent LLM Systems
+R672 EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon
+R673 Agentic Misalignment: How LLMs Could Be Insider Threats
+R678 Defeating Prompt Injections by Design
+R681 ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases
+R687 Autellix: An Efficient Serving Engine for LLM Agents as General Programs
+R689 Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems
+R693 AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks
+R694 Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Expo
+R696 Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scal
+R697 ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning
+R698 G-Safeguard: A Topology-Guided Security Lens and Treatment on LLM-based Multi-ag
+R699 PromptArmor: Simple yet Effective Prompt Injection Defenses
+R701 Manipulating Multimodal Agents via Cross-Modal Prompt Injection
+R702 MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents
+R704 ACE: A Security Architecture for LLM-Integrated App Systems
+R706 Design Patterns for Securing LLM Agents against Prompt Injections
+R707 RTBAS: Defending LLM Agents Against Prompt Injection and Privacy Leakage
+R708 DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks
+R710 Progent: Securing AI Agents with Privilege Control
+R711 DRIFT: Dynamic Rule-Based Defense with Injection Isolation for Securing LLM Agen
+R712 WebInject: Prompt Injection Attack to Web Agents
+R713 Prompt Flow Integrity to Prevent Privilege Escalation in LLM Agents
+R714 Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks
+R716 BlindGuard: Safeguarding LLM-based Multi-Agent Systems under Unknown Attacks
+R717 Supply-Chain Poisoning Attacks Against LLM Coding Agent Skill Ecosystems
+R719 Agents Under Siege: Breaking Pragmatic Multi-Agent LLM Systems with Optimized Pr
+R720 Red-Teaming LLM Multi-Agent Systems via Communication Attacks
+R722 Evil Geniuses: Delving into the Safety of LLM-based Agents

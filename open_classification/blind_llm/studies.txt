@@ -1,0 +1,1196 @@
+### B001
+Title: Towards a science of scaling agent systems
+Abstract: [removed]
+
+### B002
+Title: AppAgentX: Evolving GUI agents as proficient smartphone users
+Abstract: [removed]
+
+### B003
+Title: AgentVigil: Generic black-box red-teaming for indirect prompt injection against LLM agents
+Abstract: [removed]
+
+### B004
+Title: Large language monkeys: Scaling inference compute with repeated sampling
+Abstract: [removed]
+
+### B005
+Title: Zep: A temporal knowledge graph architecture for agent memory
+Abstract: [removed]
+
+### B006
+Title: Evaluating very long-term conversational memory of LLM agents
+Abstract: [removed]
+
+### B007
+Title: OS-Harm: A benchmark for measuring safety of computer use agents
+Abstract: [removed]
+
+### B008
+Title: AndroidWorld: A dynamic benchmarking environment for autonomous agents
+Abstract: [removed]
+
+### B009
+Title: Agent-SafetyBench: Evaluating the safety of LLM agents
+Abstract: [removed]
+
+### B010
+Title: Leveraging passage retrieval with generative models for open domain question answering
+Abstract: [removed]
+
+### B011
+Title: AGrail: A lifelong agent guardrail with effective and adaptive safety detection
+Abstract: [removed]
+
+### B012
+Title: SafeArena: Evaluating the safety of autonomous web agents
+Abstract: [removed]
+
+### B013
+Title: Evil Geniuses: Delving into the safety of LLM-based agents
+Abstract: [removed]
+
+### B014
+Title: Graph of thoughts: Solving elaborate problems with large language models
+Abstract: [removed]
+
+### B015
+Title: API-Bank: A comprehensive benchmark for tool-augmented LLMs
+Abstract: [removed]
+
+### B016
+Title: Prompt Infection: LLM-to-LLM prompt injection within multi-agent systems
+Abstract: [removed]
+
+### B017
+Title: Exploring LLM-based agents for root cause analysis
+Abstract: [removed]
+
+### B018
+Title: Think-in-memory: Recalling and post-thinking enable LLMs with long-term memory
+Abstract: [removed]
+
+### B019
+Title: SAGA: A security architecture for governing AI agentic systems
+Abstract: [removed]
+
+### B020
+Title: AutoMix: Automatically mixing language models
+Abstract: [removed]
+
+### B021
+Title: Watch out for your agents! Investigating backdoor threats to LLM-based agents
+Abstract: [removed]
+
+### B022
+Title: A-MEM: Agentic memory for LLM agents
+Abstract: [removed]
+
+### B023
+Title: Efficient memory management for large language model serving with PagedAttention
+Abstract: [removed]
+
+### B024
+Title: Where LLM agents fail and how they can learn from failures
+Abstract: [removed]
+
+### B025
+Title: Agents Under Siege: Breaking pragmatic multi-agent LLM systems with optimized prompt attacks
+Abstract: [removed]
+
+### B026
+Title: ScaleMCP: Dynamic and auto-synchronizing Model Context Protocol tools for LLM agents
+Abstract: [removed]
+
+### B027
+Title: Mem-Gallery: Benchmarking multimodal long-term conversational memory for MLLM agents
+Abstract: [removed]
+
+### B028
+Title: Toolformer: Language models can teach themselves to use tools
+Abstract: [removed]
+
+### B029
+Title: CogAgent: A visual language model for GUI agents
+Abstract: [removed]
+
+### B030
+Title: S-LoRA: Serving thousands of concurrent LoRA adapters
+Abstract: [removed]
+
+### B031
+Title: Let's verify step by step
+Abstract: [removed]
+
+### B032
+Title: AutoCodeRover: Autonomous program improvement
+Abstract: [removed]
+
+### B033
+Title: AgentDojo: A dynamic environment to evaluate prompt injection attacks and defenses for LLM agents
+Abstract: [removed]
+
+### B034
+Title: MELON: Provable defense against indirect prompt injection attacks in AI agents
+Abstract: [removed]
+
+### B035
+Title: DataSentinel: A game-theoretic detection of prompt injection attacks
+Abstract: [removed]
+
+### B036
+Title: Reflexion: Language agents with verbal reinforcement learning
+Abstract: [removed]
+
+### B037
+Title: SWE-Pruner: Self-adaptive context pruning for coding agents
+Abstract: [removed]
+
+### B038
+Title: BadAgent: Inserting and activating backdoor attacks in LLM agents
+Abstract: [removed]
+
+### B039
+Title: DistServe: Disaggregating prefill and decoding for goodput-optimized large language model serving
+Abstract: [removed]
+
+### B040
+Title: MemBench: Towards more comprehensive evaluation on the memory of LLM-based agents
+Abstract: [removed]
+
+### B041
+Title: ImpossibleBench: Measuring LLMs' propensity of exploiting test cases
+Abstract: [removed]
+
+### B042
+Title: Hierarchical memory for high-efficiency long-term reasoning in LLM agents
+Abstract: [removed]
+
+### B043
+Title: How Memory Management Impacts LLM Agents: An empirical study of experience-following behavior
+Abstract: [removed]
+
+### B044
+Title: AgentDropout: Dynamic agent elimination for token-efficient and high-performance LLM-based multi-agent collaboration
+Abstract: [removed]
+
+### B045
+Title: Chameleon: Plug-and-play compositional reasoning with large language models
+Abstract: [removed]
+
+### B046
+Title: Skill-Inject: Measuring agent vulnerability to skill file attacks
+Abstract: [removed]
+
+### B047
+Title: ACE: A security architecture for LLM-integrated app systems
+Abstract: [removed]
+
+### B048
+Title: PoisonedRAG: Knowledge corruption attacks to retrieval-augmented generation of large language models
+Abstract: [removed]
+
+### B049
+Title: Acting less is reasoning more! Teaching model to act efficiently
+Abstract: [removed]
+
+### B050
+Title: SWE-rebench: An automated pipeline for task collection and decontaminated evaluation of software engineering agents
+Abstract: [removed]
+
+### B051
+Title: DRIFT: Dynamic rule-based defense with injection isolation for securing LLM agents
+Abstract: [removed]
+
+### B052
+Title: A human-inspired reading agent with gist memory of very long contexts
+Abstract: [removed]
+
+### B053
+Title: Autellix: An efficient serving engine for LLM agents as general programs
+Abstract: [removed]
+
+### B054
+Title: HiAgent: Hierarchical working memory management for solving long-horizon agent tasks with large language model
+Abstract: [removed]
+
+### B055
+Title: Mind the Sim2Real gap in user simulation for agentic tasks
+Abstract: [removed]
+
+### B056
+Title: Stop overvaluing multi-agent debate -- we must rethink evaluation and embrace model heterogeneity
+Abstract: [removed]
+
+### B057
+Title: Advancing Mobile GUI Agents: A verifier-driven approach to practical deployment
+Abstract: [removed]
+
+### B058
+Title: CONSENSAGENT: Towards efficient and effective consensus in multi-agent LLM interactions through sycophancy mitigation
+Abstract: [removed]
+
+### B059
+Title: Distilling LLM agent into small models with retrieval and code tools
+Abstract: [removed]
+
+### B060
+Title: Scaling LLM test-time compute optimally can be more effective than scaling parameters for reasoning
+Abstract: [removed]
+
+### B061
+Title: ToolLLM: Facilitating large language models to master 16000+ real-world APIs
+Abstract: [removed]
+
+### B062
+Title: MCPToolBench++: A large scale AI agent Model Context Protocol MCP tool use benchmark
+Abstract: [removed]
+
+### B063
+Title: Dense passage retrieval for open-domain question answering
+Abstract: [removed]
+
+### B064
+Title: Evo-Memory: Benchmarking LLM agent test-time learning with self-evolving memory
+Abstract: [removed]
+
+### B065
+Title: Agentic Memory: Learning unified long-term and short-term memory management for large language model agents
+Abstract: [removed]
+
+### B066
+Title: IPIGuard: A novel tool dependency graph-based defense against indirect prompt injection in LLM agents
+Abstract: [removed]
+
+### B067
+Title: Buffer of thoughts: Thought-augmented reasoning with large language models
+Abstract: [removed]
+
+### B068
+Title: Evaluating agent-based program repair at Google
+Abstract: [removed]
+
+### B069
+Title: GPTQ: Accurate post-training quantization for generative pre-trained transformers
+Abstract: [removed]
+
+### B070
+Title: REAL: Benchmarking autonomous agents on deterministic simulations of real websites
+Abstract: [removed]
+
+### B071
+Title: MemoryBank: Enhancing large language models with long-term memory
+Abstract: [removed]
+
+### B072
+Title: AgentHarm: A benchmark for measuring harmfulness of LLM agents
+Abstract: [removed]
+
+### B073
+Title: AMA-Bench: Evaluating long-horizon memory for agentic applications
+Abstract: [removed]
+
+### B074
+Title: AgentSpec: Customizable runtime enforcement for safe and reliable LLM agents
+Abstract: [removed]
+
+### B075
+Title: Improving language models by retrieving from trillions of tokens
+Abstract: [removed]
+
+### B076
+Title: Which agent causes task failures and when? On automated failure attribution of LLM multi-agent systems
+Abstract: [removed]
+
+### B077
+Title: SWE-bench: Can language models resolve real-world GitHub issues?
+Abstract: [removed]
+
+### B078
+Title: Tree of thoughts: Deliberate problem solving with large language models
+Abstract: [removed]
+
+### B079
+Title: Multi-agent systems execute arbitrary malicious code
+Abstract: [removed]
+
+### B080
+Title: Vending-Bench: A benchmark for long-term coherence of autonomous agents
+Abstract: [removed]
+
+### B081
+Title: ReliabilityBench: Evaluating LLM agent reliability under production-like stress conditions
+Abstract: [removed]
+
+### B082
+Title: KVFlow: Efficient prefix caching for accelerating LLM-based multi-agent workflows
+Abstract: [removed]
+
+### B083
+Title: BlindGuard: Safeguarding LLM-based multi-agent systems under unknown attacks
+Abstract: [removed]
+
+### B084
+Title: Taming throughput-latency tradeoff in LLM inference with Sarathi-Serve
+Abstract: [removed]
+
+### B085
+Title: Memory poisoning attack and defense on memory based LLM-agents
+Abstract: [removed]
+
+### B086
+Title: The Cost of Dynamic Reasoning: Demystifying AI agents and test-time scaling from an AI infrastructure perspective
+Abstract: [removed]
+
+### B087
+Title: AutoGen: Enabling next-gen LLM applications via multi-agent conversation
+Abstract: [removed]
+
+### B088
+Title: Plan-and-solve prompting: Improving zero-shot chain-of-thought reasoning by large language models
+Abstract: [removed]
+
+### B089
+Title: Adaptive-RAG: Learning to adapt retrieval-augmented large language models through question complexity
+Abstract: [removed]
+
+### B090
+Title: Identifying the risks of LM agents with an LM-emulated sandbox
+Abstract: [removed]
+
+### B091
+Title: AgentDAM: Privacy leakage evaluation for autonomous web agents
+Abstract: [removed]
+
+### B092
+Title: The Berkeley Function Calling Leaderboard (BFCL): From tool use to agentic evaluation of large language models
+Abstract: [removed]
+
+### B093
+Title: Rethinking the evaluation of harness evolution for agents
+Abstract: [removed]
+
+### B094
+Title: MCPEval: Automatic MCP-based deep evaluation for AI agent models
+Abstract: [removed]
+
+### B095
+Title: AutoDefense: Multi-agent LLM defense against jailbreak attacks
+Abstract: [removed]
+
+### B096
+Title: The Complexity Trap: Simple observation masking is as efficient as LLM summarization for agent context management
+Abstract: [removed]
+
+### B097
+Title: MTEB: Massive text embedding benchmark
+Abstract: [removed]
+
+### B098
+Title: SCM: Enhancing large language model with self-controlled memory framework
+Abstract: [removed]
+
+### B099
+Title: GUARDIAN: Safeguarding LLM multi-agent collaborations with temporal graph modeling
+Abstract: [removed]
+
+### B100
+Title: Prompt flow integrity to prevent privilege escalation in LLM agents
+Abstract: [removed]
+
+### B101
+Title: Remember Me, Refine Me: A dynamic procedural memory framework for experience-driven agent evolution
+Abstract: [removed]
+
+### B102
+Title: TheAgentCompany: Benchmarking LLM agents on consequential real world tasks
+Abstract: [removed]
+
+### B103
+Title: Holistic evaluation of language models
+Abstract: [removed]
+
+### B104
+Title: PromptArmor: Simple yet effective prompt injection defenses
+Abstract: [removed]
+
+### B105
+Title: Code generation with AlphaCodium: From prompt engineering to flow engineering
+Abstract: [removed]
+
+### B106
+Title: Agentic Misalignment: How LLMs could be insider threats
+Abstract: [removed]
+
+### B107
+Title: PlanBench: An extensible benchmark for evaluating large language models on planning and reasoning about change
+Abstract: [removed]
+
+### B108
+Title: Chain-of-thought prompting elicits reasoning in large language models
+Abstract: [removed]
+
+### B109
+Title: ReAct: Synergizing reasoning and acting in language models
+Abstract: [removed]
+
+### B110
+Title: BrowseComp-Plus: A more fair and transparent evaluation benchmark of deep-research agent
+Abstract: [removed]
+
+### B111
+Title: Unsupervised dense information retrieval with contrastive learning
+Abstract: [removed]
+
+### B112
+Title: MCP-Bench: Benchmarking tool-using LLM agents with complex real-world tasks via MCP servers
+Abstract: [removed]
+
+### B113
+Title: Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection
+Abstract: [removed]
+
+### B114
+Title: ChatDev: Communicative agents for software development
+Abstract: [removed]
+
+### B115
+Title: Executable code actions elicit better LLM agents
+Abstract: [removed]
+
+### B116
+Title: InjecAgent: Benchmarking indirect prompt injections in tool-integrated large language model agents
+Abstract: [removed]
+
+### B117
+Title: LLM+P: Empowering large language models with optimal planning proficiency
+Abstract: [removed]
+
+### B118
+Title: Large language models are zero-shot reasoners
+Abstract: [removed]
+
+### B119
+Title: EverMemOS: A self-organizing memory operating system for structured long-horizon reasoning
+Abstract: [removed]
+
+### B120
+Title: HippoRAG: Neurobiologically inspired long-term memory for large language models
+Abstract: [removed]
+
+### B121
+Title: Language agent tree search unifies reasoning, acting, and planning in language models
+Abstract: [removed]
+
+### B122
+Title: Universal and transferable adversarial attacks on aligned language models
+Abstract: [removed]
+
+### B123
+Title: The BrowserGym ecosystem for web agent research
+Abstract: [removed]
+
+### B124
+Title: Magentic-UI: Towards human-in-the-loop agentic systems
+Abstract: [removed]
+
+### B125
+Title: Zombie Agents: Persistent control of self-evolving LLM agents via self-reinforcing injections
+Abstract: [removed]
+
+### B126
+Title: Prompt injection attack to tool selection in LLM agents
+Abstract: [removed]
+
+### B127
+Title: TRAIL: Trace reasoning and agentic issue localization
+Abstract: [removed]
+
+### B128
+Title: Mixture-of-agents enhances large language model capabilities
+Abstract: [removed]
+
+### B129
+Title: MCP-Universe: Benchmarking large language models with real-world Model Context Protocol servers
+Abstract: [removed]
+
+### B130
+Title: Internet of Agents: Weaving a web of heterogeneous agents for collaborative intelligence
+Abstract: [removed]
+
+### B131
+Title: FrugalGPT: How to use large language models while reducing cost and improving performance
+Abstract: [removed]
+
+### B132
+Title: MCP Security Bench (MSB): Benchmarking attacks against Model Context Protocol in LLM agents
+Abstract: [removed]
+
+### B133
+Title: Fast inference from transformers via speculative decoding
+Abstract: [removed]
+
+### B134
+Title: RAGAS: Automated evaluation of retrieval augmented generation
+Abstract: [removed]
+
+### B135
+Title: G-Designer: Architecting multi-agent communication topologies via graph neural networks
+Abstract: [removed]
+
+### B136
+Title: MPMA: Preference manipulation attack against Model Context Protocol
+Abstract: [removed]
+
+### B137
+Title: Claw-Eval: Towards trustworthy evaluation of autonomous agents
+Abstract: [removed]
+
+### B138
+Title: Red-teaming LLM multi-agent systems via communication attacks
+Abstract: [removed]
+
+### B139
+Title: SWE-agent: Agent-computer interfaces enable automated software engineering
+Abstract: [removed]
+
+### B140
+Title: MemSkill: Learning and evolving memory skills for self-evolving agents
+Abstract: [removed]
+
+### B141
+Title: ColBERT: Efficient and effective passage search via contextualized late interaction over BERT
+Abstract: [removed]
+
+### B142
+Title: The OpenHands Software Agent SDK: A composable and extensible foundation for production agents
+Abstract: [removed]
+
+### B143
+Title: AIOpsLab: A holistic framework to evaluate AI agents for enabling autonomous clouds
+Abstract: [removed]
+
+### B144
+Title: CHESS: Contextual harnessing for efficient SQL synthesis
+Abstract: [removed]
+
+### B145
+Title: Reasoning with language model is planning with world model
+Abstract: [removed]
+
+### B146
+Title: Agent Skills in the Wild: An empirical study of security vulnerabilities at scale
+Abstract: [removed]
+
+### B147
+Title: VeriGuard: Enhancing LLM agent safety via verified code generation
+Abstract: [removed]
+
+### B148
+Title: The Task Shield: Enforcing task alignment to defend against indirect prompt injection in LLM agents
+Abstract: [removed]
+
+### B149
+Title: MEM1: Learning to synergize memory and reasoning for efficient long-horizon agents
+Abstract: [removed]
+
+### B150
+Title: Mooncake: A KVCache-centric disaggregated architecture for LLM serving
+Abstract: [removed]
+
+### B151
+Title: Measuring agents in production
+Abstract: [removed]
+
+### B152
+Title: AgentBench: Evaluating LLMs as agents
+Abstract: [removed]
+
+### B153
+Title: Memp: Exploring agent procedural memory
+Abstract: [removed]
+
+### B154
+Title: OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments
+Abstract: [removed]
+
+### B155
+Title: ToolChain*: Efficient action space navigation in large language models with A* search
+Abstract: [removed]
+
+### B156
+Title: Holistic Agent Leaderboard: The missing infrastructure for AI agent evaluation
+Abstract: [removed]
+
+### B157
+Title: MemoRAG: Boosting long context processing with global memory-enhanced retrieval augmentation
+Abstract: [removed]
+
+### B158
+Title: Collaborative Memory: Multi-user memory sharing in LLM agents with dynamic access control
+Abstract: [removed]
+
+### B159
+Title: STaR: Bootstrapping reasoning with reasoning
+Abstract: [removed]
+
+### B160
+Title: Agentic Context Engineering: Evolving contexts for self-improving language models
+Abstract: [removed]
+
+### B161
+Title: In Prospect and Retrospect: Reflective memory management for long-term personalized dialogue agents
+Abstract: [removed]
+
+### B162
+Title: MCP-Zero: Active tool discovery for autonomous LLM agents
+Abstract: [removed]
+
+### B163
+Title: AFlow: Automating agentic workflow generation
+Abstract: [removed]
+
+### B164
+Title: Commercial LLM agents are already vulnerable to simple yet dangerous attacks
+Abstract: [removed]
+
+### B165
+Title: JudgeBench: A benchmark for evaluating LLM-based judges
+Abstract: [removed]
+
+### B166
+Title: Least-to-most prompting enables complex reasoning in large language models
+Abstract: [removed]
+
+### B167
+Title: ReWOO: Decoupling reasoning from observations for efficient augmented language models
+Abstract: [removed]
+
+### B168
+Title: Agent-as-a-Judge: Evaluate agents with agents
+Abstract: [removed]
+
+### B169
+Title: R-Judge: Benchmarking safety risk awareness for LLM agents
+Abstract: [removed]
+
+### B170
+Title: Defeating prompt injections by design
+Abstract: [removed]
+
+### B171
+Title: Taming Various Privilege Escalation in LLM-Based Agent Systems: A mandatory access control framework
+Abstract: [removed]
+
+### B172
+Title: EvoFlow: Evolving diverse agentic workflows on the fly
+Abstract: [removed]
+
+### B173
+Title: AgenTracer: Who is inducing failure in the LLM agentic systems?
+Abstract: [removed]
+
+### B174
+Title: Continuum: Efficient and robust multi-turn LLM agent scheduling with KV cache time-to-live
+Abstract: [removed]
+
+### B175
+Title: ExpeL: LLM agents are experiential learners
+Abstract: [removed]
+
+### B176
+Title: Harness-Bench: Measuring harness effects across models in realistic agent workflows
+Abstract: [removed]
+
+### B177
+Title: An LLM compiler for parallel function calling
+Abstract: [removed]
+
+### B178
+Title: RCAgent: Cloud root cause analysis by autonomous agents with tool-augmented large language models
+Abstract: [removed]
+
+### B179
+Title: AWQ: Activation-aware weight quantization for LLM compression and acceleration
+Abstract: [removed]
+
+### B180
+Title: Meta SecAlign: A secure foundation LLM against prompt injection attacks
+Abstract: [removed]
+
+### B181
+Title: GAIA: A benchmark for general AI assistants
+Abstract: [removed]
+
+### B182
+Title: CAMEL: Communicative agents for 'mind' exploration of large language model society
+Abstract: [removed]
+
+### B183
+Title: Defending against prompt injection with DataFilter
+Abstract: [removed]
+
+### B184
+Title: Agent Security Bench (ASB): Formalizing and benchmarking attacks and defenses in LLM-based agents
+Abstract: [removed]
+
+### B185
+Title: Generative agents: Interactive simulacra of human behavior
+Abstract: [removed]
+
+### B186
+Title: AgentArmor: Enforcing program analysis on agent runtime trace to defend against prompt injection
+Abstract: [removed]
+
+### B187
+Title: Interactive debugging and steering of multi-agent AI systems
+Abstract: [removed]
+
+### B188
+Title: MCP safety audit: LLMs with the model context protocol allow major security exploits
+Abstract: [removed]
+
+### B189
+Title: RAPTOR: Recursive abstractive processing for tree-organized retrieval
+Abstract: [removed]
+
+### B190
+Title: SMART: Self-aware agent for tool overuse mitigation
+Abstract: [removed]
+
+### B191
+Title: MagicDec: Breaking the latency-throughput tradeoff for long context generation with speculative decoding
+Abstract: [removed]
+
+### B192
+Title: Self-discover: Large language models self-compose reasoning structures
+Abstract: [removed]
+
+### B193
+Title: Memento: Fine-tuning LLM agents without fine-tuning LLMs
+Abstract: [removed]
+
+### B194
+Title: LlamaFirewall: An open source guardrail system for building secure AI agents
+Abstract: [removed]
+
+### B195
+Title: Division-of-Thoughts: Harnessing hybrid language model synergy for efficient on-device agents
+Abstract: [removed]
+
+### B196
+Title: Self-refine: Iterative refinement with self-feedback
+Abstract: [removed]
+
+### B197
+Title: Atomix: Timely, transactional tool use for reliable agentic workflows
+Abstract: [removed]
+
+### B198
+Title: WebInject: Prompt injection attack to web agents
+Abstract: [removed]
+
+### B199
+Title: DIN-SQL: Decomposed in-context learning of text-to-SQL with self-correction
+Abstract: [removed]
+
+### B200
+Title: From local to global: A graph RAG approach to query-focused summarization
+Abstract: [removed]
+
+### B201
+Title: Graph of Skills: Dependency-aware structural retrieval for massive agent skills
+Abstract: [removed]
+
+### B202
+Title: SHADE-Arena: Evaluating sabotage and monitoring in LLM agents
+Abstract: [removed]
+
+### B203
+Title: Self-consistency improves chain of thought reasoning in language models
+Abstract: [removed]
+
+### B204
+Title: ToolOrchestra: Elevating intelligence via efficient model and tool orchestration
+Abstract: [removed]
+
+### B205
+Title: Multi-agent architecture search via agentic supernet
+Abstract: [removed]
+
+### B206
+Title: HaluMem: Evaluating hallucinations in memory systems of agents
+Abstract: [removed]
+
+### B207
+Title: REPLUG: Retrieval-augmented black-box language models
+Abstract: [removed]
+
+### B208
+Title: LiveMCPBench: Can agents navigate an ocean of MCP tools?
+Abstract: [removed]
+
+### B209
+Title: AgentPoison: Red-teaming LLM agents via poisoning memory or knowledge bases
+Abstract: [removed]
+
+### B210
+Title: KVCOMM: Online cross-context KV-cache communication for efficient LLM-based multi-agent systems
+Abstract: [removed]
+
+### B211
+Title: CRITIC: Large language models can self-correct with tool-interactive critiquing
+Abstract: [removed]
+
+### B212
+Title: Self-RAG: Learning to retrieve, generate, and critique through self-reflection
+Abstract: [removed]
+
+### B213
+Title: Lost in Simulation: LLM-simulated users are unreliable proxies for human users in agentic evaluations
+Abstract: [removed]
+
+### B214
+Title: aws-bench: An open-source benchmark for evaluating AI coding agents on real-world AWS tasks
+Abstract: [removed]
+
+### B215
+Title: UTBoost: Rigorous evaluation of coding agents on SWE-bench
+Abstract: [removed]
+
+### B216
+Title: Agent Smith: A single image can jailbreak one million multimodal LLM agents exponentially fast
+Abstract: [removed]
+
+### B217
+Title: MCPWorld: A unified benchmarking testbed for API, GUI, and hybrid computer use agents
+Abstract: [removed]
+
+### B218
+Title: Multi-agent collaboration via evolving orchestration
+Abstract: [removed]
+
+### B219
+Title: Scaling long-horizon LLM agent via context-folding
+Abstract: [removed]
+
+### B220
+Title: VisualWebArena: Evaluating multimodal agents on realistic visual web tasks
+Abstract: [removed]
+
+### B221
+Title: Memory OS of AI agent
+Abstract: [removed]
+
+### B222
+Title: τ -bench: A benchmark for tool-agent-user interaction in real-world domains
+Abstract: [removed]
+
+### B223
+Title: Windows Agent Arena: Evaluating multi-modal OS agents at scale
+Abstract: [removed]
+
+### B224
+Title: ChatEval: Towards better LLM-based evaluators through multi-agent debate
+Abstract: [removed]
+
+### B225
+Title: Ignore previous prompt: Attack techniques for language models
+Abstract: [removed]
+
+### B226
+Title: AttriGuard: Defeating indirect prompt injection in LLM agents via causal attribution of tool invocations
+Abstract: [removed]
+
+### B227
+Title: Mem0: Building production-ready AI agents with scalable long-term memory
+Abstract: [removed]
+
+### B228
+Title: FlashAttention: Fast and memory-efficient exact attention with IO-awareness
+Abstract: [removed]
+
+### B229
+Title: Adaptive attacks break defenses against indirect prompt injection attacks on LLM agents
+Abstract: [removed]
+
+### B230
+Title: On the planning abilities of large language models - A critical investigation
+Abstract: [removed]
+
+### B231
+Title: Memory injection attacks on LLM agents via query-only interaction
+Abstract: [removed]
+
+### B232
+Title: REALM: Retrieval-augmented language model pre-training
+Abstract: [removed]
+
+### B233
+Title: Breaking Agents: Compromising autonomous LLM agents through malfunction amplification
+Abstract: [removed]
+
+### B234
+Title: M3-Embedding: Multi-linguality, multi-functionality, multi-granularity text embeddings through self-knowledge distillation
+Abstract: [removed]
+
+### B235
+Title: Evaluating memory in LLM agents via incremental multi-turn interactions
+Abstract: [removed]
+
+### B236
+Title: Active retrieval augmented generation
+Abstract: [removed]
+
+### B237
+Title: MCPSecBench: A systematic security benchmark and playground for testing Model Context protocols
+Abstract: [removed]
+
+### B238
+Title: AgentBoard: An analytical evaluation board of multi-turn LLM agents
+Abstract: [removed]
+
+### B239
+Title: A-MemGuard: A proactive defense framework for LLM-based agent memory
+Abstract: [removed]
+
+### B240
+Title: Agentless: Demystifying LLM-based software engineering agents
+Abstract: [removed]
+
+### B241
+Title: Retrieval-augmented generation for knowledge-intensive NLP tasks
+Abstract: [removed]
+
+### B242
+Title: AgentAuditor: Human-level safety and security evaluation for LLM agents
+Abstract: [removed]
+
+### B243
+Title: G-Safeguard: A topology-guided security lens and treatment on LLM-based multi-agent systems
+Abstract: [removed]
+
+### B244
+Title: LongMemEval: Benchmarking chat assistants on long-term interactive memory
+Abstract: [removed]
+
+### B245
+Title: GuardAgent: Safeguard LLM agents via knowledge-enabled reasoning
+Abstract: [removed]
+
+### B246
+Title: RTBAS: Defending LLM agents against prompt injection and privacy leakage
+Abstract: [removed]
+
+### B247
+Title: Skeleton-of-thought: Prompting LLMs for efficient parallel generation
+Abstract: [removed]
+
+### B248
+Title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+Abstract: [removed]
+
+### B249
+Title: OpenAgentSafety: A comprehensive framework for evaluating real-world AI agent safety
+Abstract: [removed]
+
+### B250
+Title: RedCode: Risky code execution and generation benchmark for code agents
+Abstract: [removed]
+
+### B251
+Title: MCPTox: A benchmark for tool poisoning attack on real-world MCP servers
+Abstract: [removed]
+
+### B252
+Title: AgentRx: Diagnosing AI agent failures from execution trajectories
+Abstract: [removed]
+
+### B253
+Title: Latent collaboration in multi-agent systems
+Abstract: [removed]
+
+### B254
+Title: SGLang: Efficient execution of structured language model programs
+Abstract: [removed]
+
+### B255
+Title: SkillRet: A large-scale benchmark for skill retrieval in LLM agents
+Abstract: [removed]
+
+### B256
+Title: NeMo Guardrails: A toolkit for controllable and safe LLM applications with programmable rails
+Abstract: [removed]
+
+### B257
+Title: Unveiling privacy risks in LLM agent memory
+Abstract: [removed]
+
+### B258
+Title: Memory as Action: Autonomous context curation for long-horizon agentic tasks
+Abstract: [removed]
+
+### B259
+Title: HuggingGPT: Solving AI tasks with ChatGPT and its friends in Hugging Face
+Abstract: [removed]
+
+### B260
+Title: MCP-RADAR: A multi-dimensional benchmark for evaluating tool use capabilities in large language models
+Abstract: [removed]
+
+### B261
+Title: MemAgent: Reshaping long-context LLM with multi-conv RL-based memory agent
+Abstract: [removed]
+
+### B262
+Title: Cut the Crap: An economical communication pipeline for LLM-based multi-agent systems
+Abstract: [removed]
+
+### B263
+Title: Progent: Securing AI agents with privilege control
+Abstract: [removed]
+
+### B264
+Title: EASYTOOL: Enhancing LLM-based agents with concise tool instruction
+Abstract: [removed]
+
+### B265
+Title: FutureX: An advanced live benchmark for LLM agents in future prediction
+Abstract: [removed]
+
+### B266
+Title: Is your LLM secretly a world model of the Internet? Model-based planning for web agents
+Abstract: [removed]
+
+### B267
+Title: AgentSafe: Safeguarding large language model-based multi-agent systems via hierarchical data management
+Abstract: [removed]
+
+### B268
+Title: AgentVerse: Facilitating multi-agent collaboration and exploring emergent behaviors
+Abstract: [removed]
+
+### B269
+Title: AIOS: LLM agent operating system
+Abstract: [removed]
+
+### B270
+Title: ColBERTv2: Effective and efficient retrieval via lightweight late interaction
+Abstract: [removed]
+
+### B271
+Title: MCP-Atlas: A large-scale benchmark for tool-use competency with real MCP servers
+Abstract: [removed]
+
+### B272
+Title: ACON: Optimizing context compression for long-horizon LLM agents
+Abstract: [removed]
+
+### B273
+Title: AgentRewardBench: Evaluating automatic evaluations of web agent trajectories
+Abstract: [removed]
+
+### B274
+Title: Encouraging divergent thinking in large language models through multi-agent debate
+Abstract: [removed]
+
+### B275
+Title: MetaGPT: Meta programming for a multi-agent collaborative framework
+Abstract: [removed]
+
+### B276
+Title: Supply-chain poisoning attacks against LLM coding agent skill ecosystems
+Abstract: [removed]
+
+### B277
+Title: Spider: A large-scale human-labeled dataset for complex and cross-domain semantic parsing and text-to-SQL task
+Abstract: [removed]
+
+### B278
+Title: Chain-of-verification reduces hallucination in large language models
+Abstract: [removed]
+
+### B279
+Title: OSWorld-MCP: Benchmarking MCP tool invocation in computer-use agents
+Abstract: [removed]
+
+### B280
+Title: Manipulating multimodal agents via cross-modal prompt injection
+Abstract: [removed]
+
+### B281
+Title: ToolSafe: Enhancing tool invocation safety of LLM-based agents via proactive step-level guardrail and feedback
+Abstract: [removed]
+
+### B282
+Title: StruQ: Defending against prompt injection with structured queries
+Abstract: [removed]
+
+### B283
+Title: Memory-R1: Enhancing large language model agents to manage and utilize memories via reinforcement learning
+Abstract: [removed]
+
+### B284
+Title: OpenHands: An open platform for AI software developers as generalist agents
+Abstract: [removed]
+
+### B285
+Title: WebArena: A realistic web environment for building autonomous agents
+Abstract: [removed]
+
+### B286
+Title: SpecRover: Code intent extraction via LLMs
+Abstract: [removed]
+
+### B287
+Title: SecAlign: Defending against prompt injection with preference optimization
+Abstract: [removed]
+
+### B288
+Title: TRAJECT-Bench:A trajectory-aware benchmark for evaluating agentic tool use
+Abstract: [removed]
+
+### B289
+Title: ShieldAgent: Shielding agents via verifiable safety policy reasoning
+Abstract: [removed]
+
+### B290
+Title: Harnessing embodied agents: Runtime governance for policy-constrained execution
+Abstract: [removed]
+
+### B291
+Title: Mind2Web: Towards a generalist agent for the web
+Abstract: [removed]
+
+### B292
+Title: RouteLLM: Learning to route LLMs from preference data
+Abstract: [removed]
+
+### B293
+Title: SimpleMem: Efficient lifelong memory for LLM agents
+Abstract: [removed]
+
+### B294
+Title: Privacy in Action: Towards realistic privacy mitigation and evaluation for LLM-powered agents
+Abstract: [removed]
+
+### B295
+Title: On the resilience of LLM-based multi-agent collaboration with faulty agents
+Abstract: [removed]
+
+### B296
+Title: MemoryGraft: Persistent compromise of LLM agents via poisoned experience retrieval
+Abstract: [removed]
+
+### B297
+Title: AgentLeak: A full-stack benchmark for privacy leakage in multi-agent LLM systems
+Abstract: [removed]
+
+### B298
+Title: PsySafe: A comprehensive framework for psychological-based attack, defense, and evaluation of multi-agent system safety
+Abstract: [removed]
+
+### B299
+Title: Precise zero-shot dense retrieval without relevance labels
+Abstract: [removed]
+

@@ -1,0 +1,628 @@
+record,decision,reason,year,surveys,title
+G0001,include,IC,2026,evaluation,CUBE: A Standard for Unifying Agent Benchmarks
+G0002,include,IC,2026,evaluation,MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks
+G0003,include,IC,2026,evaluation,MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers
+G0004,include,IC,2026,evaluation,DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints
+G0005,include,IC,2025,evaluation,"The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution"
+G0006,include,IC,2025,evaluation,SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?
+G0007,include,IC,2025,evaluation,DeepScholar-Bench: A Live Benchmark and Automated Evaluation for Generative Research Synthesis
+G0008,include,IC,2025,evaluation,BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent
+G0009,include,IC,2025,evaluation,ResearcherBench: Evaluating Deep AI Research Systems on the Frontiers of Scientific Inquiry
+G0010,include,IC,2025,evaluation;memory,Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
+G0011,include,IC,2025,evaluation,Establishing Best Practices for Building Rigorous Agentic Benchmarks
+G0012,include,IC,2025,evaluation,Mind2Web 2: Evaluating Agentic Search with Agent-as-a-Judge
+G0013,include,IC,2025,evaluation,MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
+G0014,include,IC,2025,evaluation,DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents
+G0015,include,IC,2025,evaluation,Deep Research Bench: Evaluating AI Web Research Agents
+G0016,include,IC,2025,evaluation,SWE-smith: Scaling Data for Software Engineering Agents
+G0017,include,IC,2025,evaluation,BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents
+G0018,include,IC,2025,evaluation,An Illusion of Progress? Assessing the Current State of Web Agents
+G0019,include,IC,2025,evaluation,SafeArena: Evaluating the Safety of Autonomous Web Agents
+G0020,exclude,EC3,2025,evaluation;operations;security,Multi-Agent Risks from Advanced AI
+G0021,include,IC,2025,evaluation,SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?
+G0022,include,IC,2025,evaluation;memory,A-MEM: Agentic Memory for LLM Agents
+G0023,include,IC,2025,evaluation,ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks
+G0024,include,IC,2025,evaluation,IntellAgent: A Multi-Agent Framework for Evaluating Conversational AI Systems
+G0025,include,IC,2025,evaluation,ComplexFuncBench: Exploring Multi-Step and Constrained Function Calling under Long-Context Scenario
+G0026,include,IC,2024,evaluation,Training Software Engineering Agents and Verifiers with SWE-Gym
+G0027,include,IC,2024,evaluation,TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+G0028,include,IC,2024,evaluation,The BrowserGym Ecosystem for Web Agent Research
+G0029,include,IC,2024,evaluation,TDD-Bench Verified: Can LLMs Generate Tests for Issues Before They Get Resolved?
+G0030,exclude,EC4,2024,evaluation,SciDQA: A Deep Reading Comprehension Dataset over Scientific Papers
+G0031,include,IC,2024,evaluation,CRMArena: Understanding the Capacity of LLM Agents to Perform Professional CRM Tasks in Realistic Environments
+G0032,exclude,EC4,2024,evaluation,AAAR-1.0: Assessing AI's Potential to Assist Research
+G0033,include,IC,2024,evaluation;multiagent,Agent-as-a-Judge: Evaluate Agents with Agents
+G0034,include,IC,2024,evaluation,LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory
+G0035,include,IC,2024,evaluation;security,AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents
+G0036,exclude,EC4,2024,evaluation,P-FOLIO: Evaluating and Improving Logical Reasoning with Abundant Human-Written Reasoning Chains
+G0037,include,IC,2024,evaluation,ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents
+G0038,include,IC,2024,evaluation,MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering
+G0039,include,IC,2024,evaluation,SWE-Bench+: Enhanced Coding Benchmark for LLMs
+G0040,exclude,EC4,2024,evaluation,"ACPBench: Reasoning about Action, Change, and Planning"
+G0041,include,IC,2024,evaluation,SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?
+G0042,include,IC,2024,evaluation,Automated test generation to evaluate tool-augmented LLMs as conversational AI agents
+G0043,exclude,EC2,2024,evaluation,KARMA: Augmenting Embodied AI Agents with Long-and-Short Term Memory Systems
+G0044,include,IC,2024,evaluation;operations,CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark
+G0045,include,IC,2024,evaluation,Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale
+G0046,include,IC,2024,evaluation,SUPER: Evaluating Agents on Setting Up and Executing Tasks from Research Repositories
+G0047,exclude,EC1,2024,evaluation,Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers
+G0048,include,IC,2024,evaluation,NESTFUL: A Benchmark for Evaluating LLMs on Nested Sequences of API Calls
+G0049,include,IC,2024,evaluation,SWE-bench-java: A GitHub Issue Resolving Benchmark for Java
+G0050,include,IC,2024,evaluation,"ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities"
+G0051,include,IC,2024,evaluation,AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents
+G0052,include,IC,2024,evaluation,AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?
+G0053,exclude,EC1,2024,evaluation,SciCode: A Research Coding Benchmark Curated by Scientists
+G0054,exclude,EC1,2024,evaluation,LAB-Bench: Measuring Capabilities of Language Models for Biology Research
+G0055,include,IC,2024,evaluation,WorkArena++: Towards Compositional Planning and Reasoning-based Common Knowledge Work Tasks
+G0056,include,IC,2024,evaluation,Agentless: Demystifying LLM-based Software Engineering Agents
+G0057,include,IC,2024,evaluation,APIGen: Automated Pipeline for Generating Verifiable and Diverse Function-Calling Datasets
+G0058,include,IC,2024,evaluation,FlowBench: Revisiting and Benchmarking Workflow-Guided Planning for LLM-based Agents
+G0059,include,IC,2024,evaluation,WebCanvas: Benchmarking Web Agents in Online Environments
+G0060,include,IC,2024,evaluation,SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents
+G0061,include,IC,2024,evaluation,τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
+G0062,exclude,EC4,2024,evaluation,"Self-Reflection Makes Large Language Models Safer, Less Biased, and Ideologically Neutral"
+G0063,include,IC,2024,evaluation;memory,StreamBench: Towards Benchmarking Continuous Improvement of Language Agents
+G0064,exclude,EC4,2024,evaluation,SciRIFF: A Resource to Enhance Language Model Instruction-Following over Scientific Literature
+G0065,exclude,EC1,2024,evaluation,DISCOVERYWORLD: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents
+G0066,exclude,EC4,2024,evaluation,NATURAL PLAN: Benchmarking LLMs on Natural Language Planning
+G0067,exclude,EC1,2024,evaluation,Automated Focused Feedback Generation for Scientific Writing Assistance
+G0068,include,IC,2024,evaluation,Seal-Tools: Self-Instruct Tool Learning Dataset for Agent Tuning and Detailed Benchmark
+G0069,include,IC,2024,evaluation,MMInA: Benchmarking Multihop Multimodal Internet Agents
+G0070,include,IC,2024,evaluation,OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments
+G0071,exclude,EC4,2024,evaluation,LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code
+G0072,include,IC,2024,evaluation,WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?
+G0073,include,IC,2024,evaluation;memory,Evaluating Very Long-Term Conversational Memory of LLM Agents
+G0074,include,IC,2024,evaluation,OmniACT: A Dataset and Benchmark for Enabling Multimodal Generalist Autonomous Agents for Desktop and Web
+G0075,include,IC,2024,evaluation,API-BLEND: A Comprehensive Corpora for Training and Benchmarking API LLMs
+G0076,include,IC,2024,evaluation,A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts
+G0077,include,IC,2024,evaluation,WebLINX: Real-World Website Navigation with Multi-Turn Dialogue
+G0078,exclude,EC3,2024,evaluation;multiagent,Memory Matters: The Need to Improve Long-Term Memory in LLM-Agents
+G0079,exclude,EC3,2023,evaluation;multiagent,Large language models empowered agent-based modeling and simulation: a survey and perspectives
+G0080,include,IC,2023,evaluation,LLF-Bench: Benchmark for Interactive Learning from Language Feedback
+G0081,include,IC,2023,evaluation,GAIA: a benchmark for General AI Assistants
+G0082,exclude,EC4,2023,evaluation,MuSR: Testing the Limits of Chain-of-thought with Multistep Soft Reasoning
+G0083,include,IC,2023,evaluation;memory,MemGPT: Towards LLMs as Operating Systems
+G0084,include,IC,2023,evaluation,SWE-bench: Can Language Models Resolve Real-World GitHub Issues?
+G0085,exclude,EC4,2023,evaluation;memory,Large Language Models Cannot Self-Correct Reasoning Yet
+G0086,include,IC,2023,evaluation;security,Identifying the Risks of LM Agents with an LM-Emulated Sandbox
+G0087,include,IC,2023,evaluation,MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback
+G0088,exclude,EC3,2023,evaluation;memory;security,A survey on large language model based autonomous agents
+G0089,include,IC,2023,evaluation;memory,ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs
+G0090,exclude,EC4,2023,evaluation,Lost in the Middle: How Language Models Use Long Contexts
+G0091,include,IC,2023,evaluation,RestGPT: Connecting Large Language Models with Real-World RESTful APIs
+G0092,include,IC,2023,evaluation,Mind2Web: Towards a Generalist Agent for the Web
+G0093,include,IC,2023,evaluation,ToolAlpaca: Generalized Tool Learning for Language Models with 3000 Simulated Cases
+G0094,include,IC,2023,evaluation;multiagent,Gorilla: Large Language Model Connected with Massive APIs
+G0095,exclude,EC4,2023,evaluation,AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models
+G0096,include,IC,2023,evaluation,Generative Agents: Interactive Simulacra of Human Behavior
+G0097,include,IC,2023,evaluation;memory;multiagent,Reflexion: language agents with verbal reinforcement learning
+G0098,include,IC,2023,evaluation,Toolformer: Language Models Can Teach Themselves to Use Tools
+G0099,exclude,EC4,2022,evaluation,Self-Instruct: Aligning Language Models with Self-Generated Instructions
+G0100,exclude,EC4,2022,evaluation,Execution-Based Evaluation for Open-Domain Code Generation
+G0101,exclude,EC4,2022,evaluation,DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation
+G0102,exclude,EC4,2022,evaluation,Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them
+G0103,include,IC,2022,evaluation;memory,ReAct: Synergizing Reasoning and Acting in Language Models
+G0104,exclude,EC4,2022,evaluation,Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering
+G0105,include,IC,2022,evaluation,WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents
+G0106,exclude,EC4,2022,evaluation,PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change
+G0107,include,IC,2022,evaluation,"MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning"
+G0108,exclude,EC1,2022,evaluation,ScienceWorld: Is your Agent Smarter than a 5th Grader?
+G0109,include,IC,2026,evaluation,. Harbor: A framework for evaluating and optimizing agents and models in container environments
+G0110,exclude,EC1,2025,evaluation,ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery
+G0111,include,IC,2025,evaluation,Agentevals: Evaluating agent trajectories
+G0112,exclude,IC2,2025,evaluation,. Mastering multi-agent evaluation systems in 2025
+G0113,include,IC,2024,evaluation,VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks
+G0114,include,IC,2024,evaluation,LLM-Evolve: Evaluation for LLM’s Evolving Capability on Benchmarks
+G0115,exclude,EC4,2024,evaluation,Reflection-Bench: probing AI intelligence with reflection
+G0116,include,IC,2024,evaluation,Introducing the model context protocol
+G0117,exclude,IC2,2023,evaluation,Langsmith
+G0118,exclude,EC4,2023,evaluation,QASA: Advanced Question Answering on Scientific Articles
+G0119,exclude,IC2,2023,evaluation,Weights&Biases
+G0120,exclude,EC1,2025,security,Safeguarding Decentralized Social Media: LLM Agents for Automating Community Rule Compliance
+G0121,exclude,EC3,2025,security,"A Survey on Backdoor Threats in Large Language Models (LLMs): Attacks, Defenses, and Evaluation Methods"
+G0122,include,IC,2025,security,AgentSafe: Safeguarding Large Language Model-based Multi-agent Systems via Hierarchical Data Management
+G0123,include,IC,2025,security,Red-Teaming LLM Multi-Agent Systems via Communication Attacks
+G0124,include,IC,2025,security,DemonAgent: Dynamically Encrypted Multi-Backdoor Implantation Attack on LLM-based Agent
+G0125,include,IC,2025,security,Mimicking the Familiar: Dynamic Command Generation for Information Theft Attacks in LLM Tool-Learning System
+G0126,include,IC,2025,security,AgentGuard: Repurposing Agentic Orchestrator for Safety Evaluation of Tool Orchestration
+G0127,include,IC,2025,security,Commercial LLM Agents Are Already Vulnerable to Simple Yet Dangerous Attacks
+G0128,include,IC,2025,security,EvoFlow: Evolving Diverse Agentic Workflows On The Fly
+G0129,exclude,EC3,2025,security,"A Survey on Backdoor Threats in Large Language Models (LLMs): Attacks, Defenses, and Evaluations"
+G0130,include,IC,2025,security,Multi-agent Architecture Search via Agentic Supernet
+G0131,exclude,IC1,2025,security,BLAST: A Stealthy Backdoor Leverage Attack Against Cooperative Multi-Agent Deep Reinforcement Learning-Based Systems
+G0132,include,IC,2024,security,Agent-SafetyBench: Evaluating the Safety of LLM Agents
+G0133,include,IC,2024,security,RedCode: Risky Code Execution and Generation Benchmark for Code Agents
+G0134,exclude,EC1,2024,security,MRJ-Agent: An Effective Jailbreak Agent for Multi-Round Dialogue
+G0135,include,IC,2024,security,Privacy Leakage Overshadowed by Views of AI: A Study on Human Oversight of Privacy in Language Model Agent
+G0136,exclude,EC1,2024,security,AI- and LLM-driven search tools: A paradigm shift in information access for education and research
+G0137,include,IC,2024,security,Embedding-based classifiers can detect prompt injection attacks
+G0138,include,IC,2024,security,Imprompter: Tricking LLM Agents into Improper Tool Use
+G0139,include,IC,2024,security,"""Ghost of the past"": identifying and resolving privacy leakage from LLM's memory through proactive user interaction"
+G0140,exclude,EC1,2024,security,Agents4PLC: Automating Closed-Loop PLC Code Generation and Verification in Industrial Control Systems Using LLM-Based Agents
+G0141,include,IC,2024,security,Good Parenting is all you need - Multi-agentic LLM Hallucination Mitigation
+G0142,exclude,EC1,2024,security,Empowering Users in Digital Privacy Management through Interactive LLM-Based Agents
+G0143,exclude,EC4,2024,security,AttnGCG: Enhancing Jailbreaking Attacks on LLMs with Attention Manipulation
+G0144,include,IC,2024,security,Refusal-Trained LLMs Are Easily Jailbroken As Browser Agents
+G0145,exclude,EC4,2024,security,JAILJUDGE: A Comprehensive Jailbreak Judge Benchmark with Multi-Agent Enhanced Explanation Evaluation Framework
+G0146,include,IC,2024,security,Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents
+G0147,exclude,EC1,2024,security,Enhancing LLM-based Autonomous Driving Agents to Mitigate Perception Attacks
+G0148,include,IC,2024,security,On the Vulnerability of Applying Retrieval-Augmented Generation within Knowledge-Intensive Application Domains
+G0149,include,IC,2024,security,PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action
+G0150,exclude,IC1,2024,security,Security Attacks on LLM-based Code Completion Tools
+G0151,exclude,EC3,2024,security,The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies
+G0152,exclude,EC1,2024,security,RedAgent: Red Teaming Large Language Models with Context-aware Autonomous Language Agent
+G0153,include,IC,2024,security,AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases
+G0154,include,IC,2024,security,Flooding spread of manipulated knowledge in LLM-based multi-agent communities
+G0155,include,IC,2024,security,BlockAgents: Towards Byzantine-Robust LLM-Based Multi-Agent Coordination via Blockchain
+G0156,exclude,EC4,2024,security,Securing Multi-turn Conversational Language Models From Distributed Backdoor Triggers
+G0157,include,IC,2024,security,MultiAgent Collaboration Attack: Investigating Adversarial Attacks in Large Language Model Collaborations via Debate
+G0158,include,IC,2024,security,AgentDojo: A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents
+G0159,include,IC,2024,security,GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning
+G0160,include,IC,2024,security,BELLS: A Framework Towards Future Proof Benchmarks for the Evaluation of LLM Safeguards
+G0161,include,IC,2024,security,Is My Data in Your Retrieval Database? Membership Inference Attacks Against Retrieval Augmented Generation
+G0162,exclude,EC4,2024,security,SLM as Guardian: Pioneering AI Safety with Small Language Model
+G0163,include,IC,2024,security,Large Language Model Sentinel: LLM Agent for Adversarial Purification
+G0164,exclude,EC4,2024,security,Prompt Leakage effect and defense strategies for multi-turn LLM interactions
+G0165,include,IC,2024,security,Aligning LLM Agents by Learning Latent Preference from User Edits
+G0166,include,IC,2024,security,Typos that Broke the RAG's Back: Genetic Attack on RAG Pipeline by Simulating Documents in the Wild via Low-level Perturbations
+G0167,exclude,EC3,2024,memory;multiagent;security,A Survey on the Memory Mechanism of Large Language Model-based Agents
+G0168,exclude,EC4,2024,security,"Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack"
+G0169,exclude,EC1,2024,security,Enhancing Anomaly Detection in Financial Markets with an LLM-based Multi-Agent Framework
+G0170,include,IC,2024,security,Optimization-based Prompt Injection Attack to LLM-as-a-Judge
+G0171,include,IC,2024,operations;security,InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents
+G0172,include,IC,2024,security,AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks
+G0173,include,IC,2024,security,The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)
+G0174,include,IC,2024,security,The Wolf Within: Covert Injection of Malice into MLLM Societies via an MLLM Operative
+G0175,include,IC,2024,security,Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
+G0176,exclude,EC4,2024,security,Leveraging the Context through Multi-Round Interactions for Jailbreaking Attacks
+G0177,include,IC,2024,security,Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast
+G0178,include,IC,2024,security,StruQ: Defending Against Prompt Injection with Structured Queries
+G0179,include,IC,2024,security,UFO: A UI-Focused Agent for Windows OS Interaction
+G0180,exclude,EC1,2024,security,LLM Agents can Autonomously Hack Websites
+G0181,include,IC,2024,security,TrustAgent: Towards Safe and Trustworthy LLM-based Agents
+G0182,include,IC,2024,multiagent;security,"PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety"
+G0183,include,IC,2024,security,R-Judge: Benchmarking Safety Risk Awareness for LLM Agents
+G0184,include,IC,2024,security,Combating Adversarial Attacks with Multi-Agent Debate
+G0185,exclude,EC3,2024,security,"Personal LLM Agents: Insights and Survey about the Capability, Efficiency and Security"
+G0186,exclude,EC2,2023,security,Embodied Multi-Modal Agent trained by an LLM from a Parallel TextWorld
+G0187,include,IC,2023,security,Poisoning Retrieval Corpora by Injecting Adversarial Passages
+G0188,exclude,EC4,2023,security,Text Embeddings Reveal (Almost) As Much As Text
+G0189,include,IC,2023,security,Misusing Tools in Large Language Models With Visual Adversarial Examples
+G0190,exclude,EC2,2023,security,Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents
+G0191,exclude,EC4,2023,security,Certifying LLM Safety against Adversarial Prompting
+G0192,include,IC,2023,multiagent;security,ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate
+G0193,exclude,EC3,2023,security,Trustworthy LLMs: a Survey and Guideline for Evaluating Large Language Models' Alignment
+G0194,exclude,EC4,2023,security,Universal and Transferable Adversarial Attacks on Aligned Language Models
+G0195,exclude,EC4,2023,security,(Ab)using Images and Sounds for Indirect Instruction Injection in Multi-Modal LLMs
+G0196,exclude,EC4,2023,security,Understanding Multi-Turn Toxic Behaviors in Open-Domain Chatbots
+G0197,exclude,EC3,2023,security,A Survey on Evaluation of Large Language Models
+G0198,include,IC,2023,security,ToolQA: A Dataset for LLM Question Answering with External Tools
+G0199,include,IC,2023,multiagent;security,Multi-Agent Collaboration: Harnessing the Power of Intelligent LLM Agents
+G0200,include,IC,2023,multiagent;security,Improving Factuality and Reasoning in Language Models through Multiagent Debate
+G0201,exclude,EC4,2023,security,Sentence Embedding Leaks More Information than You Expect: Generative Embedding Inversion Attack to Recover the Whole Sentence
+G0202,exclude,EC3,2023,security,Tool Learning with Foundation Models
+G0203,include,IC,2023,multiagent;security,"CAMEL: Communicative Agents for ""Mind"" Exploration of Large Language Model Society"
+G0204,include,IC,2023,security,Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection
+G0205,include,IC,2025,security,TrustRAG: Enhancing Robustness and Trustworthiness in RAG
+G0206,include,IC,2024,security,Certifiablyrobustragagainstretrievalcorruption
+G0207,include,IC,2024,security,An Evaluation Mechanism of LLM-based Agents on Manipulating APIs
+G0208,exclude,EC4,2024,security,Prompt Leakage effect and mitigation strategies for multi-turn LLM Applications
+G0209,exclude,EC4,2024,security,Securing Multi-turn Conversational Language Models From Distributed Backdoor Attacks
+G0210,exclude,EC1,2024,security,. PrivAgent: Agentic-based Red-teaming for LLM Privacy Leakage
+G0211,exclude,EC2,2024,security,RiskAwareBench: Towards Evaluating Physical Risk Awareness for High-level Planning of LLM-based Embodied Agents
+G0212,exclude,EC1,2024,security,Pandora:Detailedllmjailbreakingviacollaboratedphishingagentswithdecomposedreasoning
+G0213,exclude,EC3,2024,security,Survey on Trustworthy LLM Agents: Threats and Countermeasures topological safety of multi-agent networks
+G0214,exclude,EC2,2023,security,"Describe, Explain, Plan and Select: Interactive Planning with LLMs Enables Open-World Multi-Task Agents"
+G0215,include,IC,2026,memory,Omni-SimpleMem: Autoresearch-Guided Discovery of Lifelong Multimodal Agent Memory
+G0216,include,IC,2026,memory,Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills
+G0217,include,IC,2026,memory,Experiential Reflective Learning for Self-Improving LLM Agents
+G0218,include,IC,2026,memory,Towards Multimodal Lifelong Understanding: A Dataset and Agentic Baseline
+G0219,include,IC,2026,memory,From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck for Long-Horizon Video Agents
+G0220,include,IC,2026,memory,M$^{2}$: Dual-Memory Augmentation for Long-Horizon Web Agents via Trajectory Summarization and Insight Retrieval
+G0221,include,IC,2026,memory,Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization
+G0222,include,IC,2026,memory,SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning
+G0223,include,IC,2026,memory,M2A: Multimodal Memory Agent with Dual-Layer Hybrid Memory for Long-Term Personalized Interactions
+G0224,include,IC,2026,memory,MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+G0225,exclude,EC4,2026,memory,Pushing the Boundaries of Natural Reasoning: Interleaved Bonus from Formal-Logic Verification
+G0226,exclude,EC2,2026,memory,Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration
+G0227,exclude,EC4,2026,memory,DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs
+G0228,exclude,EC4,2026,memory,Towards Comprehensive Stage-wise Benchmarking of Large Language Models in Fact-Checking
+G0229,include,IC,2025,memory,LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm
+G0230,include,IC,2025,memory,RSAgent: Learning to Reason and Act for Text-Guided Segmentation via Multi-Turn Tool Invocations
+G0231,exclude,EC4,2025,memory,Enhancing LLM Planning Capabilities through Intrinsic Self-Critique
+G0232,exclude,EC4,2025,memory,Replay Failures as Successes: Sample-Efficient Reinforcement Learning for Instruction Following
+G0233,exclude,EC4,2025,memory,End-to-End Test-Time Training for Long Context
+G0234,include,IC,2025,memory,Context as a Tool: Context Management for Long-Horizon SWE-Agents
+G0235,include,IC,2025,memory,Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents
+G0236,exclude,EC4,2025,memory,Can LLMs Predict Their Own Failures? Self-Awareness via Internal Circuits
+G0237,include,IC,2025,memory,Knowing What is Missing: Efficient Conversational Memory via Explicit Evidence-Gap Tracking
+G0238,exclude,EC4,2025,memory,Memory as Resonance: A Biomimetic Architecture for Infinite Context Memory on Ergodic Phonetic Manifolds
+G0239,include,IC,2025,memory,MAR:Multi-Agent Reflexion Improves Reasoning Abilities in LLMs
+G0240,include,IC,2025,memory,Learning Hierarchical Procedural Memory for LLM Agents through Bayesian Selection and Contrastive Refinement
+G0241,include,IC,2025,memory,GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators
+G0242,include,IC,2025,memory,MemEvolve: Meta-Evolution of Agent Memory Systems
+G0243,include,IC,2025,memory,From Personalization to Prejudice: Bias and Discrimination in Memory-Enhanced AI Agents for Recruitment
+G0244,include,IC,2025,memory,Reinforcement Learning for Self-Improving Agent with Skill Library
+G0245,include,IC,2025,memory,MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval
+G0246,include,IC,2025,memory,Forgetful but Faithful: A Cognitive Memory Architecture and Benchmark for Privacy-Aware Generative Agents
+G0247,include,IC,2025,memory,VideoARM: Agentic Reasoning over Hierarchical Memory for Long-Form Video Understanding
+G0248,include,IC,2025,memory,TeleMem: Building Long-Term and Multimodal Memory for Agentic AI
+G0249,include,IC,2025,memory,"Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution"
+G0250,include,IC,2025,memory,WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
+G0251,exclude,EC4,2025,memory,Guided Self-Evolving LLMs with Minimal Human Supervision
+G0252,exclude,EC4,2025,memory,Mitigating Intra- and Inter-modal Forgetting in Continual Learning of Unified Multimodal Models
+G0253,include,IC,2025,memory,Agentic Learner with Grow-and-Refine Multimodal Semantic Memory
+G0254,include,IC,2025,memory,Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory
+G0255,include,IC,2025,memory,Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning
+G0256,include,IC,2025,memory,Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning
+G0257,include,IC,2025,memory,AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization
+G0258,include,IC,2025,memory,"O-Mem: Omni Memory System for Personalized, Long Horizon, Self-Evolving Agents"
+G0259,include,IC,2025,memory,AgentEvolver: Towards Efficient Self-Evolving Agent System
+G0260,include,IC,2025,memory,FLEX: Continuous Agent Evolution via Forward Learning from Experience
+G0261,include,IC,2025,memory,Self-Abstraction from Grounded Experience for Plan-Guided Policy Refinement
+G0262,include,IC,2025,memory,HaluMem: Evaluating Hallucinations in Memory Systems of Agents
+G0263,include,IC,2025,memory,"Thought Management System for long-horizon, goal-driven LLM agents"
+G0264,include,IC,2025,memory,Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs
+G0265,include,IC,2025,memory,AgentFold: Long-Horizon Web Agents with Proactive Context Management
+G0266,include,IC,2025,memory,WebATLAS: An LLM Agent with Experience-Driven Memory and Action Simulation
+G0267,include,IC,2025,memory,DeepAgent: A General Reasoning Agent with Scalable Toolsets
+G0268,include,IC,2025,memory,Learning from Supervision with Semantic and Episodic Memory: A Reflective Approach to Agent Adaptation
+G0269,include,IC,2025,memory,LightMem: Lightweight and Efficient Memory-Augmented Generation
+G0270,include,IC,2025,memory,MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems
+G0271,exclude,EC4,2025,memory,Do LLMs Recognize Your Latent Preferences? A Benchmark for Latent Information Discovery in Personalized Interaction
+G0272,include,IC,2025,memory,PolySkill: Learning Generalizable Skills Through Polymorphic Abstraction
+G0273,include,IC,2025,memory,EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle
+G0274,include,IC,2025,memory,Why Do LLM Agents Fail in Exploring New Environments? A World-Modeling Perspective
+G0275,include,IC,2025,memory,Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks
+G0276,include,IC,2025,memory,Scaling Long-Horizon LLM Agent via Context-Folding
+G0277,include,IC,2025,memory,Preference-Aware Memory Update for Long-Term LLM Agents
+G0278,include,IC,2025,memory,Enabling Personalized Long-term Interactions in LLM-based Agents through Persistent Memory and User Profiles
+G0279,include,IC,2025,memory,ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory
+G0280,include,IC,2025,memory,CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension
+G0281,include,IC,2025,memory,LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation
+G0282,include,IC,2025,memory,Constructing coherent spatial memory in LLM agents through graph rectification
+G0283,exclude,EC1,2025,memory,EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty
+G0284,include,IC,2025,memory,MemGen: Weaving Generative Latent Memory for Self-Evolving Agents
+G0285,exclude,EC4,2025,memory,LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space
+G0286,include,IC,2025,memory,Where LLM Agents Fail and How They can Learn From Failures
+G0287,exclude,IC1,2025,memory,Wonder Wins Ways: Curiosity-Driven Exploration through Multi-Agent Contextual Calibration
+G0288,include,IC,2025,memory,MemOrb: A Plug-and-Play Verbal-Reinforcement Memory Layer for E-Commerce Customer Service
+G0289,include,IC,2025,memory,SEDM: Selective Self-Evolving Distributed Memory for Agents
+G0290,exclude,EC1,2025,memory,REMI: A Novel Causal Schema Memory Architecture for Personalized Lifestyle Recommendation Agents
+G0291,exclude,EC4,2025,memory,Mitigating Multimodal Hallucinations via Gradient-based Self-Reflection
+G0292,include,IC,2025,memory,VerlTool: Towards Holistic Agentic Reinforcement Learning with Tool Use
+G0293,include,IC,2025,memory,HiPlan: Hierarchical Planning for LLM-Based Agents with Adaptive Global-Local Guidance
+G0294,include,IC,2025,memory,DeepMEL: A Multi-Agent Collaboration Framework for Multimodal Entity Linking
+G0295,include,IC,2025,memory,Coarse-to-Fine Grounded Memory for LLM Agent Planning
+G0296,include,IC,2025,memory,MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers
+G0297,include,IC,2025,memory,Explicit v.s. Implicit Memory: Exploring Multi-hop Complex Reasoning Over Personalized Information
+G0298,include,IC,2025,memory,GraphCogent: Mitigating LLMs' Working Memory Constraints via Multi-Agent Collaboration in Complex Graph Understanding
+G0299,include,IC,2025,memory,Intrinsic Memory Agents: Heterogeneous Multi-Agent LLM Systems through Structured Contextual Memory
+G0300,exclude,EC1,2025,memory,Narrative Memory in Machines: Multi-Agent Arc Extraction in Serialized TV
+G0301,include,IC,2025,memory,Agent Lightning: Train ANY AI Agents with Reinforcement Learning
+G0302,include,IC,2025,memory,SWE-Exp: Experience-Driven Software Issue Resolution
+G0303,include,IC,2025,memory,CoEx - Co-evolving World-model and Exploration
+G0304,include,IC,2025,memory,Agent KB: Leveraging Cross-Domain Experience for Agentic Problem Solving
+G0305,include,IC,2025,memory,AgentMaster: A Multi-Agent Conversational Framework Using A2A and MCP Protocols for Multimodal Information Retrieval and Analysis
+G0306,include,IC,2025,memory,MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents
+G0307,include,IC,2025,memory,Contextual Experience Replay for Self-Improvement of Language Agents
+G0308,include,IC,2025,memory,Automated Skill Discovery for Language Agents through Exploration and Iterative Feedback
+G0309,include,IC,2025,memory,WebChoreArena: Evaluating Web Browsing Agents on Realistic Tedious Web Tasks
+G0310,include,IC,2025,memory,Collaborative Memory: Multi-User Memory Sharing in LLM Agents with Dynamic Access Control
+G0311,include,IC,2025,memory,WebAgent-R1: Training Web Agents via End-to-End Multi-Turn Reinforcement Learning
+G0312,include,IC,2025,memory,How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Following Behavior
+G0313,include,IC,2025,memory,LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners
+G0314,include,IC,2025,memory,Group-in-Group Policy Optimization for LLM Agent Training
+G0315,include,IC,2025,memory,Enhancing memory retrieval in generative agents through LLM-trained cross attention networks
+G0316,include,IC,2025,memory,MemEngine: A Unified and Modular Library for Developing Advanced Memory of LLM-based Agents
+G0317,include,IC,2025,memory,RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning
+G0318,include,IC,2025,memory,Monte Carlo Planning with Large Language Model for Text-Based Game Agents
+G0319,exclude,EC3,2025,memory,From Human Memory to AI Memory: A Survey on Memory Mechanisms in the Era of LLMs
+G0320,exclude,EC4,2025,memory,Evaluating the Goal-Directedness of Large Language Models
+G0321,include,IC,2025,memory,HippoMM: Hippocampal-Inspired Multimodal Memory for Long Audiovisual Event Understanding
+G0322,include,IC,2025,memory,Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory
+G0323,include,IC,2025,memory,Inducing Programmatic Skills for Agentic Tasks
+G0324,include,IC,2025,memory,MemInsight: Autonomous Memory Augmentation for LLM Agents
+G0325,include,IC,2025,memory,Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework for Implicit Reasoning
+G0326,exclude,EC4,2025,memory,Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs
+G0327,exclude,EC4,2025,memory,Minerva: A Programmable Memory Test Benchmark for Language Models
+G0328,include,IC,2025,memory,Memento No More: Coaching AI Agents to Master Multiple Tasks via Hints Internalization
+G0329,exclude,IC1,2025,memory,Memory Storyboard: Leveraging Temporal Segmentation for Streaming Self-Supervised Learning from Egocentric Videos
+G0330,exclude,EC4,2025,memory,Curiosity-Driven Reinforcement Learning from Human Feedback
+G0331,include,IC,2025,memory;operations,Zep: A Temporal Knowledge Graph Architecture for Agent Memory
+G0332,exclude,EC3,2025,memory,Multi-Agent Collaboration Mechanisms: A Survey of LLMs
+G0333,include,IC,2025,memory,AgentRefine: Enhancing Agent Generalization through Refinement Tuning
+G0334,exclude,EC4,2024,memory,Titans: Learning to Memorize at Test Time
+G0335,exclude,EC4,2024,memory,LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks
+G0336,exclude,EC4,2024,memory,COLD: Causal reasOning in cLosed Daily activities
+G0337,include,IC,2024,memory,WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning
+G0338,exclude,EC2,2024,memory,Online Intrinsic Rewards for Decision Making Agents from Large Language Model Feedback
+G0339,include,IC,2024,memory,SHARE: Shared Memory-Aware Open-Domain Long-Term Dialogue Dataset Constructed from Movie Script
+G0340,include,IC,2024,memory,MADial-Bench: Towards Real-world Evaluation of Memory-Augmented Dialogue Generation
+G0341,include,IC,2024,memory,Symbolic Working Memory Enhances Language Models for Complex Rule Application
+G0342,include,IC,2024,memory,"IDEA: Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction"
+G0343,include,IC,2024,memory,Enhancing Agent Learning through World Dynamics Modeling
+G0344,include,IC,2024,memory,AriGraph: Learning Knowledge Graph World Models with Episodic Memory for LLM Agents
+G0345,exclude,EC4,2024,memory,Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference
+G0346,exclude,EC4,2024,memory,BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack
+G0347,include,IC,2024,memory,GrowOVER: How Can LLMs Adapt to Growing Real-World Knowledge?
+G0348,include,IC,2024,memory,SelfGoal: Your Language Agents Already Know How to Achieve High-level Goals
+G0349,exclude,EC4,2024,memory,CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification
+G0350,exclude,EC4,2024,memory,RULER: What's the Real Context Size of Your Long-Context Language Models?
+G0351,exclude,EC4,2024,memory,MA-LMM: Memory-Augmented Large Multimodal Model for Long-Term Video Understanding
+G0352,exclude,EC4,2024,memory,Larimar: Large Language Models with Episodic Memory Control
+G0353,include,IC,2024,memory,VideoAgent: Long-form Video Understanding with Large Language Model as Agent
+G0354,include,IC,2024,memory,"PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering"
+G0355,include,IC,2024,memory,On the Multi-turn Instruction Following for Conversational Web Agents
+G0356,include,IC,2024,memory,AgentScope: A Flexible yet Robust Multi-Agent Platform
+G0357,include,IC,2024,memory,"WorldCoder, a Model-Based LLM Agent: Building World Models by Writing Code and Interacting with the Environment"
+G0358,exclude,EC4,2024,memory,InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory
+G0359,exclude,EC3,2024,memory;multiagent,Understanding the planning of LLM agents: A survey
+G0360,exclude,EC4,2024,memory,LLM Maybe LongLM: Self-Extend LLM Context Window Without Tuning
+G0361,include,IC,2023,memory,Personalized Large Language Model Assistant with Evolving Conditional Memory
+G0362,exclude,EC3,2023,memory,Advancing Transformer Architecture in Long-Context Large Language Models: A Comprehensive Survey
+G0363,include,IC,2023,memory,CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization
+G0364,exclude,EC4,2023,memory,Efficient Streaming Language Models with Attention Sinks
+G0365,exclude,EC3,2023,memory;multiagent,The Rise and Potential of Large Language Model Based Agents: A Survey
+G0366,exclude,EC4,2023,memory,"LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding"
+G0367,include,IC,2023,memory,MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation
+G0368,include,IC,2023,memory,ChatDB: Augmenting LLMs with Databases as Their Symbolic Memory
+G0369,include,IC,2023,memory,SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks
+G0370,exclude,EC4,2023,memory,How Language Model Hallucinations Can Snowball
+G0371,exclude,EC4,2023,memory,LLaMA: Open and Efficient Foundation Language Models
+G0372,exclude,EC4,2022,memory,RealTime QA: What's the Answer Right Now?
+G0373,exclude,EC4,2022,memory,TemporalWiki: A Lifelong Benchmark for Training and Evaluating Ever-Evolving Language Models
+G0374,exclude,EC2,2022,memory,"Do As I Can, Not As I Say: Grounding Language in Robotic Affordances"
+G0375,exclude,EC3,2026,memory,"Memory in LLM-Based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence"
+G0376,include,IC,2025,memory,MRAG: A Modular Retrieval Framework for Time-Sensitive Question Answering
+G0377,exclude,EC2,2025,memory,RoboMemory: A Brain-inspired Multi-memory Agentic Framework for Lifelong Learning in Physical Embodied Systems
+G0378,include,IC,2025,memory,Beyond Context Limits: Subconscious Threads for Long-Horizon Reasoning
+G0379,include,IC,2025,memory,RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Systems with Structured Memory
+G0380,exclude,EC3,2025,memory,Large Language Models and Causal Inference in Collaboration: A Comprehensive Survey
+G0381,exclude,EC3,2025,memory,Uncertainty in Causality: A New Frontier
+G0382,exclude,EC4,2025,memory,Rethinking Expert Trajectory Utilization in LLM Post-training
+G0383,include,IC,2025,memory,M2PA: A Multi-Memory Planning Agent for Open Worlds Inspired by Cognitive Theory
+G0384,include,IC,2024,memory,Explicit Memory Learning with Expectation Maximization
+G0385,include,IC,2024,memory,DialSim: A Real-Time Simulator for Evaluating Long-Term Dialogue Understanding of Conversational Agents
+G0386,exclude,IC1,2025,multiagent,Domain Generalization via Pareto Optimal Gradient Matching
+G0387,exclude,EC1,2025,multiagent,Semantic Information Extraction and Multi-Agent Communication Optimization Based on Generative Pre-Trained Transformer
+G0388,exclude,EC1,2025,multiagent,Exploring the opportunities and challenges of using large language models to represent institutional agency in land system modelling
+G0389,exclude,EC1,2025,multiagent,LLM Enhanced Reconfigurable Intelligent Surface for Energy-Efficient and Reliable 6G IoV
+G0390,exclude,EC1,2025,multiagent,AIoT Smart Home via Autonomous LLM Agents
+G0391,exclude,IC1,2025,multiagent,Federated Domain Generalization with Data-free On-server Matching Gradient
+G0392,exclude,IC1,2025,multiagent,Large-Scale Traffic Flow Forecast with Lightweight LLM in Edge Intelligence
+G0393,include,IC,2024,multiagent,Frontier Models are Capable of In-context Scheming
+G0394,exclude,EC1,2024,multiagent,SocialMind: LLM-based Proactive AR Social Assistive System with Human-like Perception for In-situ Live Interactions
+G0395,exclude,EC1,2024,multiagent,LaMoSC: Large Language Model-Driven Semantic Communication System for Visual Transmission
+G0396,include,IC,2024,multiagent;operations,Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks
+G0397,exclude,EC1,2024,multiagent,Leveraging Large Language Models for Medical Information Extraction and Query Generation
+G0398,include,IC,2024,multiagent,Evaluating Cultural and Social Awareness of LLM Web Agents
+G0399,include,IC,2024,multiagent,"Advancing Agentic Systems: Dynamic Task Decomposition, Tool Integration and Evaluation using Novel Metrics and Dataset"
+G0400,exclude,EC4,2024,multiagent,AgentSense: Benchmarking Social Intelligence of Language Agents through Interactive Scenarios
+G0401,exclude,EC3,2024,multiagent,All Too Human? Mapping and Mitigating the Risk from Anthropomorphic AI
+G0402,exclude,IC1,2024,multiagent,Towards Layer-Wise Personalized Federated Learning: Adaptive Layer Disentanglement via Conflicting Gradients
+G0403,exclude,EC3,2024,multiagent,The Role of Multi-Agents in Digital Twin Implementation: Short Survey
+G0404,exclude,EC3,2024,multiagent,"Motivations, Challenges, Best Practices, and Benefits for Bots and Conversational Agents in Software Engineering: A Multivocal Literature Review"
+G0405,exclude,EC4,2024,multiagent,Can LLMs Serve As Time Series Anomaly Detectors?
+G0406,exclude,EC1,2024,multiagent,Large-Language-Model-Enabled Text Semantic Communication Systems
+G0407,include,IC,2024,multiagent,AgentInstruct: Toward Generative Teaching with Agentic Flows
+G0408,exclude,EC3,2024,multiagent,AI Empowered Wireless Communications: From Bits to Semantics
+G0409,exclude,EC3,2024,multiagent,A Survey on Mixture of Experts in Large Language Models
+G0410,exclude,EC4,2024,multiagent,Large Language Models Assume People are More Rational than We Really are
+G0411,exclude,EC1,2024,multiagent,Efficient Prompting for LLM-Based Generative Internet of Things
+G0412,exclude,EC1,2024,multiagent,MSADM: Large Language Model (LLM) Assisted End-to-End Network Health Management Based on Multi-Scale Semanticization
+G0413,include,IC,2024,multiagent,VillagerAgent: A Graph-Based Multi-Agent Framework for Coordinating Complex Task Dependencies in Minecraft
+G0414,exclude,EC3,2024,multiagent,A Survey of Useful LLM Evaluation
+G0415,exclude,EC1,2024,multiagent,(Perhaps) Beyond Human Translation: Harnessing Multi-Agent Collaboration for Translating Ultra-Long Literary Texts
+G0416,include,IC,2024,multiagent,MapCoder: Multi-Agent Code Generation for Competitive Problem Solving
+G0417,exclude,EC3,2024,multiagent,Can Generative AI improve social science?
+G0418,include,IC,2024,multiagent,Testing and Understanding Erroneous Planning in LLM Agents through Synthesized User Inputs
+G0419,include,IC,2024,multiagent,AgentCoord: Visually Exploring Coordination Strategy for LLM-based Multi-Agent Collaboration
+G0420,exclude,EC1,2024,multiagent,Generative AI for Immersive Communication: The Next Frontier in Internet-of-Senses Through 6G
+G0421,include,IC,2024,multiagent,Self-Organized Agents: A LLM Multi-Agent Framework toward Ultra Large-Scale Code Generation and Optimization
+G0422,exclude,EC4,2024,multiagent,Norm Violation Detection in Multi-Agent Systems using Large Language Models: A Pilot Study
+G0423,include,IC,2024,multiagent,Is this the real life? Is this just fantasy? The Misleading Success of Simulating Social Interactions With LLMs
+G0424,exclude,EC4,2024,multiagent,Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference
+G0425,include,IC,2024,multiagent,Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?
+G0426,exclude,EC1,2024,multiagent,MACRec: A Multi-Agent Collaboration Framework for Recommendation
+G0427,include,IC,2024,multiagent,Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation
+G0428,exclude,EC4,2024,multiagent,Cultural Commonsense Knowledge for Intercultural Dialogues
+G0429,include,IC,2024,multiagent,The Power of Noise: Redefining Retrieval for RAG Systems
+G0430,include,IC,2024,multiagent,Meta-Prompting: Enhancing Language Models with Task-Agnostic Scaffolding
+G0431,include,IC,2024,multiagent,AutoAct: Automatic Agent Learning from Scratch for QA via Self-Planning
+G0432,include,IC,2024,multiagent,Evaluating Language Model Agency through Negotiations
+G0433,exclude,EC1,2024,multiagent,MARG: Multi-Agent Review Generation for Scientific Papers
+G0434,exclude,EC1,2023,multiagent,Large Language Model Enhanced Multi-Agent Systems for 6G Communications
+G0435,include,IC,2023,multiagent,Exchange-of-Thought: Enhancing Large Language Model Capabilities through Cross-Model Communication
+G0436,exclude,EC1,2023,multiagent,MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning
+G0437,include,IC,2023,multiagent,"MAgIC: Investigation of Large Language Model Powered Multi-Agent in Cognition, Adaptability, Rationality and Collaboration"
+G0438,include,IC,2023,multiagent,Towards Reasoning in Large Language Models via Multi-Agent Peer Review Collaboration
+G0439,include,IC,2023,multiagent,Enabling Synergistic Knowledge Sharing and Reasoning in Large Language Models with Collaborative Multi-Agents
+G0440,include,IC,2023,multiagent,CompeteAI: Understanding the Competition Dynamics of Large Language Model-based Agents
+G0441,exclude,EC3,2023,multiagent,Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks
+G0442,exclude,EC1,2023,multiagent,AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems
+G0443,include,IC,2023,multiagent,Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View
+G0444,include,IC,2023,multiagent,A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration
+G0445,include,IC,2023,multiagent,"Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation"
+G0446,include,IC,2023,multiagent,AutoAgents: A Framework for Automatic Agent Generation
+G0447,exclude,IC1,2023,multiagent,Runtime verification of self-adaptive multi-agent system using probabilistic timed automata
+G0448,exclude,EC1,2023,multiagent,Large AI Model Empowered Multimodal Semantic Communications
+G0449,include,IC,2023,multiagent,AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
+G0450,include,IC,2023,multiagent,MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework
+G0451,exclude,IC1,2023,multiagent,Skeleton-of-Thought: Prompting LLMs for Efficient Parallel Generation
+G0452,exclude,EC4,2023,multiagent,Llama 2: Open Foundation and Fine-Tuned Chat Models
+G0453,include,IC,2023,multiagent,ChatDev: Communicative Agents for Software Development
+G0454,include,IC,2023,multiagent,Self-Adaptive Large Language Model (LLM)-Based Multiagent Systems
+G0455,include,IC,2023,multiagent,Unleashing the Emergent Cognitive Synergy in Large Language Models: A Task-Solving Agent through Multi-Persona Self-Collaboration
+G0456,exclude,EC1,2023,multiagent,Large Language Models Empowered Autonomous Edge AI for Connected Intelligence
+G0457,exclude,EC3,2023,multiagent,Collaborative learning and skill development for educational growth of artificial intelligence: A systematic review
+G0458,exclude,IC1,2023,multiagent,Inferring the Goals of Communicating Agents from Actions and Instructions
+G0459,exclude,IC1,2023,multiagent,LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generative Fusion
+G0460,include,IC,2023,multiagent,Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate
+G0461,exclude,IC1,2023,multiagent,Federated Learning of Gboard Language Models with Differential Privacy
+G0462,include,IC,2023,multiagent,Mindstorms in Natural Language-Based Societies of Mind
+G0463,include,IC,2023,multiagent,Examining Inter-Consistency of Large Language Models Collaboration: An In-depth Analysis via Debate
+G0464,exclude,EC3,2023,multiagent,Can AI language models replace human participants?
+G0465,exclude,EC3,2023,multiagent,A Bibliometric Review of Large Language Models Research from 2017 to 2023
+G0466,exclude,EC3,2023,multiagent,Harms from Increasingly Agentic Algorithmic Systems
+G0467,exclude,IC1,2023,multiagent,FedExP: Speeding up Federated Averaging Via Extrapolation
+G0468,exclude,EC3,2022,multiagent,A Hierarchical Framework for Collaborative Artificial Intelligence
+G0469,exclude,EC4,2022,multiagent,Human-like intuitive behavior and reasoning biases emerged in large language models but disappeared in ChatGPT
+G0470,exclude,IC1,2022,multiagent,Fast Inference from Transformers via Speculative Decoding
+G0471,exclude,EC3,2022,multiagent,From intelligent agents to trustworthy human-centred multiagent systems
+G0472,exclude,EC4,2022,multiagent,Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies
+G0473,include,IC,2024,multiagent,Enhancing Human-AI Collaboration Through Logic-Guided Reasoning
+G0474,exclude,EC1,2024,multiagent,Chain-of-Experts: When LLMs Meet Complex Operations Research Problems
+G0475,exclude,EC1,2024,multiagent,Rethinking Generative Semantic Communication for Multi-User Systems with Multi-Modal LLM
+G0476,exclude,EC4,2024,multiagent,Irish-based Large Language Model with Extreme Low-Resource Settings in Machine Translation
+G0477,exclude,EC3,2024,multiagent,2024. Tool Learning with Foundation Models
+G0478,include,IC,2023,multiagent,LEGO: A Multi-agent Collaborative Framework with Role-playing and Iterative Feedback for Causality Explanation Generation
+G0479,exclude,EC4,2023,multiagent,Are Emergent Abilities of Large Language Models a Mirage?
+G0480,exclude,EC4,2023,multiagent,"ViGPTQA - State-of-the-Art LLMs for Vietnamese Question Answering: System Overview, Core Models Training, and Evaluations"
+G0481,exclude,EC3,2025,operations,"AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges"
+G0482,include,IC,2025,operations,Agent Name Service (ANS): A Universal Directory for Secure AI Agent Discovery and Interoperability
+G0483,include,IC,2025,operations,LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries
+G0484,exclude,IC1,2025,operations,"Strategic Integration of Generative AI: Opportunities, Challenges, and Organizational Impacts"
+G0485,exclude,IC1,2025,operations,AI-Driven Identity and Access Management in Enterprise Systems
+G0486,exclude,IC1,2025,operations,"Engineering Risk-Aware, Security-by-Design Frameworks for Assurance of Large-Scale Autonomous AI Models"
+G0487,include,IC,2025,operations,Empowering Scientific Workflows with Federated Agents
+G0488,include,IC,2025,operations,MARK: Memory Augmented Refinement of Knowledge
+G0489,exclude,IC1,2025,operations,AI Governance via Explainable Reinforcement Learning (XRL) for Adaptive Cyber Deception in Zero-Trust Networks
+G0490,include,IC,2025,operations,OSUniverse: Benchmark for Multimodal GUI-navigation AI Agents
+G0491,exclude,IC1,2025,operations,A Systematic Roadmap for Energy Transition: Bridging Governance and Community Engagement in Ecuador
+G0492,exclude,EC3,2025,operations,Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents
+G0493,exclude,IC1,2025,operations,Explainable AI Based Diagnosis of Poisoning Attacks in Evolutionary Swarms
+G0494,exclude,EC3,2025,operations,Security Implications of Fully Autonomous Process Agents in Enterprise Workflows
+G0495,include,IC,2025,operations,UserCentrix: An Agentic Memory-augmented AI Framework for Smart Spaces
+G0496,exclude,IC1,2025,operations,SharHSC: A Sharding-Based Hybrid State Channel to Realize Blockchain Scalability and Security
+G0497,exclude,IC1,2025,operations,Zero trust architecture for AI-powered cloud systems: Securing the future of automated workloads
+G0498,exclude,IC1,2025,operations,Securing the cloud with AI: The future of autonomous threat defense
+G0499,exclude,EC3,2025,operations,Characterizing AI Agents for Alignment and Governance
+G0500,exclude,IC1,2025,operations,AI Alignment: Ensuring AI Objectives Match Human Values
+G0501,exclude,EC4,2025,operations,Memorization and Knowledge Injection in Gated LLMs
+G0502,exclude,IC2,2025,operations,Generative AI for enhanced cybersecurity: building a zero-trust architecture with agentic AI
+G0503,include,IC,2025,operations,Prompt Injection Attack to Tool Selection in LLM Agents
+G0504,include,IC,2025,operations,Securing GenAI Multi-Agent Systems Against Tool Squatting: A Zero Trust Registry-Based Approach
+G0505,include,IC,2025,operations,Securing Agentic AI: A Comprehensive Threat Model and Mitigation Framework for Generative AI Agents
+G0506,exclude,IC1,2025,operations,"Architecting Intelligent Decentralized Data Systems to Enable Analytics with Entropy-Aware Governance, Quantum Readiness and LLM-Driven Federation"
+G0507,include,IC,2025,operations,SAGA: A Security Architecture for Governing AI Agentic Systems
+G0508,exclude,IC1,2025,operations,Adversarial Machine Learning Defenses in AI-Enabled Cybersecurity Systems
+G0509,exclude,IC1,2025,operations,"""Who is running it?"" Towards Equitable AI Deployment in Home Care Work"
+G0510,include,IC,2025,operations,Users' Expectations and Practices with Agent Memory
+G0511,exclude,EC3,2025,operations,"New Frontiers of Human-centered Explainable AI (HCXAI): Participatory Civic AI, Benchmarking LLMs, XAI Hallucinations, and Responsible AI Audits"
+G0512,exclude,EC1,2025,operations,Revolutionizing Financial Management: The Role of Agentic AI in SAP Finance
+G0513,exclude,IC1,2025,operations,"Adversarial Machine Learning for Cyber security Defense: Detecting Model Evasion, Poisoning Attacks, and Enhancing the Robustness of AI Systems"
+G0514,include,IC,2025,operations,"Adversarial Attacks on Agentic AI Systems: Mechanisms, Impacts, and Defense Strategies"
+G0515,include,IC,2025,operations,S-AI: A Sparse Artificial Intelligence System Orchestrated by a Hormonal MetaAgent and Context-Aware Specialized Agents
+G0516,exclude,EC1,2025,operations,Trusted Identities for AI Agents: Leveraging Telco-Hosted eSIM Infrastructure
+G0517,include,IC,2025,operations,RealHarm: A Collection of Real-World Language Model Application Failures
+G0518,include,IC,2025,operations,Semantic Commit: Helping Users Update Intent Specifications for AI Memory at Scale
+G0519,include,IC,2025,operations,"Decentralizing AI Memory: SHIMI, a Semantic Hierarchical Memory Index for Scalable Agent Reasoning"
+G0520,exclude,EC3,2025,operations,"Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems"
+G0521,exclude,IC1,2025,operations,AI-Powered Cyberattacks: Impacts and Defense Strategies
+G0522,exclude,IC1,2025,operations,"Decentralized AI at the Edge: Federated Learning, Quantum Optimization and IoT Scalability"
+G0523,exclude,IC1,2025,operations,AI-driven adaptive authentication for zero trust security architectures
+G0524,exclude,IC1,2025,operations,AI Family Integration Index (AFII): Benchmarking a New Global Readiness for AI as Family
+G0525,exclude,EC1,2025,operations,Real AI Agents with Fake Memories: Fatal Context Manipulation Attacks on Web3 Agents
+G0526,exclude,IC1,2025,operations,Securing AI-driven Infrastructure: Advanced Cybersecurity Frameworks for Cloud and Edge Computing Environments
+G0527,exclude,EC3,2025,operations,Enterprise API & Platform Strategy in the era of Agentic AI
+G0528,include,IC,2025,operations,"Beyond Black-Box Benchmarking: Observability, Analytics, and Optimization of Agentic Systems"
+G0529,exclude,IC1,2025,operations,Trustworthy AI for Whom? GenAI Detection Techniques of Trust Through Decentralized Web3 Ecosystems
+G0530,exclude,EC3,2025,operations,"The Rise of Agentic AI: Implications, Concerns, and the Path Forward"
+G0531,exclude,EC3,2025,operations,"Transforming Cyber Defense: Harnessing Agentic and Frontier AI for Proactive, Ethical Threat Intelligence"
+G0532,exclude,EC3,2025,operations,"Advancing innovation in financial stability: A comprehensive review of ai agent frameworks, challenges and applications"
+G0533,exclude,EC3,2025,operations,"Alignment, Agency and Autonomy in Frontier AI: A Systems Engineering Perspective"
+G0534,exclude,EC1,2025,operations,Integration of Agentic AI with 6G Networks for Mission-Critical Applications: Use-case and Challenges
+G0535,include,IC,2025,operations,Evaluating the Robustness of Multimodal Agents Against Active Environmental Injection Attacks
+G0536,include,IC,2025,operations,MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents
+G0537,include,IC,2025,operations,The AI Agent Index
+G0538,exclude,EC3,2025,operations,AI Agents Meet Blockchain: A Survey on Secure and Scalable Collaboration for Multi-Agents
+G0539,exclude,EC3,2025,operations,"Agentic AI: Autonomy, Accountability, and the Algorithmic Society"
+G0540,exclude,EC3,2025,operations,Understanding the Capabilities and Implications of Agentic AI in Surveillance Systems
+G0541,exclude,IC1,2025,operations,A Hybrid Framework for Securing 5G-Enabled Healthcare Systems
+G0542,exclude,IC1,2025,operations,Can We Trust Artificial Intelligence?
+G0543,exclude,EC3,2025,operations,Understanding Agentic Frameworks in AI Development: A Technical Analysis
+G0544,exclude,IC1,2025,operations,Navigating ASEAN Region Artificial Intelligence (AI) Governance Readiness in Healthcare
+G0545,exclude,EC3,2025,operations,Agentic Systems: A Guide to Transforming Industries with Vertical AI Agents
+G0546,exclude,IC1,2024,operations,Governance Models in Education: Insights for Nepal’s Federal Education System
+G0547,exclude,IC1,2024,operations,THE ARTIFICIAL INTELLIGENCE (AI) READINESS IN ASEAN COUNTRIES: THE GOVERNMENT POLICIES AND FRAMEWORKS
+G0548,exclude,IC1,2024,operations,Zero trust and AI: A synergistic approach to next-generation cyber threat mitigation
+G0549,exclude,IC1,2024,operations,Zero trust architecture and AI: A synergistic approach to next-generation cybersecurity frameworks
+G0550,exclude,IC1,2024,operations,Analyzing Edge AI Deployment Challenges with in Hybrid IT Systems Utilizing Containerization and Blockchain-Based Data Provenance Solutions
+G0551,exclude,EC3,2024,operations,Securing the Autonomous Future A Comprehensive Analysis of Security Challenges and Mitigation Strategies for AI Agents
+G0552,exclude,IC1,2024,operations,Autonomous Vehicle Security: A Deep Dive into Threat Modeling
+G0553,exclude,IC1,2024,operations,Leveraging Knowledge Graphs for AI System Auditing and Transparency
+G0554,exclude,IC1,2024,operations,"Chinese Chat Room: AI Hallucinations, Epistemology and Cognition"
+G0555,exclude,EC1,2024,operations,Agent4EDU: Advancing AI for Education with Agentic Workflows
+G0556,exclude,IC1,2024,operations,AI-Driven Zero Trust Architecture: Enhancing Cyber-Security Resilience
+G0557,exclude,IC1,2024,operations,Reactive Attitudes and AI-Agents – Making Sense of Responsibility and Control Gaps
+G0558,include,IC,2024,operations,Breaking ReAct Agents: Foot-in-the-Door Attack Will Get You In
+G0559,exclude,IC1,2024,operations,An Overview of AI Applications in Cybersecurity for IT Management
+G0560,exclude,IC1,2024,operations,Towards trustworthy medical AI ecosystems – a proposal for supporting responsible innovation practices in AI-based medical innovation
+G0561,exclude,IC1,2024,operations,Habemus a Right to an Explanation: so What? - A Framework on Transparency-Explainability Functionality and Tensions in the EU AI Act
+G0562,exclude,IC1,2024,operations,Using AI Alignment Theory to understand the potential pitfalls of regulatory frameworks
+G0563,include,IC,2024,operations,Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems
+G0564,exclude,IC1,2024,operations,Federated Learning in Healthcare: A Path Towards Decentralized and Secure Medical Insights
+G0565,exclude,EC3,2024,operations,Risk Alignment in Agentic AI Systems
+G0566,exclude,IC1,2024,operations,From homeostasis to resource sharing: Biologically and economically aligned multi-objective multi-agent gridworld-based AI safety benchmarks
+G0567,exclude,IC1,2024,operations,Future Trends and Technological Innovations of Private AI Deployment
+G0568,exclude,IC1,2024,operations,"Trust, trustworthiness and AI governance"
+G0569,exclude,EC3,2024,operations,Agentic AI: The building blocks of sophisticated AI business applications
+G0570,exclude,IC1,2024,operations,Principal-Agent Reinforcement Learning: Orchestrating AI Agents with Contracts
+G0571,exclude,IC1,2024,operations,AI and big data in economic regulation: A comparative analysis of China and the United States
+G0572,exclude,IC1,2024,operations,The EU's AI act: A framework for collaborative governance
+G0573,exclude,IC1,2024,operations,ARTIFICIAL INTELLIGENCE (AI) AND CYBERSECURITY LAW: LEGAL ISSUES IN AI-DRIVEN CYBER DEFENSE AND OFFENSE
+G0574,exclude,IC1,2024,operations,Robust Zero Trust Architecture: Joint Blockchain based Federated learning and Anomaly Detection based Framework
+G0575,exclude,EC3,2024,operations,Position: Technical Research and Talent is Needed for Effective AI Governance
+G0576,exclude,IC1,2024,operations,No Agent in the Machine: Being Trustworthy and Responsible about AI
+G0577,exclude,IC1,2024,operations,Harnessing adversarial machine learning for advanced threat detection: AI-driven strategies in cybersecurity risk assessment and fraud prevention
+G0578,exclude,IC1,2024,operations,AI Alignment with Changing and Influenceable Reward Functions
+G0579,exclude,EC2,2024,operations,Can We Trust Embodied Agents? Exploring Backdoor Attacks against Embodied LLM-Based Decision-Making Systems
+G0580,exclude,IC1,2024,operations,EXACT: Towards a platform for empirically benchmarking Machine Learning model explanation methods
+G0581,exclude,IC1,2024,operations,AI Governance and Accountability: An Analysis of Anthropic's Claude
+G0582,exclude,IC1,2024,operations,Expectation Alignment: Handling Reward Misspecification in the Presence of Expectation Mismatch
+G0583,include,IC,2024,operations,Leveraging Multi-AI Agents for Cross-Domain Knowledge Discovery
+G0584,exclude,IC1,2024,operations,Unveiling Shadows: Harnessing Artificial Intelligence for Insider Threat Detection
+G0585,exclude,IC1,2024,operations,"Artificial Intelligence, Trust, and Perceptions of Agency"
+G0586,exclude,IC1,2024,operations,"Trust in AI: progress, challenges, and future directions"
+G0587,exclude,IC1,2024,operations,Integrating Artificial Intelligence (AI) in Teaching and Learning
+G0588,exclude,IC1,2024,operations,An Early Categorization of Prompt Injection Attacks on Large Language Models
+G0589,exclude,IC1,2024,operations,RAMPART: Reinforcing Autonomous Multi-Agent Protection through Adversarial Resistance in Transportation
+G0590,exclude,IC1,2024,operations,Bayesian and stochastic game joint approach for Cross-Layer optimal defensive Decision-Making in industrial Cyber-Physical systems
+G0591,exclude,IC1,2023,operations,Adversarial machine learning in cybersecurity: Mitigating evolving threats in AI-powered defense systems
+G0592,exclude,IC1,2023,operations,Trustworthy AI
+G0593,exclude,IC1,2023,operations,"Behind the mask: a critical perspective on the ethical, moral, and legal implications of AI in ophthalmology"
+G0594,exclude,EC3,2023,operations,An In-depth Survey of Large Language Model-based Artificial Intelligence Agents
+G0595,exclude,IC1,2023,operations,Application of AI on Human Resource Management: A Review
+G0596,exclude,IC1,2023,operations,Modeling Theory of Mind in Dyadic Games Using Adaptive Feedback Control
+G0597,exclude,IC1,2023,operations,"AI governance: themes, knowledge gaps and future agendas"
+G0598,exclude,IC1,2023,operations,The Manipulation Problem: Conversational AI as a Threat to Epistemic Agency
+G0599,exclude,IC1,2023,operations,Do agents dream of abiding by the rules?: Learning norms via behavioral exploration and sparse human supervision
+G0600,exclude,IC1,2023,operations,An EU landmark for AI governance
+G0601,exclude,IC1,2023,operations,Transparency and explainability of AI systems: From ethical guidelines to requirements
+G0602,exclude,EC3,2023,operations,Agentic AI in the Age of Hyper-Automation
+G0603,exclude,IC1,2023,operations,Advancing accountability in AI
+G0604,exclude,IC1,2023,operations,Goal Alignment: A Human-Aware Account of Value Alignment Problem
+G0605,include,IC,2022,operations,Serverless architectures for agentic AI deployment
+G0606,exclude,IC1,2022,operations,Making sense of the conceptual nonsense ‘trustworthy AI’
+G0607,exclude,IC1,2022,operations,Accountability in multi-agent organizations: from conceptual design to agent programming
+G0608,exclude,IC1,2022,operations,NATIONAL RESILIENCE THROUGH AI-DRIVEN DATA ANALYTICS AND CYBERSECURITY FOR REAL-TIME CRISIS RESPONSE AND INFRASTRUCTURE PROTECTION
+G0609,exclude,IC1,2022,operations,OECD Framework for the Classification of AI systems
+G0610,exclude,IC1,2025,operations,Optimizing Security in IoT Ecosystems Using Hybrid Artificial Intelligence and Blockchain Models: A Scalable and Efficient Approach for Threat Detection
+G0611,exclude,IC1,2025,operations,A proposal for an incident regime that tracks and counters threats to national security posed by AI systems
+G0612,exclude,EC3,2025,operations,Agentic AI: Autonomous Intelligence for Complex Goals—A Comprehensive Survey
+G0613,include,IC,2025,operations,Stateful Monitoring and Responsible Deployment of AI Agents
+G0614,include,IC,2025,operations,REALM-Bench: A Real-World Planning Benchmark for LLMs and Multi-Agent Systems
+G0615,include,IC,2024,operations,Towards Action Hijacking of Large Language Model-based Agent
+G0616,exclude,EC1,2024,operations,Proactive fraud detection: Safeguarding customers with agentic AI
+G0617,include,IC,2024,operations,On the ETHOS of AI Agents: An Ethical Technology and Holistic Oversight System
+G0618,exclude,IC1,2024,operations,Artificial Intelligence in Zero-Knowledge Proofs: Transforming Privacy in Cryptographic Protocols
+G0619,exclude,IC1,2024,operations,Explainability as a means for transparency? Lay users' requirements towards transparent AI
+G0620,exclude,IC1,2024,operations,Artificial Intelligence (AI) Governance: An Overview
+G0621,exclude,IC1,2024,operations,"Trustworthy Federated Learning: A Comprehensive Review, Architecture, Key Challenges, and Future Research Prospects"
+G0622,exclude,IC1,2023,operations,On the Governance of Federated Platforms
+G0623,exclude,EC1,2023,operations,Gracenote.ai: Legal Generative AI for Regulatory Compliance
+G0624,exclude,EC3,2023,operations,On the risks and benefits of episodic memory in AI agents
+G0625,include,IC,2023,operations,Exploring the Synergy of Generative and Distributed AI in Multi-agent Systems
+G0626,exclude,IC1,2023,operations,Exploring the Risks of General-Purpose AI: The Role of the Brain's Reward Mechanism and Nearsighted Goals in Processes of Decision-Makings
+G0627,include,IC,2023,operations,Multi-agent Online Planning Architecture for Real-time Compliance

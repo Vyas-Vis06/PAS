@@ -1,0 +1,388 @@
+{
+ "extraction_qa": {
+  "layer": {
+   "n": 60,
+   "agree": 0.867,
+   "kappa": 0.842,
+   "ci": [
+    0.739,
+    0.938
+   ],
+   "ac1": 0.854,
+   "pabak": 0.853
+  },
+  "type": {
+   "n": 60,
+   "agree": 0.85,
+   "kappa": 0.775,
+   "ci": [
+    0.626,
+    0.902
+   ],
+   "ac1": 0.807,
+   "pabak": 0.8
+  },
+  "modality": {
+   "n": 60,
+   "agree": 1.0,
+   "kappa": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "ac1": 1.0,
+   "pabak": 1.0
+  },
+  "Q2": {
+   "n": 60,
+   "agree": 0.933,
+   "kappa": 0.564,
+   "ci": [
+    -0.023,
+    0.914
+   ],
+   "ac1": 0.921,
+   "pabak": 0.867
+  },
+  "Q3": {
+   "n": 60,
+   "agree": 0.7,
+   "kappa": 0.148,
+   "ci": [
+    0.0,
+    0.398
+   ],
+   "ac1": 0.65,
+   "pabak": 0.55
+  },
+  "Q5": {
+   "n": 60,
+   "agree": 0.7,
+   "kappa": 0.642,
+   "ci": [
+    0.473,
+    0.781
+   ],
+   "ac1": 0.573,
+   "pabak": 0.55
+  },
+  "properties": {
+   "mean_jaccard": 0.814,
+   "any_overlap": 0.983,
+   "per_property_kappa": {
+    "COST": 0.955,
+    "LAT": 0.815,
+    "THR": 0.792,
+    "REL": 0.487,
+    "SEC": 0.857,
+    "PRIV": 1.0,
+    "SAFE": 0.839,
+    "OBS": 1.0,
+    "INTEROP": 0.792,
+    "MEM": 0.621,
+    "EVAL": 0.714,
+    "CIT": 0.762
+   }
+  },
+  "property_counts_fulltext_vs_abstract": {
+   "COST": [
+    15,
+    14
+   ],
+   "LAT": [
+    6,
+    6
+   ],
+   "THR": [
+    2,
+    3
+   ],
+   "REL": [
+    1,
+    3
+   ],
+   "SEC": [
+    12,
+    15
+   ],
+   "PRIV": [
+    1,
+    1
+   ],
+   "SAFE": [
+    6,
+    8
+   ],
+   "OBS": [
+    1,
+    1
+   ],
+   "INTEROP": [
+    3,
+    2
+   ],
+   "MEM": [
+    9,
+    6
+   ],
+   "EVAL": [
+    10,
+    6
+   ],
+   "CIT": [
+    12,
+    8
+   ]
+  },
+  "layer_counts_fulltext_vs_abstract": {
+   "EV": [
+    10,
+    8
+   ],
+   "EX": [
+    2,
+    0
+   ],
+   "GV": [
+    18,
+    17
+   ],
+   "IA": [
+    0,
+    1
+   ],
+   "IN": [
+    4,
+    4
+   ],
+   "KN": [
+    5,
+    3
+   ],
+   "ME": [
+    8,
+    10
+   ],
+   "OB": [
+    1,
+    1
+   ],
+   "OR": [
+    5,
+    5
+   ],
+   "PL": [
+    3,
+    5
+   ],
+   "TO": [
+    4,
+    6
+   ]
+  },
+  "layer_confusion": [
+   [
+    "EV->ME",
+    2
+   ],
+   [
+    "GV->IA",
+    1
+   ],
+   [
+    "KN->EV",
+    1
+   ],
+   [
+    "EV->TO",
+    1
+   ],
+   [
+    "EX->PL",
+    1
+   ],
+   [
+    "KN->PL",
+    1
+   ],
+   [
+    "EX->TO",
+    1
+   ]
+  ]
+ },
+ "systems": {
+  "layer": {
+   "n": 154,
+   "agree": 0.916,
+   "kappa": 0.905,
+   "ci": [
+    0.854,
+    0.949
+   ],
+   "ac1": 0.909,
+   "pabak": 0.909
+  },
+  "boundary": {
+   "n": 154,
+   "agree": 0.851,
+   "kappa": 0.504,
+   "ci": [
+    0.336,
+    0.659
+   ],
+   "ac1": 0.789,
+   "pabak": 0.701
+  },
+  "unassignable": {
+   "n": 154,
+   "agree": 0.974,
+   "kappa": 0.804,
+   "ci": [
+    0.577,
+    0.959
+   ],
+   "ac1": 0.97,
+   "pabak": 0.948
+  },
+  "second_coder_unassignable": 11,
+  "second_coder_bv": 18,
+  "confusion": [
+   [
+    "INFRA->EXEC",
+    3
+   ],
+   [
+    "UNASSIGNABLE->INT",
+    2
+   ],
+   [
+    "OPT->OBS",
+    1
+   ],
+   [
+    "ORCH->EXEC",
+    1
+   ],
+   [
+    "TOOL->EXEC",
+    1
+   ],
+   [
+    "MEM->UNASSIGNABLE",
+    1
+   ],
+   [
+    "GOV->UNASSIGNABLE",
+    1
+   ],
+   [
+    "PLAN->EXEC",
+    1
+   ],
+   [
+    "GOV->INFRA",
+    1
+   ],
+   [
+    "TOOL->GOV",
+    1
+   ]
+  ],
+  "layer_excluding_second_coder_low_conf": {
+   "n": 107,
+   "agree": 0.963,
+   "kappa": 0.958,
+   "ci": [
+    0.915,
+    0.989
+   ],
+   "ac1": 0.96,
+   "pabak": 0.96
+  },
+  "failure_modes": {
+   "n": 31,
+   "primary_owner_agree": 0.742,
+   "mean_jaccard": 0.632,
+   "owner_count_class": {
+    "n": 31,
+    "agree": 0.613,
+    "kappa": 0.09,
+    "ci": [
+     0.0,
+     0.295
+    ],
+    "ac1": 0.529,
+    "pabak": 0.419
+   },
+   "second_coder_none": 0,
+   "second_coder_two_plus": 30
+  }
+ },
+ "gold": {
+  "n": 150,
+  "agree": 0.94,
+  "kappa": 0.88,
+  "ci": [
+   0.787,
+   0.947
+  ],
+  "ac1": 0.88,
+  "pabak": 0.88,
+  "first_includes": 76,
+  "second_includes": 77
+ },
+ "earlier_llm_agreement_main_pool": {
+  "n": 145,
+  "first_pass_includes": 45,
+  "passes": {
+   "haiku": {
+    "model": "Claude Haiku 5.5 (claude-haiku-5-5)",
+    "includes": 51,
+    "agreement": 0.8482758620689655,
+    "kappa": 0.6580921757770632,
+    "kappa_ci95": [
+     0.524989507844479,
+     0.7864926634451533
+    ],
+    "first_inc_model_exc": 8,
+    "first_exc_model_inc": 14
+   },
+   "sonnet": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+    "includes": 44,
+    "agreement": 0.9241379310344827,
+    "kappa": 0.8216880939072106,
+    "kappa_ci95": [
+     0.7099927427427428,
+     0.9199337382661514
+    ],
+    "first_inc_model_exc": 6,
+    "first_exc_model_inc": 5
+   },
+   "opus": {
+    "model": "Claude Opus 5.5 (claude-opus-5-5)",
+    "includes": 54,
+    "agreement": 0.8551724137931035,
+    "kappa": 0.679304897314376,
+    "kappa_ci95": [
+     0.5455561322101034,
+     0.8008872927009613
+    ],
+    "first_inc_model_exc": 6,
+    "first_exc_model_inc": 15
+   }
+  },
+  "majority": {
+   "agreement": 0.8827586206896552,
+   "kappa": 0.7342318059299191,
+   "kappa_ci95": [
+    0.6153805328521388,
+    0.8502087595768504
+   ]
+  },
+  "fleiss_automated": 0.8468813066128502,
+  "fleiss_all": 0.7831312429891566,
+  "unanimous_with_first": 119
+ }
+}

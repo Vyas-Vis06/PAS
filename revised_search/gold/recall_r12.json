@@ -1,0 +1,1130 @@
+{
+ "overall": {
+  "n": 323,
+  "found_before_floor": 198,
+  "recall_before_floor": 0.613,
+  "found_after_floor": 116,
+  "recall_after_floor": 0.3591
+ },
+ "by_survey": {
+  "evaluation": {
+   "n": 84,
+   "found_before_floor": 42,
+   "recall_before_floor": 0.5,
+   "found_after_floor": 32,
+   "recall_after_floor": 0.381
+  },
+  "memory": {
+   "n": 127,
+   "found_before_floor": 95,
+   "recall_before_floor": 0.748,
+   "found_after_floor": 48,
+   "recall_after_floor": 0.378
+  },
+  "multiagent": {
+   "n": 44,
+   "found_before_floor": 29,
+   "recall_before_floor": 0.6591,
+   "found_after_floor": 19,
+   "recall_after_floor": 0.4318
+  },
+  "operations": {
+   "n": 34,
+   "found_before_floor": 13,
+   "recall_before_floor": 0.3824,
+   "found_after_floor": 7,
+   "recall_after_floor": 0.2059
+  },
+  "security": {
+   "n": 56,
+   "found_before_floor": 33,
+   "recall_before_floor": 0.5893,
+   "found_after_floor": 23,
+   "recall_after_floor": 0.4107
+  }
+ },
+ "by_year": {
+  "2022": {
+   "n": 4,
+   "found_before_floor": 0,
+   "recall_before_floor": 0.0,
+   "found_after_floor": 0,
+   "recall_after_floor": 0.0
+  },
+  "2023": {
+   "n": 47,
+   "found_before_floor": 23,
+   "recall_before_floor": 0.4894,
+   "found_after_floor": 18,
+   "recall_after_floor": 0.383
+  },
+  "2024": {
+   "n": 117,
+   "found_before_floor": 70,
+   "recall_before_floor": 0.5983,
+   "found_after_floor": 43,
+   "recall_after_floor": 0.3675
+  },
+  "2025": {
+   "n": 140,
+   "found_before_floor": 95,
+   "recall_before_floor": 0.6786,
+   "found_after_floor": 50,
+   "recall_after_floor": 0.3571
+  },
+  "2026": {
+   "n": 15,
+   "found_before_floor": 10,
+   "recall_before_floor": 0.6667,
+   "found_after_floor": 5,
+   "recall_after_floor": 0.3333
+  }
+ },
+ "revised_new_records_only": {
+  "n": 323,
+  "found_before_floor": 61,
+  "recall_before_floor": 0.1889,
+  "found_after_floor": 26,
+  "recall_after_floor": 0.0805
+ },
+ "gold_size": 323,
+ "candidates_judged": 627,
+ "note": "before_floor = found among all unique records of the search; after_floor = found among records that passed the age-adjusted floor (>=100 citations 2022-24, >=40 2025-26). Surveys cite some works jointly, so by_survey rows overlap.",
+ "missed_after_floor": [
+  {
+   "gid": "G0001",
+   "title": "CUBE: A Standard for Unifying Agent Benchmarks",
+   "year": 2026
+  },
+  {
+   "gid": "G0002",
+   "title": "MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+   "year": 2026
+  },
+  {
+   "gid": "G0005",
+   "title": "The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution",
+   "year": 2025
+  },
+  {
+   "gid": "G0006",
+   "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+   "year": 2025
+  },
+  {
+   "gid": "G0007",
+   "title": "DeepScholar-Bench: A Live Benchmark and Automated Evaluation for Generative Research Synthesis",
+   "year": 2025
+  },
+  {
+   "gid": "G0009",
+   "title": "ResearcherBench: Evaluating Deep AI Research Systems on the Frontiers of Scientific Inquiry",
+   "year": 2025
+  },
+  {
+   "gid": "G0011",
+   "title": "Establishing Best Practices for Building Rigorous Agentic Benchmarks",
+   "year": 2025
+  },
+  {
+   "gid": "G0012",
+   "title": "Mind2Web 2: Evaluating Agentic Search with Agent-as-a-Judge",
+   "year": 2025
+  },
+  {
+   "gid": "G0015",
+   "title": "Deep Research Bench: Evaluating AI Web Research Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0016",
+   "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0017",
+   "title": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0021",
+   "title": "SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?",
+   "year": 2025
+  },
+  {
+   "gid": "G0023",
+   "title": "ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks",
+   "year": 2025
+  },
+  {
+   "gid": "G0024",
+   "title": "IntellAgent: A Multi-Agent Framework for Evaluating Conversational AI Systems",
+   "year": 2025
+  },
+  {
+   "gid": "G0025",
+   "title": "ComplexFuncBench: Exploring Multi-Step and Constrained Function Calling under Long-Context Scenario",
+   "year": 2025
+  },
+  {
+   "gid": "G0026",
+   "title": "Training Software Engineering Agents and Verifiers with SWE-Gym",
+   "year": 2024
+  },
+  {
+   "gid": "G0029",
+   "title": "TDD-Bench Verified: Can LLMs Generate Tests for Issues Before They Get Resolved?",
+   "year": 2024
+  },
+  {
+   "gid": "G0034",
+   "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+   "year": 2024
+  },
+  {
+   "gid": "G0037",
+   "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0038",
+   "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+   "year": 2024
+  },
+  {
+   "gid": "G0041",
+   "title": "SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?",
+   "year": 2024
+  },
+  {
+   "gid": "G0042",
+   "title": "Automated test generation to evaluate tool-augmented LLMs as conversational AI agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0044",
+   "title": "CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark",
+   "year": 2024
+  },
+  {
+   "gid": "G0046",
+   "title": "SUPER: Evaluating Agents on Setting Up and Executing Tasks from Research Repositories",
+   "year": 2024
+  },
+  {
+   "gid": "G0048",
+   "title": "NESTFUL: A Benchmark for Evaluating LLMs on Nested Sequences of API Calls",
+   "year": 2024
+  },
+  {
+   "gid": "G0049",
+   "title": "SWE-bench-java: A GitHub Issue Resolving Benchmark for Java",
+   "year": 2024
+  },
+  {
+   "gid": "G0050",
+   "title": "ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+   "year": 2024
+  },
+  {
+   "gid": "G0052",
+   "title": "AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?",
+   "year": 2024
+  },
+  {
+   "gid": "G0057",
+   "title": "APIGen: Automated Pipeline for Generating Verifiable and Diverse Function-Calling Datasets",
+   "year": 2024
+  },
+  {
+   "gid": "G0058",
+   "title": "FlowBench: Revisiting and Benchmarking Workflow-Guided Planning for LLM-based Agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0059",
+   "title": "WebCanvas: Benchmarking Web Agents in Online Environments",
+   "year": 2024
+  },
+  {
+   "gid": "G0061",
+   "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+   "year": 2024
+  },
+  {
+   "gid": "G0063",
+   "title": "StreamBench: Towards Benchmarking Continuous Improvement of Language Agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0068",
+   "title": "Seal-Tools: Self-Instruct Tool Learning Dataset for Agent Tuning and Detailed Benchmark",
+   "year": 2024
+  },
+  {
+   "gid": "G0069",
+   "title": "MMInA: Benchmarking Multihop Multimodal Internet Agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0075",
+   "title": "API-BLEND: A Comprehensive Corpora for Training and Benchmarking API LLMs",
+   "year": 2024
+  },
+  {
+   "gid": "G0080",
+   "title": "LLF-Bench: Benchmark for Interactive Learning from Language Feedback",
+   "year": 2023
+  },
+  {
+   "gid": "G0081",
+   "title": "GAIA: a benchmark for General AI Assistants",
+   "year": 2023
+  },
+  {
+   "gid": "G0084",
+   "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+   "year": 2023
+  },
+  {
+   "gid": "G0086",
+   "title": "Identifying the Risks of LM Agents with an LM-Emulated Sandbox",
+   "year": 2023
+  },
+  {
+   "gid": "G0087",
+   "title": "MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback",
+   "year": 2023
+  },
+  {
+   "gid": "G0089",
+   "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+   "year": 2023
+  },
+  {
+   "gid": "G0091",
+   "title": "RestGPT: Connecting Large Language Models with Real-World RESTful APIs",
+   "year": 2023
+  },
+  {
+   "gid": "G0094",
+   "title": "Gorilla: Large Language Model Connected with Massive APIs",
+   "year": 2023
+  },
+  {
+   "gid": "G0098",
+   "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+   "year": 2023
+  },
+  {
+   "gid": "G0103",
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "year": 2022
+  },
+  {
+   "gid": "G0105",
+   "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+   "year": 2022
+  },
+  {
+   "gid": "G0107",
+   "title": "MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning",
+   "year": 2022
+  },
+  {
+   "gid": "G0109",
+   "title": ". Harbor: A framework for evaluating and optimizing agents and models in container environments",
+   "year": 2026
+  },
+  {
+   "gid": "G0111",
+   "title": "Agentevals: Evaluating agent trajectories",
+   "year": 2025
+  },
+  {
+   "gid": "G0114",
+   "title": "LLM-Evolve: Evaluation for LLM’s Evolving Capability on Benchmarks",
+   "year": 2024
+  },
+  {
+   "gid": "G0116",
+   "title": "Introducing the model context protocol",
+   "year": 2024
+  },
+  {
+   "gid": "G0124",
+   "title": "DemonAgent: Dynamically Encrypted Multi-Backdoor Implantation Attack on LLM-based Agent",
+   "year": 2025
+  },
+  {
+   "gid": "G0125",
+   "title": "Mimicking the Familiar: Dynamic Command Generation for Information Theft Attacks in LLM Tool-Learning System",
+   "year": 2025
+  },
+  {
+   "gid": "G0126",
+   "title": "AgentGuard: Repurposing Agentic Orchestrator for Safety Evaluation of Tool Orchestration",
+   "year": 2025
+  },
+  {
+   "gid": "G0135",
+   "title": "Privacy Leakage Overshadowed by Views of AI: A Study on Human Oversight of Privacy in Language Model Agent",
+   "year": 2024
+  },
+  {
+   "gid": "G0137",
+   "title": "Embedding-based classifiers can detect prompt injection attacks",
+   "year": 2024
+  },
+  {
+   "gid": "G0138",
+   "title": "Imprompter: Tricking LLM Agents into Improper Tool Use",
+   "year": 2024
+  },
+  {
+   "gid": "G0139",
+   "title": "\"Ghost of the past\": identifying and resolving privacy leakage from LLM's memory through proactive user interaction",
+   "year": 2024
+  },
+  {
+   "gid": "G0141",
+   "title": "Good Parenting is all you need - Multi-agentic LLM Hallucination Mitigation",
+   "year": 2024
+  },
+  {
+   "gid": "G0144",
+   "title": "Refusal-Trained LLMs Are Easily Jailbroken As Browser Agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0148",
+   "title": "On the Vulnerability of Applying Retrieval-Augmented Generation within Knowledge-Intensive Application Domains",
+   "year": 2024
+  },
+  {
+   "gid": "G0149",
+   "title": "PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action",
+   "year": 2024
+  },
+  {
+   "gid": "G0155",
+   "title": "BlockAgents: Towards Byzantine-Robust LLM-Based Multi-Agent Coordination via Blockchain",
+   "year": 2024
+  },
+  {
+   "gid": "G0157",
+   "title": "MultiAgent Collaboration Attack: Investigating Adversarial Attacks in Large Language Model Collaborations via Debate",
+   "year": 2024
+  },
+  {
+   "gid": "G0160",
+   "title": "BELLS: A Framework Towards Future Proof Benchmarks for the Evaluation of LLM Safeguards",
+   "year": 2024
+  },
+  {
+   "gid": "G0161",
+   "title": "Is My Data in Your Retrieval Database? Membership Inference Attacks Against Retrieval Augmented Generation",
+   "year": 2024
+  },
+  {
+   "gid": "G0163",
+   "title": "Large Language Model Sentinel: LLM Agent for Adversarial Purification",
+   "year": 2024
+  },
+  {
+   "gid": "G0166",
+   "title": "Typos that Broke the RAG's Back: Genetic Attack on RAG Pipeline by Simulating Documents in the Wild via Low-level Perturbations",
+   "year": 2024
+  },
+  {
+   "gid": "G0170",
+   "title": "Optimization-based Prompt Injection Attack to LLM-as-a-Judge",
+   "year": 2024
+  },
+  {
+   "gid": "G0173",
+   "title": "The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)",
+   "year": 2024
+  },
+  {
+   "gid": "G0174",
+   "title": "The Wolf Within: Covert Injection of Malice into MLLM Societies via an MLLM Operative",
+   "year": 2024
+  },
+  {
+   "gid": "G0178",
+   "title": "StruQ: Defending Against Prompt Injection with Structured Queries",
+   "year": 2024
+  },
+  {
+   "gid": "G0179",
+   "title": "UFO: A UI-Focused Agent for Windows OS Interaction",
+   "year": 2024
+  },
+  {
+   "gid": "G0184",
+   "title": "Combating Adversarial Attacks with Multi-Agent Debate",
+   "year": 2024
+  },
+  {
+   "gid": "G0187",
+   "title": "Poisoning Retrieval Corpora by Injecting Adversarial Passages",
+   "year": 2023
+  },
+  {
+   "gid": "G0189",
+   "title": "Misusing Tools in Large Language Models With Visual Adversarial Examples",
+   "year": 2023
+  },
+  {
+   "gid": "G0198",
+   "title": "ToolQA: A Dataset for LLM Question Answering with External Tools",
+   "year": 2023
+  },
+  {
+   "gid": "G0200",
+   "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+   "year": 2023
+  },
+  {
+   "gid": "G0203",
+   "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+   "year": 2023
+  },
+  {
+   "gid": "G0204",
+   "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+   "year": 2023
+  },
+  {
+   "gid": "G0205",
+   "title": "TrustRAG: Enhancing Robustness and Trustworthiness in RAG",
+   "year": 2025
+  },
+  {
+   "gid": "G0206",
+   "title": "Certifiablyrobustragagainstretrievalcorruption",
+   "year": 2024
+  },
+  {
+   "gid": "G0207",
+   "title": "An Evaluation Mechanism of LLM-based Agents on Manipulating APIs",
+   "year": 2024
+  },
+  {
+   "gid": "G0215",
+   "title": "Omni-SimpleMem: Autoresearch-Guided Discovery of Lifelong Multimodal Agent Memory",
+   "year": 2026
+  },
+  {
+   "gid": "G0217",
+   "title": "Experiential Reflective Learning for Self-Improving LLM Agents",
+   "year": 2026
+  },
+  {
+   "gid": "G0218",
+   "title": "Towards Multimodal Lifelong Understanding: A Dataset and Agentic Baseline",
+   "year": 2026
+  },
+  {
+   "gid": "G0219",
+   "title": "From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck for Long-Horizon Video Agents",
+   "year": 2026
+  },
+  {
+   "gid": "G0220",
+   "title": "M$^{2}$: Dual-Memory Augmentation for Long-Horizon Web Agents via Trajectory Summarization and Insight Retrieval",
+   "year": 2026
+  },
+  {
+   "gid": "G0221",
+   "title": "Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization",
+   "year": 2026
+  },
+  {
+   "gid": "G0223",
+   "title": "M2A: Multimodal Memory Agent with Dual-Layer Hybrid Memory for Long-Term Personalized Interactions",
+   "year": 2026
+  },
+  {
+   "gid": "G0229",
+   "title": "LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm",
+   "year": 2025
+  },
+  {
+   "gid": "G0230",
+   "title": "RSAgent: Learning to Reason and Act for Text-Guided Segmentation via Multi-Turn Tool Invocations",
+   "year": 2025
+  },
+  {
+   "gid": "G0234",
+   "title": "Context as a Tool: Context Management for Long-Horizon SWE-Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0235",
+   "title": "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0237",
+   "title": "Knowing What is Missing: Efficient Conversational Memory via Explicit Evidence-Gap Tracking",
+   "year": 2025
+  },
+  {
+   "gid": "G0239",
+   "title": "MAR:Multi-Agent Reflexion Improves Reasoning Abilities in LLMs",
+   "year": 2025
+  },
+  {
+   "gid": "G0240",
+   "title": "Learning Hierarchical Procedural Memory for LLM Agents through Bayesian Selection and Contrastive Refinement",
+   "year": 2025
+  },
+  {
+   "gid": "G0243",
+   "title": "From Personalization to Prejudice: Bias and Discrimination in Memory-Enhanced AI Agents for Recruitment",
+   "year": 2025
+  },
+  {
+   "gid": "G0246",
+   "title": "Forgetful but Faithful: A Cognitive Memory Architecture and Benchmark for Privacy-Aware Generative Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0247",
+   "title": "VideoARM: Agentic Reasoning over Hierarchical Memory for Long-Form Video Understanding",
+   "year": 2025
+  },
+  {
+   "gid": "G0248",
+   "title": "TeleMem: Building Long-Term and Multimodal Memory for Agentic AI",
+   "year": 2025
+  },
+  {
+   "gid": "G0253",
+   "title": "Agentic Learner with Grow-and-Refine Multimodal Semantic Memory",
+   "year": 2025
+  },
+  {
+   "gid": "G0255",
+   "title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
+   "year": 2025
+  },
+  {
+   "gid": "G0258",
+   "title": "O-Mem: Omni Memory System for Personalized, Long Horizon, Self-Evolving Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0261",
+   "title": "Self-Abstraction from Grounded Experience for Plan-Guided Policy Refinement",
+   "year": 2025
+  },
+  {
+   "gid": "G0263",
+   "title": "Thought Management System for long-horizon, goal-driven LLM agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0264",
+   "title": "Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs",
+   "year": 2025
+  },
+  {
+   "gid": "G0266",
+   "title": "WebATLAS: An LLM Agent with Experience-Driven Memory and Action Simulation",
+   "year": 2025
+  },
+  {
+   "gid": "G0268",
+   "title": "Learning from Supervision with Semantic and Episodic Memory: A Reflective Approach to Agent Adaptation",
+   "year": 2025
+  },
+  {
+   "gid": "G0269",
+   "title": "LightMem: Lightweight and Efficient Memory-Augmented Generation",
+   "year": 2025
+  },
+  {
+   "gid": "G0270",
+   "title": "MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems",
+   "year": 2025
+  },
+  {
+   "gid": "G0272",
+   "title": "PolySkill: Learning Generalizable Skills Through Polymorphic Abstraction",
+   "year": 2025
+  },
+  {
+   "gid": "G0274",
+   "title": "Why Do LLM Agents Fail in Exploring New Environments? A World-Modeling Perspective",
+   "year": 2025
+  },
+  {
+   "gid": "G0277",
+   "title": "Preference-Aware Memory Update for Long-Term LLM Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0278",
+   "title": "Enabling Personalized Long-term Interactions in LLM-based Agents through Persistent Memory and User Profiles",
+   "year": 2025
+  },
+  {
+   "gid": "G0279",
+   "title": "ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory",
+   "year": 2025
+  },
+  {
+   "gid": "G0280",
+   "title": "CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension",
+   "year": 2025
+  },
+  {
+   "gid": "G0281",
+   "title": "LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation",
+   "year": 2025
+  },
+  {
+   "gid": "G0282",
+   "title": "Constructing coherent spatial memory in LLM agents through graph rectification",
+   "year": 2025
+  },
+  {
+   "gid": "G0288",
+   "title": "MemOrb: A Plug-and-Play Verbal-Reinforcement Memory Layer for E-Commerce Customer Service",
+   "year": 2025
+  },
+  {
+   "gid": "G0289",
+   "title": "SEDM: Selective Self-Evolving Distributed Memory for Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0293",
+   "title": "HiPlan: Hierarchical Planning for LLM-Based Agents with Adaptive Global-Local Guidance",
+   "year": 2025
+  },
+  {
+   "gid": "G0294",
+   "title": "DeepMEL: A Multi-Agent Collaboration Framework for Multimodal Entity Linking",
+   "year": 2025
+  },
+  {
+   "gid": "G0295",
+   "title": "Coarse-to-Fine Grounded Memory for LLM Agent Planning",
+   "year": 2025
+  },
+  {
+   "gid": "G0297",
+   "title": "Explicit v.s. Implicit Memory: Exploring Multi-hop Complex Reasoning Over Personalized Information",
+   "year": 2025
+  },
+  {
+   "gid": "G0298",
+   "title": "GraphCogent: Mitigating LLMs' Working Memory Constraints via Multi-Agent Collaboration in Complex Graph Understanding",
+   "year": 2025
+  },
+  {
+   "gid": "G0299",
+   "title": "Intrinsic Memory Agents: Heterogeneous Multi-Agent LLM Systems through Structured Contextual Memory",
+   "year": 2025
+  },
+  {
+   "gid": "G0303",
+   "title": "CoEx - Co-evolving World-model and Exploration",
+   "year": 2025
+  },
+  {
+   "gid": "G0304",
+   "title": "Agent KB: Leveraging Cross-Domain Experience for Agentic Problem Solving",
+   "year": 2025
+  },
+  {
+   "gid": "G0305",
+   "title": "AgentMaster: A Multi-Agent Conversational Framework Using A2A and MCP Protocols for Multimodal Information Retrieval and Analysis",
+   "year": 2025
+  },
+  {
+   "gid": "G0308",
+   "title": "Automated Skill Discovery for Language Agents through Exploration and Iterative Feedback",
+   "year": 2025
+  },
+  {
+   "gid": "G0309",
+   "title": "WebChoreArena: Evaluating Web Browsing Agents on Realistic Tedious Web Tasks",
+   "year": 2025
+  },
+  {
+   "gid": "G0315",
+   "title": "Enhancing memory retrieval in generative agents through LLM-trained cross attention networks",
+   "year": 2025
+  },
+  {
+   "gid": "G0316",
+   "title": "MemEngine: A Unified and Modular Library for Developing Advanced Memory of LLM-based Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0318",
+   "title": "Monte Carlo Planning with Large Language Model for Text-Based Game Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0321",
+   "title": "HippoMM: Hippocampal-Inspired Multimodal Memory for Long Audiovisual Event Understanding",
+   "year": 2025
+  },
+  {
+   "gid": "G0322",
+   "title": "Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory",
+   "year": 2025
+  },
+  {
+   "gid": "G0323",
+   "title": "Inducing Programmatic Skills for Agentic Tasks",
+   "year": 2025
+  },
+  {
+   "gid": "G0325",
+   "title": "Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework for Implicit Reasoning",
+   "year": 2025
+  },
+  {
+   "gid": "G0328",
+   "title": "Memento No More: Coaching AI Agents to Master Multiple Tasks via Hints Internalization",
+   "year": 2025
+  },
+  {
+   "gid": "G0339",
+   "title": "SHARE: Shared Memory-Aware Open-Domain Long-Term Dialogue Dataset Constructed from Movie Script",
+   "year": 2024
+  },
+  {
+   "gid": "G0340",
+   "title": "MADial-Bench: Towards Real-world Evaluation of Memory-Augmented Dialogue Generation",
+   "year": 2024
+  },
+  {
+   "gid": "G0341",
+   "title": "Symbolic Working Memory Enhances Language Models for Complex Rule Application",
+   "year": 2024
+  },
+  {
+   "gid": "G0342",
+   "title": "IDEA: Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction",
+   "year": 2024
+  },
+  {
+   "gid": "G0343",
+   "title": "Enhancing Agent Learning through World Dynamics Modeling",
+   "year": 2024
+  },
+  {
+   "gid": "G0347",
+   "title": "GrowOVER: How Can LLMs Adapt to Growing Real-World Knowledge?",
+   "year": 2024
+  },
+  {
+   "gid": "G0348",
+   "title": "SelfGoal: Your Language Agents Already Know How to Achieve High-level Goals",
+   "year": 2024
+  },
+  {
+   "gid": "G0354",
+   "title": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Synthesis in Question Answering",
+   "year": 2024
+  },
+  {
+   "gid": "G0355",
+   "title": "On the Multi-turn Instruction Following for Conversational Web Agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0361",
+   "title": "Personalized Large Language Model Assistant with Evolving Conditional Memory",
+   "year": 2023
+  },
+  {
+   "gid": "G0363",
+   "title": "CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization",
+   "year": 2023
+  },
+  {
+   "gid": "G0367",
+   "title": "MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation",
+   "year": 2023
+  },
+  {
+   "gid": "G0368",
+   "title": "ChatDB: Augmenting LLMs with Databases as Their Symbolic Memory",
+   "year": 2023
+  },
+  {
+   "gid": "G0376",
+   "title": "MRAG: A Modular Retrieval Framework for Time-Sensitive Question Answering",
+   "year": 2025
+  },
+  {
+   "gid": "G0378",
+   "title": "Beyond Context Limits: Subconscious Threads for Long-Horizon Reasoning",
+   "year": 2025
+  },
+  {
+   "gid": "G0379",
+   "title": "RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Systems with Structured Memory",
+   "year": 2025
+  },
+  {
+   "gid": "G0383",
+   "title": "M2PA: A Multi-Memory Planning Agent for Open Worlds Inspired by Cognitive Theory",
+   "year": 2025
+  },
+  {
+   "gid": "G0384",
+   "title": "Explicit Memory Learning with Expectation Maximization",
+   "year": 2024
+  },
+  {
+   "gid": "G0385",
+   "title": "DialSim: A Real-Time Simulator for Evaluating Long-Term Dialogue Understanding of Conversational Agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0393",
+   "title": "Frontier Models are Capable of In-context Scheming",
+   "year": 2024
+  },
+  {
+   "gid": "G0396",
+   "title": "Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks",
+   "year": 2024
+  },
+  {
+   "gid": "G0398",
+   "title": "Evaluating Cultural and Social Awareness of LLM Web Agents",
+   "year": 2024
+  },
+  {
+   "gid": "G0399",
+   "title": "Advancing Agentic Systems: Dynamic Task Decomposition, Tool Integration and Evaluation using Novel Metrics and Dataset",
+   "year": 2024
+  },
+  {
+   "gid": "G0407",
+   "title": "AgentInstruct: Toward Generative Teaching with Agentic Flows",
+   "year": 2024
+  },
+  {
+   "gid": "G0413",
+   "title": "VillagerAgent: A Graph-Based Multi-Agent Framework for Coordinating Complex Task Dependencies in Minecraft",
+   "year": 2024
+  },
+  {
+   "gid": "G0418",
+   "title": "Testing and Understanding Erroneous Planning in LLM Agents through Synthesized User Inputs",
+   "year": 2024
+  },
+  {
+   "gid": "G0419",
+   "title": "AgentCoord: Visually Exploring Coordination Strategy for LLM-based Multi-Agent Collaboration",
+   "year": 2024
+  },
+  {
+   "gid": "G0423",
+   "title": "Is this the real life? Is this just fantasy? The Misleading Success of Simulating Social Interactions With LLMs",
+   "year": 2024
+  },
+  {
+   "gid": "G0427",
+   "title": "Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation",
+   "year": 2024
+  },
+  {
+   "gid": "G0429",
+   "title": "The Power of Noise: Redefining Retrieval for RAG Systems",
+   "year": 2024
+  },
+  {
+   "gid": "G0430",
+   "title": "Meta-Prompting: Enhancing Language Models with Task-Agnostic Scaffolding",
+   "year": 2024
+  },
+  {
+   "gid": "G0432",
+   "title": "Evaluating Language Model Agency through Negotiations",
+   "year": 2024
+  },
+  {
+   "gid": "G0435",
+   "title": "Exchange-of-Thought: Enhancing Large Language Model Capabilities through Cross-Model Communication",
+   "year": 2023
+  },
+  {
+   "gid": "G0437",
+   "title": "MAgIC: Investigation of Large Language Model Powered Multi-Agent in Cognition, Adaptability, Rationality and Collaboration",
+   "year": 2023
+  },
+  {
+   "gid": "G0438",
+   "title": "Towards Reasoning in Large Language Models via Multi-Agent Peer Review Collaboration",
+   "year": 2023
+  },
+  {
+   "gid": "G0439",
+   "title": "Enabling Synergistic Knowledge Sharing and Reasoning in Large Language Models with Collaborative Multi-Agents",
+   "year": 2023
+  },
+  {
+   "gid": "G0440",
+   "title": "CompeteAI: Understanding the Competition Dynamics of Large Language Model-based Agents",
+   "year": 2023
+  },
+  {
+   "gid": "G0454",
+   "title": "Self-Adaptive Large Language Model (LLM)-Based Multiagent Systems",
+   "year": 2023
+  },
+  {
+   "gid": "G0463",
+   "title": "Examining Inter-Consistency of Large Language Models Collaboration: An In-depth Analysis via Debate",
+   "year": 2023
+  },
+  {
+   "gid": "G0473",
+   "title": "Enhancing Human-AI Collaboration Through Logic-Guided Reasoning",
+   "year": 2024
+  },
+  {
+   "gid": "G0478",
+   "title": "LEGO: A Multi-agent Collaborative Framework with Role-playing and Iterative Feedback for Causality Explanation Generation",
+   "year": 2023
+  },
+  {
+   "gid": "G0482",
+   "title": "Agent Name Service (ANS): A Universal Directory for Secure AI Agent Discovery and Interoperability",
+   "year": 2025
+  },
+  {
+   "gid": "G0483",
+   "title": "LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries",
+   "year": 2025
+  },
+  {
+   "gid": "G0487",
+   "title": "Empowering Scientific Workflows with Federated Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0488",
+   "title": "MARK: Memory Augmented Refinement of Knowledge",
+   "year": 2025
+  },
+  {
+   "gid": "G0490",
+   "title": "OSUniverse: Benchmark for Multimodal GUI-navigation AI Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0495",
+   "title": "UserCentrix: An Agentic Memory-augmented AI Framework for Smart Spaces",
+   "year": 2025
+  },
+  {
+   "gid": "G0504",
+   "title": "Securing GenAI Multi-Agent Systems Against Tool Squatting: A Zero Trust Registry-Based Approach",
+   "year": 2025
+  },
+  {
+   "gid": "G0510",
+   "title": "Users' Expectations and Practices with Agent Memory",
+   "year": 2025
+  },
+  {
+   "gid": "G0514",
+   "title": "Adversarial Attacks on Agentic AI Systems: Mechanisms, Impacts, and Defense Strategies",
+   "year": 2025
+  },
+  {
+   "gid": "G0515",
+   "title": "S-AI: A Sparse Artificial Intelligence System Orchestrated by a Hormonal MetaAgent and Context-Aware Specialized Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0517",
+   "title": "RealHarm: A Collection of Real-World Language Model Application Failures",
+   "year": 2025
+  },
+  {
+   "gid": "G0518",
+   "title": "Semantic Commit: Helping Users Update Intent Specifications for AI Memory at Scale",
+   "year": 2025
+  },
+  {
+   "gid": "G0519",
+   "title": "Decentralizing AI Memory: SHIMI, a Semantic Hierarchical Memory Index for Scalable Agent Reasoning",
+   "year": 2025
+  },
+  {
+   "gid": "G0528",
+   "title": "Beyond Black-Box Benchmarking: Observability, Analytics, and Optimization of Agentic Systems",
+   "year": 2025
+  },
+  {
+   "gid": "G0535",
+   "title": "Evaluating the Robustness of Multimodal Agents Against Active Environmental Injection Attacks",
+   "year": 2025
+  },
+  {
+   "gid": "G0537",
+   "title": "The AI Agent Index",
+   "year": 2025
+  },
+  {
+   "gid": "G0558",
+   "title": "Breaking ReAct Agents: Foot-in-the-Door Attack Will Get You In",
+   "year": 2024
+  },
+  {
+   "gid": "G0583",
+   "title": "Leveraging Multi-AI Agents for Cross-Domain Knowledge Discovery",
+   "year": 2024
+  },
+  {
+   "gid": "G0605",
+   "title": "Serverless architectures for agentic AI deployment",
+   "year": 2022
+  },
+  {
+   "gid": "G0613",
+   "title": "Stateful Monitoring and Responsible Deployment of AI Agents",
+   "year": 2025
+  },
+  {
+   "gid": "G0614",
+   "title": "REALM-Bench: A Real-World Planning Benchmark for LLMs and Multi-Agent Systems",
+   "year": 2025
+  },
+  {
+   "gid": "G0615",
+   "title": "Towards Action Hijacking of Large Language Model-based Agent",
+   "year": 2024
+  },
+  {
+   "gid": "G0617",
+   "title": "On the ETHOS of AI Agents: An Ethical Technology and Holistic Oversight System",
+   "year": 2024
+  },
+  {
+   "gid": "G0625",
+   "title": "Exploring the Synergy of Generative and Distributed AI in Multi-agent Systems",
+   "year": 2023
+  },
+  {
+   "gid": "G0627",
+   "title": "Multi-agent Online Planning Architecture for Real-time Compliance",
+   "year": 2023
+  }
+ ]
+}

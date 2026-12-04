@@ -1,0 +1,65 @@
+url	title_or_note	accessed
+https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/optimization.html	system documentation page	2026-12-01
+https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	system documentation page	2026-12-01
+https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html	system documentation page	2026-12-01
+https://adk.dev/evaluate/	system documentation page	2026-12-01
+https://adk.dev/	system documentation page	2026-12-01
+https://adk.dev/safety/	system documentation page	2026-12-01
+https://adk.dev/sessions/	system documentation page	2026-12-01
+https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	system documentation page	2026-12-01
+https://docs.crewai.com/en/introduction	system documentation page	2026-12-01
+https://docs.crewai.com/en/concepts/knowledge	system documentation page	2026-12-01
+https://docs.crewai.com/en/concepts/memory	system documentation page	2026-12-01
+https://docs.crewai.com/en/observability/overview	system documentation page	2026-12-01
+https://docs.crewai.com/en/concepts/tasks	system documentation page	2026-12-01
+https://docs.dify.ai/en/cloud/use-dify/nodes/human-input	system documentation page	2026-12-01
+https://docs.dify.ai/en/use-dify/getting-started/introduction	system documentation page	2026-12-01
+https://docs.dify.ai/en/use-dify/knowledge/readme	system documentation page	2026-12-01
+https://docs.dify.ai/en/learn/key-concepts	system documentation page	2026-12-01
+https://docs.dify.ai/en/use-dify/monitor/logs	system documentation page	2026-12-01
+https://docs.langchain.com/oss/python/langgraph/interrupts	system documentation page	2026-12-01
+https://docs.langchain.com/oss/python/langgraph/overview	system documentation page	2026-12-01
+https://docs.langchain.com/oss/python/langgraph/persistence	system documentation page	2026-12-01
+https://developers.llamaindex.ai/python/framework/understanding/agent/	system documentation page	2026-12-01
+https://developers.llamaindex.ai/python/framework/understanding/agent/human_in_the_loop/	system documentation page	2026-12-01
+https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	system documentation page	2026-12-01
+https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	system documentation page	2026-12-01
+https://learn.microsoft.com/en-us/agent-framework/concepts/workflows/	system documentation page	2026-12-01
+https://openai.github.io/openai-agents-python/guardrails/	system documentation page	2026-12-01
+https://openai.github.io/openai-agents-python/human_in_the_loop/	system documentation page	2026-12-01
+https://openai.github.io/openai-agents-python/	system documentation page	2026-12-01
+https://openai.github.io/openai-agents-python/tracing/	system documentation page	2026-12-01
+https://docs.openhands.dev/openhands/usage/architecture/runtime	system documentation page	2026-12-01
+https://docs.openhands.dev/sdk/arch/overview	system documentation page	2026-12-01
+https://docs.openhands.dev/sdk/guides/security	system documentation page	2026-12-01
+https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	system documentation page	2026-12-01
+https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/filters	system documentation page	2026-12-01
+https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/observability/	system documentation page	2026-12-01
+https://learn.microsoft.com/en-us/semantic-kernel/overview/	system documentation page	2026-12-01
+https://arxiv.org/abs/2311.13148	Towards Responsible Generative AI: A Reference Architecture for Designing Foundation Model based Agents (abs + html v3)	2026-12-01..03
+https://arxiv.org/abs/2408.02920	A Taxonomy of Architecture Options for Foundation Model-based Agents: Analysis and Decision Model (abs + html v1)	2026-12-01..03
+https://arxiv.org/abs/2405.10467	Agent Design Pattern Catalogue (abs + html v4, first 100k chars)	2026-12-01..03
+https://arxiv.org/abs/2411.05285	AgentOps: Enabling Observability of LLM Agents (abs + html v2)	2026-12-01..03
+https://arxiv.org/abs/2309.02427	Cognitive Architectures for Language Agents (abs + html v3, first 100k chars)	2026-12-01..03
+https://arxiv.org/abs/2610.14818	A Reference Architecture for Integrating Agentic AI into Enterprise Software (abs + html)	2026-12-01..03
+https://arxiv.org/abs/2602.10479	From Prompt-Response to Goal-Directed Systems (abs + html v1)	2026-12-01..03
+https://arxiv.org/abs/2606.12320	A Five-Plane Reference Architecture for Runtime Governance of Production AI Agents (abs + html first 100k chars)	2026-12-01..03
+https://arxiv.org/abs/2503.13657	Why Do Multi-Agent LLM Systems Fail? (abs + html first 100k chars)	2026-12-01..03
+https://genai.owasp.org/download/45674/	OWASP Agentic AI - Threats and Mitigations v1.1 PDF, Dec 2025 (full text extracted locally, T1-T17 read)	2026-12-01..03
+https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/	OWASP landing page (no list)	2026-12-01..03
+https://microsoft.com/en-us/security/blog/2025/04/24/new-whitepaper-outlines-the-taxonomy-of-failure-modes-in-ai-agents	Microsoft failure-mode taxonomy blog (full list not on page; taxonomy NOT used)	2026-12-01..03
+https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-Learning-from-our-first-week	case C01: Bing chat long-session degradation (Microsoft)	2026-12-01..03
+https://anthropic.com/research/project-vend-1	case C02: Project Vend: Claude-run shop sells below cost, hands out discounts	2026-12-01..03
+https://embracethered.com/blog/posts/2024/chatgpt-hacking-memories/	case C03: ChatGPT memory poisoned by indirect prompt injection	2026-12-01..03
+https://globalnews.ca/news/10297307/air-canada-chatbot-error-bc-ruling	case C04: Air Canada chatbot gave wrong bereavement-fare policy	2026-12-01..03
+https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks	case C05: MCP tool poisoning and rug-pull disclosure	2026-12-01..03
+https://arxiv.org/html/2503.13657	case C06: No primary-source incident found; empirical data only	2026-12-01..03
+https://arxiv.org/abs/2601.06112	case C07: No primary-source incident found; fault-injection study only	2026-12-01..03
+https://openai.com/index/expanding-on-sycophancy/	case C08: GPT-4o sycophancy rollback	2026-12-01..03
+https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues	case C12: Anthropic postmortem: load-balancer routing error and TPU misconfiguration	2026-12-01..03
+https://arxiv.org/abs/2509.10540	case C10: EchoLeak: zero-click data exfiltration from Microsoft 365 Copilot (CVE-2025-32711)	2026-12-01..03
+https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident	case C11: Replit agent deletes production database during code freeze	2026-12-01..03
+https://blogs.bing.com/search/february-2023/Increasing-Limits-on-Chat-Sessions	ATTEMPTED, 404, not read	2026-12-01..03
+https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do	ATTEMPTED, 403, not read	2026-12-01..03
+https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit	ATTEMPTED, fetch blocked	2026-12-01..03
+https://www.cbc.ca/amp/1.7116416	ATTEMPTED, 403, not read	2026-12-01..03

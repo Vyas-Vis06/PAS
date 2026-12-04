@@ -1,0 +1,399 @@
+# Abstract-level eligibility. INC = included. Codes as Table tab:criteria (E1 domain, E2 embodied, E3 secondary,
+# E4 not agent system, E5 capability-only (fails IC4), E6 duplicate). Reason after '#'.
+R002 E5
+R008 E5
+R009 INC # safety guard agent
+R012 INC # >=500 citations
+R014 INC # reports inference cost
+R015 E5
+R016 INC # >=500 citations
+R017 E5
+R018 INC # multi-agent safety
+R019 E5
+R022 E5
+R023 INC # efficiency of action-space search
+R025 E5
+R027 E5
+R030 E5
+R032 E5
+R033 INC # memory/knowledge poisoning
+R036 E5
+R041 INC # >=500 citations
+R042 INC # irreversible actions, search efficiency
+R043 INC # >=500 citations
+R045 INC # >=500 citations
+R046 INC # >=500 citations
+R048 E5
+R049 INC # on-device cost and latency
+R051 INC # transactional guarantees
+R052 E5
+R053 E5
+R054 E5
+R055 INC # context management, efficiency
+R058 E5
+R061 E5
+R062 INC # indirect prompt injection red-teaming
+R067 E5
+R068 INC # MCP security benchmark
+R070 E5
+R071 E5
+R073 E5
+R074 E5
+R076 E5
+R077 INC # memory lifecycle
+R079 E5
+R080 E5
+R082 E5
+R083 E5
+R084 E5
+R087 E5
+R088 E5
+R089 E5
+R090 E5
+R092 INC # >=500 citations
+R093 INC # >=500 citations; memory evaluation
+R094 INC # agent security benchmark
+R098 E3
+R099 INC # working-memory management
+R101 INC # memory compression
+R103 INC # memory controller
+R104 INC # scheduling, resource isolation
+R105 INC # temporal memory, latency
+R107 INC # memory with latency and token cost
+R108 INC # >=500 citations
+R110 INC # memory privacy
+R111 E1
+R112 INC # low-cost adaptation via memory
+R113 INC # memory consolidation and pruning
+R114 INC # memory efficiency
+R115 E5
+R117 E5
+R118 INC # memory injection attack
+R119 INC # memory poisoning attack and defense
+R120 INC # persistent injection via memory
+R121 E5
+R122 INC # working-memory editing, efficiency
+R123 INC # memory lifecycle
+R125 INC # memory addition/deletion study
+R126 INC # context adaptation cost
+R127 E5
+R128 INC # memory ADD/UPDATE/DELETE
+R129 INC # memory evaluation
+R130 E5
+R131 INC # multi-agent data security
+R132 INC # GUI agent efficiency
+R133 INC # memory poisoning
+R135 E5
+R136 E5
+R137 INC # memory evaluation
+R138 INC # memory evaluation
+R141 INC # procedural memory lifecycle
+R142 E5
+R143 INC # memory defense
+R144 INC # memory evaluation incl. forgetting
+R145 INC # human-in-the-loop oversight
+R147 INC # production SDK, secure execution
+R150 E5
+R151 INC # memory store/update/discard
+R154 INC # memory token cost
+R155 INC # memory evaluation
+R156 INC # memory integrity (conflicts, fabrication)
+R157 INC # procedural memory update/deprecation
+R158 INC # constant-memory efficiency
+R159 INC # memory access control
+R164 E5
+R166 E5
+R169 INC # interoperability of third-party agents
+R171 E5
+R172 E5
+R176 E5
+R178 INC # >=500 citations; throughput
+R180 E5
+R181 INC # safety evaluation
+R185 E5
+R186 E5
+R189 INC # KV-cache reuse across agents
+R190 E5
+R192 E5
+R194 E5
+R197 E5
+R201 E5
+R202 INC # decentralized coordination, privacy, no single point of failure
+R204 E5
+R205 E5
+R206 E5
+R207 E5
+R209 E5
+R210 E5
+R212 E5
+R215 E5
+R221 INC # skill retrieval under context and latency budgets
+R222 INC # skill retrieval, context budget
+R223 INC # token cost and latency of skill loading
+R224 INC # inference cost via distillation
+R226 E5
+R228 E5
+R230 E5
+R231 E5
+R232 INC # >=500 citations
+R234 INC # agent safety benchmark
+R235 INC # >=500 citations
+R236 E5
+R239 E5
+R241 E5
+R242 E5
+R243 INC # MCP benchmark incl. efficiency
+R244 E5
+R245 E5
+R247 INC # MCP interoperability benchmark
+R253 INC # cost-aware orchestration
+R254 INC # MCP interoperability at scale
+R255 E5
+R257 INC # verifiable tool-use safety
+R260 E5
+R261 INC # MCP tool poisoning
+R262 E3
+R264 INC # context management cost
+R265 E5
+R266 E5
+R267 INC # MCP security
+R269 E5
+R270 INC # MCP interoperability benchmark
+R271 INC # tool-call cost
+R273 INC # MCP interoperability benchmark
+R275 INC # enterprise deployment evaluation
+R276 E5
+R278 E5
+R279 E5
+R280 INC # provenance tracking (observability)
+R281 E3
+R282 E5
+R285 E5
+R286 INC # failure taxonomy and detection
+R287 INC # MCP/GUI hybrid testbed
+R288 E5
+R292 INC # on-demand tool discovery, token cost
+R293 INC # MCP preference manipulation attack
+R294 INC # MCP tool synchronization
+R295 E5
+R298 E5
+R299 INC # MCP interoperability benchmark
+R300 E5
+R301 INC # MCP security benchmark
+R302 INC # tool retrieval under context limits
+R303 INC # >=500 citations
+R304 E5
+R305 INC # MCP-based evaluation
+R307 INC # tool-overuse cost
+R308 INC # privacy leakage mitigation
+R309 E5
+R310 E5
+R311 E5
+R312 E5
+R314 E5
+R316 INC # mandatory access control
+R317 INC # trajectory-level evaluation validity
+R318 E5
+R319 INC # injection defense
+R320 INC # step-level tool guardrail
+R321 E5
+R323 INC # injection defense
+R324 E5
+R325 INC # tool-selection injection
+R327 INC # >=500 citations; injection benchmark
+R328 E5
+R329 INC # tool-instruction token cost
+R330 INC # privacy-aware deployed RCA agent
+R331 E5
+R332 E5
+R334 E5
+R335 E5
+R336 INC # latency-throughput of decoding
+R337 INC # efficient text-to-SQL
+R338 E5
+R339 E5
+R342 INC # >=500 citations
+R347 INC # >=500 citations
+R352 INC # >=500 citations
+R353 INC # communication token cost, robustness
+R354 INC # resilience to faulty agents
+R355 E5
+R356 E5
+R364 E5
+R366 INC # query-dependent inference cost
+R368 INC # guardrail system
+R369 INC # KV-cache scheduling for agents
+R370 E5
+R374 INC # cost-effective workflows
+R377 INC # trustworthy evaluation, safety
+R378 E5
+R379 E5
+R382 INC # harness effects (permissions, tracing, recovery)
+R392 E5
+R393 INC # multi-agent hijacking
+R395 E5
+R398 INC # failure attribution
+R399 INC # constant-memory long-context agent
+R407 INC # evaluation infrastructure, cost
+R408 E5
+R410 INC # trace issue localization
+R411 E5
+R412 E5
+R413 INC # interactive debugging
+R414 E5
+R416 INC # system-level cost of agents
+R417 INC # multi-agent safety monitor
+R418 INC # cloud-operations evaluation with fault injection
+R419 E5
+R420 E5
+R422 INC # prefix caching for agent workflows
+R423 INC # orchestration efficiency
+R425 E5
+R426 E5
+R427 E5
+R428 E5
+R431 INC # token-efficient agent pruning
+R432 INC # latent collaboration, token cost
+R433 E5
+R434 E5
+R435 INC # real-tool safety evaluation
+R443 E5
+R446 E5
+R449 E5
+R450 E5
+R454 E5
+R455 E5
+R458 E5
+R460 E5
+R461 E5
+R462 INC # agent backdoor threats
+R464 INC # safety-risk judgment benchmark
+R466 E5
+R468 E5
+R469 INC # >=500 citations
+R470 E5
+R471 INC # agent harmfulness benchmark
+R473 E5
+R475 INC # reproducible, standardized evaluation
+R476 INC # progress-rate evaluation beyond final success
+R477 INC # injection attack/defense environment
+R478 INC # backdoor attack
+R480 INC # >=500 citations
+R482 INC # inference-compute scaling for agents
+R483 E5
+R484 E5
+R485 E5
+R486 E5
+R489 E5
+R490 INC # live, contamination-resistant benchmark
+R491 E5
+R492 INC # controlled single vs multi-agent comparison
+R493 INC # governance architecture
+R494 INC # context compression cost
+R495 E5
+R498 E5
+R501 E5
+R505 INC # runtime enforcement
+R506 E5
+R507 E5
+R508 E5
+R510 E5
+R511 E5
+R513 E5
+R514 INC # adaptive guardrail
+R515 INC # context pruning cost/latency
+R518 INC # validity of user simulators
+R519 INC # validity of user simulators
+R522 INC # injection-robust model
+R524 E5
+R525 INC # evaluation leakage in harness evolution
+R526 E5
+R527 E5
+R528 E5
+R529 E5
+R530 E5
+R532 INC # fair, reproducible evaluation
+R534 INC # computer-use safety benchmark
+R535 INC # sabotage and monitoring
+R536 INC # test insufficiency in SWE-bench
+R537 INC # decontaminated evaluation
+R539 INC # deterministic, reproducible evaluation
+R540 INC # reliability of automatic trajectory judges
+R541 E5
+R545 INC # privacy leakage benchmark
+R546 INC # web-agent misuse benchmark
+R549 INC # long-run coherence and variance
+R551 INC # cost and evaluation practice of debate
+R553 INC # reports cost of real-world tasks
+R555 INC # risky code execution benchmark
+R556 E5
+R558 INC # agent judges, evaluation cost
+R560 INC # evaluation at scale, wall-clock
+R562 E5
+R564 INC # >=500 citations
+R570 INC # >=500 citations
+R575 INC # >=500 citations
+R576 E5
+R580 INC # attacks on commercial agents
+R583 INC # failure attribution
+R584 INC # failure diagnosis
+R586 INC # injection defense on runtime traces
+R588 INC # judge reliability
+R589 INC # communication token overhead
+R598 E5
+R601 E5
+R602 E5
+R608 INC # injection defense
+R610 INC # >=500 citations
+R612 INC # low-cost repair workflow
+R613 E5
+R614 INC # RCA agents on production incidents
+R615 E5
+R616 INC # malfunction amplification attacks
+R621 E5
+R623 INC # fault-tolerant multi-agent platform
+R624 E5
+R626 INC # adaptive attacks on defenses
+R629 E5
+R635 E5
+R636 E5
+R639 E5
+R642 E5
+R651 INC # injection defense
+R652 INC # deployment latency
+R653 E5
+R656 INC # consensus cost
+R658 INC # verified safety constraints
+R659 INC # empirical study of production agents
+R662 INC # privacy leakage benchmark
+R667 E5
+R672 INC # memory lifecycle and conflicts
+R673 INC # insider-threat safety evaluation
+R678 INC # injection defense by design
+R681 INC # evaluation validity (test exploitation)
+R683 E5
+R684 E5
+R687 INC # serving engine for agent programs
+R689 INC # multi-agent prompt injection
+R693 INC # multi-agent jailbreak defense
+R694 INC # infectious jailbreak
+R696 INC # skill-ecosystem security
+R697 INC # policy-compliance guardrail
+R698 INC # multi-agent security
+R699 INC # injection defense
+R701 INC # cross-modal injection
+R702 INC # injection defense
+R704 INC # security architecture
+R706 INC # injection design patterns
+R707 INC # injection and privacy defense
+R708 INC # injection detection
+R710 INC # privilege control
+R711 INC # injection defense
+R712 INC # web injection attack
+R713 INC # privilege escalation defense
+R714 INC # skill-file injection
+R716 INC # multi-agent defense
+R717 INC # skill supply-chain poisoning
+R719 INC # multi-agent attack
+R720 INC # communication attack
+R722 INC # agent safety attacks

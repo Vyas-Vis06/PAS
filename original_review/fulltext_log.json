@@ -1,0 +1,2165 @@
+{
+ "xiang2024guardagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2406.09187",
+  "pages": 27,
+  "chars": 80083,
+  "retrieved_utc": "2026-10-11T07:02:09Z"
+ },
+ "liang2023encouraging": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.19118",
+  "pages": 16,
+  "chars": 56735,
+  "retrieved_utc": "2026-10-11T07:02:14Z"
+ },
+ "zhang2024aflow": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.10762",
+  "pages": 38,
+  "chars": 116682,
+  "retrieved_utc": "2026-10-11T07:02:19Z"
+ },
+ "r48": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.14992",
+  "pages": 20,
+  "chars": 74928,
+  "retrieved_utc": "2026-10-11T07:02:24Z"
+ },
+ "zhang2024psysafe": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2401.11880",
+  "pages": 30,
+  "chars": 101798,
+  "retrieved_utc": "2026-10-11T07:02:29Z"
+ },
+ "zhuang2023toolchain": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2310.13227",
+  "pages": 25,
+  "chars": 89760,
+  "retrieved_utc": "2026-10-11T07:02:34Z"
+ },
+ "r125": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2407.12784",
+  "pages": 22,
+  "chars": 74653,
+  "retrieved_utc": "2026-10-11T07:02:40Z"
+ },
+ "r33": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2303.17580",
+  "pages": 27,
+  "chars": 93530,
+  "retrieved_utc": "2026-10-11T07:02:45Z"
+ },
+ "gu2024is": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2411.06559",
+  "pages": 22,
+  "chars": 69880,
+  "retrieved_utc": "2026-10-11T07:02:52Z"
+ },
+ "valmeekam2023on": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.15771",
+  "pages": 50,
+  "chars": 140359,
+  "retrieved_utc": "2026-10-11T07:03:03Z"
+ },
+ "r38": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2307.13854",
+  "pages": 22,
+  "chars": 78136,
+  "retrieved_utc": "2026-10-11T07:03:11Z"
+ },
+ "kambhampati2022planbench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2206.10498",
+  "pages": 50,
+  "chars": 166862,
+  "retrieved_utc": "2026-10-11T07:03:16Z"
+ },
+ "shao2025divisionofth": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.04392",
+  "pages": 12,
+  "chars": 72745,
+  "retrieved_utc": "2026-10-11T07:03:22Z"
+ },
+ "chang2025sagallm": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.11951",
+  "pages": 13,
+  "chars": 71984,
+  "retrieved_utc": "2026-10-11T07:03:26Z"
+ },
+ "sun2025scaling": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.11967",
+  "pages": 22,
+  "chars": 62812,
+  "retrieved_utc": "2026-10-11T07:03:33Z"
+ },
+ "wang2025agentvigil": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.05849",
+  "pages": 14,
+  "chars": 62436,
+  "retrieved_utc": "2026-10-11T07:03:37Z"
+ },
+ "zhang2025mcp": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.15994",
+  "pages": 32,
+  "chars": 81831,
+  "retrieved_utc": "2026-10-11T07:03:46Z"
+ },
+ "tan2025in": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.08026",
+  "pages": 29,
+  "chars": 84302,
+  "retrieved_utc": "2026-10-11T07:03:51Z"
+ },
+ "r23": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2303.11366",
+  "pages": 19,
+  "chars": 59413,
+  "retrieved_utc": "2026-10-11T07:03:55Z"
+ },
+ "r70": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.17753",
+  "pages": 19,
+  "chars": 78192,
+  "retrieved_utc": "2026-10-11T07:04:00Z"
+ },
+ "zhang2024agent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.02644",
+  "pages": 36,
+  "chars": 144325,
+  "retrieved_utc": "2026-10-11T07:04:04Z"
+ },
+ "hu2024hiagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2408.09559",
+  "pages": 17,
+  "chars": 78832,
+  "retrieved_utc": "2026-10-11T07:04:10Z"
+ },
+ "lee2024a": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.09727",
+  "pages": 20,
+  "chars": 85117,
+  "retrieved_utc": "2026-10-11T07:04:15Z"
+ },
+ "wang2023scm": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2304.13343",
+  "pages": 16,
+  "chars": 51845,
+  "retrieved_utc": "2026-10-11T07:04:21Z"
+ },
+ "mei2024aios": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2403.16971",
+  "pages": 34,
+  "chars": 102651,
+  "retrieved_utc": "2026-10-11T07:04:26Z"
+ },
+ "rasmussen2025zep": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2501.13956",
+  "pages": 12,
+  "chars": 41704,
+  "retrieved_utc": "2026-10-11T07:04:30Z"
+ },
+ "chhikara2025mem0": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.19413",
+  "pages": 23,
+  "chars": 69609,
+  "retrieved_utc": "2026-10-11T07:04:34Z"
+ },
+ "r67": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.12110",
+  "pages": 28,
+  "chars": 87751,
+  "retrieved_utc": "2026-10-11T07:04:38Z"
+ },
+ "wang2025unveiling": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.13172",
+  "pages": 20,
+  "chars": 73599,
+  "retrieved_utc": "2026-10-11T07:04:43Z"
+ },
+ "zhou2025memento": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.16153",
+  "pages": 28,
+  "chars": 85344,
+  "retrieved_utc": "2026-10-11T07:04:48Z"
+ },
+ "zhang2026memskill": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2602.02474",
+  "pages": 33,
+  "chars": 99727,
+  "retrieved_utc": "2026-10-11T07:04:54Z"
+ },
+ "sun2025hierarchical": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.22925",
+  "pages": 10,
+  "chars": 39369,
+  "retrieved_utc": "2026-10-11T07:04:59Z"
+ },
+ "dong2025memory": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.03704",
+  "pages": 35,
+  "chars": 106428,
+  "retrieved_utc": "2026-10-11T07:05:10Z"
+ },
+ "sunil2026memory": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.05504",
+  "pages": 19,
+  "chars": 55701,
+  "retrieved_utc": "2026-10-11T07:05:14Z"
+ },
+ "yang2026zombie": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2602.15654",
+  "pages": 14,
+  "chars": 48451,
+  "retrieved_utc": "2026-10-11T07:05:20Z"
+ },
+ "zhang2025memory": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.12635",
+  "pages": 16,
+  "chars": 63538,
+  "retrieved_utc": "2026-10-11T07:05:24Z"
+ },
+ "kang2025memory": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.06326",
+  "pages": 9,
+  "chars": 36102,
+  "retrieved_utc": "2026-10-11T07:05:28Z"
+ },
+ "xiong2025how": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.16067",
+  "pages": 21,
+  "chars": 73191,
+  "retrieved_utc": "2026-10-11T07:05:38Z"
+ },
+ "zhang2025agentic": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.04618",
+  "pages": 32,
+  "chars": 111560,
+  "retrieved_utc": "2026-10-11T07:05:44Z"
+ },
+ "yan2025memoryr1": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.19828",
+  "pages": 20,
+  "chars": 72721,
+  "retrieved_utc": "2026-10-11T07:05:50Z"
+ },
+ "zhao2026amabench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2602.22769",
+  "pages": 29,
+  "chars": 107306,
+  "retrieved_utc": "2026-10-11T07:06:00Z"
+ },
+ "mao2025agentsafe": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.04392",
+  "pages": 20,
+  "chars": 71940,
+  "retrieved_utc": "2026-10-11T07:06:05Z"
+ },
+ "jiang2025appagentx": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.02268",
+  "pages": 13,
+  "chars": 51623,
+  "retrieved_utc": "2026-10-11T07:06:12Z"
+ },
+ "srivastava2025memorygraft": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2512.16962",
+  "pages": 14,
+  "chars": 50256,
+  "retrieved_utc": "2026-10-11T07:06:19Z"
+ },
+ "bei2026memgallery": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.03515",
+  "pages": 34,
+  "chars": 144425,
+  "retrieved_utc": "2026-10-11T07:06:26Z"
+ },
+ "tan2025membench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.21605",
+  "pages": 17,
+  "chars": 68979,
+  "retrieved_utc": "2026-10-11T07:06:31Z"
+ },
+ "cao2025remember": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2512.10696",
+  "pages": 20,
+  "chars": 67241,
+  "retrieved_utc": "2026-10-11T07:06:37Z"
+ },
+ "wei2025amemguard": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.02373",
+  "pages": 27,
+  "chars": 85008,
+  "retrieved_utc": "2026-10-11T07:06:42Z"
+ },
+ "hu2025evaluating": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.05257",
+  "pages": 33,
+  "chars": 117912,
+  "retrieved_utc": "2026-10-11T07:06:47Z"
+ },
+ "mozannar2025magenticui": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.22358",
+  "pages": 40,
+  "chars": 122630,
+  "retrieved_utc": "2026-10-11T07:06:53Z"
+ },
+ "wang2025the": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2511.03690",
+  "pages": 19,
+  "chars": 63830,
+  "retrieved_utc": "2026-10-11T07:06:57Z"
+ },
+ "yu2026agentic": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.01885",
+  "pages": 27,
+  "chars": 105413,
+  "retrieved_utc": "2026-10-11T07:07:02Z"
+ },
+ "liu2026simplemem": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.02553",
+  "pages": 14,
+  "chars": 61001,
+  "retrieved_utc": "2026-10-11T07:07:06Z"
+ },
+ "wei2025evomemory": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2511.20857",
+  "pages": 27,
+  "chars": 73262,
+  "retrieved_utc": "2026-10-11T07:07:11Z"
+ },
+ "chen2025halumem": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2511.03506",
+  "pages": 39,
+  "chars": 111229,
+  "retrieved_utc": "2026-10-11T07:07:17Z"
+ },
+ "fang2025memp": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.06433",
+  "pages": 13,
+  "chars": 48005,
+  "retrieved_utc": "2026-10-11T07:07:25Z"
+ },
+ "zhou2025mem1": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.15841",
+  "pages": 23,
+  "chars": 74811,
+  "retrieved_utc": "2026-10-11T07:07:32Z"
+ },
+ "rezazadeh2025collaborativ": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.18279",
+  "pages": 38,
+  "chars": 107266,
+  "retrieved_utc": "2026-10-11T07:07:38Z"
+ },
+ "chen2024internet": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2407.07061",
+  "pages": 31,
+  "chars": 118013,
+  "retrieved_utc": "2026-10-11T07:07:45Z"
+ },
+ "r117": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2312.07104",
+  "pages": 20,
+  "chars": 79774,
+  "retrieved_utc": "2026-10-11T07:07:51Z"
+ },
+ "luo2025agentauditor": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.00641",
+  "pages": 52,
+  "chars": 185594,
+  "retrieved_utc": "2026-10-11T07:07:57Z"
+ },
+ "ye2025kvcomm": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.12872",
+  "pages": 40,
+  "chars": 119861,
+  "retrieved_utc": "2026-10-11T07:08:13Z"
+ },
+ "yang2025agentnet": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.00587",
+  "pages": 16,
+  "chars": 62199,
+  "retrieved_utc": "2026-10-11T07:08:18Z"
+ },
+ "cho2026skillret": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2605.05726",
+  "pages": 28,
+  "chars": 89110,
+  "retrieved_utc": "2026-10-11T07:08:23Z"
+ },
+ "su2026skill": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2604.24594",
+  "pages": 50,
+  "chars": 170329,
+  "retrieved_utc": "2026-10-11T07:08:27Z"
+ },
+ "liu2026graph": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2604.05333",
+  "pages": 28,
+  "chars": 118487,
+  "retrieved_utc": "2026-10-11T07:08:32Z"
+ },
+ "kang2025distilling": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.17612",
+  "pages": 38,
+  "chars": 125825,
+  "retrieved_utc": "2026-10-11T07:08:37Z"
+ },
+ "r61": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2308.10144",
+  "pages": 38,
+  "chars": 72827,
+  "retrieved_utc": "2026-10-11T07:08:48Z"
+ },
+ "zhang2024agentsafetyb": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2412.14470",
+  "pages": 26,
+  "chars": 76274,
+  "retrieved_utc": "2026-10-11T07:08:55Z"
+ },
+ "r24": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2308.08155",
+  "pages": 43,
+  "chars": 156041,
+  "retrieved_utc": "2026-10-11T07:09:01Z"
+ },
+ "gao2025mcpradar": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.16700",
+  "pages": 20,
+  "chars": 66283,
+  "retrieved_utc": "2026-10-11T07:09:08Z"
+ },
+ "fan2025mcptoolbench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.07575",
+  "pages": 20,
+  "chars": 53474,
+  "retrieved_utc": "2026-10-11T07:09:12Z"
+ },
+ "su2025toolorchestr": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2511.21689",
+  "pages": 21,
+  "chars": 68489,
+  "retrieved_utc": "2026-10-11T07:09:18Z"
+ },
+ "mo2025livemcpbench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.01780",
+  "pages": 18,
+  "chars": 79115,
+  "retrieved_utc": "2026-10-11T07:09:28Z"
+ },
+ "doshi2026towards": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.08012",
+  "pages": 5,
+  "chars": 35708,
+  "retrieved_utc": "2026-10-11T07:09:32Z"
+ },
+ "wang2025mcptox": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.14925",
+  "pages": 9,
+  "chars": 41209,
+  "retrieved_utc": "2026-10-11T07:09:37Z"
+ },
+ "lindenbauer2025the": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.21433",
+  "pages": 31,
+  "chars": 95502,
+  "retrieved_utc": "2026-10-11T07:09:41Z"
+ },
+ "halloran2025mcp": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.03767",
+  "pages": 27,
+  "chars": 37216,
+  "retrieved_utc": "2026-10-11T07:09:49Z"
+ },
+ "wang2025mcpbench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.20453",
+  "pages": 52,
+  "chars": 138647,
+  "retrieved_utc": "2026-10-11T07:09:55Z"
+ },
+ "wang2025acting": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.14870",
+  "pages": 19,
+  "chars": 64580,
+  "retrieved_utc": "2026-10-11T07:10:03Z"
+ },
+ "luo2025mcpuniverse": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.14704",
+  "pages": 31,
+  "chars": 142091,
+  "retrieved_utc": "2026-10-11T07:10:08Z"
+ },
+ "rondon2025evaluating": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2501.07531",
+  "pages": 12,
+  "chars": 67957,
+  "retrieved_utc": "2026-10-11T07:10:13Z"
+ },
+ "souza2025provagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.02866",
+  "pages": 7,
+  "chars": 35777,
+  "retrieved_utc": "2026-10-11T07:10:17Z"
+ },
+ "zhu2025where": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2509.25370",
+  "pages": 32,
+  "chars": 86451,
+  "retrieved_utc": "2026-10-11T07:10:22Z"
+ },
+ "yan2025mcpworld": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.07672",
+  "pages": 37,
+  "chars": 103337,
+  "retrieved_utc": "2026-10-11T07:10:27Z"
+ },
+ "fei2025mcpzero": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.01056",
+  "pages": 11,
+  "chars": 50764,
+  "retrieved_utc": "2026-10-11T07:10:32Z"
+ },
+ "wang2025mpma": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.11154",
+  "pages": 15,
+  "chars": 66584,
+  "retrieved_utc": "2026-10-11T07:10:37Z"
+ },
+ "lumer2025scalemcp": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.06416",
+  "pages": 17,
+  "chars": 65663,
+  "retrieved_utc": "2026-10-11T07:10:41Z"
+ },
+ "bandi2026mcpatlas": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2602.00933",
+  "pages": 25,
+  "chars": 78774,
+  "retrieved_utc": "2026-10-11T07:10:46Z"
+ },
+ "yang2025mcpsecbench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.13220",
+  "pages": 20,
+  "chars": 77431,
+  "retrieved_utc": "2026-10-11T07:10:51Z"
+ },
+ "shi2025retrieval": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.01763",
+  "pages": 28,
+  "chars": 114254,
+  "retrieved_utc": "2026-10-11T07:10:55Z"
+ },
+ "patil2025the": {
+  "source": "PMLR proceedings",
+  "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/patil25a/patil25a.pdf",
+  "pages": 22,
+  "chars": 85639,
+  "retrieved_utc": "2026-10-11T07:44:24Z"
+ },
+ "liu2025mcpeval": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.12806",
+  "pages": 32,
+  "chars": 110078,
+  "retrieved_utc": "2026-10-11T07:14:49Z"
+ },
+ "qian2025smart": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.11435",
+  "pages": 18,
+  "chars": 70301,
+  "retrieved_utc": "2026-10-11T07:14:58Z"
+ },
+ "wang2025privacy": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2509.17488",
+  "pages": 20,
+  "chars": 74128,
+  "retrieved_utc": "2026-10-11T07:15:05Z"
+ },
+ "ji2026taming": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.11893",
+  "pages": 25,
+  "chars": 136397,
+  "retrieved_utc": "2026-10-11T07:15:10Z"
+ },
+ "he2025trajectbench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.04550",
+  "pages": 32,
+  "chars": 104539,
+  "retrieved_utc": "2026-10-11T07:15:16Z"
+ },
+ "he2026attriguard": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2603.10749",
+  "pages": 25,
+  "chars": 122084,
+  "retrieved_utc": "2026-10-11T07:15:21Z"
+ },
+ "mou2026toolsafe": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.10156",
+  "pages": 28,
+  "chars": 120698,
+  "retrieved_utc": "2026-10-11T07:15:26Z"
+ },
+ "an2025ipiguard": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.15310",
+  "pages": 16,
+  "chars": 60831,
+  "retrieved_utc": "2026-10-11T07:15:31Z"
+ },
+ "shi2025prompt": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.19793",
+  "pages": 24,
+  "chars": 115341,
+  "retrieved_utc": "2026-10-11T07:15:36Z"
+ },
+ "r128": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2403.02691",
+  "pages": 36,
+  "chars": 113164,
+  "retrieved_utc": "2026-10-11T07:15:42Z"
+ },
+ "yuan2024easytool": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2401.06201",
+  "pages": 18,
+  "chars": 57576,
+  "retrieved_utc": "2026-10-11T07:15:47Z"
+ },
+ "wang2023rcagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2310.16340",
+  "pages": 9,
+  "chars": 55656,
+  "retrieved_utc": "2026-10-11T07:15:52Z"
+ },
+ "sadhukhan2024magicdec": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2408.11049",
+  "pages": 16,
+  "chars": 62510,
+  "retrieved_utc": "2026-10-11T07:15:57Z"
+ },
+ "talaei2024chess": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2405.16755",
+  "pages": 41,
+  "chars": 108090,
+  "retrieved_utc": "2026-10-11T07:16:17Z"
+ },
+ "r30": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2308.00352",
+  "pages": 29,
+  "chars": 76679,
+  "retrieved_utc": "2026-10-11T07:16:28Z"
+ },
+ "r44": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2307.07924",
+  "pages": 13,
+  "chars": 54305,
+  "retrieved_utc": "2026-10-11T07:16:34Z"
+ },
+ "r100": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2308.10848",
+  "pages": 39,
+  "chars": 152521,
+  "retrieved_utc": "2026-10-11T07:16:41Z"
+ },
+ "zhang2024cut": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.02506",
+  "pages": 37,
+  "chars": 103246,
+  "retrieved_utc": "2026-10-11T07:17:00Z"
+ },
+ "huang2024on": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2408.00989",
+  "pages": 25,
+  "chars": 88292,
+  "retrieved_utc": "2026-10-11T07:17:06Z"
+ },
+ "zhang2025multiagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.04180",
+  "pages": 19,
+  "chars": 70383,
+  "retrieved_utc": "2026-10-11T07:17:21Z"
+ },
+ "chennabasappa2025llamafirewal": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.03574",
+  "pages": 28,
+  "chars": 76481,
+  "retrieved_utc": "2026-10-11T07:17:27Z"
+ },
+ "li2025continuum": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2511.02230",
+  "pages": 14,
+  "chars": 75841,
+  "retrieved_utc": "2026-10-11T07:17:32Z"
+ },
+ "zhang2025evoflow": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.07373",
+  "pages": 21,
+  "chars": 77604,
+  "retrieved_utc": "2026-10-11T07:17:44Z"
+ },
+ "ye2026claweval": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2604.06132",
+  "pages": 24,
+  "chars": 77040,
+  "retrieved_utc": "2026-10-11T07:17:48Z"
+ },
+ "yao2026harnessbench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2605.27922",
+  "pages": 16,
+  "chars": 50281,
+  "retrieved_utc": "2026-10-11T07:17:53Z"
+ },
+ "triedman2025multiagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.12188",
+  "pages": 33,
+  "chars": 92610,
+  "retrieved_utc": "2026-10-11T07:17:59Z"
+ },
+ "zhang2025agentracer": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2509.03312",
+  "pages": 18,
+  "chars": 66466,
+  "retrieved_utc": "2026-10-11T07:18:09Z"
+ },
+ "yu2025memagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.02259",
+  "pages": 29,
+  "chars": 91783,
+  "retrieved_utc": "2026-10-11T07:18:15Z"
+ },
+ "kapoor2025holistic": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.11977",
+  "pages": 66,
+  "chars": 172675,
+  "retrieved_utc": "2026-10-11T07:18:27Z"
+ },
+ "deshpande2025trail": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.08638",
+  "pages": 25,
+  "chars": 96378,
+  "retrieved_utc": "2026-10-11T07:18:32Z"
+ },
+ "epperson2025interactive": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.02068",
+  "pages": 15,
+  "chars": 82966,
+  "retrieved_utc": "2026-10-11T07:18:40Z"
+ },
+ "kim2025the": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.04301",
+  "pages": 16,
+  "chars": 97365,
+  "retrieved_utc": "2026-10-11T07:18:46Z"
+ },
+ "zhou2025guardian": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.19234",
+  "pages": 22,
+  "chars": 99742,
+  "retrieved_utc": "2026-10-11T07:18:53Z"
+ },
+ "chen2025aiopslab": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2501.06706",
+  "pages": 14,
+  "chars": 68944,
+  "retrieved_utc": "2026-10-11T07:18:57Z"
+ },
+ "pan2025kvflow": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.07400",
+  "pages": 12,
+  "chars": 44173,
+  "retrieved_utc": "2026-10-11T07:19:02Z"
+ },
+ "dang2025multiagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.19591",
+  "pages": 28,
+  "chars": 83985,
+  "retrieved_utc": "2026-10-11T07:19:10Z"
+ },
+ "wang2025agentdropout": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.18891",
+  "pages": 21,
+  "chars": 69207,
+  "retrieved_utc": "2026-10-11T07:19:15Z"
+ },
+ "zou2025latent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2511.20639",
+  "pages": 35,
+  "chars": 114235,
+  "retrieved_utc": "2026-10-11T07:19:20Z"
+ },
+ "vijayvargiya2025openagentsaf": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.06134",
+  "pages": 26,
+  "chars": 79186,
+  "retrieved_utc": "2026-10-11T07:19:27Z"
+ },
+ "yang2024watch": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.11208",
+  "pages": 21,
+  "chars": 81941,
+  "retrieved_utc": "2026-10-11T07:19:32Z"
+ },
+ "yuan2024rjudge": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2401.10019",
+  "pages": 24,
+  "chars": 95001,
+  "retrieved_utc": "2026-10-11T07:19:38Z"
+ },
+ "r35": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2308.03688",
+  "pages": 58,
+  "chars": 176928,
+  "retrieved_utc": "2026-10-11T07:19:56Z"
+ },
+ "andriushchenko2024agentharm": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.09024",
+  "pages": 36,
+  "chars": 96240,
+  "retrieved_utc": "2026-10-11T07:20:00Z"
+ },
+ "chezelles2024the": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2412.05467",
+  "pages": 33,
+  "chars": 109461,
+  "retrieved_utc": "2026-10-11T07:20:14Z"
+ },
+ "r105": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2401.13178",
+  "pages": 38,
+  "chars": 133467,
+  "retrieved_utc": "2026-10-11T07:20:20Z"
+ },
+ "r108": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2406.13352",
+  "pages": 26,
+  "chars": 77571,
+  "retrieved_utc": "2026-10-11T07:20:25Z"
+ },
+ "wang2024badagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2406.03007",
+  "pages": 17,
+  "chars": 58288,
+  "retrieved_utc": "2026-10-11T07:20:30Z"
+ },
+ "r39": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2404.07972",
+  "pages": 51,
+  "chars": 155906,
+  "retrieved_utc": "2026-10-11T07:20:55Z"
+ },
+ "zhu2025scaling": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.12928",
+  "pages": 16,
+  "chars": 43130,
+  "retrieved_utc": "2026-10-11T07:20:59Z"
+ },
+ "zeng2025futurex": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.11987",
+  "pages": 51,
+  "chars": 161403,
+  "retrieved_utc": "2026-10-11T07:21:08Z"
+ },
+ "kim2025towards": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2512.08296",
+  "pages": 44,
+  "chars": 142113,
+  "retrieved_utc": "2026-10-11T07:21:14Z"
+ },
+ "syros2025saga": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.21034",
+  "pages": 23,
+  "chars": 105478,
+  "retrieved_utc": "2026-10-11T07:21:19Z"
+ },
+ "kang2025acon": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.00615",
+  "pages": 57,
+  "chars": 163338,
+  "retrieved_utc": "2026-10-11T07:21:24Z"
+ },
+ "wang2025agentspec": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.18666",
+  "pages": 12,
+  "chars": 75010,
+  "retrieved_utc": "2026-10-11T07:21:29Z"
+ },
+ "luo2025agrail": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.11448",
+  "pages": 36,
+  "chars": 102549,
+  "retrieved_utc": "2026-10-11T07:21:37Z"
+ },
+ "wang2026swepruner": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.16746",
+  "pages": 30,
+  "chars": 97612,
+  "retrieved_utc": "2026-10-11T07:21:43Z"
+ },
+ "zhou2026mind": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2603.11245",
+  "pages": 25,
+  "chars": 80167,
+  "retrieved_utc": "2026-10-11T07:21:47Z"
+ },
+ "seshadri2026lost": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.17087",
+  "pages": 16,
+  "chars": 62697,
+  "retrieved_utc": "2026-10-11T07:21:52Z"
+ },
+ "chen2025meta": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.02735",
+  "pages": 20,
+  "chars": 74508,
+  "retrieved_utc": "2026-10-11T07:44:29Z"
+ },
+ "wang2026rethinking": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2607.12227",
+  "pages": 26,
+  "chars": 86353,
+  "retrieved_utc": "2026-10-11T07:22:04Z"
+ },
+ "chen2025browsecomppl": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.06600",
+  "pages": 25,
+  "chars": 86561,
+  "retrieved_utc": "2026-10-11T07:22:10Z"
+ },
+ "kuntz2025osharm": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.14866",
+  "pages": 32,
+  "chars": 119873,
+  "retrieved_utc": "2026-10-11T07:22:15Z"
+ },
+ "kutasov2025shadearena": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.15740",
+  "pages": 44,
+  "chars": 149399,
+  "retrieved_utc": "2026-10-11T07:22:21Z"
+ },
+ "yu2025utboost": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.09289",
+  "pages": 13,
+  "chars": 53071,
+  "retrieved_utc": "2026-10-11T07:22:27Z"
+ },
+ "badertdinov2025swerebench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.20411",
+  "pages": 40,
+  "chars": 108165,
+  "retrieved_utc": "2026-10-11T07:22:32Z"
+ },
+ "garg2025real": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.11543",
+  "pages": 20,
+  "chars": 68441,
+  "retrieved_utc": "2026-10-11T07:22:38Z"
+ },
+ "l2025agentrewardb": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.08942",
+  "pages": 23,
+  "chars": 75571,
+  "retrieved_utc": "2026-10-11T07:22:43Z"
+ },
+ "zharmagambetov2025agentdam": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.09780",
+  "pages": 26,
+  "chars": 85980,
+  "retrieved_utc": "2026-10-11T07:22:49Z"
+ },
+ "tur2025safearena": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.04957",
+  "pages": 37,
+  "chars": 97966,
+  "retrieved_utc": "2026-10-11T07:22:57Z"
+ },
+ "backlund2025vendingbench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.15840",
+  "pages": 28,
+  "chars": 47019,
+  "retrieved_utc": "2026-10-11T07:23:04Z"
+ },
+ "zhang2025stop": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.08788",
+  "pages": 33,
+  "chars": 95008,
+  "retrieved_utc": "2026-10-11T07:23:09Z"
+ },
+ "xu2024theagentcomp": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2412.14161",
+  "pages": 24,
+  "chars": 83321,
+  "retrieved_utc": "2026-10-11T07:23:15Z"
+ },
+ "guo2024redcode": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2411.07781",
+  "pages": 46,
+  "chars": 156811,
+  "retrieved_utc": "2026-10-11T07:23:24Z"
+ },
+ "zhuge2024agentasajudg": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.10934",
+  "pages": 44,
+  "chars": 119716,
+  "retrieved_utc": "2026-10-11T07:23:34Z"
+ },
+ "bonatti2024windows": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2409.08264",
+  "pages": 34,
+  "chars": 116527,
+  "retrieved_utc": "2026-10-11T07:23:49Z"
+ },
+ "r93": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2401.13649",
+  "pages": 25,
+  "chars": 78793,
+  "retrieved_utc": "2026-10-11T07:23:56Z"
+ },
+ "r102": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2308.07201",
+  "pages": 16,
+  "chars": 53577,
+  "retrieved_utc": "2026-10-11T07:24:03Z"
+ },
+ "r90": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.01030",
+  "pages": 25,
+  "chars": 97608,
+  "retrieved_utc": "2026-10-11T07:24:14Z"
+ },
+ "li2025commercial": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.08586",
+  "pages": 13,
+  "chars": 57883,
+  "retrieved_utc": "2026-10-11T07:24:20Z"
+ },
+ "zhang2025which": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.00212",
+  "pages": 17,
+  "chars": 68275,
+  "retrieved_utc": "2026-10-11T07:24:24Z"
+ },
+ "barke2026agentrx": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2602.02475",
+  "pages": 30,
+  "chars": 117925,
+  "retrieved_utc": "2026-10-11T07:24:28Z"
+ },
+ "wang2025agentarmor": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.01249",
+  "pages": 17,
+  "chars": 83922,
+  "retrieved_utc": "2026-10-11T07:24:34Z"
+ },
+ "tan2024judgebench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.12784",
+  "pages": 27,
+  "chars": 91149,
+  "retrieved_utc": "2026-10-11T07:24:38Z"
+ },
+ "zhang2024gdesigner": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.11782",
+  "pages": 15,
+  "chars": 58688,
+  "retrieved_utc": "2026-10-11T07:24:50Z"
+ },
+ "jia2024the": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2412.16682",
+  "pages": 16,
+  "chars": 60226,
+  "retrieved_utc": "2026-10-11T07:24:55Z"
+ },
+ "r122": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2211.09527",
+  "pages": 21,
+  "chars": 46665,
+  "retrieved_utc": "2026-10-11T07:24:59Z"
+ },
+ "ruan2024specrover": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2408.02232",
+  "pages": 12,
+  "chars": 70070,
+  "retrieved_utc": "2026-10-11T07:25:04Z"
+ },
+ "roy2024exploring": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2403.04123",
+  "pages": 12,
+  "chars": 74467,
+  "retrieved_utc": "2026-10-11T07:25:08Z"
+ },
+ "zhang2024breaking": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2407.20859",
+  "pages": 15,
+  "chars": 77477,
+  "retrieved_utc": "2026-10-11T07:25:13Z"
+ },
+ "gao2024agentscope": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.14034",
+  "pages": 37,
+  "chars": 117786,
+  "retrieved_utc": "2026-10-11T07:25:23Z"
+ },
+ "zhan2025adaptive": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.00061",
+  "pages": 17,
+  "chars": 60619,
+  "retrieved_utc": "2026-10-11T07:25:29Z"
+ },
+ "wang2025defending": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.19207",
+  "pages": 19,
+  "chars": 88107,
+  "retrieved_utc": "2026-10-11T07:25:35Z"
+ },
+ "dai2025advancing": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.15937",
+  "pages": 15,
+  "chars": 75167,
+  "retrieved_utc": "2026-10-11T07:25:51Z"
+ },
+ "pitre2025consensagent": {
+  "source": "ACL Anthology",
+  "url": "https://aclanthology.org/2025.findings-acl.1141.pdf",
+  "pages": 22,
+  "chars": 73784,
+  "retrieved_utc": "2026-10-11T07:44:35Z"
+ },
+ "miculicich2025veriguard": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.05156",
+  "pages": 22,
+  "chars": 57585,
+  "retrieved_utc": "2026-10-11T07:27:23Z"
+ },
+ "pan2025measuring": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2512.04123",
+  "pages": 47,
+  "chars": 159784,
+  "retrieved_utc": "2026-10-11T07:27:31Z"
+ },
+ "yagoubi2026agentleak": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2602.11510",
+  "pages": 19,
+  "chars": 100327,
+  "retrieved_utc": "2026-10-11T07:44:39Z"
+ },
+ "hu2026evermemos": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.02163",
+  "pages": 16,
+  "chars": 60875,
+  "retrieved_utc": "2026-10-11T07:28:59Z"
+ },
+ "lynch2025agentic": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.05179",
+  "pages": 20,
+  "chars": 64867,
+  "retrieved_utc": "2026-10-11T07:29:07Z"
+ },
+ "debenedetti2025defeating": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.18813",
+  "pages": 125,
+  "chars": 359413,
+  "retrieved_utc": "2026-10-11T07:29:16Z"
+ },
+ "zhong2025impossiblebe": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.20270",
+  "pages": 25,
+  "chars": 62837,
+  "retrieved_utc": "2026-10-11T07:29:25Z"
+ },
+ "luo2025autellix": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.13965",
+  "pages": 17,
+  "chars": 78689,
+  "retrieved_utc": "2026-10-11T07:29:30Z"
+ },
+ "lee2024prompt": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.07283",
+  "pages": 14,
+  "chars": 44616,
+  "retrieved_utc": "2026-10-11T07:29:36Z"
+ },
+ "zeng2024autodefense": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2403.04783",
+  "pages": 25,
+  "chars": 99247,
+  "retrieved_utc": "2026-10-11T07:29:40Z"
+ },
+ "gu2024agent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.08567",
+  "pages": 26,
+  "chars": 115484,
+  "retrieved_utc": "2026-10-11T07:29:49Z"
+ },
+ "liu2026agent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.10338",
+  "pages": 23,
+  "chars": 133438,
+  "retrieved_utc": "2026-10-11T07:29:53Z"
+ },
+ "chen2025shieldagent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.22738",
+  "pages": 32,
+  "chars": 106737,
+  "retrieved_utc": "2026-10-11T07:30:01Z"
+ },
+ "wang2025gsafeguard": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.11127",
+  "pages": 18,
+  "chars": 65423,
+  "retrieved_utc": "2026-10-11T07:30:13Z"
+ },
+ "shi2025promptarmor": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2507.15219",
+  "pages": 11,
+  "chars": 47557,
+  "retrieved_utc": "2026-10-11T07:30:17Z"
+ },
+ "wang2025manipulating": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.14348",
+  "pages": 16,
+  "chars": 64487,
+  "retrieved_utc": "2026-10-11T07:30:27Z"
+ },
+ "zhu2025melon": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.05174",
+  "pages": 20,
+  "chars": 70915,
+  "retrieved_utc": "2026-10-11T07:30:32Z"
+ },
+ "li2025ace": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.20984",
+  "pages": 24,
+  "chars": 131108,
+  "retrieved_utc": "2026-10-11T07:30:38Z"
+ },
+ "beurerkellner2025design": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.08837",
+  "pages": 32,
+  "chars": 80180,
+  "retrieved_utc": "2026-10-11T07:30:43Z"
+ },
+ "zhong2025rtbas": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.08966",
+  "pages": 17,
+  "chars": 83000,
+  "retrieved_utc": "2026-10-11T07:30:48Z"
+ },
+ "liu2025datasentinel": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.11358",
+  "pages": 19,
+  "chars": 96089,
+  "retrieved_utc": "2026-10-11T07:30:53Z"
+ },
+ "shi2025progent": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.11703",
+  "pages": 17,
+  "chars": 95568,
+  "retrieved_utc": "2026-10-11T07:30:57Z"
+ },
+ "li2025drift": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2506.12104",
+  "pages": 20,
+  "chars": 62390,
+  "retrieved_utc": "2026-10-11T07:31:03Z"
+ },
+ "wang2025webinject": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2505.11717",
+  "pages": 21,
+  "chars": 61638,
+  "retrieved_utc": "2026-10-11T07:31:23Z"
+ },
+ "kim2025prompt": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2503.15547",
+  "pages": 21,
+  "chars": 101224,
+  "retrieved_utc": "2026-10-11T07:31:31Z"
+ },
+ "schmotz2026skillinject": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2602.20156",
+  "pages": 18,
+  "chars": 67389,
+  "retrieved_utc": "2026-10-11T07:31:35Z"
+ },
+ "miao2025blindguard": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2508.08127",
+  "pages": 20,
+  "chars": 84262,
+  "retrieved_utc": "2026-10-11T07:31:43Z"
+ },
+ "qu2026supplychain": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2604.03081",
+  "pages": 12,
+  "chars": 72095,
+  "retrieved_utc": "2026-10-11T07:31:48Z"
+ },
+ "khan2025agents": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2504.00218",
+  "pages": 15,
+  "chars": 58472,
+  "retrieved_utc": "2026-10-11T07:31:53Z"
+ },
+ "he2025redteaming": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2502.14847",
+  "pages": 21,
+  "chars": 78784,
+  "retrieved_utc": "2026-10-11T07:32:01Z"
+ },
+ "tian2023evil": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2311.11855",
+  "pages": 11,
+  "chars": 47192,
+  "retrieved_utc": "2026-10-11T07:32:11Z"
+ },
+ "r7": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2201.11903",
+  "pages": 43,
+  "chars": 135712,
+  "retrieved_utc": "2026-10-11T07:32:15Z"
+ },
+ "r8": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2205.11916",
+  "pages": 42,
+  "chars": 128528,
+  "retrieved_utc": "2026-10-11T07:32:19Z"
+ },
+ "r10": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2005.11401",
+  "pages": 19,
+  "chars": 69096,
+  "retrieved_utc": "2026-10-11T07:32:24Z"
+ },
+ "r11": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2004.04906",
+  "pages": 13,
+  "chars": 56008,
+  "retrieved_utc": "2026-10-11T07:32:30Z"
+ },
+ "r12": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2002.08909",
+  "pages": 12,
+  "chars": 50206,
+  "retrieved_utc": "2026-10-11T07:32:34Z"
+ },
+ "r13": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2112.04426",
+  "pages": 43,
+  "chars": 142175,
+  "retrieved_utc": "2026-10-11T07:32:44Z"
+ },
+ "r14": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2310.11511",
+  "pages": 30,
+  "chars": 105749,
+  "retrieved_utc": "2026-10-11T07:32:48Z"
+ },
+ "r15": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.06983",
+  "pages": 24,
+  "chars": 91848,
+  "retrieved_utc": "2026-10-11T07:32:55Z"
+ },
+ "r16": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2401.18059",
+  "pages": 23,
+  "chars": 77200,
+  "retrieved_utc": "2026-10-11T07:33:00Z"
+ },
+ "r17": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2405.14831",
+  "pages": 31,
+  "chars": 102446,
+  "retrieved_utc": "2026-10-11T07:33:09Z"
+ },
+ "r19": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2210.03629",
+  "pages": 33,
+  "chars": 110287,
+  "retrieved_utc": "2026-10-11T07:33:13Z"
+ },
+ "r20": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2302.04761",
+  "pages": 17,
+  "chars": 72038,
+  "retrieved_utc": "2026-10-11T07:33:17Z"
+ },
+ "r21": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.10601",
+  "pages": 14,
+  "chars": 54896,
+  "retrieved_utc": "2026-10-11T07:33:22Z"
+ },
+ "r22": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2308.09687",
+  "pages": 63,
+  "chars": 172152,
+  "retrieved_utc": "2026-10-11T07:33:32Z"
+ },
+ "r25": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2304.03442",
+  "pages": 22,
+  "chars": 130371,
+  "retrieved_utc": "2026-10-11T07:33:44Z"
+ },
+ "r29": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2303.17760",
+  "pages": 77,
+  "chars": 206369,
+  "retrieved_utc": "2026-10-11T07:33:54Z"
+ },
+ "r32": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.04091",
+  "pages": 24,
+  "chars": 68761,
+  "retrieved_utc": "2026-10-11T07:34:03Z"
+ },
+ "r34": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2312.04511",
+  "pages": 22,
+  "chars": 94131,
+  "retrieved_utc": "2026-10-11T07:34:08Z"
+ },
+ "r36": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2311.12983",
+  "pages": 24,
+  "chars": 82173,
+  "retrieved_utc": "2026-10-11T07:34:21Z"
+ },
+ "r37": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2310.06770",
+  "pages": 52,
+  "chars": 152927,
+  "retrieved_utc": "2026-10-11T07:34:32Z"
+ },
+ "r40": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2406.12045",
+  "pages": 50,
+  "chars": 129716,
+  "retrieved_utc": "2026-10-11T07:34:40Z"
+ },
+ "r41": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2302.12173",
+  "pages": 33,
+  "chars": 116735,
+  "retrieved_utc": "2026-10-11T07:34:47Z"
+ },
+ "r42": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2310.10501",
+  "pages": 15,
+  "chars": 59006,
+  "retrieved_utc": "2026-10-11T07:34:51Z"
+ },
+ "r45": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2203.11171",
+  "pages": 24,
+  "chars": 90777,
+  "retrieved_utc": "2026-10-11T07:34:59Z"
+ },
+ "r46": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2205.10625",
+  "pages": 61,
+  "chars": 202792,
+  "retrieved_utc": "2026-10-11T07:35:04Z"
+ },
+ "r47": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2310.04406",
+  "pages": 23,
+  "chars": 95788,
+  "retrieved_utc": "2026-10-11T07:35:09Z"
+ },
+ "r49": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2303.17651",
+  "pages": 54,
+  "chars": 124630,
+  "retrieved_utc": "2026-10-11T07:35:14Z"
+ },
+ "r50": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2203.14465",
+  "pages": 30,
+  "chars": 100741,
+  "retrieved_utc": "2026-10-11T07:35:23Z"
+ },
+ "r51": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2307.15337",
+  "pages": 51,
+  "chars": 184531,
+  "retrieved_utc": "2026-10-11T07:35:28Z"
+ },
+ "r54": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.11738",
+  "pages": 78,
+  "chars": 222880,
+  "retrieved_utc": "2026-10-11T07:35:35Z"
+ },
+ "r55": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.20050",
+  "pages": 29,
+  "chars": 53156,
+  "retrieved_utc": "2026-10-11T07:35:42Z"
+ },
+ "r56": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2309.11495",
+  "pages": 19,
+  "chars": 50586,
+  "retrieved_utc": "2026-10-11T07:35:46Z"
+ },
+ "r57": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.03620",
+  "pages": 17,
+  "chars": 63936,
+  "retrieved_utc": "2026-10-11T07:35:56Z"
+ },
+ "r58": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2406.04271",
+  "pages": 21,
+  "chars": 61714,
+  "retrieved_utc": "2026-10-11T07:36:01Z"
+ },
+ "r63": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2407.21787",
+  "pages": 27,
+  "chars": 76174,
+  "retrieved_utc": "2026-10-11T07:36:09Z"
+ },
+ "r64": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2408.03314",
+  "pages": 37,
+  "chars": 92271,
+  "retrieved_utc": "2026-10-11T07:36:15Z"
+ },
+ "r66": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.10250",
+  "pages": 11,
+  "chars": 45529,
+  "retrieved_utc": "2026-10-11T07:36:20Z"
+ },
+ "r69": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2409.05591",
+  "pages": 12,
+  "chars": 76992,
+  "retrieved_utc": "2026-10-11T07:36:25Z"
+ },
+ "r71": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.10813",
+  "pages": 28,
+  "chars": 104636,
+  "retrieved_utc": "2026-10-11T07:36:30Z"
+ },
+ "r72": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2004.12832",
+  "pages": 10,
+  "chars": 61296,
+  "retrieved_utc": "2026-10-11T07:36:36Z"
+ },
+ "r73": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2112.09118",
+  "pages": 21,
+  "chars": 75291,
+  "retrieved_utc": "2026-10-11T07:36:40Z"
+ },
+ "r74": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2007.01282",
+  "pages": 6,
+  "chars": 23323,
+  "retrieved_utc": "2026-10-11T07:36:44Z"
+ },
+ "r75": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2304.11015",
+  "pages": 34,
+  "chars": 105387,
+  "retrieved_utc": "2026-10-11T07:36:49Z"
+ },
+ "r76": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2212.10496",
+  "pages": 11,
+  "chars": 41174,
+  "retrieved_utc": "2026-10-11T07:36:53Z"
+ },
+ "r78": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2403.14403",
+  "pages": 15,
+  "chars": 71218,
+  "retrieved_utc": "2026-10-11T07:37:01Z"
+ },
+ "r80": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2301.12652",
+  "pages": 12,
+  "chars": 51488,
+  "retrieved_utc": "2026-10-11T07:37:06Z"
+ },
+ "r83": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.03216",
+  "pages": 18,
+  "chars": 68966,
+  "retrieved_utc": "2026-10-11T07:37:15Z"
+ },
+ "r84": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2112.01488",
+  "pages": 20,
+  "chars": 86174,
+  "retrieved_utc": "2026-10-11T07:37:20Z"
+ },
+ "r85": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/1809.08887",
+  "pages": 11,
+  "chars": 45938,
+  "retrieved_utc": "2026-10-11T07:37:25Z"
+ },
+ "r86": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2210.07316",
+  "pages": 24,
+  "chars": 117489,
+  "retrieved_utc": "2026-10-11T07:37:30Z"
+ },
+ "r87": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2309.15217",
+  "pages": 8,
+  "chars": 31952,
+  "retrieved_utc": "2026-10-11T07:37:34Z"
+ },
+ "r89": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2304.08244",
+  "pages": 15,
+  "chars": 56876,
+  "retrieved_utc": "2026-10-11T07:37:39Z"
+ },
+ "r91": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2307.16789",
+  "pages": 24,
+  "chars": 82130,
+  "retrieved_utc": "2026-10-11T07:37:47Z"
+ },
+ "r92": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2312.08914",
+  "pages": 27,
+  "chars": 67273,
+  "retrieved_utc": "2026-10-11T07:38:02Z"
+ },
+ "r94": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2405.14573",
+  "pages": 36,
+  "chars": 114488,
+  "retrieved_utc": "2026-10-11T07:38:09Z"
+ },
+ "r96": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2304.09842",
+  "pages": 32,
+  "chars": 98892,
+  "retrieved_utc": "2026-10-11T07:38:16Z"
+ },
+ "r98": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2309.15817",
+  "pages": 70,
+  "chars": 301570,
+  "retrieved_utc": "2026-10-11T07:38:25Z"
+ },
+ "r101": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2406.04692",
+  "pages": 15,
+  "chars": 49058,
+  "retrieved_utc": "2026-10-11T07:38:29Z"
+ },
+ "r106": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2306.05685",
+  "pages": 29,
+  "chars": 87509,
+  "retrieved_utc": "2026-10-11T07:38:36Z"
+ },
+ "r107": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2211.09110",
+  "pages": 162,
+  "chars": 636850,
+  "retrieved_utc": "2026-10-11T07:38:48Z"
+ },
+ "r109": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2211.17192",
+  "pages": 13,
+  "chars": 47142,
+  "retrieved_utc": "2026-10-11T07:38:58Z"
+ },
+ "r110": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.05176",
+  "pages": 13,
+  "chars": 44585,
+  "retrieved_utc": "2026-10-11T07:39:07Z"
+ },
+ "r111": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2406.18665",
+  "pages": 16,
+  "chars": 49137,
+  "retrieved_utc": "2026-10-11T07:39:12Z"
+ },
+ "r112": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2309.06180",
+  "pages": 16,
+  "chars": 82023,
+  "retrieved_utc": "2026-10-11T07:39:20Z"
+ },
+ "r113": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2205.14135",
+  "pages": 34,
+  "chars": 108846,
+  "retrieved_utc": "2026-10-11T07:39:25Z"
+ },
+ "r114": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2401.09670",
+  "pages": 18,
+  "chars": 85393,
+  "retrieved_utc": "2026-10-11T07:39:32Z"
+ },
+ "r115": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2210.17323",
+  "pages": 16,
+  "chars": 56553,
+  "retrieved_utc": "2026-10-11T07:39:36Z"
+ },
+ "r116": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2306.00978",
+  "pages": 15,
+  "chars": 67647,
+  "retrieved_utc": "2026-10-11T07:39:52Z"
+ },
+ "r118": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2311.03285",
+  "pages": 16,
+  "chars": 71929,
+  "retrieved_utc": "2026-10-11T07:39:56Z"
+ },
+ "r119": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2407.00079",
+  "pages": 23,
+  "chars": 81967,
+  "retrieved_utc": "2026-10-11T07:40:01Z"
+ },
+ "r120": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2403.02310",
+  "pages": 18,
+  "chars": 82501,
+  "retrieved_utc": "2026-10-11T07:40:10Z"
+ },
+ "r121": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2310.12963",
+  "pages": 29,
+  "chars": 88076,
+  "retrieved_utc": "2026-10-11T07:40:15Z"
+ },
+ "r123": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2307.15043",
+  "pages": 31,
+  "chars": 83582,
+  "retrieved_utc": "2026-10-11T07:40:22Z"
+ },
+ "r124": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.07867",
+  "pages": 30,
+  "chars": 125720,
+  "retrieved_utc": "2026-10-11T07:40:26Z"
+ },
+ "r126": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2410.05451",
+  "pages": 15,
+  "chars": 92543,
+  "retrieved_utc": "2026-10-11T07:40:35Z"
+ },
+ "r127": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2402.06363",
+  "pages": 20,
+  "chars": 94764,
+  "retrieved_utc": "2026-10-11T07:40:40Z"
+ },
+ "r129": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2405.15793",
+  "pages": 118,
+  "chars": 291497,
+  "retrieved_utc": "2026-10-11T07:40:49Z"
+ },
+ "r130": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2404.05427",
+  "pages": 13,
+  "chars": 79613,
+  "retrieved_utc": "2026-10-11T07:40:56Z"
+ },
+ "r131": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2306.06070",
+  "pages": 24,
+  "chars": 80699,
+  "retrieved_utc": "2026-10-11T07:41:09Z"
+ },
+ "r132": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2407.01489",
+  "pages": 25,
+  "chars": 96926,
+  "retrieved_utc": "2026-10-11T07:41:15Z"
+ },
+ "r133": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2407.16741",
+  "pages": 38,
+  "chars": 103312,
+  "retrieved_utc": "2026-10-11T07:41:21Z"
+ },
+ "edge2024graphrag": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2404.16130",
+  "pages": 26,
+  "chars": 89608,
+  "retrieved_utc": "2026-10-11T07:41:27Z"
+ },
+ "liu2023llmp": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2304.11477",
+  "pages": 8,
+  "chars": 41669,
+  "retrieved_utc": "2026-10-11T07:41:37Z"
+ },
+ "xu2023rewoo": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2305.18323",
+  "pages": 25,
+  "chars": 78838,
+  "retrieved_utc": "2026-10-11T07:41:42Z"
+ },
+ "liu2023tim": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2311.08719",
+  "pages": 9,
+  "chars": 44397,
+  "retrieved_utc": "2026-10-11T07:41:52Z"
+ },
+ "ridnik2024alphacodium": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2401.08500",
+  "pages": 10,
+  "chars": 35182,
+  "retrieved_utc": "2026-10-11T07:41:57Z"
+ },
+ "roman2026orchestral": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.02577",
+  "pages": 17,
+  "chars": 45739,
+  "retrieved_utc": "2026-10-11T07:42:01Z"
+ },
+ "qin2026runtime": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2604.07833",
+  "pages": 47,
+  "chars": 128501,
+  "retrieved_utc": "2026-10-11T07:42:10Z"
+ },
+ "liu2026claudecode": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2604.14228",
+  "pages": 53,
+  "chars": 215924,
+  "retrieved_utc": "2026-10-11T07:42:15Z"
+ },
+ "mohammadi2026atomix": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2602.14849",
+  "pages": 25,
+  "chars": 86609,
+  "retrieved_utc": "2026-10-11T07:42:34Z"
+ },
+ "gupta2026reliabilitybench": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2601.06112",
+  "pages": 18,
+  "chars": 35831,
+  "retrieved_utc": "2026-10-11T07:42:41Z"
+ },
+ "jia2025osworldmcp": {
+  "source": "arXiv",
+  "url": "https://arxiv.org/pdf/2510.24563",
+  "pages": 27,
+  "chars": 75803,
+  "retrieved_utc": "2026-10-11T07:43:04Z"
+ }
+}

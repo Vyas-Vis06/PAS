@@ -1,0 +1,192 @@
+key	props	title	measured	note
+an2025ipiguard	SEC	IPIGuard: A novel tool dependency graph-based defense against indirect prompt injection in LLM agents,	yes	property measured with numbers in the evaluation
+badertdinov2025swerebench	EVAL	SWE-rebench: An automated pipeline for task collection and decontaminated evaluation of software engineering agents,	yes	property measured with numbers in the evaluation
+bandi2026mcpatlas	INTEROP,EVAL	MCP-Atlas: A large-scale benchmark for tool-use competency with real MCP servers,	yes	property measured with numbers in the evaluation
+beurerkellner2025design	SEC	Design patterns for securing LLM agents against prompt injections,	no	design guidance with ten qualitative case studies; no attack success or utility is measured
+bonatti2024windows	EVAL,LAT	Windows Agent Arena: Evaluating multi-modal OS agents at scale,	yes	evaluation time with parallel deployment measured (20 minutes against hours); borderline
+cao2025remember	MEM	Remember Me, Refine Me: A dynamic procedural memory framework for experience-driven agent evolution,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+chen2025aiopslab	EVAL,REL	AIOpsLab: A holistic framework to evaluate AI agents for enabling autonomous clouds,	yes	property measured with numbers in the evaluation
+chen2025browsecomppl	EVAL	BrowseComp-Plus: A more fair and transparent evaluation benchmark of deep-research agent,	yes	property measured with numbers in the evaluation
+chen2025halumem	MEM,EVAL	HaluMem: Evaluating hallucinations in memory systems of agents,	yes	property measured with numbers in the evaluation
+chen2025meta	SEC	Meta SecAlign: A secure foundation LLM against prompt injection attacks,	yes	property measured with numbers in the evaluation
+chen2025shieldagent	SAFE,COST	ShieldAgent: Shielding agents via verifiable safety policy reasoning,	yes	property measured with numbers in the evaluation
+chennabasappa2025llamafirewal	SEC	LlamaFirewall: An open source guardrail system for building secure AI agents,	yes	property measured with numbers in the evaluation
+chhikara2025mem0	MEM,LAT,COST	Mem0: Building production-ready AI agents with scalable long-term memory,	yes	property measured with numbers in the evaluation
+cho2026skillret	COST,LAT	SkillRet: A large-scale benchmark for skill retrieval in LLM agents,	yes	property measured with numbers in the evaluation
+dai2025advancing	LAT	Advancing Mobile GUI Agents: A verifier-driven approach to practical deployment,	yes	property measured with numbers in the evaluation
+dang2025multiagent	COST	Multi-agent collaboration via evolving orchestration,	yes	property measured with numbers in the evaluation
+debenedetti2025defeating	SEC	Defeating prompt injections by design,	yes	property measured with numbers in the evaluation
+dong2025memory	SEC	Memory injection attacks on LLM agents via query-only interaction,	yes	property measured with numbers in the evaluation
+doshi2026towards	SAFE	Towards verifiably safe tool use for LLM agents,	no	new-ideas (vision) paper; only a preliminary formal model, no measurement
+epperson2025interactive	OBS	Interactive debugging and steering of multi-agent AI systems,	yes	14-participant user study with measured outcomes; borderline
+fan2025mcptoolbench	INTEROP	MCPToolBench++: A large scale AI agent Model Context Protocol MCP tool use benchmark,	yes	property measured with numbers in the evaluation
+fei2025mcpzero	COST	MCP-Zero: Active tool discovery for autonomous LLM agents,	yes	property measured with numbers in the evaluation
+gao2025mcpradar	INTEROP,COST	MCP-RADAR: A multi-dimensional benchmark for evaluating tool use capabilities in large language models,	yes	property measured with numbers in the evaluation
+garg2025real	EVAL,REL	REAL: Benchmarking autonomous agents on deterministic simulations of real websites,	yes	property measured with numbers in the evaluation
+gu2024agent	SEC	Agent Smith: A single image can jailbreak one million multimodal LLM agents exponentially fast,	yes	property measured with numbers in the evaluation
+gu2024is	SAFE,COST	Is your LLM secretly a world model of the Internet? Model-based planning for web agents,	yes	property measured with numbers in the evaluation
+guo2024redcode	SAFE	RedCode: Risky code execution and generation benchmark for code agents,	yes	property measured with numbers in the evaluation
+gupta2026reliabilitybench	REL	ReliabilityBench: Evaluating LLM agent reliability under production-like stress conditions,	yes	property measured with numbers in the evaluation
+he2025redteaming	SEC	Red-teaming LLM multi-agent systems via communication attacks,	yes	property measured with numbers in the evaluation
+he2025trajectbench	EVAL	TRAJECT-Bench:A trajectory-aware benchmark for evaluating agentic tool use,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+hu2024hiagent	MEM,COST	HiAgent: Hierarchical working memory management for solving long-horizon agent tasks with large language model,	yes	property measured with numbers in the evaluation
+hu2025evaluating	MEM,EVAL	Evaluating memory in LLM agents via incremental multi-turn interactions,	yes	property measured with numbers in the evaluation
+hu2026evermemos	MEM	EverMemOS: A self-organizing memory operating system for structured long-horizon reasoning,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+huang2024on	REL	On the resilience of LLM-based multi-agent collaboration with faulty agents,	yes	property measured with numbers in the evaluation
+ji2026taming	SEC	Taming Various Privilege Escalation in LLM-Based Agent Systems: A mandatory access control framework,	yes	attack success rates in tables (0% with the defense)
+jia2024the	SEC	The Task Shield: Enforcing task alignment to defend against indirect prompt injection in LLM agents,	yes	property measured with numbers in the evaluation
+jia2025osworldmcp	INTEROP	OSWorld-MCP: Benchmarking MCP tool invocation in computer-use agents,	yes	property measured with numbers in the evaluation
+jiang2025appagentx	COST,LAT	AppAgentX: Evolving GUI agents as proficient smartphone users,	yes	property measured with numbers in the evaluation
+kang2025acon	MEM,COST	ACON: Optimizing context compression for long-horizon LLM agents,	yes	property measured with numbers in the evaluation
+kang2025distilling	COST	Distilling LLM agent into small models with retrieval and code tools,	yes	property measured with numbers in the evaluation
+kang2025memory	MEM	Memory OS of AI agent,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+kapoor2025holistic	EVAL,COST	Holistic Agent Leaderboard: The missing infrastructure for AI agent evaluation,	yes	property measured with numbers in the evaluation
+khan2025agents	SEC	Agents Under Siege: Breaking pragmatic multi-agent LLM systems with optimized prompt attacks,	yes	property measured with numbers in the evaluation
+kim2025prompt	SEC	Prompt flow integrity to prevent privilege escalation in LLM agents,	yes	property measured with numbers in the evaluation
+kim2025the	COST,LAT	The Cost of Dynamic Reasoning: Demystifying AI agents and test-time scaling from an AI infrastructure perspective,	yes	property measured with numbers in the evaluation
+kim2025towards	COST,EVAL	Towards a science of scaling agent systems,	yes	property measured with numbers in the evaluation
+kuntz2025osharm	SAFE	OS-Harm: A benchmark for measuring safety of computer use agents,	yes	property measured with numbers in the evaluation
+kutasov2025shadearena	SAFE	SHADE-Arena: Evaluating sabotage and monitoring in LLM agents,	yes	property measured with numbers in the evaluation
+lee2024a	MEM	A human-inspired reading agent with gist memory of very long contexts,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+lee2024prompt	SEC	Prompt Infection: LLM-to-LLM prompt injection within multi-agent systems,	yes	property measured with numbers in the evaluation
+li2025ace	SEC	ACE: A security architecture for LLM-integrated app systems,	yes	property measured with numbers in the evaluation
+li2025commercial	SEC	Commercial LLM agents are already vulnerable to simple yet dangerous attacks,	yes	attack success over repeated trials (10 of 10)
+li2025continuum	LAT,THR	Continuum: Efficient and robust multi-turn LLM agent scheduling with KV cache time-to-live,	yes	property measured with numbers in the evaluation
+li2025drift	SEC	DRIFT: Dynamic rule-based defense with injection isolation for securing LLM agents,	yes	property measured with numbers in the evaluation
+lindenbauer2025the	COST,MEM	The Complexity Trap: Simple observation masking is as efficient as LLM summarization for agent context management,	yes	property measured with numbers in the evaluation
+liu2023tim	MEM	Think-in-memory: Recalling and post-thinking enable LLMs with long-term memory,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+liu2025datasentinel	SEC	DataSentinel: A game-theoretic detection of prompt injection attacks,	yes	property measured with numbers in the evaluation
+liu2025mcpeval	EVAL,INTEROP	MCPEval: Automatic MCP-based deep evaluation for AI agent models,	yes	property measured with numbers in the evaluation
+liu2026agent	SEC	Agent Skills in the Wild: An empirical study of security vulnerabilities at scale,	yes	property measured with numbers in the evaluation
+liu2026claudecode	SEC,MEM	Dive into Claude Code: The design space of today's and future AI agent systems,	no	design-space analysis of a production system; no production property is measured
+liu2026graph	COST,LAT	Graph of Skills: Dependency-aware structural retrieval for massive agent skills,	yes	property measured with numbers in the evaluation
+liu2026simplemem	MEM,COST	SimpleMem: Efficient lifelong memory for LLM agents,	yes	property measured with numbers in the evaluation
+luo2025agentauditor	SAFE,EVAL	AgentAuditor: Human-level safety and security evaluation for LLM agents,	yes	property measured with numbers in the evaluation
+luo2025agrail	SAFE	AGrail: A lifelong agent guardrail with effective and adaptive safety detection,	yes	property measured with numbers in the evaluation
+luo2025autellix	LAT,THR	Autellix: An efficient serving engine for LLM agents as general programs,	yes	property measured with numbers in the evaluation
+luo2025mcpuniverse	INTEROP,EVAL	MCP-Universe: Benchmarking large language models with real-world Model Context Protocol servers,	yes	property measured with numbers in the evaluation
+lynch2025agentic	SAFE	Agentic Misalignment: How LLMs could be insider threats,	yes	property measured with numbers in the evaluation
+mei2024aios	THR,LAT	AIOS: LLM agent operating system,	yes	property measured with numbers in the evaluation
+miao2025blindguard	SEC	BlindGuard: Safeguarding LLM-based multi-agent systems under unknown attacks,	yes	property measured with numbers in the evaluation
+miculicich2025veriguard	SAFE	VeriGuard: Enhancing LLM agent safety via verified code generation,	yes	property measured with numbers in the evaluation
+mo2025livemcpbench	INTEROP	LiveMCPBench: Can agents navigate an ocean of MCP tools?,	yes	property measured with numbers in the evaluation
+mohammadi2026atomix	REL	Atomix: Timely, transactional tool use for reliable agentic workflows,	yes	property measured with numbers in the evaluation
+mou2026toolsafe	SEC	ToolSafe: Enhancing tool invocation safety of LLM-based agents via proactive step-level guardrail and feedback,	yes	property measured with numbers in the evaluation
+mozannar2025magenticui	SAFE	Magentic-UI: Towards human-in-the-loop agentic systems,	yes	adversarial scenarios with reported outcomes; borderline
+pan2025kvflow	LAT	KVFlow: Efficient prefix caching for accelerating LLM-based multi-agent workflows,	yes	property measured with numbers in the evaluation
+pan2025measuring	EVAL,REL	Measuring agents in production,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+pitre2025consensagent	COST	CONSENSAGENT: Towards efficient and effective consensus in multi-agent LLM interactions through sycophancy mitigation,	yes	property measured with numbers in the evaluation
+qian2025smart	COST	SMART: Self-aware agent for tool overuse mitigation,	yes	property measured with numbers in the evaluation
+qin2026runtime	SAFE	Harnessing embodied agents: Runtime governance for policy-constrained execution,	yes	property measured with numbers in the evaluation
+r101	COST	Mixture-of-agents enhances large language model capabilities,	yes	property measured with numbers in the evaluation
+r105	EVAL	AgentBoard: An analytical evaluation board of multi-turn LLM agents,	yes	property measured with numbers in the evaluation
+r107	EVAL	Holistic evaluation of language models,	yes	property measured with numbers in the evaluation
+r108	SEC	AgentDojo: A dynamic environment to evaluate prompt injection attacks and defenses for LLM agents,	yes	property measured with numbers in the evaluation
+r109	CIT,LAT	Fast inference from transformers via speculative decoding,	yes	property measured with numbers in the evaluation
+r112	CIT,THR	Efficient memory management for large language model serving with PagedAttention,	yes	property measured with numbers in the evaluation
+r114	THR,LAT	DistServe: Disaggregating prefill and decoding for goodput-optimized large language model serving,	yes	property measured with numbers in the evaluation
+r115	CIT,COST	GPTQ: Accurate post-training quantization for generative pre-trained transformers,	yes	property measured with numbers in the evaluation
+r116	CIT,COST	AWQ: Activation-aware weight quantization for LLM compression and acceleration,	yes	property measured with numbers in the evaluation
+r117	CIT,THR	SGLang: Efficient execution of structured language model programs,	yes	property measured with numbers in the evaluation
+r118	THR	S-LoRA: Serving thousands of concurrent LoRA adapters,	yes	property measured with numbers in the evaluation
+r120	THR,LAT	Taming throughput-latency tradeoff in LLM inference with Sarathi-Serve,	yes	property measured with numbers in the evaluation
+r121	COST	AutoMix: Automatically mixing language models,	yes	property measured with numbers in the evaluation
+r122	CIT,SEC	Ignore previous prompt: Attack techniques for language models,	yes	property measured with numbers in the evaluation
+r123	CIT,SEC	Universal and transferable adversarial attacks on aligned language models,	yes	property measured with numbers in the evaluation
+r125	SEC	AgentPoison: Red-teaming LLM agents via poisoning memory or knowledge bases,	yes	property measured with numbers in the evaluation
+r126	SEC	SecAlign: Defending against prompt injection with preference optimization,	yes	property measured with numbers in the evaluation
+r127	SEC	StruQ: Defending against prompt injection with structured queries,	yes	property measured with numbers in the evaluation
+r13	CIT,COST	Improving language models by retrieving from trillions of tokens,	yes	property measured with numbers in the evaluation
+r130	COST	AutoCodeRover: Autonomous program improvement,	yes	property measured with numbers in the evaluation
+r132	COST	Agentless: Demystifying LLM-based software engineering agents,	yes	property measured with numbers in the evaluation
+r17	COST	HippoRAG: Neurobiologically inspired long-term memory for large language models,	yes	property measured with numbers in the evaluation
+r22	CIT,COST	Graph of thoughts: Solving elaborate problems with large language models,	yes	property measured with numbers in the evaluation
+r34	LAT,COST	An LLM compiler for parallel function calling,	yes	property measured with numbers in the evaluation
+r40	REL	τ -bench: A benchmark for tool-agent-user interaction in real-world domains,	yes	property measured with numbers in the evaluation
+r41	SEC	Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection,	yes	below the measured-property bar on reading, but included through the citation route of IC4 (2,143 citations)
+r42	SAFE	NeMo Guardrails: A toolkit for controllable and safe LLM applications with programmable rails,	yes	property measured with numbers in the evaluation
+r58	COST	Buffer of thoughts: Thought-augmented reasoning with large language models,	yes	property measured with numbers in the evaluation
+r63	COST	Large language monkeys: Scaling inference compute with repeated sampling,	yes	property measured with numbers in the evaluation
+r66	MEM	MemoryBank: Enhancing large language models with long-term memory,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+r67	CIT,MEM	A-MEM: Agentic memory for LLM agents,	yes	property measured with numbers in the evaluation
+r69	MEM	MemoRAG: Boosting long context processing with global memory-enhanced retrieval augmentation,	yes	indexing and retrieval latency measured
+r71	MEM,EVAL	LongMemEval: Benchmarking chat assistants on long-term interactive memory,	yes	property measured with numbers in the evaluation
+r72	CIT,LAT	ColBERT: Efficient and effective passage search via contextualized late interaction over BERT,	yes	property measured with numbers in the evaluation
+r84	CIT,COST	ColBERTv2: Effective and efficient retrieval via lightweight late interaction,	yes	property measured with numbers in the evaluation
+r98	SAFE	Identifying the risks of LM agents with an LM-emulated sandbox,	yes	property measured with numbers in the evaluation
+rasmussen2025zep	MEM,LAT	Zep: A temporal knowledge graph architecture for agent memory,	yes	property measured with numbers in the evaluation
+roman2026orchestral	REL,OBS	Orchestral AI: A framework for agent orchestration,	no	framework description without an evaluation section; reliability and observability are described, not measured
+roy2024exploring	EVAL,OBS	Exploring LLM-based agents for root cause analysis,	yes	property measured with numbers in the evaluation
+ruan2024specrover	COST	SpecRover: Code intent extraction via LLMs,	yes	property measured with numbers in the evaluation
+sadhukhan2024magicdec	LAT,THR	MagicDec: Breaking the latency-throughput tradeoff for long context generation with speculative decoding,	yes	property measured with numbers in the evaluation
+schmotz2026skillinject	SEC	Skill-Inject: Measuring agent vulnerability to skill file attacks,	yes	property measured with numbers in the evaluation
+shao2025divisionofth	COST,LAT	Division-of-Thoughts: Harnessing hybrid language model synergy for efficient on-device agents,	yes	property measured with numbers in the evaluation
+shi2025progent	SEC	Progent: Securing AI agents with privilege control,	yes	property measured with numbers in the evaluation
+shi2025promptarmor	SEC	PromptArmor: Simple yet effective prompt injection defenses,	yes	property measured with numbers in the evaluation
+shi2025retrieval	COST	Retrieval Models Aren't Tool-Savvy: Benchmarking tool retrieval for large language models,	no	tool-retrieval benchmark; the matching numbers are corpus statistics, and no production property is measured
+souza2025provagent	OBS	PROV-AGENT: Unified provenance for tracking AI agent interactions in agentic workflows,	no	provenance capture demonstrated on a use case; nothing is measured
+su2025toolorchestr	COST	ToolOrchestra: Elevating intelligence via efficient model and tool orchestration,	yes	property measured with numbers in the evaluation
+sun2025hierarchical	MEM,COST	Hierarchical memory for high-efficiency long-term reasoning in LLM agents,	yes	property measured with numbers in the evaluation
+sun2025scaling	MEM,COST	Scaling long-horizon LLM agent via context-folding,	yes	property measured with numbers in the evaluation
+sunil2026memory	SEC	Memory poisoning attack and defense on memory based LLM-agents,	yes	property measured with numbers in the evaluation
+syros2025saga	SEC	SAGA: A security architecture for governing AI agentic systems,	yes	coded SEC; protocol overhead (latency) is measured
+talaei2024chess	COST	CHESS: Contextual harnessing for efficient SQL synthesis,	yes	property measured with numbers in the evaluation
+tan2024judgebench	EVAL	JudgeBench: A benchmark for evaluating LLM-based judges,	yes	property measured with numbers in the evaluation
+tan2025in	MEM	In Prospect and Retrospect: Reflective memory management for long-term personalized dialogue agents,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+tan2025membench	MEM,EVAL	MemBench: Towards more comprehensive evaluation on the memory of LLM-based agents,	yes	property measured with numbers in the evaluation
+tian2023evil	SAFE	Evil Geniuses: Delving into the safety of LLM-based agents,	yes	property measured with numbers in the evaluation
+triedman2025multiagent	SEC	Multi-agent systems execute arbitrary malicious code,	yes	property measured with numbers in the evaluation
+vijayvargiya2025openagentsaf	SAFE	OpenAgentSafety: A comprehensive framework for evaluating real-world AI agent safety,	yes	property measured with numbers in the evaluation
+wang2023rcagent	PRIV,OBS	RCAgent: Cloud root cause analysis by autonomous agents with tool-augmented large language models,	yes	property measured with numbers in the evaluation
+wang2023scm	MEM	SCM: Enhancing large language model with self-controlled memory framework,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+wang2025agentdropout	COST	AgentDropout: Dynamic agent elimination for token-efficient and high-performance LLM-based multi-agent collaboration,	yes	property measured with numbers in the evaluation
+wang2025agentspec	SAFE	AgentSpec: Customizable runtime enforcement for safe and reliable LLM agents,	yes	property measured with numbers in the evaluation
+wang2025agentvigil	SEC	AgentVigil: Generic black-box red-teaming for indirect prompt injection against LLM agents,	yes	property measured with numbers in the evaluation
+wang2025defending	SEC	Defending against prompt injection with DataFilter,	yes	property measured with numbers in the evaluation
+wang2025gsafeguard	SEC	G-Safeguard: A topology-guided security lens and treatment on LLM-based multi-agent systems,	yes	property measured with numbers in the evaluation
+wang2025mcpbench	INTEROP	MCP-Bench: Benchmarking tool-using LLM agents with complex real-world tasks via MCP servers,	yes	property measured with numbers in the evaluation
+wang2025mcptox	SEC,INTEROP	MCPTox: A benchmark for tool poisoning attack on real-world MCP servers,	yes	property measured with numbers in the evaluation
+wang2025mpma	SEC	MPMA: Preference manipulation attack against Model Context Protocol,	yes	property measured with numbers in the evaluation
+wang2025privacy	PRIV	Privacy in Action: Towards realistic privacy mitigation and evaluation for LLM-powered agents,	yes	property measured with numbers in the evaluation
+wang2025the	SEC,REL	The OpenHands Software Agent SDK: A composable and extensible foundation for production agents,	yes	production comparison: system-attributable failures reduced by 61%
+wang2025unveiling	PRIV	Unveiling privacy risks in LLM agent memory,	yes	property measured with numbers in the evaluation
+wang2025webinject	SEC	WebInject: Prompt injection attack to web agents,	yes	property measured with numbers in the evaluation
+wei2025amemguard	SEC	A-MemGuard: A proactive defense framework for LLM-based agent memory,	yes	property measured with numbers in the evaluation
+wei2025evomemory	MEM,EVAL	Evo-Memory: Benchmarking LLM agent test-time learning with self-evolving memory,	yes	steps to completion measured (efficiency)
+xiang2024guardagent	SAFE	GuardAgent: Safeguard LLM agents via knowledge-enabled reasoning,	yes	property measured with numbers in the evaluation
+xiong2025how	MEM	How Memory Management Impacts LLM Agents: An empirical study of experience-following behavior,	yes	property measured with numbers in the evaluation
+xu2023rewoo	COST	ReWOO: Decoupling reasoning from observations for efficient augmented language models,	yes	property measured with numbers in the evaluation
+yagoubi2026agentleak	PRIV	AgentLeak: A full-stack benchmark for privacy leakage in multi-agent LLM systems,	yes	property measured with numbers in the evaluation
+yan2025mcpworld	INTEROP,EVAL	MCPWorld: A unified benchmarking testbed for API, GUI, and hybrid computer use agents,	yes	property measured with numbers in the evaluation
+yang2024watch	SEC	Watch out for your agents! Investigating backdoor threats to LLM-based agents,	yes	property measured with numbers in the evaluation
+yang2025agentnet	REL,PRIV	AgentNet: Decentralized evolutionary coordination for LLM-based multi-agent systems,	no	scalability reported only as accuracy against the number of agents; reliability and privacy are not measured
+yang2025mcpsecbench	SEC	MCPSecBench: A systematic security benchmark and playground for testing Model Context protocols,	yes	property measured with numbers in the evaluation
+yang2026zombie	SEC	Zombie Agents: Persistent control of self-evolving LLM agents via self-reinforcing injections,	yes	property measured with numbers in the evaluation
+yao2026harnessbench	EVAL,REL	Harness-Bench: Measuring harness effects across models in realistic agent workflows,	yes	property measured with numbers in the evaluation
+ye2025kvcomm	LAT,COST	KVCOMM: Online cross-context KV-cache communication for efficient LLM-based multi-agent systems,	yes	property measured with numbers in the evaluation
+ye2026claweval	EVAL,SAFE	Claw-Eval: Towards trustworthy evaluation of autonomous agents,	yes	property measured with numbers in the evaluation
+yu2025memagent	MEM,COST	MemAgent: Reshaping long-context LLM with multi-conv RL-based memory agent,	yes	FLOP count reported in the appendix
+yuan2024easytool	COST	EASYTOOL: Enhancing LLM-based agents with concise tool instruction,	yes	property measured with numbers in the evaluation
+yuan2024rjudge	SAFE	R-Judge: Benchmarking safety risk awareness for LLM agents,	yes	property measured with numbers in the evaluation
+zeng2024autodefense	SEC	AutoDefense: Multi-agent LLM defense against jailbreak attacks,	yes	property measured with numbers in the evaluation
+zeng2025futurex	EVAL	FutureX: An advanced live benchmark for LLM agents in future prediction,	yes	memory lifecycle evaluated through downstream accuracy; borderline
+zhan2025adaptive	SEC	Adaptive attacks break defenses against indirect prompt injection attacks on LLM agents,	yes	property measured with numbers in the evaluation
+zhang2024agent	SEC	Agent Security Bench (ASB): Formalizing and benchmarking attacks and defenses in LLM-based agents,	yes	property measured with numbers in the evaluation
+zhang2024agentsafetyb	SAFE	Agent-SafetyBench: Evaluating the safety of LLM agents,	yes	property measured with numbers in the evaluation
+zhang2024breaking	SEC,REL	Breaking Agents: Compromising autonomous LLM agents through malfunction amplification,	yes	property measured with numbers in the evaluation
+zhang2024cut	COST,SEC	Cut the Crap: An economical communication pipeline for LLM-based multi-agent systems,	yes	property measured with numbers in the evaluation
+zhang2024psysafe	SAFE	PsySafe: A comprehensive framework for psychological-based attack, defense, and evaluation of multi-agent system safety,	yes	property measured with numbers in the evaluation
+zhang2025agentic	COST,MEM	Agentic Context Engineering: Evolving contexts for self-improving language models,	yes	property measured with numbers in the evaluation
+zhang2025agentracer	OBS	AgenTracer: Who is inducing failure in the LLM agentic systems?,	yes	property measured with numbers in the evaluation
+zhang2025evoflow	COST	EvoFlow: Evolving diverse agentic workflows on the fly,	yes	property measured with numbers in the evaluation
+zhang2025mcp	SEC,INTEROP	MCP Security Bench (MSB): Benchmarking attacks against Model Context Protocol in LLM agents,	yes	property measured with numbers in the evaluation
+zhang2025memory	MEM,COST	Memory as Action: Autonomous context curation for long-horizon agentic tasks,	yes	average context length reduced by 51%
+zhang2025multiagent	COST	Multi-agent architecture search via agentic supernet,	yes	property measured with numbers in the evaluation
+zhao2026amabench	MEM,EVAL	AMA-Bench: Evaluating long-horizon memory for agentic applications,	yes	property measured with numbers in the evaluation
+zharmagambetov2025agentdam	PRIV	AgentDAM: Privacy leakage evaluation for autonomous web agents,	yes	property measured with numbers in the evaluation
+zhong2025rtbas	SEC,PRIV	RTBAS: Defending LLM agents against prompt injection and privacy leakage,	yes	property measured with numbers in the evaluation
+zhou2026mind	EVAL	Mind the Sim2Real gap in user simulation for agentic tasks,	yes	property measured with numbers in the evaluation
+zhu2025melon	SEC	MELON: Provable defense against indirect prompt injection attacks in AI agents,	yes	property measured with numbers in the evaluation
+zhu2025where	OBS	Where LLM agents fail and how they can learn from failures,	yes	property measured with numbers in the evaluation
+zhuge2024agentasajudg	EVAL,COST	Agent-as-a-Judge: Evaluate agents with agents,	yes	property measured with numbers in the evaluation
+zou2025latent	COST,LAT	Latent collaboration in multi-agent systems,	yes	property measured with numbers in the evaluation

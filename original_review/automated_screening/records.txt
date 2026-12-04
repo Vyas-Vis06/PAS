@@ -1,0 +1,725 @@
+### R507
+Title: SPA-RL: Reinforcing LLM Agents via Stepwise Progress Attribution
+Year: 2025
+Abstract: [removed]
+
+### R084
+Title: InfiGUIAgent: A Multimodal Generalist GUI Agent with Native Reasoning and Reflection
+Year: 2025
+Abstract: [removed]
+
+### R691
+Title: Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks
+Year: 2023
+Abstract: [removed]
+
+### R294
+Title: ScaleMCP: Dynamic and Auto-Synchronizing Model Context Protocol Tools for LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R296
+Title: Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward
+Year: 2026
+Abstract: [removed]
+
+### R523
+Title: Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks
+Year: 2025
+Abstract: [removed]
+
+### R202
+Title: AgentNet: Decentralized Evolutionary Coordination for LLM-based Multi-Agent Systems
+Year: 2025
+Abstract: [removed]
+
+### R573
+Title: ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery
+Year: 2024
+Abstract: [removed]
+
+### R239
+Title: AgentSims: An Open-Source Sandbox for Large Language Model Evaluation
+Year: 2023
+Abstract: [removed]
+
+### R537
+Title: SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents
+Year: 2025
+Abstract: [removed]
+
+### R641
+Title: A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems
+Year: 2025
+Abstract: [removed]
+
+### R538
+Title: MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research
+Year: 2025
+Abstract: [removed]
+
+### R558
+Title: Agent-as-a-Judge: Evaluate Agents with Agents
+Year: 2024
+Abstract: [removed]
+
+### R033
+Title: AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases
+Year: 2024
+Abstract: [removed]
+
+### R111
+Title: ML-Master: Towards AI-for-AI via Integration of Exploration and Reasoning
+Year: 2025
+Abstract: [removed]
+
+### R012
+Title: Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate
+Year: 2023
+Abstract: [removed]
+
+### R241
+Title: AgentSquare: Automatic LLM Agent Search in Modular Design Space
+Year: 2024
+Abstract: [removed]
+
+### R120
+Title: Zombie Agents: Persistent Control of Self-Evolving LLM Agents via Self-Reinforcing Injections
+Year: 2026
+Abstract: [removed]
+
+### R083
+Title: CodeCoR: An LLM-Based Self-Reflective Multi-Agent Framework for Code Generation
+Year: 2025
+Abstract: [removed]
+
+### R264
+Title: The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management
+Year: 2025
+Abstract: [removed]
+
+### R473
+Title: Agent-FLAN: Designing Data and Methods of Effective Agent Tuning for Large Language Models
+Year: 2024
+Abstract: [removed]
+
+### R590
+Title: Charting the Evolution and Future of Conversational Agents: A Research Agenda Along Five Waves and New Frontiers
+Year: 2023
+Abstract: [removed]
+
+### R438
+Title: Scenethesis: A Language and Vision Agentic Framework for 3D Scene Generation
+Year: 2025
+Abstract: [removed]
+
+### R378
+Title: OdysseyBench: Evaluating LLM Agents on Long-Horizon Complex Office Application Workflows
+Year: 2025
+Abstract: [removed]
+
+### R223
+Title: Graph of Skills: Dependency-Aware Structural Retrieval for Massive Agent Skills
+Year: 2026
+Abstract: [removed]
+
+### R006
+Title: Embodied intelligence in manufacturing: leveraging large language models for autonomous industrial robotics
+Year: 2024
+Abstract: [removed]
+
+### R088
+Title: RAP: Retrieval-Augmented Planning with Contextual Memory for Multimodal LLM Agents
+Year: 2024
+Abstract: [removed]
+
+### R168
+Title: MechGPT, a language-based strategy for mechanics and materials modeling that connects knowledge across scales, disciplines and modalities
+Year: 2023
+Abstract: [removed]
+
+### R511
+Title: AgentPRM: Process Reward Models for LLM Agents via Step-Wise Promise and Progress
+Year: 2025
+Abstract: [removed]
+
+### R138
+Title: MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
+Year: 2025
+Abstract: [removed]
+
+### R218
+Title: Hallucination to truth: a review of fact-checking and factuality evaluation in large language models
+Year: 2025
+Abstract: [removed]
+
+### R132
+Title: AppAgentX: Evolving GUI Agents as Proficient Smartphone Users
+Year: 2025
+Abstract: [removed]
+
+### R171
+Title: Knowledge Graph Prompting for Multi-Document Question Answering
+Year: 2023
+Abstract: [removed]
+
+### R664
+Title: A psychometric framework for evaluating and shaping personality traits in large language models
+Year: 2025
+Abstract: [removed]
+
+### R469
+Title: AgentBench: Evaluating LLMs as Agents
+Year: 2023
+Abstract: [removed]
+
+### R062
+Title: AgentVigil: Generic Black-Box Red-teaming for Indirect Prompt Injection against LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R030
+Title: A Real-World WebAgent with Planning, Long Context Understanding, and Program Synthesis
+Year: 2023
+Abstract: [removed]
+
+### R683
+Title: Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis
+Year: 2025
+Abstract: [removed]
+
+### R100
+Title: A Survey on the Memory Mechanism of Large Language Model-based Agents
+Year: 2024
+Abstract: [removed]
+
+### R447
+Title: MLGym: A New Framework and Benchmark for Advancing AI Research Agents
+Year: 2025
+Abstract: [removed]
+
+### R065
+Title: Reasoning Language Models: A Blueprint
+Year: 2025
+Abstract: [removed]
+
+### R188
+Title: OpenFOAMGPT: A retrieval-augmented large language model (LLM) agent for OpenFOAM-based computational fluid dynamics
+Year: 2025
+Abstract: [removed]
+
+### R280
+Title: PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows
+Year: 2025
+Abstract: [removed]
+
+### R127
+Title: ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory
+Year: 2025
+Abstract: [removed]
+
+### R397
+Title: nvAgent: Automated Data Visualization from Natural Language via Collaborative Agent Workflow
+Year: 2025
+Abstract: [removed]
+
+### R497
+Title: VAGEN: Reinforcing World Model Reasoning for Multi-Turn VLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R234
+Title: Agent-SafetyBench: Evaluating the Safety of LLM Agents
+Year: 2024
+Abstract: [removed]
+
+### R163
+Title: SciAgents: Automating scientific discovery through multi-agent intelligent graph reasoning
+Year: 2024
+Abstract: [removed]
+
+### R366
+Title: Multi-agent Architecture Search via Agentic Supernet
+Year: 2025
+Abstract: [removed]
+
+### R233
+Title: Qwen Technical Report
+Year: 2023
+Abstract: [removed]
+
+### R040
+Title: Describe, Explain, Plan and Select: Interactive Planning with Large Language Models Enables Open-World Multi-Task Agents
+Year: 2023
+Abstract: [removed]
+
+### R717
+Title: Supply-Chain Poisoning Attacks Against LLM Coding Agent Skill Ecosystems
+Year: 2026
+Abstract: [removed]
+
+### R508
+Title: GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents
+Year: 2025
+Abstract: [removed]
+
+### R001
+Title: EmbodiedGPT: Vision-Language Pre-Training via Embodied Chain of Thought
+Year: 2023
+Abstract: [removed]
+
+### R646
+Title: LLM-Attacker: Enhancing Closed-Loop Adversarial Scenario Generation for Autonomous Driving With Large Language Models
+Year: 2025
+Abstract: [removed]
+
+### R251
+Title: From Prompt Injections to Protocol Exploits: Threats in LLM-Powered AI Agents Workflows
+Year: 2025
+Abstract: [removed]
+
+### R215
+Title: WebWalker: Benchmarking LLMs in Web Traversal
+Year: 2025
+Abstract: [removed]
+
+### R101
+Title: A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts
+Year: 2024
+Abstract: [removed]
+
+### R679
+Title: Large Language Models Often Know When They Are Being Evaluated
+Year: 2025
+Abstract: [removed]
+
+### R042
+Title: Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents
+Year: 2024
+Abstract: [removed]
+
+### R421
+Title: LLM-powered Multi-agent Framework for Goal-oriented Learning in Intelligent Tutoring System
+Year: 2025
+Abstract: [removed]
+
+### R509
+Title: DataSciBench: An LLM Agent Benchmark for Data Science
+Year: 2025
+Abstract: [removed]
+
+### R174
+Title: PaperQA: Retrieval-Augmented Generative Agent for Scientific Research
+Year: 2023
+Abstract: [removed]
+
+### R663
+Title: Astra: A Multi-Agent System for GPU Kernel Performance Optimization
+Year: 2025
+Abstract: [removed]
+
+### R700
+Title: From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery
+Year: 2025
+Abstract: [removed]
+
+### R621
+Title: OpenAgents: An Open Platform for Language Agents in the Wild
+Year: 2023
+Abstract: [removed]
+
+### R360
+Title: Large Language Models for Cyber Security: A Systematic Literature Review
+Year: 2024
+Abstract: [removed]
+
+### R705
+Title: Agentic LLM-based robotic systems for real-world applications: a review on their agenticness and ethics
+Year: 2025
+Abstract: [removed]
+
+### R544
+Title: CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities
+Year: 2025
+Abstract: [removed]
+
+### R339
+Title: AutoAgents: A Framework for Automatic Agent Generation
+Year: 2023
+Abstract: [removed]
+
+### R594
+Title: A Survey of Large Language Models
+Year: 2023
+Abstract: [removed]
+
+### R039
+Title: RoCo: Dialectic Multi-Robot Collaboration with Large Language Models
+Year: 2023
+Abstract: [removed]
+
+### R316
+Title: Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework
+Year: 2026
+Abstract: [removed]
+
+### R301
+Title: MCPSecBench: A Systematic Security Benchmark and Playground for Testing Model Context Protocols
+Year: 2025
+Abstract: [removed]
+
+### R495
+Title: AgentRefine: Enhancing Agent Generalization through Refinement Tuning
+Year: 2025
+Abstract: [removed]
+
+### R190
+Title: HM-RAG: Hierarchical Multi-Agent Multimodal Retrieval Augmented Generation
+Year: 2025
+Abstract: [removed]
+
+### R581
+Title: OVO-Bench: How Far is Your Video-LLMs from Real-World Online Video Understanding?
+Year: 2025
+Abstract: [removed]
+
+### R510
+Title: Harnessing Uncertainty: Entropy-Modulated Policy Gradients for Long-Horizon LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R158
+Title: MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents
+Year: 2025
+Abstract: [removed]
+
+### R567
+Title: InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews
+Year: 2023
+Abstract: [removed]
+
+### R047
+Title: ChatEDA: A Large Language Model Powered Autonomous Agent for EDA
+Year: 2023
+Abstract: [removed]
+
+### R133
+Title: MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval
+Year: 2025
+Abstract: [removed]
+
+### R115
+Title: MAGMA: A Multi-Graph based Agentic Memory Architecture for AI Agents
+Year: 2026
+Abstract: [removed]
+
+### R475
+Title: The BrowserGym Ecosystem for Web Agent Research
+Year: 2024
+Abstract: [removed]
+
+### R035
+Title: GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning
+Year: 2024
+Abstract: [removed]
+
+### R541
+Title: SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents
+Year: 2025
+Abstract: [removed]
+
+### R109
+Title: WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
+Year: 2025
+Abstract: [removed]
+
+### R506
+Title: MARFT: Multi-Agent Reinforcement Fine-Tuning
+Year: 2025
+Abstract: [removed]
+
+### R235
+Title: AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
+Year: 2023
+Abstract: [removed]
+
+### R648
+Title: When Embodied AI Meets Industry 5.0: Human-Centered Smart Manufacturing
+Year: 2025
+Abstract: [removed]
+
+### R309
+Title: ARPO:End-to-End Policy Optimization for GUI Agents with Experience Replay
+Year: 2025
+Abstract: [removed]
+
+### R145
+Title: Magentic-UI: Towards Human-in-the-loop Agentic Systems
+Year: 2025
+Abstract: [removed]
+
+### R553
+Title: TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+Year: 2024
+Abstract: [removed]
+
+### R073
+Title: DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints
+Year: 2026
+Abstract: [removed]
+
+### R075
+Title: SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective Agent
+Year: 2025
+Abstract: [removed]
+
+### R068
+Title: MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R456
+Title: Stance Detection with Collaborative Role-Infused LLM-Based Agents
+Year: 2023
+Abstract: [removed]
+
+### R602
+Title: RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning
+Year: 2024
+Abstract: [removed]
+
+### R608
+Title: The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection in LLM Agents
+Year: 2024
+Abstract: [removed]
+
+### R117
+Title: MemGen: Weaving Generative Latent Memory for Self-Evolving Agents
+Year: 2025
+Abstract: [removed]
+
+### R478
+Title: BadAgent: Inserting and Activating Backdoor Attacks in LLM Agents
+Year: 2024
+Abstract: [removed]
+
+### R182
+Title: A Survey of Personalization: From RAG to Agent
+Year: 2025
+Abstract: [removed]
+
+### R698
+Title: G-Safeguard: A Topology-Guided Security Lens and Treatment on LLM-based Multi-agent Systems
+Year: 2025
+Abstract: [removed]
+
+### R261
+Title: MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers
+Year: 2025
+Abstract: [removed]
+
+### R108
+Title: A-MEM: Agentic Memory for LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R522
+Title: Meta SecAlign: A Secure Foundation LLM Against Prompt Injection Attacks
+Year: 2025
+Abstract: [removed]
+
+### R596
+Title: The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies
+Year: 2024
+Abstract: [removed]
+
+### R077
+Title: In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents
+Year: 2025
+Abstract: [removed]
+
+### R425
+Title: Open Deep Search: Democratizing Search with Open-source Reasoning Agents
+Year: 2025
+Abstract: [removed]
+
+### R187
+Title: Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation
+Year: 2025
+Abstract: [removed]
+
+### R024
+Title: Understanding the planning of LLM agents: A survey
+Year: 2024
+Abstract: [removed]
+
+### R413
+Title: Interactive Debugging and Steering of Multi-Agent AI Systems
+Year: 2025
+Abstract: [removed]
+
+### R009
+Title: GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning
+Year: 2024
+Abstract: [removed]
+
+### R470
+Title: ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL
+Year: 2024
+Abstract: [removed]
+
+### R708
+Title: DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks
+Year: 2025
+Abstract: [removed]
+
+### R381
+Title: Hilbert: Recursively Building Formal Proofs with Informal Reasoning
+Year: 2025
+Abstract: [removed]
+
+### R118
+Title: Memory Injection Attacks on LLM Agents via Query-Only Interaction
+Year: 2025
+Abstract: [removed]
+
+### R484
+Title: RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning
+Year: 2025
+Abstract: [removed]
+
+### R067
+Title: SE-Agent: Self-Evolution Trajectory Optimization in Multi-Step Reasoning with LLM-Based Agents
+Year: 2025
+Abstract: [removed]
+
+### R443
+Title: SWEET-RL: Training Multi-Turn LLM Agents on Collaborative Reasoning Tasks
+Year: 2025
+Abstract: [removed]
+
+### R660
+Title: A Survey of AI Agent Protocols
+Year: 2025
+Abstract: [removed]
+
+### R332
+Title: Mobile-Agent-v2: Mobile Device Operation Assistant with Effective Navigation via Multi-Agent Collaboration
+Year: 2024
+Abstract: [removed]
+
+### R504
+Title: Evaluation and Benchmarking of LLM Agents: A Survey
+Year: 2025
+Abstract: [removed]
+
+### R676
+Title: Can LLM feedback enhance review quality? A randomized study of 20K reviews at ICLR 2025
+Year: 2025
+Abstract: [removed]
+
+### R563
+Title: MatPlotAgent: Method and Evaluation for LLM-Based Agentic Scientific Data Visualization
+Year: 2024
+Abstract: [removed]
+
+### R615
+Title: RepairAgent: An Autonomous, LLM-Based Agent for Program Repair
+Year: 2024
+Abstract: [removed]
+
+### R424
+Title: TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets
+Year: 2025
+Abstract: [removed]
+
+### R499
+Title: A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence
+Year: 2025
+Abstract: [removed]
+
+### R515
+Title: SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents
+Year: 2026
+Abstract: [removed]
+
+### R551
+Title: Stop Overvaluing Multi-Agent Debate -- We Must Rethink Evaluation and Embrace Model Heterogeneity
+Year: 2025
+Abstract: [removed]
+
+### R466
+Title: Watch Every Step! LLM Agent Learning via Iterative Step-level Process Refinement
+Year: 2024
+Abstract: [removed]
+
+### R368
+Title: LlamaFirewall: An open source guardrail system for building secure AI agents
+Year: 2025
+Abstract: [removed]
+
+### R056
+Title: AIDE: AI-Driven Exploration in the Space of Code
+Year: 2025
+Abstract: [removed]
+
+### R298
+Title: Towards General Agentic Intelligence via Environment Scaling
+Year: 2025
+Abstract: [removed]
+
+### R426
+Title: Flow: Modularized Agentic Workflow Automation
+Year: 2025
+Abstract: [removed]
+
+### R066
+Title: Robotouille: An Asynchronous Planning Benchmark for LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R216
+Title: Prompt Injection Attacks in Large Language Models and AI Agent Systems: A Comprehensive Review of Vulnerabilities, Attack Vectors, and Defense Mechanisms
+Year: 2026
+Abstract: [removed]
+
+### R626
+Title: Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R092
+Title: Reflexion: language agents with verbal reinforcement learning
+Year: 2023
+Abstract: [removed]
+
+### R566
+Title: CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation
+Year: 2024
+Abstract: [removed]
+
+### R520
+Title: Natural Emergent Misalignment from Reward Hacking in Production RL
+Year: 2025
+Abstract: [removed]
+
+### R086
+Title: The Benefits of a Concise Chain of Thought on Problem-Solving in Large Language Models
+Year: 2024
+Abstract: [removed]
+
+### R415
+Title: Solving Formal Math Problems by Decomposition and Iterative Reflection
+Year: 2025
+Abstract: [removed]
+
+### R292
+Title: MCP-Zero: Active Tool Discovery for Autonomous LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### R488
+Title: SEC-bench: Automated Benchmarking of LLM Agents on Real-World Software Security Tasks
+Year: 2025
+Abstract: [removed]
+

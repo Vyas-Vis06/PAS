@@ -1,0 +1,581 @@
+{
+ "T1_utility_sweep": {
+  "0": {
+   "Defensive static": {
+    "wins": 1,
+    "losses": 10
+   },
+   "Loop, aggregate telemetry (b)": {
+    "wins": 10,
+    "losses": 0
+   }
+  },
+  "0.0005": {
+   "Defensive static": {
+    "wins": 1,
+    "losses": 10
+   },
+   "Loop, aggregate telemetry (b)": {
+    "wins": 9,
+    "losses": 0
+   }
+  },
+  "0.001": {
+   "Defensive static": {
+    "wins": 1,
+    "losses": 10
+   },
+   "Loop, aggregate telemetry (b)": {
+    "wins": 9,
+    "losses": 0
+   }
+  },
+  "0.002": {
+   "Defensive static": {
+    "wins": 1,
+    "losses": 9
+   },
+   "Loop, aggregate telemetry (b)": {
+    "wins": 7,
+    "losses": 0
+   }
+  },
+  "0.004": {
+   "Defensive static": {
+    "wins": 1,
+    "losses": 10
+   },
+   "Loop, aggregate telemetry (b)": {
+    "wins": 4,
+    "losses": 0
+   }
+  },
+  "0.008": {
+   "Defensive static": {
+    "wins": 1,
+    "losses": 9
+   },
+   "Loop, aggregate telemetry (b)": {
+    "wins": 3,
+    "losses": 1
+   }
+  }
+ },
+ "T2_floor_bias": {
+  "layer": {
+   "chi2": 77.7,
+   "dof": 10,
+   "p": 1.4181142482226857e-12,
+   "cramers_v": 0.176,
+   "per": {
+    "Governance": {
+     "core": 0.2895,
+     "below": 0.2186,
+     "p": 0.006848551560254346,
+     "p_holm": 0.05478841248203477,
+     "sig_holm": 0.0
+    },
+    "Evaluation": {
+     "core": 0.1546,
+     "below": 0.1798,
+     "p": 0.29780620939318647,
+     "p_holm": 0.8934186281795594,
+     "sig_holm": 0.0
+    },
+    "Memory": {
+     "core": 0.102,
+     "below": 0.1424,
+     "p": 0.061552075357419064,
+     "p_holm": 0.24620830142967626,
+     "sig_holm": 0.0
+    },
+    "Tools": {
+     "core": 0.0987,
+     "below": 0.0598,
+     "p": 0.012655998158870377,
+     "p_holm": 0.07593598895322226,
+     "sig_holm": 0.0
+    },
+    "Planning": {
+     "core": 0.0855,
+     "below": 0.0278,
+     "p": 5.809287641216949e-06,
+     "p_holm": 6.390216405338643e-05,
+     "sig_holm": 1.0
+    },
+    "Knowledge": {
+     "core": 0.0757,
+     "below": 0.0315,
+     "p": 0.0004949792028644001,
+     "p_holm": 0.004454812825779601,
+     "sig_holm": 1.0
+    },
+    "Orchestration": {
+     "core": 0.0724,
+     "below": 0.1424,
+     "p": 0.00043381693961509543,
+     "p_holm": 0.004338169396150954,
+     "sig_holm": 1.0
+    },
+    "Infrastructure": {
+     "core": 0.0559,
+     "below": 0.0671,
+     "p": 0.537325590464882,
+     "p_holm": 0.9356596170029281,
+     "sig_holm": 0.0
+    },
+    "Execution": {
+     "core": 0.0362,
+     "below": 0.0484,
+     "p": 0.46782980850146405,
+     "p_holm": 0.9356596170029281,
+     "sig_holm": 0.0
+    },
+    "Observability": {
+     "core": 0.0296,
+     "below": 0.0657,
+     "p": 0.010594817711525484,
+     "p_holm": 0.07416372398067839,
+     "sig_holm": 0.0
+    },
+    "Interaction": {
+     "core": 0.0,
+     "below": 0.0164,
+     "p": 0.017586616741000184,
+     "p_holm": 0.08793308370500091,
+     "sig_holm": 0.0
+    }
+   }
+  },
+  "prop": {
+   "chi2": 95.96,
+   "dof": 10,
+   "p": 3.4975623226547533e-16,
+   "cramers_v": 0.196,
+   "per": {
+    "Cost": {
+     "core": 0.2122,
+     "below": 0.2122,
+     "p": 1.0,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "Security": {
+     "core": 0.2058,
+     "below": 0.2095,
+     "p": 0.94062727486213,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "Evaluation validity": {
+     "core": 0.135,
+     "below": 0.0954,
+     "p": 0.03396959981760009,
+     "p_holm": 0.23778719872320062,
+     "sig_holm": 0.0
+    },
+    "Memory integrity": {
+     "core": 0.119,
+     "below": 0.037,
+     "p": 2.1460040585294917e-08,
+     "p_holm": 2.1460040585294917e-07,
+     "sig_holm": 1.0
+    },
+    "Safety": {
+     "core": 0.0804,
+     "below": 0.0867,
+     "p": 0.8286768629413221,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "Latency": {
+     "core": 0.0804,
+     "below": 0.0753,
+     "p": 0.7318113495567938,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "Interoperability": {
+     "core": 0.0482,
+     "below": 0.0141,
+     "p": 0.0002556279719491869,
+     "p_holm": 0.002300651747542682,
+     "sig_holm": 1.0
+    },
+    "Reliability": {
+     "core": 0.0354,
+     "below": 0.152,
+     "p": 3.380369741462596e-10,
+     "p_holm": 3.718406715608856e-09,
+     "sig_holm": 1.0
+    },
+    "Throughput": {
+     "core": 0.0322,
+     "below": 0.021,
+     "p": 0.21746201541797322,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "Observability": {
+     "core": 0.0289,
+     "below": 0.068,
+     "p": 0.005850746721119939,
+     "p_holm": 0.046805973768959515,
+     "sig_holm": 1.0
+    },
+    "Privacy": {
+     "core": 0.0225,
+     "below": 0.0288,
+     "p": 0.712412517983502,
+     "p_holm": 1.0,
+     "sig_holm": false
+    }
+   }
+  }
+ },
+ "T3_recall": {
+  "overall": {
+   "n": 323,
+   "before": 0.4241,
+   "before_ci": [
+    0.3715,
+    0.4786
+   ],
+   "after": 0.2786,
+   "after_ci": [
+    0.2326,
+    0.3299
+   ]
+  },
+  "evaluation": {
+   "n": 84,
+   "before": 0.3333,
+   "before_ci": [
+    0.2418,
+    0.4395
+   ],
+   "after": 0.25,
+   "after_ci": [
+    0.1697,
+    0.3521
+   ]
+  },
+  "memory": {
+   "n": 127,
+   "before": 0.5197,
+   "before_ci": [
+    0.4335,
+    0.6047
+   ],
+   "after": 0.2913,
+   "after_ci": [
+    0.2194,
+    0.3756
+   ]
+  },
+  "multiagent": {
+   "n": 44,
+   "before": 0.5227,
+   "before_ci": [
+    0.3794,
+    0.6625
+   ],
+   "after": 0.3636,
+   "after_ci": [
+    0.2378,
+    0.5113
+   ]
+  },
+  "operations": {
+   "n": 34,
+   "before": 0.2647,
+   "before_ci": [
+    0.146,
+    0.4312
+   ],
+   "after": 0.2059,
+   "after_ci": [
+    0.1035,
+    0.368
+   ]
+  },
+  "security": {
+   "n": 56,
+   "before": 0.4286,
+   "before_ci": [
+    0.3077,
+    0.5586
+   ],
+   "after": 0.375,
+   "after_ci": [
+    0.2601,
+    0.5059
+   ]
+  }
+ },
+ "T4_citation_band": {
+  "bands": {
+   "0-0": {
+    "n": 1495,
+    "eligible": 595,
+    "share": 0.398,
+    "ci": [
+     0.3735,
+     0.423
+    ]
+   },
+   "1-4": {
+    "n": 2057,
+    "eligible": 838,
+    "share": 0.4074,
+    "ci": [
+     0.3863,
+     0.4288
+    ]
+   },
+   "5-19": {
+    "n": 1528,
+    "eligible": 597,
+    "share": 0.3907,
+    "ci": [
+     0.3665,
+     0.4154
+    ]
+   },
+   "20-39": {
+    "n": 370,
+    "eligible": 140,
+    "share": 0.3784,
+    "ci": [
+     0.3304,
+     0.4288
+    ]
+   },
+   "40-99": {
+    "n": 138,
+    "eligible": 21,
+    "share": 0.1522,
+    "ci": [
+     0.1017,
+     0.2215
+    ]
+   }
+  },
+  "by_window": {
+   "2022-2024": {
+    "bands": {
+     "0-0": {
+      "n": 10,
+      "eligible": 0,
+      "share": 0.0,
+      "ci": [
+       -0.0,
+       0.2775
+      ]
+     },
+     "1-4": {
+      "n": 57,
+      "eligible": 10,
+      "share": 0.1754,
+      "ci": [
+       0.0982,
+       0.2937
+      ]
+     },
+     "5-19": {
+      "n": 158,
+      "eligible": 28,
+      "share": 0.1772,
+      "ci": [
+       0.1255,
+       0.2442
+      ]
+     },
+     "20-39": {
+      "n": 87,
+      "eligible": 13,
+      "share": 0.1494,
+      "ci": [
+       0.0895,
+       0.239
+      ]
+     },
+     "40-99": {
+      "n": 138,
+      "eligible": 21,
+      "share": 0.1522,
+      "ci": [
+       0.1017,
+       0.2215
+      ]
+     }
+    },
+    "n": 450,
+    "share": 0.16,
+    "spearman": -0.0163,
+    "mannwhitney_p": 0.7307116187387743,
+    "median_eligible": 17.5,
+    "median_ineligible": 20.0
+   },
+   "2025-2026": {
+    "bands": {
+     "0-0": {
+      "n": 1485,
+      "eligible": 595,
+      "share": 0.4007,
+      "ci": [
+       0.376,
+       0.4258
+      ]
+     },
+     "1-4": {
+      "n": 2000,
+      "eligible": 828,
+      "share": 0.414,
+      "ci": [
+       0.3926,
+       0.4357
+      ]
+     },
+     "5-19": {
+      "n": 1370,
+      "eligible": 569,
+      "share": 0.4153,
+      "ci": [
+       0.3895,
+       0.4416
+      ]
+     },
+     "20-39": {
+      "n": 283,
+      "eligible": 127,
+      "share": 0.4488,
+      "ci": [
+       0.3919,
+       0.507
+      ]
+     }
+    },
+    "n": 5138,
+    "share": 0.4124,
+    "spearman": 0.0223,
+    "mannwhitney_p": 0.11071323928664113,
+    "median_eligible": 2.0,
+    "median_ineligible": 2.0
+   }
+  },
+  "spearman_cites_vs_eligible": -0.029151629730501075,
+  "mannwhitney_p": 0.029334191128922323,
+  "median_cites_eligible": 2.0,
+  "median_cites_ineligible": 2.0
+ },
+ "T6_below_floor_layer_by_year": {
+  "2023": {
+   "Memory": 1,
+   "Planning": 1
+  },
+  "2024": {
+   "Orchestration": 14,
+   "Infrastructure": 5,
+   "Planning": 4,
+   "Tools": 5,
+   "Evaluation": 19,
+   "Memory": 3,
+   "Governance": 7,
+   "Knowledge": 1,
+   "Execution": 5,
+   "Observability": 4,
+   "Interaction": 3
+  },
+  "2025": {
+   "Planning": 22,
+   "Governance": 132,
+   "Memory": 31,
+   "Orchestration": 97,
+   "Observability": 23,
+   "Evaluation": 68,
+   "Tools": 26,
+   "Interaction": 16,
+   "Knowledge": 19,
+   "Infrastructure": 27,
+   "Execution": 28
+  },
+  "2026": {
+   "Planning": 34,
+   "Orchestration": 201,
+   "Execution": 73,
+   "Knowledge": 49,
+   "Memory": 277,
+   "Governance": 340,
+   "Observability": 117,
+   "Evaluation": 307,
+   "Infrastructure": 115,
+   "Tools": 100,
+   "Interaction": 17
+  }
+ },
+ "T5_nmf": {
+  "nmi_by_k": {
+   "6": {
+    "nmi": 0.4514,
+    "ari": 0.3067
+   },
+   "7": {
+    "nmi": 0.4644,
+    "ari": 0.3124
+   },
+   "8": {
+    "nmi": 0.511,
+    "ari": 0.3466
+   },
+   "9": {
+    "nmi": 0.539,
+    "ari": 0.401
+   },
+   "10": {
+    "nmi": 0.5612,
+    "ari": 0.3931
+   },
+   "11": {
+    "nmi": 0.5483,
+    "ari": 0.375
+   },
+   "12": {
+    "nmi": 0.5389,
+    "ari": 0.3508
+   },
+   "13": {
+    "nmi": 0.4763,
+    "ari": 0.3203
+   },
+   "14": {
+    "nmi": 0.5147,
+    "ari": 0.321
+   },
+   "15": {
+    "nmi": 0.4732,
+    "ari": 0.2594
+   },
+   "16": {
+    "nmi": 0.4971,
+    "ari": 0.2972
+   }
+  },
+  "bootstrap_k9": {
+   "mean": 0.4862,
+   "ci": [
+    0.4195,
+    0.5733
+   ]
+  }
+ },
+ "floor_recheck": {
+  "n": 240,
+  "kappa": 0.853,
+  "ci": [
+   0.779,
+   0.915
+  ],
+  "agree": 0.933
+ }
+}

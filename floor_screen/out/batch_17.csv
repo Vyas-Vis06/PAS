@@ -1,0 +1,241 @@
+record,decision,reason,layer,type,property
+F3841,exclude,EC1,,,
+F3842,exclude,EC5,,,
+F3843,include,IC,Evaluation,Benchmark,Evaluation validity
+F3844,include,IC,Evaluation,Method,Cost
+F3845,include,IC,Evaluation,Method,Evaluation validity
+F3846,exclude,EC5,,,
+F3847,include,IC,Evaluation,Benchmark,Evaluation validity
+F3848,include,IC,Governance,Method,Cost
+F3849,include,IC,Evaluation,Empirical,Evaluation validity
+F3850,include,IC,Evaluation,Specification,Evaluation validity
+F3851,include,IC,Evaluation,Benchmark,Evaluation validity
+F3852,exclude,EC1,,,
+F3853,include,IC,Evaluation,Method,Evaluation validity
+F3854,include,IC,Governance,Benchmark,Security
+F3855,exclude,EC5,,,
+F3856,exclude,EC1,,,
+F3857,exclude,EC5,,,
+F3858,include,IC,Evaluation,Benchmark,Observability
+F3859,include,IC,Orchestration,Benchmark,Cost
+F3860,exclude,EC5,,,
+F3861,exclude,EC2,,,
+F3862,exclude,EC1,,,
+F3863,include,IC,Governance,Empirical,Security
+F3864,exclude,EC1,,,
+F3865,exclude,EC5,,,
+F3866,exclude,EC1,,,
+F3867,exclude,EC1,,,
+F3868,include,IC,Evaluation,Empirical,Evaluation validity
+F3869,exclude,EC5,,,
+F3870,exclude,EC1,,,
+F3871,exclude,EC1,,,
+F3872,include,IC,Evaluation,Method,Evaluation validity
+F3873,include,IC,Evaluation,Benchmark,Reliability
+F3874,exclude,EC1,,,
+F3875,include,IC,Evaluation,Benchmark,Evaluation validity
+F3876,include,IC,Infrastructure,Benchmark,Throughput
+F3877,include,IC,Evaluation,Benchmark,Cost
+F3878,include,IC,Evaluation,Empirical,Evaluation validity
+F3879,include,IC,Evaluation,Benchmark,Safety
+F3880,exclude,EC5,,,
+F3881,exclude,EC1,,,
+F3882,exclude,EC1,,,
+F3883,include,IC,Evaluation,Benchmark,Safety
+F3884,exclude,EC5,,,
+F3885,include,IC,Evaluation,Benchmark,Cost
+F3886,exclude,EC5,,,
+F3887,exclude,EC5,,,
+F3888,exclude,EC5,,,
+F3889,include,IC,Evaluation,Method,Evaluation validity
+F3890,exclude,EC5,,,
+F3891,include,IC,Evaluation,Empirical,Evaluation validity
+F3892,include,IC,Governance,Benchmark,Security
+F3893,exclude,EC5,,,
+F3894,include,IC,Governance,Method,Security
+F3895,include,IC,Governance,Benchmark,Security
+F3896,exclude,EC1,,,
+F3897,include,IC,Governance,Benchmark,Security
+F3898,exclude,EC1,,,
+F3899,include,IC,Governance,Benchmark,Security
+F3900,include,IC,Evaluation,Benchmark,Evaluation validity
+F3901,exclude,EC5,,,
+F3902,exclude,EC1,,,
+F3903,exclude,EC3,,,
+F3904,exclude,EC1,,,
+F3905,exclude,EC4,,,
+F3906,include,IC,Evaluation,Method,Observability
+F3907,exclude,EC1,,,
+F3908,exclude,EC5,,,
+F3909,exclude,EC5,,,
+F3910,exclude,EC3,,,
+F3911,exclude,EC5,,,
+F3912,include,IC,Evaluation,Benchmark,Evaluation validity
+F3913,exclude,EC1,,,
+F3914,exclude,EC2,,,
+F3915,exclude,EC5,,,
+F3916,exclude,EC5,,,
+F3917,exclude,EC1,,,
+F3918,include,IC,Evaluation,Method,Evaluation validity
+F3919,exclude,EC5,,,
+F3920,exclude,EC5,,,
+F3921,include,IC,Evaluation,Method,Evaluation validity
+F3922,include,IC,Evaluation,Benchmark,Safety
+F3923,include,IC,Governance,Benchmark,Security
+F3924,exclude,EC5,,,
+F3925,exclude,EC1,,,
+F3926,exclude,EC1,,,
+F3927,exclude,EC5,,,
+F3928,exclude,EC5,,,
+F3929,exclude,EC5,,,
+F3930,include,IC,Evaluation,Method,Cost
+F3931,include,IC,Evaluation,Benchmark,Cost
+F3932,include,IC,Evaluation,Empirical,Evaluation validity
+F3933,exclude,EC5,,,
+F3934,exclude,EC5,,,
+F3935,include,IC,Governance,Benchmark,Safety
+F3936,exclude,EC4,,,
+F3937,exclude,EC5,,,
+F3938,exclude,EC5,,,
+F3939,include,IC,Governance,Benchmark,Security
+F3940,exclude,EC5,,,
+F3941,include,IC,Evaluation,Method,Evaluation validity
+F3942,exclude,EC5,,,
+F3943,exclude,EC5,,,
+F3944,exclude,EC5,,,
+F3945,exclude,EC1,,,
+F3946,include,IC,Governance,Benchmark,Safety
+F3947,exclude,EC5,,,
+F3948,exclude,EC5,,,
+F3949,include,IC,Governance,Benchmark,Privacy
+F3950,exclude,EC1,,,
+F3951,include,IC,Evaluation,System,Evaluation validity
+F3952,exclude,EC2,,,
+F3953,exclude,EC1,,,
+F3954,exclude,EC1,,,
+F3955,include,IC,Governance,System,Safety
+F3956,exclude,EC4,,,
+F3957,include,IC,Evaluation,Benchmark,Cost
+F3958,include,IC,Tools,Empirical,Cost
+F3959,exclude,EC2,,,
+F3960,exclude,EC5,,,
+F3961,exclude,EC4,,,
+F3962,include,IC,Evaluation,Method,Evaluation validity
+F3963,exclude,EC5,,,
+F3964,exclude,EC5,,,
+F3965,exclude,EC5,,,
+F3966,exclude,EC4,,,
+F3967,include,IC,Governance,Method,Reliability
+F3968,include,IC,Governance,Empirical,Privacy
+F3969,exclude,EC1,,,
+F3970,include,IC,Evaluation,System,Reliability
+F3971,exclude,EC5,,,
+F3972,include,IC,Evaluation,Benchmark,Evaluation validity
+F3973,include,IC,Evaluation,Method,Evaluation validity
+F3974,include,IC,Evaluation,Benchmark,Reliability
+F3975,exclude,EC5,,,
+F3976,include,IC,Evaluation,System,Safety
+F3977,include,IC,Governance,Benchmark,Security
+F3978,exclude,EC1,,,
+F3979,exclude,EC5,,,
+F3980,include,IC,Governance,Benchmark,Safety
+F3981,include,IC,Observability,System,Observability
+F3982,exclude,EC2,,,
+F3983,include,IC,Evaluation,Empirical,Evaluation validity
+F3984,include,IC,Evaluation,Benchmark,Latency
+F3985,exclude,EC2,,,
+F3986,exclude,EC3,,,
+F3987,exclude,EC1,,,
+F3988,exclude,EC1,,,
+F3989,exclude,EC5,,,
+F3990,include,IC,Governance,Benchmark,Privacy
+F3991,exclude,EC5,,,
+F3992,include,IC,Observability,Method,Latency
+F3993,include,IC,Observability,Benchmark,Observability
+F3994,exclude,EC5,,,
+F3995,include,IC,Evaluation,Method,Evaluation validity
+F3996,exclude,EC5,,,
+F3997,include,IC,Governance,Benchmark,Safety
+F3998,exclude,EC1,,,
+F3999,exclude,EC1,,,
+F4000,exclude,EC1,,,
+F4001,include,IC,Orchestration,Benchmark,Cost
+F4002,exclude,EC2,,,
+F4003,exclude,EC5,,,
+F4004,exclude,EC1,,,
+F4005,exclude,EC5,,,
+F4006,exclude,EC1,,,
+F4007,exclude,EC1,,,
+F4008,exclude,EC4,,,
+F4009,include,IC,Evaluation,Benchmark,Evaluation validity
+F4010,include,IC,Evaluation,Method,Evaluation validity
+F4011,exclude,EC1,,,
+F4012,exclude,EC3,,,
+F4013,include,IC,Governance,Benchmark,Safety
+F4014,exclude,EC1,,,
+F4015,exclude,EC1,,,
+F4016,exclude,EC1,,,
+F4017,exclude,EC5,,,
+F4018,exclude,EC1,,,
+F4019,exclude,EC1,,,
+F4020,include,IC,Governance,Benchmark,Safety
+F4021,exclude,EC5,,,
+F4022,exclude,EC1,,,
+F4023,include,IC,Governance,Benchmark,Privacy
+F4024,exclude,EC5,,,
+F4025,exclude,EC1,,,
+F4026,exclude,EC4,,,
+F4027,include,IC,Governance,Benchmark,Security
+F4028,exclude,EC1,,,
+F4029,exclude,EC5,,,
+F4030,exclude,EC5,,,
+F4031,exclude,EC1,,,
+F4032,exclude,EC1,,,
+F4033,exclude,EC5,,,
+F4034,exclude,EC5,,,
+F4035,include,IC,Evaluation,Method,Reliability
+F4036,exclude,EC1,,,
+F4037,exclude,EC5,,,
+F4038,exclude,EC1,,,
+F4039,include,IC,Governance,Benchmark,Safety
+F4040,exclude,EC1,,,
+F4041,include,IC,Governance,Benchmark,Privacy
+F4042,exclude,EC1,,,
+F4043,exclude,EC4,,,
+F4044,exclude,EC2,,,
+F4045,exclude,EC3,,,
+F4046,exclude,EC1,,,
+F4047,exclude,EC1,,,
+F4048,exclude,EC5,,,
+F4049,include,IC,Evaluation,Benchmark,Evaluation validity
+F4050,include,IC,Evaluation,Method,Evaluation validity
+F4051,exclude,EC1,,,
+F4052,include,IC,Orchestration,Benchmark,Cost
+F4053,exclude,EC5,,,
+F4054,exclude,EC1,,,
+F4055,include,IC,Observability,Benchmark,Observability
+F4056,include,IC,Evaluation,Empirical,Evaluation validity
+F4057,include,IC,Observability,Benchmark,Observability
+F4058,exclude,EC4,,,
+F4059,exclude,EC5,,,
+F4060,include,IC,Evaluation,Method,Cost
+F4061,include,IC,Governance,Benchmark,Privacy
+F4062,exclude,EC5,,,
+F4063,include,IC,Governance,Benchmark,Security
+F4064,exclude,EC1,,,
+F4065,exclude,EC1,,,
+F4066,exclude,EC5,,,
+F4067,exclude,EC1,,,
+F4068,include,IC,Evaluation,Benchmark,Evaluation validity
+F4069,exclude,EC1,,,
+F4070,exclude,EC4,,,
+F4071,exclude,EC1,,,
+F4072,include,IC,Governance,Benchmark,Safety
+F4073,exclude,EC3,,,
+F4074,exclude,EC4,,,
+F4075,exclude,EC1,,,
+F4076,exclude,EC5,,,
+F4077,include,IC,Evaluation,Benchmark,Evaluation validity
+F4078,exclude,EC1,,,
+F4079,include,IC,Evaluation,Benchmark,Evaluation validity
+F4080,exclude,EC5,,,

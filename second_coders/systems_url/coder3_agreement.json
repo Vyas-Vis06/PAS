@@ -1,0 +1,90 @@
+{
+ "n": 44,
+ "url_opened": 40,
+ "layer": {
+  "n": 44,
+  "agree": 0.841,
+  "kappa": 0.823,
+  "ci": [
+   0.694,
+   0.924
+  ]
+ },
+ "layer_pages_describing_unit": {
+  "n": 40,
+  "agree": 0.825,
+  "kappa": 0.803,
+  "ci": [
+   0.661,
+   0.915
+  ]
+ },
+ "boundary": {
+  "n": 44,
+  "agree": 0.841,
+  "kappa": 0.442,
+  "ci": [
+   0.039,
+   0.759
+  ]
+ },
+ "layer_vs_second": {
+  "n": 44,
+  "agree": 0.886,
+  "kappa": 0.874,
+  "ci": [
+   0.765,
+   0.974
+  ]
+ },
+ "second_vs_first_same_sample": {
+  "n": 44,
+  "agree": 0.955,
+  "kappa": 0.949,
+  "ci": [
+   0.869,
+   1.0
+  ]
+ },
+ "unassignable_first": 4,
+ "unassignable_third": 4,
+ "bv_first": 9,
+ "bv_third": 6,
+ "disagreements": [
+  {
+   "row": "S015",
+   "first": "INFRA",
+   "third": "EXEC"
+  },
+  {
+   "row": "S034",
+   "first": "GOV",
+   "third": "EXEC"
+  },
+  {
+   "row": "S040",
+   "first": "INFRA",
+   "third": "EXEC"
+  },
+  {
+   "row": "S066",
+   "first": "EVAL",
+   "third": "OBS"
+  },
+  {
+   "row": "S069",
+   "first": "INFRA",
+   "third": "EXEC"
+  },
+  {
+   "row": "S099",
+   "first": "GOV",
+   "third": "INFRA"
+  },
+  {
+   "row": "S142",
+   "first": "INFRA",
+   "third": "EXEC"
+  }
+ ]
+}

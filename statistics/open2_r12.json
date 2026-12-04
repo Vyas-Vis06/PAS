@@ -1,0 +1,92 @@
+{
+ "n": 299,
+ "categories": 14,
+ "nmi_vs_layers": 0.6919,
+ "ari_vs_layers": 0.4707,
+ "null_mean": 0.0952,
+ "null_max": 0.1385,
+ "per_layer": {
+  "EV": {
+   "n": 47,
+   "main": "Agent capability benchmarks and environments",
+   "p_main": 0.447,
+   "purity": 0.6,
+   "verdict": "split"
+  },
+  "EX": {
+   "n": 11,
+   "main": "Serving, inference efficiency and routing",
+   "p_main": 0.455,
+   "purity": 0.208,
+   "verdict": "split"
+  },
+  "GV": {
+   "n": 86,
+   "main": "Defenses, guardrails and runtime enforcement",
+   "p_main": 0.407,
+   "purity": 1.0,
+   "verdict": "split"
+  },
+  "IN": {
+   "n": 17,
+   "main": "Serving, inference efficiency and routing",
+   "p_main": 1.0,
+   "purity": 0.708,
+   "verdict": "recovered"
+  },
+  "KN": {
+   "n": 23,
+   "main": "Retrieval and RAG components",
+   "p_main": 0.739,
+   "purity": 0.944,
+   "verdict": "recovered"
+  },
+  "ME": {
+   "n": 31,
+   "main": "Agent memory and context management",
+   "p_main": 0.903,
+   "purity": 0.966,
+   "verdict": "recovered"
+  },
+  "OB": {
+   "n": 8,
+   "main": "Failure diagnosis and evaluation methodology",
+   "p_main": 0.75,
+   "purity": 0.25,
+   "verdict": "merged"
+  },
+  "OR": {
+   "n": 22,
+   "main": "Multi-agent collaboration",
+   "p_main": 0.864,
+   "purity": 0.905,
+   "verdict": "recovered"
+  },
+  "PL": {
+   "n": 26,
+   "main": "Reasoning and planning prompting",
+   "p_main": 0.654,
+   "purity": 0.895,
+   "verdict": "recovered"
+  },
+  "TO": {
+   "n": 28,
+   "main": "Agent capability benchmarks and environments",
+   "p_main": 0.429,
+   "purity": 0.343,
+   "verdict": "split"
+  }
+ },
+ "nmi_vs_first_open_coding": 0.8096,
+ "ari_vs_first_open_coding": 0.6632,
+ "qa_gwet_ac1": {
+  "Q2": 0.921,
+  "Q3": 0.65,
+  "Q5": 0.573
+ },
+ "qa_mean_diff_second_minus_first": {
+  "Q2": 0.0,
+  "Q3": -0.158,
+  "Q5": -0.067
+ }
+}

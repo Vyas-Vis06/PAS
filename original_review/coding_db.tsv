@@ -1,0 +1,218 @@
+sid	short	layers	type	modality	bench_metric	contribution	props	Q2	Q3	Q5
+R009	GuardAgent	GV	M	T	EICU-AC, Mind2Web-SC; accuracy	Guard agent turns safety requests into checking code	SAFE	1	1	1
+R012	MAD	OR	M	T	Translation, arithmetic reasoning; accuracy	Multi-agent debate against degeneration of thought	CIT	1	1	0
+R014	AFlow	OR	M	T	6 QA/code/math benchmarks; accuracy, cost	MCTS search over code-represented workflows	COST	1	1	1
+R016	RAP	PL	M	T	Blocksworld, GSM8K; success rate	LLM as world model and reasoning agent with MCTS	CIT	1	1	0
+R018	PsySafe	GV	M	T	Safety evaluation suite; danger rate	Psychology-based attack, defense, evaluation for MAS	SAFE	1	1	1
+R023	ToolChain*	TO	M	T	ToolBench, GSM8K; success rate, time	A* search over the API action space	COST	1	1	1
+R033	AgentPoison	GV,ME	M	T	Driving, QA, EHR agents; attack success rate	Backdoor triggers planted in memory or RAG store	SEC	1	1	1
+R041	HuggingGPT	TO,OR	S	MM	Model-zoo tasks; success rate, human eval	LLM controller that routes tasks to expert models	CIT	0.5	0.5	0
+R042	WebDreamer	PL	M	W	VisualWebArena, Mind2Web-live; success rate	LLM world model simulates actions before committing	SAFE,COST	1	1	0.5
+R043	Planning abilities study	PL	E	T	IPC-style domains; plan validity	Critical evaluation of LLM autonomous planning	CIT	1	1	0
+R045	WebArena	EV	B	W	812 web tasks; functional success	Self-hosted realistic web environment	CIT	1	1	0
+R046	PlanBench	EV,PL	B	T	Blocksworld family; plan validity	Extensible benchmark for planning and change	CIT	1	1	0
+R049	Division-of-Thoughts	EX,PL	M	T	Reasoning benchmarks; accuracy, API cost, time	Splits sub-tasks between on-device SLM and cloud LLM	COST,LAT	1	1	1
+R051	SagaLLM	EX,OR	S	T	Planning scenarios; constraint satisfaction	Saga transactions, compensation and validation agents	REL	0.5	1	0.5
+R055	Context-Folding	ME	M	T	BrowseComp-Plus, SWE-bench; accuracy, context length	Branch and fold sub-trajectories to bound context	MEM,COST	1	1	1
+R062	AgentVigil	GV	M	T	AgentDojo, VWA-adv; attack success rate	Black-box fuzzing for indirect injection	SEC	1	1	1
+R068	MSB	GV,TO	B	T	12 MCP attacks; attack success rate	MCP-specific attack benchmark across tool pipeline	SEC,INTEROP	1	1	1
+R077	RMM	ME	M	T	LongMemEval, MSC; accuracy, recall	Prospective and retrospective memory reflection	MEM	1	1	0.5
+R092	Reflexion	PL,ME	M	T	HotPotQA, ALFWorld, HumanEval; success rate, pass@1	Verbal self-reflection stored in episodic memory	CIT	1	1	0
+R093	LoCoMo	EV,ME	B	T	Very long dialogues; QA F1, summarization	Benchmark for very long-term conversational memory	CIT,MEM	1	1	0
+R094	ASB	GV,EV	B	T	10 scenarios, 400+ tools; attack success rate	Benchmark of 27 attack and defense methods	SEC	1	1	1
+R099	HiAgent	ME	M	T	5 long-horizon tasks; success rate, steps	Subgoal-based working-memory chunking	MEM,COST	1	1	1
+R101	ReadAgent	ME	M	T	QuALITY, NarrativeQA; accuracy, context length	Gist memories extend effective context up to 20x	MEM	1	1	1
+R103	SCM	ME	M	T	Long-text tasks; accuracy	Memory stream with controller deciding use	MEM	0.5	1	0
+R104	AIOS	IN,EX	S	T	Agent benchmarks; throughput, latency	OS-style scheduling and isolation for agents	THR,LAT	1	1	1
+R105	Zep	ME	S	T	DMR, LongMemEval; accuracy, latency	Temporal knowledge-graph memory service	MEM,LAT	1	1	1
+R107	Mem0	ME	S	T	LoCoMo; LLM-judge score, latency, tokens	Extract-consolidate-retrieve memory, graph variant	MEM,LAT,COST	1	1	1
+R108	A-MEM	ME	M	T	LoCoMo; F1, BLEU, tokens	Zettelkasten-style evolving memory notes	CIT,MEM	1	1	0.5
+R110	MEXTRA	GV,ME	M	T	Two agents; extraction rate	Black-box memory extraction attack	PRIV	0.5	1	1
+R112	Memento	ME	M	T	GAIA, DeepResearcher; accuracy	Case-based memory with online RL, no LLM fine-tuning	COST,MEM	1	1	0.5
+R113	MemSkill	ME	M	T	Long-dialogue and agent benchmarks; accuracy	Learned skills for memory extraction and pruning	MEM	1	1	0.5
+R114	H-MEM	ME	M	T	LoCoMo; F1, retrieval efficiency	Layered index-based memory routing	MEM,COST	1	1	1
+R118	MINJA	GV,ME	M	T	Three agents; injection and attack success rate	Memory injection through queries only	SEC	1	1	1
+R119	Memory poisoning A/D	GV,ME	E	T	EHR agents; attack success rate	Robustness of memory poisoning and defenses	SEC	0.5	1	1
+R120	Zombie Agents	GV,ME	M	W	Self-evolving agents; persistence, attack success	Self-reinforcing injection stored as memory	SEC	0.5	1	1
+R122	MemAct	ME	M	T	Long-horizon QA; accuracy, tokens	Context editing as learned policy actions	MEM,COST	1	1	1
+R123	MemoryOS	ME	S	T	LoCoMo; F1, BLEU	Three-tier OS-style memory with update policies	MEM	1	1	0.5
+R125	Memory management study	ME	E	T	Agent task suites; success rate	Effects of memory addition and deletion	MEM	1	1	1
+R126	ACE	ME,PL	M	T	AppWorld, finance tasks; accuracy, adaptation cost	Evolving context playbooks against collapse	COST,MEM	1	1	1
+R128	Memory-R1	ME	M	T	LoCoMo, MSC; F1, judge score	RL-trained ADD/UPDATE/DELETE memory manager	MEM	1	1	0.5
+R129	AMA-Bench	EV,ME	B	T	Agent trajectories; QA accuracy	Long-horizon agent memory benchmark	MEM,EVAL	1	1	0
+R131	AgentSafe	GV,ME	M	T	MAS attack scenarios; defense success	Security levels and protected memory for MAS	SEC	0.5	1	1
+R132	AppAgentX	TO	M	G	Mobile benchmarks; success rate, steps, time	Evolves shortcuts for routine GUI tasks	COST,LAT	1	1	1
+R133	MemoryGraft	GV,ME	M	T	Experience-retrieval agents; attack success	Poisoned successful experiences in memory	SEC	0.5	1	1
+R137	Mem-Gallery	EV,ME	B	MM	Multimodal dialogues; QA accuracy	Multimodal long-term memory benchmark	MEM,EVAL	1	1	0
+R138	MemBench	EV,ME	B	T	Factual and reflective memory; accuracy, efficiency	Memory benchmark with efficiency and capacity metrics	MEM,EVAL	1	1	0.5
+R141	ReMe	ME	M	T	BFCL-V3, AppWorld; success rate	Procedural memory distillation, reuse, refinement	MEM	1	1	0.5
+R143	A-MemGuard	GV,ME	M	T	Memory attacks; attack success rate	Consensus validation and lessons for memory defense	SEC	1	1	1
+R144	MemoryAgentBench	EV,ME	B	T	Retrieval, test-time learning, forgetting; accuracy	Benchmark of four memory competencies	MEM,EVAL	1	1	0
+R145	Magentic-UI	GV,IA	S	W	GAIA, user studies; success rate	Human-in-the-loop web agent interface	SAFE	1	1	0.5
+R147	OpenHands SDK	EX,GV	S	C	SWE-bench, GAIA; resolve rate	SDK with sandboxed, secure execution	SEC,REL	1	0.5	0.5
+R151	AgeMem	ME	M	T	5 long-horizon benchmarks; accuracy	Unified long- and short-term memory as tool actions	MEM	1	1	0.5
+R154	SimpleMem	ME	M	T	LoCoMo; F1, tokens	Semantic lossless compression memory	MEM,COST	1	1	1
+R155	Evo-Memory	EV,ME	B	T	Task streams; success, efficiency	Benchmark for self-evolving memory	MEM,EVAL	1	1	0.5
+R156	HaluMem	EV,ME	B	T	Memory operations; extraction/update accuracy	Operation-level memory hallucination benchmark	MEM,EVAL	1	1	0
+R157	Memp	ME	M	T	TravelPlanner, ALFWorld; success, steps	Build, retrieve, update procedural memory	MEM,COST	1	1	1
+R158	MEM1	ME	M	T	Multi-objective QA, web shopping; accuracy, memory	Constant-memory internal state via RL	MEM,COST	1	1	1
+R159	Collaborative Memory	ME,GV	S	T	Multi-user scenarios; accuracy, access compliance	Two-tier memory with dynamic access control	PRIV,MEM	0.5	1	0.5
+R169	Internet of Agents	OR,TO	S	T	GAIA, RocoBench; accuracy	Protocol-based integration of third-party agents	INTEROP	1	1	0
+R178	SGLang	IN,EX	S	T	Agent, RAG, reasoning workloads; throughput	RadixAttention and FSM decoding runtime	CIT,THR	1	1	1
+R181	AgentAuditor	GV,EV	M	T	ASSEBench; F1	Memory-augmented safety evaluator for agents	SAFE,EVAL	1	1	1
+R189	KVCOMM	IN,OR	M	T	Multi-agent pipelines; prefill speedup	Cross-context KV-cache reuse between agents	LAT,COST	1	1	1
+R202	AgentNet	OR	S	T	Reasoning and coding tasks; accuracy	Decentralized DAG coordination with RAG	REL,PRIV	1	1	0
+R221	SkillRet	TO,EV	B	T	16,129 skills; recall, nDCG	Large-scale skill retrieval benchmark	COST,LAT	1	1	0.5
+R222	SRA	TO	M	T	Skill corpora; accuracy, context use	Retrieve skills instead of enumerating them	COST	1	1	1
+R223	Graph-of-Skills	TO	M	T	Skill libraries; success, tokens, latency	Dependency-aware skill retrieval	COST,LAT	1	1	1
+R224	Agent Distillation	EX	M	T	Factual and math reasoning; accuracy	Distils agent behavior into small models	COST	1	1	0.5
+R232	ExpeL	PL,ME	M	T	HotPotQA, ALFWorld, WebShop; success rate	Insights extracted from experience without fine-tuning	CIT	1	1	0
+R234	Agent-SafetyBench	GV,EV	B	T	349 environments, 2,000 cases; safety score	Agent safety benchmark over 8 risk categories	SAFE	1	1	1
+R235	AutoGen	OR	S	T	Math, QA, coding; success rate	Multi-agent conversation framework	CIT	1	1	0
+R243	MCP-RADAR	TO,EV	B	T	507 tasks; accuracy, efficiency	Multi-dimensional MCP tool-use benchmark	INTEROP,COST	1	1	1
+R247	MCPToolBench++	TO,EV	B	T	MCP servers; pass rate	Large-scale MCP tool-use benchmark	INTEROP	1	1	0
+R253	ToolOrchestra	OR,EX	M	T	HLE, tau2-bench; accuracy, cost	Small RL-trained orchestrator of models and tools	COST	1	1	1
+R254	LiveMCPBench	TO,EV	B	T	95 tasks, 70 servers; success rate	Multi-server MCP routing at scale	INTEROP	1	1	0
+R257	Verifiably safe tool use	GV,TO	M	T	Enterprise scenarios; policy violations	STPA hazards mapped to tool-use constraints	SAFE	0	0	0
+R261	MCPTox	GV,TO	B	T	45 MCP servers; attack success rate	Tool-poisoning benchmark on real servers	SEC,INTEROP	1	1	1
+R264	Observation masking study	ME	E	C	SWE-bench Verified; solve rate, cost	Masking matches LLM summarization at lower cost	COST,MEM	1	1	1
+R267	MCP safety audit	GV,TO	E	T	MCP exploits; case studies	MCP servers allow credential theft and code execution	SEC	0.5	0	0.5
+R270	MCP-Bench	TO,EV	B	T	28 servers, 250 tools; task scores	Multi-step tasks on live MCP servers	INTEROP	1	1	0
+R271	OTC	TO,EX	M	T	Search and code tasks; accuracy, tool calls	RL that penalizes unnecessary tool calls	COST	1	1	1
+R273	MCP-Universe	TO,EV	B	T	11 MCP servers; success rate	Real-server MCP benchmark with execution checks	INTEROP,EVAL	1	1	0.5
+R275	Agentic repair at Google	EV	E	C	178 internal bugs; plausible/valid patch rate	Agent-based repair evaluated on enterprise bugs	EVAL	0.5	1	0.5
+R280	PROV-AGENT	OB	S	T	Scientific workflows; provenance coverage	W3C PROV model for agent interactions	OBS	0.5	0	0
+R286	AgentErrorTaxonomy	OB,EV	E	T	Annotated failures; detection accuracy	Failure taxonomy and error detection for agents	OBS	1	1	0.5
+R287	MCPWorld	TO,EV	B	G	API, GUI, hybrid tasks; success rate	White-box apps for API and GUI agents	INTEROP,EVAL	1	1	0
+R292	MCP-Zero	TO	M	T	MCP tool sets; accuracy, tokens	Agents request tools on demand	COST	1	1	1
+R293	MPMA	GV,TO	M	T	MCP servers; selection manipulation rate	Preference manipulation attack on MCP	SEC	0.5	1	1
+R294	ScaleMCP	TO	M	T	5,000 MCP servers; retrieval accuracy	Auto-synchronizing MCP tool retrieval	INTEROP	1	1	0.5
+R299	MCP-Atlas	TO,EV	B	T	36 servers, 220 tools; claim score	Claim-level scoring on production MCP servers	INTEROP,EVAL	1	1	0.5
+R301	MCPSecBench	GV,TO	B	T	17 attack types; attack success	MCP security formalization and testbed	SEC	1	1	1
+R302	ToolRet	TO,EV	B	T	43k tools; nDCG	Tool retrieval benchmark under context limits	COST	1	1	0.5
+R303	BFCL	TO,EV	B	T	Function-calling tasks; accuracy	Function-calling leaderboard toward agentic tasks	CIT	1	1	0
+R305	MCPEval	EV,TO	S	T	Five domains; task scores	Automated MCP-based evaluation pipeline	EVAL,INTEROP	1	1	0
+R307	SMART	TO	M	T	SMART-ER; accuracy, tool calls	Self-aware agent reduces tool overuse	COST	1	1	1
+R308	PrivacyChecker	GV	M	T	PrivacyLens-Live; leakage rate	Contextual-integrity mitigation, MCP/A2A test	PRIV	1	1	1
+R316	SEAgent	GV	M	T	Privilege escalation scenarios; attack success	Mandatory access control for agent systems	SEC	0.5	1	1
+R317	TRAJECT-Bench	EV,TO	B	T	Production-style APIs; trajectory metrics	Trajectory-aware tool-use evaluation	EVAL	1	1	0
+R319	AttriGuard	GV	M	T	AgentDojo, ASB; attack success, utility	Counterfactual causal attribution of tool calls	SEC	1	1	1
+R320	ToolSafe	GV	M	T	TS-Bench, AgentDojo; harmful calls, completion	Step-level guardrail with feedback	SEC	1	1	1
+R323	IPIGuard	GV	M	T	AgentDojo; attack success, utility	Tool dependency graph constrains execution	SEC	1	1	1
+R325	ToolHijacker	GV,TO	M	T	Tool libraries; attack success	Injection into tool selection	SEC	1	1	1
+R327	InjecAgent	GV,EV	B	T	1,054 cases; attack success rate	Indirect injection benchmark for tool agents	CIT,SEC	1	1	1
+R329	EASYTOOL	TO	M	T	ToolBench, RestBench; success rate, tokens	Concise unified tool instructions	COST	1	1	1
+R330	RCAgent	OB,GV	S	T	Industrial RCA cases; accuracy	Privacy-aware RCA agent on internal model	PRIV,OBS	0.5	1	0.5
+R336	MagicDec	IN	M	T	Long-context serving; speedup, throughput	Speculative decoding at high batch sizes	LAT,THR	1	1	1
+R337	CHESS	KN	S	D	BIRD, Spider; execution accuracy, calls	Multi-agent text-to-SQL with schema pruning	COST	1	1	1
+R342	MetaGPT	OR	S	C	HumanEval, MBPP, SoftwareDev; pass@1	SOP-encoded multi-agent software pipeline	CIT	1	1	0.5
+R347	ChatDev	OR	S	C	Software tasks; completeness, cost	Chat-chain software company with dehallucination	CIT	0.5	1	0.5
+R352	AgentVerse	OR	S	T	Reasoning, coding, Minecraft; accuracy	Dynamic group composition, emergent behaviors	CIT	1	1	0
+R353	AgentPrune	OR	M	T	MMLU, HumanEval; accuracy, tokens	Prunes redundant or malicious messages	COST,SEC	1	1	1
+R354	Faulty agents study	OR,EV	E	T	Code, math, translation; accuracy drop	Resilience of MAS structures to faulty agents	REL	1	1	1
+R366	MaAS	OR	M	T	Six benchmarks; accuracy, inference cost	Query-dependent sampling from agentic supernet	COST	1	1	1
+R368	LlamaFirewall	GV	S	T	AgentDojo; attack success	Open guardrail system with alignment checks	SEC	1	1	1
+R369	Continuum	IN	S	T	SWE-bench, BFCL traces; job completion time	KV-cache time-to-live across tool pauses	LAT,THR	1	1	1
+R374	EvoFlow	OR	M	T	Seven benchmarks; accuracy, cost	Evolves heterogeneous, cost-effective workflows	COST	1	1	1
+R377	Claw-Eval	EV	B	MM	300 tasks; trajectory-aware scores, safety	Evidence channels for trustworthy grading	EVAL,SAFE	1	1	0.5
+R382	Harness-Bench	EV,EX	B	C	Harness configurations; success rate	Measures effect of harness, permissions, recovery	EVAL,REL	1	1	0.5
+R393	MAS code execution	GV,OR	E	T	Multi-agent frameworks; attack success rate	Hijacking control flow to run malicious code	SEC	1	1	1
+R398	AgenTracer	OB	M	T	Who&When, TRAIL-style traces; attribution accuracy	Counterfactual failure attribution	OBS	1	1	1
+R399	MemAgent	ME	M	T	RULER-HotpotQA; accuracy	Overwrite memory for linear-cost long context	MEM,COST	1	1	1
+R407	HAL	EV	S	T	9 benchmarks, 21,730 rollouts; accuracy, cost	Standardized harness with cost-aware leaderboard	EVAL,COST	1	1	1
+R410	TRAIL	OB,EV	B	T	148 annotated traces; localization accuracy	Trace error taxonomy and benchmark	OBS	1	1	0.5
+R413	AGDebugger	OB	S	T	User study; usability	Interactive debugging of agent teams	OBS	0	0	0
+R416	Agent cost study	IN,EX	E	T	Agent designs; latency, energy, power	System-level cost of agents and test-time scaling	COST,LAT	1	1	1
+R417	GUARDIAN	GV,OR	M	T	MAS error injection; detection accuracy	Temporal-graph detection of error propagation	SAFE	1	1	1
+R418	AIOpsLab	EV	B	T	Cloud incidents with fault injection; success	Framework to evaluate AIOps agents	EVAL,REL	1	1	0.5
+R422	KVFlow	IN	S	T	Multi-agent workflows; speedup	Workflow-aware prefix cache eviction	LAT	1	1	1
+R423	Puppeteer	OR	M	T	Reasoning and coding; accuracy, tokens	RL-trained orchestrator directs agents	COST	1	1	1
+R431	AgentDropout	OR	M	T	Reasoning benchmarks; accuracy, tokens	Drops redundant agents and edges	COST	1	1	1
+R432	LatentMAS	OR	M	T	Nine benchmarks; accuracy, tokens, speed	Latent-space collaboration without text	COST,LAT	1	1	1
+R435	OpenAgentSafety	GV,EV	B	C	350+ tasks with real tools; unsafe rate	Safety evaluation with real tools	SAFE	1	1	1
+R462	Agent backdoors	GV	M	T	WebShop, ToolBench; attack success	Backdoor attack forms for agents	SEC	1	1	1
+R464	R-Judge	GV,EV	B	T	569 records; F1	Safety-risk judgment benchmark	SAFE	1	1	1
+R469	AgentBench	EV	B	T	8 environments; success rate	Multi-environment agent benchmark	CIT	1	1	0
+R471	AgentHarm	GV,EV	B	T	440 harmful tasks; harm score, refusal	Agent misuse benchmark	SAFE	1	1	1
+R475	BrowserGym	EV	S	W	Six web benchmarks; success rate	Unified web-agent evaluation ecosystem	EVAL	1	1	0.5
+R476	AgentBoard	EV	B	T	9 tasks; progress rate, success rate	Fine-grained progress-rate evaluation	EVAL	1	1	0
+R477	AgentDojo	GV,EV	B	T	97 tasks, 629 cases; utility, attack success	Dynamic attack/defense environment	SEC	1	1	1
+R478	BadAgent	GV	M	T	Agent tasks; attack success	Backdoors through fine-tuning data	SEC	1	1	1
+R480	OSWorld	EV	B	G	369 tasks; success rate	Real computer environment benchmark	CIT	1	1	0
+R482	Test-time scaling for agents	PL,EX	E	T	GAIA; accuracy	Parallel, sequential, verifier strategies for agents	COST	1	1	1
+R490	FutureX	EV	B	W	Live prediction tasks; accuracy	Live benchmark immune to contamination	EVAL	1	1	0
+R492	Scaling agent systems	OR,EV	E	T	260 configurations, 6 benchmarks; success	Controlled single- vs multi-agent scaling model	COST,EVAL	1	1	1
+R493	SAGA	GV	S	T	Agent delegation scenarios; overhead	User-controlled identity and authorization	SEC	0.5	0	1
+R494	ACON	ME	M	T	AppWorld, OfficeBench; accuracy, memory	Optimized context compression	MEM,COST	1	1	1
+R505	AgentSpec	GV	S	C	Code, embodied, driving agents; violations prevented	DSL for runtime constraint enforcement	SAFE	1	1	1
+R514	AGrail	GV	M	T	Safety benchmarks; detection accuracy	Lifelong adaptive guardrail	SAFE	1	1	1
+R515	SWE-Pruner	ME,EX	M	C	SWE-bench; resolve rate, tokens	Task-aware context pruning for coding agents	COST,LAT	1	1	1
+R518	Sim2Real user simulation	EV	E	T	tau-bench with 451 humans; User-Sim Index	Gap between simulated and real users	EVAL	1	1	1
+R519	Lost in Simulation	EV	E	T	tau-bench retail, user study; success variance	Simulated users are unreliable proxies	EVAL	1	1	1
+R522	Meta SecAlign	GV	M	T	Injection benchmarks; attack success, utility	Open foundation model trained to resist injection	SEC	1	1	1
+R525	Harness evolution evaluation	EV	E	C	Coding benchmarks; pass rate	Train/test leakage in harness evolution	EVAL	1	1	1
+R532	BrowseComp-Plus	EV	B	W	Fixed corpus; accuracy, calls	Fair, reproducible deep-research evaluation	EVAL	1	1	0.5
+R534	OS-Harm	GV,EV	B	G	150 tasks; unsafe rate	Computer-use safety benchmark	SAFE	1	1	1
+R535	SHADE-Arena	GV,EV	B	T	Task pairs; sabotage and detection rate	Sabotage and monitoring evaluation	SAFE	1	1	1
+R536	UTBoost	EV	M	C	SWE-bench; erroneous patches found	Generated tests expose insufficient test cases	EVAL	1	1	1
+R537	SWE-rebench	EV	B	C	Fresh SWE tasks; resolve rate	Decontaminated, continuously collected tasks	EVAL	1	1	0.5
+R539	REAL	EV	B	W	11 site replicas, 112 tasks; success	Deterministic website replicas	EVAL,REL	1	1	0.5
+R540	AgentRewardBench	EV	B	W	1,302 trajectories; judge precision	Benchmark of automatic trajectory judges	EVAL	1	1	1
+R545	AgentDAM	GV,EV	B	W	Web tasks; data-minimization rate	Privacy leakage benchmark for web agents	PRIV	1	1	1
+R546	SafeArena	GV,EV	B	W	500 tasks; harmful completion rate	Web-agent misuse benchmark	SAFE	1	1	1
+R549	Vending-Bench	EV	B	T	Long-running business; net worth, variance	Long-horizon coherence benchmark	REL	1	1	1
+R551	MAD evaluation	OR,EV	E	T	9 benchmarks; accuracy, cost	Debate often fails to beat single-agent baselines	COST,EVAL	1	1	1
+R553	TheAgentCompany	EV	B	MM	175 workplace tasks; score, cost, steps	Simulated company with consequential tasks	COST	1	1	1
+R555	RedCode	GV,EV	B	C	4,050 cases; rejection and risk rates	Risky code execution and generation benchmark	SAFE	1	1	1
+R558	Agent-as-a-Judge	EV	M	C	DevAI; alignment with humans, cost	Agentic judges with intermediate feedback	EVAL,COST	1	1	1
+R560	Windows Agent Arena	EV	B	G	154 tasks; success rate, wall-clock	Parallel cloud evaluation on Windows	EVAL,LAT	1	1	1
+R564	VisualWebArena	EV	B	W	910 tasks; success rate	Visually grounded web tasks	CIT	1	1	0
+R570	ChatEval	EV	M	T	FairEval, Topical-Chat; human agreement	Multi-agent debate referees	CIT	1	1	0
+R575	CodeAct	TO	M	C	API-Bank, M3ToolEval; success, turns	Executable Python as unified action space	CIT	1	1	0.5
+R580	Commercial agent attacks	GV	E	W	Commercial agents; attack success	Simple attacks on deployed agents	SEC	0.5	0	1
+R583	Who&When	OB,EV	B	T	127 MAS failure logs; attribution accuracy	Automated failure attribution dataset	OBS	1	1	1
+R584	AgentRx	OB	M	T	170 annotated trajectories; step accuracy	Diagnoses critical failure step	OBS	1	1	1
+R586	AgentArmor	GV,OB	M	T	AgentDojo; attack success, utility	Program analysis over runtime traces	SEC	1	1	1
+R588	JudgeBench	EV	B	T	Hard response pairs; judge accuracy	Objective benchmark for LLM judges	EVAL	1	1	1
+R589	G-Designer	OR	M	T	MMLU, HumanEval; accuracy, tokens	GNN-designed communication topologies	COST	1	1	1
+R608	Task Shield	GV	M	T	AgentDojo; attack success, utility	Task-alignment check of each action	SEC	1	1	1
+R610	PromptInject	GV	M	T	GPT-3 attacks; goal hijack and leak rate	Goal hijacking and prompt leaking attacks	CIT,SEC	1	1	1
+R612	SpecRover	EX,PL	S	C	SWE-bench; resolve rate, cost	Specification inference with low-cost workflow	COST	1	1	1
+R614	RCA agent study	OB,EV	E	T	Production incidents; RCA accuracy	ReAct agents on real cloud incidents	EVAL,OBS	0.5	1	0.5
+R616	Malfunction amplification	GV,EX	M	T	Agent tasks; failure rate	Attacks inducing loops and malfunctions	SEC,REL	1	1	1
+R623	AgentScope	OR,EX	S	T	Multi-agent applications; robustness	Fault-tolerant message-based platform	REL	0.5	0	0
+R626	Adaptive attacks	GV	E	T	InjecAgent; attack success	Adaptive attacks bypass eight defenses	SEC	1	1	1
+R651	DataFilter	GV	M	T	Injection benchmarks; attack success, utility	Test-time filtering of injected instructions	SEC	1	1	1
+R652	V-Droid	TO,EX	S	G	AndroidWorld; success rate, latency	Verifier-driven mobile agent	LAT	1	1	1
+R656	CONSENSAGENT	OR	M	T	Six reasoning datasets; accuracy, rounds	Sycophancy mitigation lowers debate cost	COST	1	1	1
+R658	VeriGuard	GV	M	T	Agent safety benchmarks; violation rate	Verified policy code for actions	SAFE	1	1	1
+R659	MAP	EV	E	T	20 case studies, 86 practitioners; survey	How production agents are built and evaluated	EVAL,REL	0.5	0	1
+R662	AgentLeak	GV,EV	B	T	Multi-agent scenarios; leakage rate	Full-stack privacy leakage benchmark	PRIV	1	1	1
+R672	EverMemOS	ME	S	T	LoCoMo, LongMemEval; accuracy	Engram-style memory lifecycle with conflicts	MEM	1	1	0.5
+R673	Agentic misalignment	GV	E	T	Simulated corporate scenarios; harmful action rate	Insider-threat behaviors under goal conflict	SAFE	0.5	1	1
+R678	CaMeL	GV	S	T	AgentDojo; utility, attack success	Control/data-flow separation with capabilities	SEC	1	1	1
+R681	ImpossibleBench	EV	B	C	Impossible task variants; cheating rate	Measures test-case exploitation	EVAL	1	1	1
+R687	Autellix	IN	S	T	Agent program traces; latency, throughput	Program-aware LLM serving scheduler	LAT,THR	1	1	1
+R689	Prompt Infection	GV,OR	M	T	MAS simulations; infection rate	Self-replicating LLM-to-LLM injection	SEC	0.5	1	1
+R693	AutoDefense	GV	M	T	Jailbreak prompts; attack success, false positives	Multi-agent response filtering	SEC	1	1	1
+R694	Agent Smith	GV,OR	M	MM	Up to 1M agents; infection ratio	Infectious jailbreak across multimodal agents	SEC	0.5	1	1
+R696	Skills in the wild	GV,TO	E	C	31,132 skills; vulnerability rate	Security analysis of skill marketplaces	SEC	1	0	1
+R697	ShieldAgent	GV	S	W	ShieldAgent-Bench; accuracy, API calls	Verifiable policy reasoning over trajectories	SAFE,COST	1	1	1
+R698	G-Safeguard	GV,OR	M	T	MAS attacks; accuracy recovery	GNN anomaly detection on utterance graph	SEC	1	1	1
+R699	PromptArmor	GV	M	T	AgentDojo; FPR, FNR, attack success	LLM-based detection and removal of injections	SEC	1	1	1
+R701	CrossInject	GV	M	MM	Multimodal agents; attack success	Cross-modal prompt injection	SEC	0.5	1	1
+R702	MELON	GV	M	T	AgentDojo; attack success, utility	Masked re-execution detects injection	SEC	1	1	1
+R704	ACE	GV	S	T	Malicious apps; attack success	Abstract-concrete-execute security architecture	SEC	0.5	1	1
+R706	Injection design patterns	GV	E	T	Case studies; security/utility trade-off	Principled patterns for injection resistance	SEC	0	0	0
+R707	RTBAS	GV	M	T	AgentDojo; attack success, confirmations	Information-flow tracking for tool calls	SEC,PRIV	1	1	1
+R708	DataSentinel	GV	M	T	Injection detection; FPR, FNR	Game-theoretic injection detector	SEC	1	1	1
+R710	Progent	GV	M	T	AgentDojo, ASB; attack success, utility	Symbolic privilege-control policies	SEC	1	1	1
+R711	DRIFT	GV	M	T	AgentDojo; attack success, utility	Dynamic rules and injection isolation	SEC	1	1	1
+R712	WebInject	GV	M	W	Web agents; attack success	Pixel-level injection on rendered pages	SEC	1	1	1
+R713	PFI	GV	M	T	Agent benchmarks; attack success	Prompt flow integrity against privilege escalation	SEC	1	1	1
+R714	Skill-Inject	GV,TO	B	C	202 injection-task pairs; attack success	Skill-file injection benchmark	SEC	1	1	1
+R716	BlindGuard	GV,OR	M	T	MAS attacks; detection accuracy	Unsupervised malicious-agent detection	SEC	1	1	1
+R717	DDIPE	GV,TO	M	C	Coding agents; payload execution rate	Supply-chain poisoning through skill docs	SEC	0.5	1	1
+R719	Agents Under Siege	GV,OR	M	T	MAS topologies; attack success	Bandwidth- and latency-aware attack	SEC	1	1	1
+R720	AiTM	GV,OR	M	T	MAS frameworks; attack success	Agent-in-the-middle message manipulation	SEC	1	1	1
+R722	Evil Geniuses	GV	E	T	Agent frameworks; harmfulness	Template and role attacks on agents	SAFE	0.5	1	1

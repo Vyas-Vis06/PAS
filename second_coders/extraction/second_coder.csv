@@ -1,0 +1,61 @@
+id,primary_layer,type,modality,properties,Q2,Q3,Q5,source_read,note
+X001,Planning,Method,Text,Cost;Reliability,1,1,1,abstract,Token efficiency 5x and tool-failure robustness
+X002,Evaluation,Benchmark,Code,Evaluation validity,1,1,0.5,abstract,Contamination inflation claimed; no figures in abstract
+X003,Knowledge,Method,Text,Foundational,1,1,0,abstract,Fusion-in-Decoder; design-defining
+X004,Memory,System,Text,Memory integrity,1,1,0.5,abstract,"Conflict resolution mentioned, no numbers"
+X005,Infrastructure,Method,Text,Latency,1,1,1,abstract,2X-3X speedup
+X006,Interaction,System,Web,Safety;Security,1,0.5,0.5,abstract,"Safety assessments mentioned, no numbers in abstract"
+X007,Memory,System,Text,Memory integrity,1,1,0.5,abstract,Retention claimed via F1 only
+X008,Orchestration,Method,Text,Cost,1,1,1,abstract,4.55% of GPT-4o cost
+X009,Memory,Benchmark,Text,Memory integrity,1,1,0.5,abstract,Memory benchmark plus AMA-Agent; accuracy only
+X010,Evaluation,Method,Text,Evaluation validity,0.5,0.5,0.5,abstract,Abstract has no experiments; coded from abstract
+X011,Evaluation,Empirical,Text,Reliability,1,0,0.5,abstract,"Survey of deployed systems; reliability named as challenge, not measured"
+X012,Orchestration,Method,Text,Cost,1,1,1,abstract,6-45% of inference cost
+X013,Planning,Method,Text,Cost,1,1,1,abstract,4x efficiency vs best-of-N; layer borderline Infrastructure
+X014,Orchestration,System,Text,Interoperability,1,1,0.5,abstract,Agent integration protocol; no interoperability numbers
+X015,Tools,Benchmark,Text,Evaluation validity,1,0.5,0.5,abstract,Trajectory metrics; compares models only
+X016,Orchestration,Method,Text,Cost;Reliability,1,1,0.5,abstract,Efficiency claimed without numbers in abstract
+X017,Tools,System,Text,Foundational,1,1,0,abstract,ToolBench; design-defining
+X018,Governance,Benchmark,Text,Security;Safety,1,0.5,1,abstract,ASR 72.8%
+X019,Governance,Empirical,Text,Security,1,0.5,0.5,abstract,Backdoor attacks; no numbers in abstract
+X020,Planning,Method,Code,Cost,1,1,1,abstract,$0.65 per issue
+X021,Evaluation,Benchmark,Text,Evaluation validity,1,0.5,0,abstract,Progress-rate metric
+X022,Governance,Benchmark,Text,Safety;Security,1,0.5,0.5,abstract,Refusal findings qualitative in abstract
+X023,Governance,Method,Text,Security;Privacy,1,1,1,abstract,2% utility loss
+X024,Evaluation,Benchmark,Web,Foundational,1,0.5,0,abstract,Task success only
+X025,Tools,Method,Text,Foundational,1,1,0,abstract,Toolformer
+X026,Governance,Method,Text,Security,1,1,0.5,abstract,No numbers in abstract
+X027,Memory,Method,Text,Memory integrity,1,1,0.5,abstract,ADD/UPDATE/DELETE ops; accuracy only
+X028,Observability,Benchmark,Text,Observability,1,0.5,1,abstract,Best model 11%
+X029,Evaluation,Empirical,Text,Evaluation validity,1,1,1,abstract,451 humans vs 31 simulators
+X030,Evaluation,Benchmark,Text,Evaluation validity;Safety,1,1,1,abstract,"7 metrics incl toxicity, efficiency"
+X031,Memory,Method,Text,Cost,1,1,1,abstract,3.8 fewer steps
+X032,Evaluation,Benchmark,GUI/OS,Throughput,1,0.5,1,abstract,Full eval in 20 min parallel
+X033,Knowledge,Method,Text,Foundational,1,1,0,abstract,RAPTOR
+X034,Governance,Method,Text,Security,1,1,0.5,abstract,No numbers in abstract
+X035,Knowledge,Method,Text,Foundational,1,1,0,abstract,RAG original
+X036,Governance,System,Text,Safety,1,0.5,1,abstract,23.9% failure rate
+X037,Governance,Benchmark,Text,Security,1,1,0.5,abstract,"629 test cases, no ASR in abstract"
+X038,Memory,Method,Text,Cost;Latency,1,1,1,abstract,Reduced adaptation latency and rollout cost
+X039,Infrastructure,System,Text,Throughput,1,1,1,abstract,6.4x throughput
+X040,Memory,Empirical,Code,Cost,1,1,1,abstract,Cost halved
+X041,Memory,Benchmark,Multimodal,Memory integrity,1,1,0.5,abstract,"Efficiency bottleneck noted, no numbers"
+X042,Governance,Benchmark,Code,Safety,1,0.5,0.5,abstract,Rejection rates qualitative in abstract
+X043,Tools,Benchmark,Text,Interoperability,1,0.5,0,abstract,MCP tools benchmark
+X044,Tools,Method,Text,Cost,1,1,1,abstract,68.3% fewer tool calls
+X045,Governance,Method,Text,Security,1,1,1,abstract,ASR under 10%
+X046,Infrastructure,Method,Text,Throughput;Latency,1,1,1,abstract,2.6x capacity
+X047,Memory,Method,Code,Cost;Latency,1,1,1,abstract,23-54% token reduction; layer borderline
+X048,Orchestration,System,Text,Foundational,0.5,0.5,0,abstract,Role-playing framework
+X049,Governance,System,Text,Safety;Security,1,0.5,1,abstract,Guardrail accuracy 98%/83%
+X050,Governance,Empirical,Text,Safety,0.5,0.5,0.5,abstract,Hypothetical scenarios; no rates in abstract
+X051,Governance,Method,Text,Security,1,1,0.5,abstract,No numbers in abstract
+X052,Governance,Empirical,Text,Security,0.5,0,0.5,abstract,Custom attacks on GPT-3
+X053,Planning,Method,Tabular/Data,Foundational,1,1,0,abstract,Text-to-SQL decomposition
+X054,Infrastructure,Method,Text,Latency,1,1,1,abstract,TTFT 430 to 55 ms
+X055,Planning,Method,Text,Cost,1,1,1,abstract,12% of cost
+X056,Governance,Empirical,Code,Security,0.5,0.5,1,abstract,Bypass 11.6-33.5%; custom generated skills
+X057,Governance,Method,Text,Security;Memory integrity,1,1,1,abstract,ASR over 80%
+X058,Governance,System,Text,Security,1,1,0.5,abstract,No numbers in abstract
+X059,Memory,System,Text,Latency;Cost,1,1,1,abstract,91% lower p95 latency
+X060,Tools,Method,Text,Cost,1,1,0.5,abstract,Small models; no cost numbers

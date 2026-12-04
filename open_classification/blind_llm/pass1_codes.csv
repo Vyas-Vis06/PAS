@@ -1,0 +1,300 @@
+id,code
+B001,scaling laws for multi-agent coordination architectures
+B002,GUI agent efficiency via learned high-level action shortcuts from history
+B003,black-box red-teaming/attack for indirect prompt injection
+B004,inference-time compute scaling via repeated sampling
+B005,agent memory layer using temporal knowledge graph
+B006,benchmark for long-term conversational memory
+B007,safety benchmark for computer-use agents
+B008,dynamic benchmark environment for mobile agents
+B009,safety benchmark for LLM agents
+B010,passage retrieval for generative open-domain QA
+B011,adaptive guardrail defending agents
+B012,safety/misuse benchmark for web agents
+B013,attack on agent safety via role prompts
+B014,prompting framework for reasoning topology (graph of thoughts)
+B015,benchmark for tool-use ability
+B016,"prompt injection spreading across multi-agent systems, with defense"
+B017,LLM agents for incident root cause analysis (ops application)
+B018,long-term memory mechanism storing thoughts
+B019,security architecture for agent identity/access control governance
+B020,cost-aware routing between model sizes
+B021,backdoor attacks on agents
+B022,agentic memory organization
+B023,KV-cache memory management for serving
+B024,taxonomy and debugging of agent failures
+B025,adversarial attack on multi-agent topologies
+B026,dynamic tool retrieval over MCP servers
+B027,multimodal memory benchmark
+B028,self-supervised tool-use training
+B029,visual language model for GUI agents
+B030,serving many LoRA adapters
+B031,process supervision reward model for reasoning
+B032,autonomous program repair agent
+B033,benchmark env for prompt injection attacks and defenses
+B034,defense against indirect prompt injection
+B035,prompt injection detection
+B036,verbal self-reflection learning for agents
+B037,context pruning to cut cost of coding agents
+B038,backdoor attacks via fine-tuning agents
+B039,prefill/decode disaggregation in serving
+B040,memory evaluation benchmark
+B041,benchmark for test-exploiting/cheating behavior
+B042,hierarchical memory architecture
+B043,empirical study of memory add/delete effects
+B044,communication efficiency pruning in multi-agent
+B045,compositional tool-planning framework
+B046,benchmark of skill-file injection attacks
+B047,secure architecture for LLM app systems
+B048,knowledge poisoning attack on RAG
+B049,RL for efficient tool calling
+B050,pipeline for fresh SWE tasks and contamination-free evaluation
+B051,system-level defense: dynamic rules and isolation against prompt injection
+B052,context-window extension via gist memory reading agent
+B053,serving engine scheduling for agent programs
+B054,working memory management for long-horizon agents
+B055,user-simulator fidelity for agent evaluation
+B056,evaluation critique of multi-agent debate
+B057,verifier-driven mobile agent with low latency
+B058,sycophancy in multi-agent debate consensus
+B059,distilling agent into small models with tools
+B060,test-time compute scaling allocation
+B061,tool-use training data and framework for APIs
+B062,MCP tool-use benchmark
+B063,dense passage retrieval for QA
+B064,benchmark of self-evolving agent memory
+B065,learned unified memory management policy
+B066,tool dependency graph defense against injection
+B067,reusable thought templates reasoning
+B068,industrial evaluation of program repair agent
+B069,post-training quantization for inference
+B070,benchmark of web agents on deterministic site replicas
+B071,long-term memory for companion chatbots
+B072,harmfulness benchmark for agents
+B073,agent trajectory memory benchmark
+B074,runtime enforcement DSL for agent safety
+B075,retrieval-enhanced language model architecture
+B076,automated failure attribution in multi-agent systems
+B077,benchmark of real GitHub issue resolution
+B078,deliberate search over reasoning paths (tree of thoughts)
+B079,multi-agent frameworks hijacked to run malicious code
+B080,long-horizon coherence benchmark for agents
+B081,reliability benchmark under perturbations and faults
+B082,KV prefix cache management for multi-agent workflows
+B083,unsupervised malicious agent detection in multi-agent systems
+B084,prefill/decode scheduling for serving throughput-latency
+B085,memory poisoning attack and defense
+B086,infrastructure cost/energy analysis of agents
+B087,framework for building multi-agent conversation applications
+B088,plan-and-solve prompting
+B089,adaptive retrieval strategy by query complexity
+B090,LM-emulated sandbox for agent risk testing
+B091,privacy leakage benchmark for web agents
+B092,function calling leaderboard (no abstract)
+B093,evaluation methodology for harness evolution
+B094,automated MCP-based agent evaluation framework
+B095,multi-agent defense against jailbreaks
+B096,context management cost: observation masking vs summarization
+B097,embedding benchmark
+B098,self-controlled long-term memory framework
+B099,safeguarding multi-agent collaboration via graph anomaly detection
+B100,prompt flow integrity vs privilege escalation
+B101,procedural experience memory lifecycle
+B102,benchmark of agents on realistic workplace tasks
+B103,holistic LM evaluation
+B104,simple LLM-based prompt injection filter
+B105,test-driven multi-stage code generation flow
+B106,insider-threat misalignment stress test of agents
+B107,planning benchmark
+B108,chain-of-thought prompting
+B109,reasoning-acting interleaving (ReAct)
+B110,fair controlled benchmark for deep-research agents
+B111,unsupervised dense retrieval
+B112,MCP tool-use benchmark
+B113,indirect prompt injection attacks on LLM-integrated apps
+B114,multi-agent software development roles
+B115,executable code as agent action space
+B116,indirect prompt injection benchmark for tool agents
+B117,LLM plus classical planner
+B118,zero-shot chain of thought
+B119,memory operating system consolidation
+B120,neuro-inspired knowledge-graph retrieval memory
+B121,tree search for agents
+B122,adversarial suffix jailbreak
+B123,unified environment/ecosystem for web agent evaluation
+B124,human-in-the-loop agent interface
+B125,persistent memory injection attack on self-evolving agents
+B126,prompt injection attack on tool selection
+B127,trace error taxonomy and annotated traces for agent debugging
+B128,mixture of agents layered ensembling
+B129,MCP real-server benchmark
+B130,protocol/infrastructure for heterogeneous agent collaboration
+B131,cost reduction via LLM cascade
+B132,MCP attack security benchmark
+B133,speculative decoding
+B134,reference-free RAG evaluation
+B135,learned communication topology design for multi-agent
+B136,MCP preference manipulation attack
+B137,trajectory-aware agent evaluation suite
+B138,communication interception attack on multi-agent
+B139,agent-computer interface design
+B140,learnable evolvable memory skills
+B141,efficient late-interaction retrieval
+B142,production SDK architecture for software agents
+B143,framework for evaluating AIOps agents
+B144,multi-agent text-to-SQL pipeline
+B145,reasoning as planning with world model
+B146,empirical security analysis of agent skills ecosystem
+B147,verified policy code for agent safety
+B148,task-alignment defense against indirect prompt injection
+B149,RL for constant-memory long-horizon agents
+B150,disaggregated KV-cache-centric serving platform
+B151,survey of production agent practices and challenges
+B152,benchmark of LLMs as agents in environments
+B153,procedural memory build/retrieve/update
+B154,benchmark real computer environment for multimodal agents
+B155,A* search over tool action space
+B156,standardized agent evaluation harness/leaderboard
+B157,global-memory-enhanced RAG for long context
+B158,multi-user shared memory with access control
+B159,bootstrapping reasoning by self-training
+B160,evolving context playbooks (context engineering)
+B161,reflective memory management for dialogue agents
+B162,active tool discovery to limit context
+B163,automated agentic workflow generation by search
+B164,attacks on commercial agent pipelines taxonomy
+B165,benchmark for LLM judges
+B166,least-to-most prompting
+B167,decoupling reasoning from observations to save tokens
+B168,agent-as-a-judge evaluation
+B169,benchmark of risk awareness judging agent records
+B170,system-level defense via control/data flow separation
+B171,mandatory access control against privilege escalation
+B172,evolutionary generation of heterogeneous workflows
+B173,failure attribution tracer for multi-agent trajectories
+B174,KV cache TTL scheduling for multi-turn agents
+B175,experiential learning from agent trials
+B176,benchmark of harness effects on agent performance
+B177,parallel function calling compiler
+B178,cloud RCA agent in industry
+B179,weight quantization for on-device deployment
+B180,secure foundation model against prompt injection (no abstract)
+B181,benchmark for general assistants
+B182,role-playing communicative agents
+B183,data filtering defense against prompt injection
+B184,benchmark of attacks and defenses on agents
+B185,generative agents memory reflection planning simulation
+B186,program analysis on agent traces for injection defense
+B187,interactive debugging tool for multi-agent systems
+B188,MCP security audit and scanner
+B189,tree-structured recursive summarization retrieval
+B190,mitigating tool overuse via self-awareness
+B191,speculative decoding for long-context serving
+B192,self-composed reasoning structures
+B193,memory-based online adaptation without finetuning
+B194,open-source guardrail framework for agents
+B195,hybrid small/large model collaboration for on-device cost
+B196,iterative self-feedback refinement
+B197,transactional tool-use runtime for reliable workflows
+B198,pixel-level prompt injection attack on web agents
+B199,decomposed text-to-SQL prompting
+B200,graph-based RAG for global summarization
+B201,dependency-aware retrieval over large skill libraries
+B202,sabotage and monitoring evaluation of agents
+B203,self-consistency decoding
+B204,trained small orchestrator for model/tool cost-efficiency
+B205,query-dependent multi-agent architecture search
+B206,hallucination benchmark for memory operations
+B207,retrieval augmentation of black-box LM
+B208,MCP tool-retrieval benchmark
+B209,poisoning memory/knowledge base backdoor on agents
+B210,KV-cache sharing across agents in multi-agent inference
+B211,self-correction with tool-interactive critique
+B212,adaptive retrieval and self-critique in RAG
+B213,validity of LLM-simulated users in agent evaluation
+B214,benchmark for coding agents on AWS tasks (no abstract)
+B215,test-case augmentation to fix benchmark validity
+B216,infectious jailbreak spreading across multimodal agents
+B217,benchmark testbed for API/GUI/hybrid computer-use agents
+B218,RL-trained orchestrator for multi-agent collaboration
+B219,context folding for long-horizon agents
+B220,visual web agent benchmark
+B221,hierarchical memory operating system for agents
+B222,tool-agent-user interaction benchmark with reliability metric
+B223,OS agent benchmark at scale
+B224,multi-agent debate for evaluation of text
+B225,goal hijacking and prompt leaking attacks
+B226,causal attribution defense against injection
+B227,scalable production long-term memory architecture
+B228,IO-aware exact attention
+B229,adaptive attacks breaking injection defenses
+B230,critical investigation of LLM planning
+B231,memory injection attack via queries
+B232,retrieval-augmented pre-training
+B233,malfunction amplification attacks on agents
+B234,multilingual embedding model
+B235,memory benchmark for incremental interactions
+B236,active retrieval during generation
+B237,MCP security benchmark and taxonomy
+B238,analytical multi-turn agent evaluation with progress rate
+B239,defense for agent memory poisoning
+B240,simple non-agent pipeline for SWE issues
+B241,retrieval-augmented generation foundational
+B242,memory-augmented evaluator for agent safety judgments
+B243,GNN-based defense for multi-agent attacks
+B244,long-term memory benchmark and design optimizations
+B245,guardrail agent producing checking code
+B246,information flow control defense for injection/privacy
+B247,parallel generation for latency (skeleton of thought)
+B248,LLM-as-judge reliability
+B249,agent safety evaluation framework with real tools
+B250,risky code execution benchmark for code agents
+B251,tool poisoning benchmark on MCP
+B252,automated diagnosis of failures in trajectories
+B253,latent-space collaboration among agents
+B254,efficient runtime for LM programs
+B255,benchmark for skill retrieval
+B256,programmable guardrails toolkit
+B257,memory extraction privacy attack
+B258,learned context curation as actions
+B259,LLM controller for model orchestration
+B260,MCP tool-use benchmark
+B261,RL memory agent for long text
+B262,communication pruning to cut tokens in multi-agent
+B263,privilege control for agent tool calls
+B264,concise tool documentation for tool use
+B265,live benchmark for future prediction agents
+B266,world-model planning for web agents
+B267,hierarchical data management security for multi-agent
+B268,multi-agent collaboration framework with emergent behavior
+B269,agent operating system for resource scheduling
+B270,compressed late-interaction retrieval
+B271,MCP tool-use benchmark with real servers
+B272,context compression optimization for agents
+B273,benchmark of automatic judges for web agent trajectories
+B274,multi-agent debate for divergent thinking
+B275,SOP-structured multi-agent software company
+B276,supply-chain poisoning of agent skills
+B277,text-to-SQL dataset
+B278,chain-of-verification against hallucination
+B279,benchmark of MCP tool invocation in computer-use agents
+B280,cross-modal prompt injection attack
+B281,step-level tool invocation guardrail
+B282,structured queries separating prompt and data
+B283,RL-trained memory manager
+B284,open platform for software developer agents
+B285,realistic web environment benchmark
+B286,specification inference for program repair agent
+B287,preference-optimization defense for injection
+B288,trajectory-aware tool-use benchmark
+B289,verifiable policy guardrail agent
+B290,runtime governance layer for embodied agents
+B291,web agent dataset with HTML filtering
+B292,preference-trained LLM routers
+B293,lossless compressed lifelong memory
+B294,privacy mitigation for agents and live benchmark
+B295,resilience of multi-agent structures to faulty agents
+B296,poisoned experience memory attack
+B297,privacy leakage benchmark multi-agent (no abstract)
+B298,psychology-based attack/defense/eval for multi-agent safety
+B299,hypothetical-document zero-shot dense retrieval

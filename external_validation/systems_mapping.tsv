@@ -1,0 +1,155 @@
+row_id	system	unit	layer	second_layers	boundary_violation	bv_type	unassignable_concern	confidence	src_key	url	accessed	paraphrase
+S001	LangGraph	Graph runtime (state, nodes, edges)	ORCH		0			med	LG_OV	https://docs.langchain.com/oss/python/langgraph/overview	2026-12-01	Workflows are graphs of shared state, nodes and edges; deterministic and model-driven nodes mix
+S002	LangGraph	Subgraphs	ORCH		0			med	LG_PE	https://docs.langchain.com/oss/python/langgraph/persistence	2026-12-01	Nested graphs with their own checkpoint namespace
+S003	LangGraph	Checkpointers (thread state)	EXEC	MEM	1	structural		high	LG_PE	https://docs.langchain.com/oss/python/langgraph/persistence	2026-12-01	Same component gives thread-scoped short-term memory, fault tolerance, HITL resume and time travel
+S004	LangGraph	Stores (long-term memory)	MEM		0			high	LG_PE	https://docs.langchain.com/oss/python/langgraph/persistence	2026-12-01	Cross-thread durable memory outside graph state
+S005	LangGraph	Threads (thread_id)	INT	MEM	1	structural		low	LG_PE	https://docs.langchain.com/oss/python/langgraph/persistence	2026-12-01	Identifies separate conversations or runs
+S006	LangGraph	Time travel	OBS		0			low	LG_PE	https://docs.langchain.com/oss/python/langgraph/persistence	2026-12-01	Inspect or return to earlier checkpointed states
+S007	LangGraph	interrupt() human-in-the-loop	GOV	ORCH	1	structural		med	LG_IN	https://docs.langchain.com/oss/python/langgraph/interrupts	2026-12-01	Runtime suspends and resumes; the application decides what counts as approval; can sit inside a tool before it acts
+S008	LangGraph	Streaming	INT		0			med	LG_OV	https://docs.langchain.com/oss/python/langgraph/overview	2026-12-01	Emits tokens, state updates and events during the run
+S009	LangGraph	LangSmith observability (tracing, evaluation, monitoring)	OBS	EVAL	1	structural		med	LG_OV	https://docs.langchain.com/oss/python/langgraph/overview	2026-12-01	One product traces requests, evaluates outputs and monitors deployments
+S010	LangGraph	LangSmith Engine	OPT		0			low	LG_OV	https://docs.langchain.com/oss/python/langgraph/overview	2026-12-01	Detects issues in traces and proposes fixes that can become pull requests
+S011	LangGraph	LangSmith Agent Server	INFRA		0			med	LG_OV	https://docs.langchain.com/oss/python/langgraph/overview	2026-12-01	Deploys and scales stateful agents; handles checkpoint storage
+S012	LangGraph	Studio / Fleet (visual and no-code authoring)	UNASSIGNABLE		0		development-time authoring tooling	med	LG_OV	https://docs.langchain.com/oss/python/langgraph/overview	2026-12-01	Visual prototyping and no-code agent builder
+S013	LangGraph	Deep Agents harness	PLAN	TOOL+MEM	1	structural		low	LG_OV	https://docs.langchain.com/oss/python/langgraph/overview	2026-12-01	Built on LangGraph; adds planning, subagents, filesystem tools and context management
+S014	AutoGen	Agent runtime (standalone)	ORCH	GOV	1	structural		low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Handles agent messaging, identity and lifecycle and enforces security and privacy boundaries
+S015	AutoGen	Distributed runtime (host servicer, workers, gateways)	INFRA		0			med	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Multi-process runtime routing messages between workers on different machines
+S016	AutoGen	Agents and messages	ORCH		0			med	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Agents exchange messages through the runtime
+S017	AutoGen	Agent identity and lifecycle	ORCH		0			low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Separate page (navigation only)
+S018	AutoGen	Topics and subscriptions	ORCH		0			low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Topic-based messaging (navigation only)
+S019	AutoGen	Model clients	INFRA		0			low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Clients for connecting to AI models
+S020	AutoGen	Tools and Workbench (MCP)	TOOL		0			med	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Functions the model can call; workbench with MCP support
+S021	AutoGen	Code execution sandboxes	TOOL	GOV	1	structural		med	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Isolated environments for running generated code
+S022	AutoGen	Model context stores	MEM		0			low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Storage for model context
+S023	AutoGen	Multi-agent design patterns (group chat, handoffs, sequential, concurrent)	ORCH		0			low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Pattern pages listed in navigation
+S024	AutoGen	Reflection pattern	PLAN		0			low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Listed in design-pattern navigation
+S025	AutoGen	Intervention handler (termination, user approval for tool execution)	GOV	ORCH	1	structural		low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Cookbook entries in navigation only; page not read
+S026	AutoGen	Logging and OpenTelemetry	OBS		0			low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Navigation entries only
+S027	AutoGen	Component config (declarative serialization)	UNASSIGNABLE		0		declarative configuration/packaging	low	AG_AR	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	2026-12-01	Navigation entry only
+S028	MS Agent Framework	Agents (LLM + tools + MCP)	PLAN		0			med	MA_OV	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	2026-12-01	Agents use LLMs to process input, call tools and MCP servers and answer
+S029	MS Agent Framework	Harness Agent	PLAN	MEM+GOV+OBS	1	structural		med	MA_OV	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	2026-12-01	One opinionated agent bundles planning/todos, compaction, memory, tool approval and observability
+S030	MS Agent Framework	Workflows (executors, edges, supersteps)	ORCH	EXEC	1	adjacent		high	MA_WF	https://learn.microsoft.com/en-us/agent-framework/concepts/workflows/	2026-12-01	Graph workflows with checkpoints at superstep boundaries
+S031	MS Agent Framework	Workflow human-in-the-loop (request_info)	GOV	ORCH	1	structural		low	MA_WF	https://learn.microsoft.com/en-us/agent-framework/concepts/workflows/	2026-12-01	Human input requested through a workflow executor
+S032	MS Agent Framework	Agent session (state)	MEM		0			med	MA_OV	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	2026-12-01	Session for state management
+S033	MS Agent Framework	Context providers (agent memory)	MEM		0			med	MA_OV	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	2026-12-01	Providers supply agent memory
+S034	MS Agent Framework	Agent middleware	GOV	OBS+EXEC	1	structural		high	MA_MW	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	2026-12-01	Generic interceptor for logging, security validation and error handling around a run
+S035	MS Agent Framework	Function middleware	GOV	OBS	1	structural		high	MA_MW	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	2026-12-01	Intercepts each tool call for validation and execution control; can terminate
+S036	MS Agent Framework	Chat middleware	GOV	OBS	1	structural		med	MA_MW	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	2026-12-01	Intercepts every request to the model
+S037	MS Agent Framework	Middleware termination	GOV		0			high	MA_MW	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	2026-12-01	Raising MiddlewareTermination stops the chain, e.g. for security checks
+S038	MS Agent Framework	Agent Hooks (fail-closed control boundary)	GOV		0			med	MA_MW	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	2026-12-01	Described as a standardized fail-closed boundary spanning agent, chat and function middleware
+S039	MS Agent Framework	Tool approval mode	GOV		0			med	MA_MW	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	2026-12-01	Sample notes approval_mode should be always_require in production
+S040	MS Agent Framework	Model clients	INFRA		0			low	MA_OV	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	2026-12-01	Chat completion and responses clients
+S041	MS Agent Framework	Declarative agents	UNASSIGNABLE		0		declarative configuration/packaging	low	MA_OV	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	2026-12-01	Mentioned as not implemented in Go
+S042	CrewAI	Flows (event-driven process, state, control logic)	ORCH		0			med	CR_IN	https://docs.crewai.com/en/introduction	2026-12-01	Backbone process definition with state, events, conditionals and loops
+S043	CrewAI	Crews and task delegation	ORCH		0			med	CR_IN	https://docs.crewai.com/en/introduction	2026-12-01	Teams of agents; tasks assigned by capability
+S044	CrewAI	Agents (role, goal, tools)	PLAN		0			med	CR_IN	https://docs.crewai.com/en/introduction	2026-12-01	Role-based specialists
+S045	CrewAI	Tools	TOOL		0			med	CR_IN	https://docs.crewai.com/en/introduction	2026-12-01	Connect agents to APIs, databases, utilities
+S046	CrewAI	Enterprise security	GOV		0			low	CR_IN	https://docs.crewai.com/en/introduction	2026-12-01	Named, but page gives no details
+S047	CrewAI	Task guardrails	GOV		0			high	CR_TA	https://docs.crewai.com/en/concepts/tasks	2026-12-01	Validates task output before the next task, retries on failure
+S048	CrewAI	Task human input	GOV		0			med	CR_TA	https://docs.crewai.com/en/concepts/tasks	2026-12-01	Person reviews the agent final answer
+S049	CrewAI	Structured output (pydantic/json)	UNASSIGNABLE		0		structured-output typing	med	CR_TA	https://docs.crewai.com/en/concepts/tasks	2026-12-01	Converts answer to a schema; non-blocking
+S050	CrewAI	Task callbacks, context passing	ORCH		0			low	CR_TA	https://docs.crewai.com/en/concepts/tasks	2026-12-01	Function after task; outputs of earlier tasks passed as input
+S051	CrewAI	Async task execution	EXEC		0			med	CR_TA	https://docs.crewai.com/en/concepts/tasks	2026-12-01	Task runs in background; later task waits on it
+S052	CrewAI	Unified memory (scopes, slices, consolidation)	MEM		0			high	CR_ME	https://docs.crewai.com/en/concepts/memory	2026-12-01	Hierarchical scopes, read-only slices, private flags, consolidation
+S053	CrewAI	Knowledge (sources, vector store, query rewriting)	KNOW		0			high	CR_KN	https://docs.crewai.com/en/concepts/knowledge	2026-12-01	Sources indexed in local vector DB; LLM rewrites query
+S054	CrewAI	Observability via third-party tools	OBS		0			med	CR_OB	https://docs.crewai.com/en/observability/overview	2026-12-01	Page lists only external tracing platforms
+S055	CrewAI	Evaluation via third-party service	EVAL		0			low	CR_OB	https://docs.crewai.com/en/observability/overview	2026-12-01	One external service named for QA
+S056	OpenAI Agents SDK	Agents (instructions, tools, built-in loop)	PLAN		0			med	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	LLM with instructions and tools run in a loop until done
+S057	OpenAI Agents SDK	Runner and Results	EXEC	ORCH	1	adjacent		low	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	Runner executes agents; results carry interruptions and resume state
+S058	OpenAI Agents SDK	Handoffs and Python-first orchestration	ORCH		0			med	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	Delegation between agents; coordination in ordinary code
+S059	OpenAI Agents SDK	Agents as tools	TOOL		0			med	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	One agent delegates a subtask as a tool
+S060	OpenAI Agents SDK	Function tools, MCP tools, hosted tools	TOOL		0			high	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	Schemas generated from functions; remote MCP; vendor-hosted tools
+S061	OpenAI Agents SDK	Input and output guardrails	GOV		0			high	OA_GR	https://openai.github.io/openai-agents-python/guardrails/	2026-12-01	Input check only for first agent, output only for the final one; tripwire halts run
+S062	OpenAI Agents SDK	Tool guardrails	GOV		0			high	OA_GR	https://openai.github.io/openai-agents-python/guardrails/	2026-12-01	Run before and after function tools; can skip call; handoffs and hosted tools excluded
+S063	OpenAI Agents SDK	Human approval (needs_approval)	GOV		0			high	OA_HI	https://openai.github.io/openai-agents-python/human_in_the_loop/	2026-12-01	Runner pauses before the tool runs; approve or reject then resume
+S064	OpenAI Agents SDK	Sessions	MEM		0			high	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	Persistent working context across turns
+S065	OpenAI Agents SDK	Tracing (traces, spans, processors)	OBS		0			high	OA_TR	https://openai.github.io/openai-agents-python/tracing/	2026-12-01	Spans include agent, generation, function, guardrail, handoff; external exporters
+S066	OpenAI Agents SDK	Trace-linked evaluation/fine-tuning	EVAL		0			low	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	Tracing links to vendor evaluation and fine-tuning tools
+S067	OpenAI Agents SDK	Sandbox agents	TOOL	GOV	1	structural		low	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	Agents work in isolated workspaces with manifests and resumable sessions
+S068	OpenAI Agents SDK	Realtime and voice agents	INT		0			med	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	Low-latency voice with interruption handling
+S069	OpenAI Agents SDK	Model providers	INFRA		0			low	OA_OV	https://openai.github.io/openai-agents-python/	2026-12-01	OpenAI and other providers
+S070	Google ADK	LLM agents	PLAN		0			med	AD_OV	https://adk.dev/	2026-12-01	Agents from name, model, instruction
+S071	Google ADK	Workflow agents (sequential, loop, parallel)	ORCH		0			high	AD_OV	https://adk.dev/	2026-12-01	Template patterns for execution order
+S072	Google ADK	Graph workflows (ADK 2.0)	ORCH	EXEC	1	adjacent		med	AD_OV	https://adk.dev/	2026-12-01	Graph orchestration with routes, human input and retries
+S073	Google ADK	Tools (function, MCP, OpenAPI, auth)	TOOL		0			high	AD_OV	https://adk.dev/	2026-12-01	Tool types and tool authentication
+S074	Google ADK	Search grounding	KNOW		0			med	AD_OV	https://adk.dev/	2026-12-01	Google Search grounding
+S075	Google ADK	Sessions, state, events	MEM		0			high	AD_SE	https://adk.dev/sessions/	2026-12-01	Session history and per-session state; services manage them
+S076	Google ADK	Long-term memory (MemoryService)	MEM		0			high	AD_SE	https://adk.dev/sessions/	2026-12-01	Searchable store spanning past sessions
+S077	Google ADK	Context management	MEM	EXEC	1	structural		med	AD_OV	https://adk.dev/	2026-12-01	Compresses older turns and caches model context
+S078	Google ADK	Artifacts	MEM		0			low	AD_OV	https://adk.dev/	2026-12-01	Files produced or used during runs
+S079	Google ADK	Skills	UNASSIGNABLE		0		prompt/skill/template management	low	AD_OV	https://adk.dev/	2026-12-01	Reusable capabilities agents can use
+S080	Google ADK	Callbacks and plugins	GOV	OBS	1	structural		med	AD_OV	https://adk.dev/	2026-12-01	Hooks at defined execution points; plugins add behavior
+S081	Google ADK	Before Tool Callback	GOV		0			high	AD_SA	https://adk.dev/safety/	2026-12-01	Per-agent hook before a tool call runs
+S082	Google ADK	In-tool guardrails	GOV	TOOL	1	structural		high	AD_SA	https://adk.dev/safety/	2026-12-01	Policy values in tool context checked inside the tool before the query
+S083	Google ADK	Safety plugins (Gemini-as-judge, Model Armor, PII redaction)	GOV		0			high	AD_SA	https://adk.dev/safety/	2026-12-01	Runner-level plugins on inputs, tool I/O and responses
+S084	Google ADK	Agent-Auth and User Auth	GOV		0			med	AD_SA	https://adk.dev/safety/	2026-12-01	Service identity or user OAuth token used when a tool acts
+S085	Google ADK	Gemini content filters, output escaping	GOV		0			med	AD_SA	https://adk.dev/safety/	2026-12-01	Model-output filters; escaping at UI rendering
+S086	Google ADK	Sandboxed code execution	TOOL	GOV	1	structural		med	AD_SA	https://adk.dev/safety/	2026-12-01	Hosted or custom executor listed as a safety mechanism
+S087	Google ADK	VPC Service Controls	GOV		0			low	AD_SA	https://adk.dev/safety/	2026-12-01	Network perimeter set by cloud administrator
+S088	Google ADK	Evaluation (evalsets, criteria, user simulation)	EVAL		0			high	AD_EV	https://adk.dev/evaluate/	2026-12-01	Trajectory and response scoring, LLM-judged metrics, simulation, CLI/pytest
+S089	Google ADK	Observability (logging, metrics, tracing)	OBS		0			med	AD_OV	https://adk.dev/	2026-12-01	Listed feature
+S090	Google ADK	Deployment (containers, Agent Runtime, Cloud Run, GKE)	INFRA		0			high	AD_OV	https://adk.dev/	2026-12-01	Managed and self-hosted options
+S091	Google ADK	A2A protocol	TOOL		0			med	AD_OV	https://adk.dev/	2026-12-01	Standard for agent-to-agent communication
+S092	Google ADK	Live and voice agents; web UI/API server	INT		0			med	AD_OV	https://adk.dev/	2026-12-01	Real-time speech; runtime interfaces
+S093	Google ADK	Visual builder, Agents CLI	UNASSIGNABLE		0		development-time authoring tooling	med	AD_OV	https://adk.dev/	2026-12-01	Scaffold, build, test, deploy
+S094	Google ADK	Models and model routing	INFRA		0			low	AD_OV	https://adk.dev/	2026-12-01	Many providers plus routing
+S095	Bedrock AgentCore	Harness (managed agent loop)	PLAN	ORCH+TOOL+MEM+INFRA	1	structural		med	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Single API call handles orchestration, tool execution, memory and response in isolated microVM
+S096	Bedrock AgentCore	Runtime	INFRA		0			high	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Serverless runtime with session isolation and built-in identity
+S097	Bedrock AgentCore	Memory	MEM		0			high	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Short-term and long-term memory, shareable across agents
+S098	Bedrock AgentCore	Gateway	TOOL		0			high	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Converts APIs and Lambda into MCP tools; connects MCP servers
+S099	Bedrock AgentCore	Identity	GOV	INFRA	1	structural		low	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Agent identity, access and authentication compatible with existing IdPs
+S100	Bedrock AgentCore	Code Interpreter	TOOL	GOV	1	structural		med	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Isolated sandbox for executing code
+S101	Bedrock AgentCore	Browser	TOOL		0			high	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Managed cloud browser runtime
+S102	Bedrock AgentCore	Observability	OBS		0			high	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Trace, debug and monitor via OTEL-compatible telemetry
+S103	Bedrock AgentCore	Payments	TOOL	GOV	1	structural		med	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Agent payments with spending limits and buyer approval
+S104	Bedrock AgentCore	Evaluations	EVAL		0			high	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Evaluates sessions, traces and spans before and after deployment
+S105	Bedrock AgentCore	Optimization (recommendations, config bundles, A/B)	OPT		0			high	AC_OP	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/optimization.html	2026-12-01	Uses traces and evaluators to change versioned prompt/tool-description config; A/B traffic split
+S106	Bedrock AgentCore	Policy	GOV		0			high	AC_PO	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html	2026-12-01	Cedar policies intercept every tool call at Gateway before execution; decisions logged
+S107	Bedrock AgentCore	Registry	TOOL	GOV	1	structural		med	AC_OV	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	2026-12-01	Catalog of agents, MCP servers and tools with publish/review/approve workflow
+S108	Semantic Kernel	Kernel (model-request to function-call middleware)	TOOL		0			low	SK_OV	https://learn.microsoft.com/en-us/semantic-kernel/overview/	2026-12-01	Translates model requests into function calls and returns results
+S109	Semantic Kernel	Plugins (existing code and OpenAPI)	TOOL		0			high	SK_OV	https://learn.microsoft.com/en-us/semantic-kernel/overview/	2026-12-01	Existing APIs exposed to models
+S110	Semantic Kernel	Function invocation filter	GOV	EXEC+OBS	1	structural		high	SK_FI	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/filters	2026-12-01	Can override results, retry, handle exceptions; without next() the call does not run
+S111	Semantic Kernel	Prompt render filter	GOV	KNOW+EXEC	1	structural		med	SK_FI	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/filters	2026-12-01	Modify or block prompt; examples PII redaction, RAG, semantic caching
+S112	Semantic Kernel	Auto function invocation filter	ORCH		0			med	SK_FI	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/filters	2026-12-01	Can terminate the automatic function-calling loop
+S113	Semantic Kernel	Logs, metrics, traces (OpenTelemetry)	OBS		0			high	SK_OB	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/observability/	2026-12-01	Spans per function, model call and auto-invocation loop
+S114	Semantic Kernel	Agent types	PLAN		0			med	SK_AA	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	2026-12-01	Abstract Agent with several concrete types
+S115	Semantic Kernel	AgentThread	MEM		0			med	SK_AA	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	2026-12-01	Conversation state abstraction
+S116	Semantic Kernel	Agent orchestration (concurrent, sequential, handoff, group chat, Magentic)	ORCH		0			high	SK_AA	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	2026-12-01	Prebuilt patterns, data transforms, optional human participation
+S117	Semantic Kernel	Templating	UNASSIGNABLE		0		prompt/skill/template management	med	SK_AA	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	2026-12-01	Templated agent instructions
+S118	Semantic Kernel	Declarative YAML spec	UNASSIGNABLE		0		declarative configuration/packaging	low	SK_AA	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	2026-12-01	Experimental spec to build agents
+S119	Semantic Kernel	AI connectors	INFRA		0			low	SK_OV	https://learn.microsoft.com/en-us/semantic-kernel/overview/	2026-12-01	Connectors to models
+S120	LlamaIndex agents	FunctionAgent, ReActAgent, CodeActAgent	PLAN		0			med	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Agent types with different tool-calling strategies
+S121	LlamaIndex agents	AgentWorkflow and multi-agent patterns	ORCH		0			med	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Prebuilt multi-agent management
+S122	LlamaIndex agents	Workflows (branches, loops, concurrency, errors) and state	ORCH	EXEC	1	adjacent		med	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Custom agentic flows with state across steps
+S123	LlamaIndex agents	Tools (functions or query engines)	TOOL	KNOW	1	structural		med	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	A tool may be a full query engine
+S124	LlamaIndex agents	Streaming	INT		0			med	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Streams output and events
+S125	LlamaIndex agents	Human in the loop	GOV	ORCH	1	structural		med	LI_HI	https://developers.llamaindex.ai/python/framework/understanding/agent/human_in_the_loop/	2026-12-01	Tool emits input-required event and waits; app decides; context can be saved and resumed
+S126	LlamaIndex agents	Structured output	UNASSIGNABLE		0		structured-output typing	low	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Responses in a defined format
+S127	LlamaIndex agents	Agent memory	MEM		0			low	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Covered under deployment guides (navigation only)
+S128	LlamaIndex agents	Observability callbacks	OBS		0			low	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Callbacks and instrumentation
+S129	LlamaIndex agents	Evaluation	EVAL		0			low	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Measuring agent quality (listed)
+S130	LlamaIndex agents	Deployment (servers, llamactl, LlamaCloud)	INFRA		0			med	LI_AG	https://developers.llamaindex.ai/python/framework/understanding/agent/	2026-12-01	Workflows as servers
+S131	OpenHands	Agent (reasoning-action loop)	PLAN		0			high	OH_SD	https://docs.openhands.dev/sdk/arch/overview	2026-12-01	Calls LLM and executes tools
+S132	OpenHands	Conversation	MEM	INT	1	structural		low	OH_SD	https://docs.openhands.dev/sdk/arch/overview	2026-12-01	Tracks conversation state and lifecycle
+S133	OpenHands	Tool system and MCP	TOOL		0			high	OH_SD	https://docs.openhands.dev/sdk/arch/overview	2026-12-01	Typed action, observation and executor blocks
+S134	OpenHands	Skills	UNASSIGNABLE		0		prompt/skill/template management	med	OH_SD	https://docs.openhands.dev/sdk/arch/overview	2026-12-01	Reusable prompts activated by triggers
+S135	OpenHands	Condenser	MEM		0			high	OH_SD	https://docs.openhands.dev/sdk/arch/overview	2026-12-01	Compresses history to control tokens
+S136	OpenHands	Security analyzer	GOV		0			high	OH_SE	https://docs.openhands.dev/sdk/guides/security	2026-12-01	Rates each action LOW/MEDIUM/HIGH before it runs; classifies but does not block
+S137	OpenHands	Confirmation policy	GOV		0			high	OH_SE	https://docs.openhands.dev/sdk/guides/security	2026-12-01	AlwaysConfirm, NeverConfirm, ConfirmRisky; conversation waits for approval
+S138	OpenHands	Event stream	ORCH		0			med	OH_RT	https://docs.openhands.dev/openhands/usage/architecture/runtime	2026-12-01	Carries actions to runtime and observations back
+S139	OpenHands	Docker sandbox and action execution server	EXEC	GOV	1	structural		high	OH_RT	https://docs.openhands.dev/openhands/usage/architecture/runtime	2026-12-01	Container where all actions run; protects host and isolates projects
+S140	OpenHands	Runtime plugins (Jupyter, VS Code)	TOOL		0			med	OH_RT	https://docs.openhands.dev/openhands/usage/architecture/runtime	2026-12-01	Extensions loaded in the action server
+S141	OpenHands	Workspace	INFRA		0			med	OH_SD	https://docs.openhands.dev/sdk/arch/overview	2026-12-01	Local or remote place where the agent runs
+S142	OpenHands	LLM interface	INFRA	EXEC+OBS	1	structural		low	OH_SD	https://docs.openhands.dev/sdk/arch/overview	2026-12-01	Provider-agnostic with retry and telemetry
+S143	Dify	Workflow and Chatflow engine (If-Else, Iteration, Loop)	ORCH		0			med	DF_KC	https://docs.dify.ai/en/learn/key-concepts	2026-12-01	Visual workflow; chatflow adds memory and streaming
+S144	Dify	Agent app / Agent node	PLAN		0			med	DF_KC	https://docs.dify.ai/en/learn/key-concepts	2026-12-01	Agent apps run on same engine
+S145	Dify	Knowledge base and Knowledge Retrieval node	KNOW		0			high	DF_KB	https://docs.dify.ai/en/use-dify/knowledge/readme	2026-12-01	Chunking, index methods, retrieval settings, external KB, pipelines
+S146	Dify	Tool nodes, HTTP Request, Plugins	TOOL		0			med	DF_IN	https://docs.dify.ai/en/use-dify/getting-started/introduction	2026-12-01	Plugins add tools, models and integrations
+S147	Dify	Conversation variables / memory	MEM		0			med	DF_KC	https://docs.dify.ai/en/learn/key-concepts	2026-12-01	Chatflow-only values persisting across turns
+S148	Dify	Environment variables (Secret type)	GOV		0			low	DF_KC	https://docs.dify.ai/en/learn/key-concepts	2026-12-01	Secret type keeps API keys out of exports
+S149	Dify	Human Input node	GOV	ORCH	1	structural		med	DF_HI	https://docs.dify.ai/en/cloud/use-dify/nodes/human-input	2026-12-01	Pauses workflow, sends form by web or email, decision selects path
+S150	Dify	Logs (runs, node traces, feedback)	OBS	EVAL	1	structural		med	DF_LG	https://docs.dify.ai/en/use-dify/monitor/logs	2026-12-01	Node-by-node traces, token and latency, ratings and feedback
+S151	Dify	Annotations	KNOW	EVAL	1	structural		low	DF_LG	https://docs.dify.ai/en/use-dify/monitor/logs	2026-12-01	Improved replies paired with questions and reused as annotated reply
+S152	Dify	Publishing (web app, REST API, MCP server)	INT		0			med	DF_IN	https://docs.dify.ai/en/use-dify/getting-started/introduction	2026-12-01	Apps exposed via web app or API
+S153	Dify	Cloud and self-host	INFRA		0			med	DF_IN	https://docs.dify.ai/en/use-dify/getting-started/introduction	2026-12-01	Managed platform or Docker Compose
+S154	Dify	DSL export, difyctl CLI	UNASSIGNABLE		0		declarative configuration/packaging	low	DF_KC	https://docs.dify.ai/en/learn/key-concepts	2026-12-01	YAML app description and command-line runner

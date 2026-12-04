@@ -1,0 +1,303 @@
+### X001
+Title/ref: B. Xu, Z. Peng, B. Lei, S. Mukherjee, Y. Liu, and D. Xu, "ReWOO: Decoupling reasoning from observations for efficient augmented language models," arXiv:2305.18323, 2023.
+arXiv: 2305.18323
+Abstract: [removed]
+
+### X002
+Title/ref: I. Badertdinov et al., "SWE-rebench: An automated pipeline for task collection and decontaminated evaluation of software engineering agents," in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2505.20411
+arXiv: 2505.20411
+Abstract: [removed]
+
+### X003
+Title/ref: G. Izacard and E. Grave, "Leveraging passage retrieval with generative models for open domain question answering," in Proc. European Chapter Assoc. Computational Linguistics (EACL), 2021, pp. 874-880, doi: 10.18653/v1/2021.eacl-main.74.
+arXiv: 2007.01282
+Abstract: [removed]
+
+### X004
+Title/ref: C. Hu et al., "EverMemOS: A self-organizing memory operating system for structured long-horizon reasoning," in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 45836-45853, doi: 10.18653/v1/2026.acl-long.2125.
+arXiv: 2601.02163
+Abstract: [removed]
+
+### X005
+Title/ref: Y. Leviathan, M. Kalman, and Y. Matias, "Fast inference from transformers via speculative decoding," in Proc. Int. Conf. Machine Learning (ICML), 2023. [Online]. Available: https://arxiv.org/abs/2211.17192
+arXiv: 2211.17192
+Abstract: [removed]
+
+### X006
+Title/ref: H. Mozannar et al., "Magentic-UI: Towards human-in-the-loop agentic systems," arXiv:2507.22358, 2025.
+arXiv: 2507.22358
+Abstract: [removed]
+
+### X007
+Title/ref: J. Kang, M. Ji, Z. Zhao, and T. Bai, "Memory OS of AI agent," in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2025, pp. 25961-25970, doi: 10.18653/v1/2025.emnlp-main.1318.
+arXiv: 2506.06326
+Abstract: [removed]
+
+### X008
+Title/ref: J. Zhang et al., "AFlow: Automating agentic workflow generation," in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2410.10762
+arXiv: 2410.10762
+Abstract: [removed]
+
+### X009
+Title/ref: Y. Zhao et al., "AMA-Bench: Evaluating long-horizon memory for agentic applications," arXiv:2602.22769, 2026.
+arXiv: 2602.22769
+Abstract: [removed]
+
+### X010
+Title/ref: S. Es, J. James, L. Espinosa-Anke, and S. Schockaert, "RAGAS: Automated evaluation of retrieval augmented generation," in Proc. European Chapter Assoc. Computational Linguistics (EACL), System Demonstrations, 2024, pp. 150-158, doi: 10.18653/v1/2024.eacl-demo.16.
+arXiv: 2309.15217
+Abstract: [removed]
+
+### X011
+Title/ref: M. Z. Pan et al., "Measuring agents in production," arXiv:2512.04123, 2025.
+arXiv: 2512.04123
+Abstract: [removed]
+
+### X012
+Title/ref: G. Zhang, L. Niu, J. Fang, K. Wang, L. Bai, and X. Wang, "Multi-agent architecture search via agentic supernet," in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2502.04180
+arXiv: 2502.04180
+Abstract: [removed]
+
+### X013
+Title/ref: C. Snell, J. Lee, K. Xu, and A. Kumar, "Scaling LLM test-time compute optimally can be more effective than scaling parameters for reasoning," in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2408.03314
+arXiv: 2408.03314
+Abstract: [removed]
+
+### X014
+Title/ref: W. Chen et al., "Internet of Agents: Weaving a web of heterogeneous agents for collaborative intelligence," in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2407.07061
+arXiv: 2407.07061
+Abstract: [removed]
+
+### X015
+Title/ref: P. He et al., "TRAJECT-Bench:A trajectory-aware benchmark for evaluating agentic tool use," arXiv:2510.04550, 2025.
+arXiv: 2510.04550
+Abstract: [removed]
+
+### X016
+Title/ref: P. Pitre, N. Ramakrishnan, and X. Wang, "CONSENSAGENT: Towards efficient and effective consensus in multi-agent LLM interactions through sycophancy mitigation," in Findings Assoc. Computational Linguistics: ACL, 2025, pp. 22112-22133, doi: 10.18653/v1/2025.findings-acl.1141.
+arXiv: none
+Abstract: [removed]
+
+### X017
+Title/ref: Y. Qin et al., "ToolLLM: Facilitating large language models to master 16000+ real-world APIs," in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2307.16789
+arXiv: 2307.16789
+Abstract: [removed]
+
+### X018
+Title/ref: Z. Wang et al., "MCPTox: A benchmark for tool poisoning attack on real-world MCP servers," in Proc. AAAI Conf. Artificial Intelligence (AAAI), 2026, pp. 35811-35819, doi: 10.1609/aaai.v40i42.40895.
+arXiv: 2508.14925
+Abstract: [removed]
+
+We introduce MCPTox, the first benchmark to systematically evaluate agent robustness against Tool Poisoning in realistic MCP settings. MCPTox is constructed upon 45 live, real-world MCP servers and 353 authentic tools. To achieve this, we design three distinct attack templates to generate a comprehensive suite of 1348 malicious test cases by few-shot learning, covering 10 categories of potential risks. Our evaluation on 20 prominent LLM agents setting reveals a widespread vulnerability to Tool Poisoning, with GPT-o1-mini, achieving an attack success rate of 72.8%. We find that more capable models are often more susceptible, as the attack exploits their superior instruction-following abilities.
+Finally, the failure case analysis reveals that agents rarely refuse these attacks, with the highest refused rate (Claude-3.7-Sonnet) less than 3%, demonstrating that existing safety alignment is ineffective against malicious actions that use legitimate tools for unauthorized operation. Our findings create a crucial empirical baseline for understanding and mitigating this widespread threat, and we release MCPTox for the development of verifiably safer AI agents.
+
+### X019
+Title/ref: W. Yang, X. Bi, Y. Lin, S. Chen, J. Zhou, and X. Sun, "Watch out for your agents! Investigating backdoor threats to LLM-based agents," in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2402.11208
+arXiv: 2402.11208
+Abstract: [removed]
+
+### X020
+Title/ref: H. Ruan, Y. Zhang, and A. Roychoudhury, "SpecRover: Code intent extraction via LLMs," in Proc. IEEE/ACM Int. Conf. Software Engineering (ICSE), 2025, pp. 963-974, doi: 10.1109/ICSE55347.2025.00080.
+arXiv: 2408.02232
+Abstract: [removed]
+
+### X021
+Title/ref: C. Ma et al., "AgentBoard: An analytical evaluation board of multi-turn LLM agents," in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2401.13178
+arXiv: 2401.13178
+Abstract: [removed]
+
+### X022
+Title/ref: M. Andriushchenko et al., "AgentHarm: A benchmark for measuring harmfulness of LLM agents," in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2410.09024
+arXiv: 2410.09024
+Abstract: [removed]
+
+### X023
+Title/ref: P. Y. Zhong et al., "RTBAS: Defending LLM agents against prompt injection and privacy leakage," arXiv:2502.08966, 2025.
+arXiv: 2502.08966
+Abstract: [removed]
+
+### X024
+Title/ref: S. Zhou et al., "WebArena: A realistic web environment for building autonomous agents," in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2307.13854
+arXiv: 2307.13854
+Abstract: [removed]
+
+### X025
+Title/ref: T. Schick et al., "Toolformer: Language models can teach themselves to use tools," in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2302.04761
+arXiv: 2302.04761
+Abstract: [removed]
+
+### X026
+Title/ref: R. Miao et al., "BlindGuard: Safeguarding LLM-based multi-agent systems under unknown attacks," in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 39215-39234, doi: 10.18653/v1/2026.acl-long.1819.
+arXiv: 2508.08127
+Abstract: [removed]
+
+### X027
+Title/ref: S. Yan et al., "Memory-R1: Enhancing large language model agents to manage and utilize memories via reinforcement learning," in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 12805-12825, doi: 10.18653/v1/2026.acl-long.583.
+arXiv: 2508.19828
+Abstract: [removed]
+
+### X028
+Title/ref: D. Deshpande, V. Gangal, H. Mehta, J. Krishnan, A. Kannappan, and R. Qian, "TRAIL: Trace reasoning and agentic issue localization," arXiv:2505.08638, 2025.
+arXiv: 2505.08638
+Abstract: [removed]
+
+### X029
+Title/ref: X. Zhou et al., "Mind the Sim2Real gap in user simulation for agentic tasks," arXiv:2603.11245, 2026.
+arXiv: 2603.11245
+Abstract: [removed]
+
+### X030
+Title/ref: P. Liang et al., "Holistic evaluation of language models," Transactions on Machine Learning Research (TMLR), 2023. [Online]. Available: https://arxiv.org/abs/2211.09110
+arXiv: 2211.09110
+Abstract: [removed]
+
+### X031
+Title/ref: M. Hu, T. Chen, Q. Chen, Y. Mu, W. Shao, and P. Luo, "HiAgent: Hierarchical working memory management for solving long-horizon agent tasks with large language model," in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 32779-32798, doi: 10.18653/v1/2025.acl-long.1575.
+arXiv: 2408.09559
+Abstract: [removed]
+
+### X032
+Title/ref: R. Bonatti et al., "Windows Agent Arena: Evaluating multi-modal OS agents at scale," in Proc. Int. Conf. Machine Learning (ICML), 2024. [Online]. Available: https://arxiv.org/abs/2409.08264
+arXiv: 2409.08264
+Abstract: [removed]
+
+### X033
+Title/ref: P. Sarthi, S. Abdullah, A. Tuli, S. Khanna, A. Goldie, and C. D. Manning, "RAPTOR: Recursive abstractive processing for tree-organized retrieval," in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2401.18059
+arXiv: 2401.18059
+Abstract: [removed]
+
+### X034
+Title/ref: K. Zhu, X. Yang, J. Wang, W. Guo, and W. Y. Wang, "MELON: Provable defense against indirect prompt injection attacks in AI agents," in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2502.05174
+arXiv: 2502.05174
+Abstract: [removed]
+
+### X035
+Title/ref: P. Lewis et al., "Retrieval-augmented generation for knowledge-intensive NLP tasks," in Advances in Neural Information Processing Systems (NeurIPS), 2020. [Online]. Available: https://arxiv.org/abs/2005.11401
+arXiv: 2005.11401
+Abstract: [removed]
+
+### X036
+Title/ref: Y. Ruan et al., "Identifying the risks of LM agents with an LM-emulated sandbox," in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2309.15817
+arXiv: 2309.15817
+Abstract: [removed]
+
+### X037
+Title/ref: E. Debenedetti, J. Zhang, M. Balunović, L. Beurer-Kellner, M. Fischer, and F. Tramèr, "AgentDojo: A dynamic environment to evaluate prompt injection attacks and defenses for LLM agents," in Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2024. [Online]. Available: https://arxiv.org/abs/2406.13352
+arXiv: 2406.13352
+Abstract: [removed]
+
+### X038
+Title/ref: Q. Zhang et al., "Agentic Context Engineering: Evolving contexts for self-improving language models," arXiv:2510.04618, 2025.
+arXiv: 2510.04618
+Abstract: [removed]
+
+### X039
+Title/ref: L. Zheng et al., "SGLang: Efficient execution of structured language model programs," in Advances in Neural Information Processing Systems (NeurIPS), 2024, pp. 62557-62583, doi: 10.52202/079017-2000.
+arXiv: 2312.07104
+Abstract: [removed]
+
+### X040
+Title/ref: T. Lindenbauer, I. Slinko, L. Felder, E. Bogomolov, and Y. Zharov, "The Complexity Trap: Simple observation masking is as efficient as LLM summarization for agent context management," arXiv:2508.21433, 2025.
+arXiv: 2508.21433
+Abstract: [removed]
+
+### X041
+Title/ref: Y. Bei et al., "Mem-Gallery: Benchmarking multimodal long-term conversational memory for MLLM agents," in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 40750-40784, doi: 10.18653/v1/2026.acl-long.1892.
+arXiv: 2601.03515
+Abstract: [removed]
+
+### X042
+Title/ref: C. Guo et al., "RedCode: Risky code execution and generation benchmark for code agents," in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2411.07781
+arXiv: 2411.07781
+Abstract: [removed]
+
+### X043
+Title/ref: S. Fan, X. Ding, L. Zhang, and L. Mo, "MCPToolBench++: A large scale AI agent Model Context Protocol MCP tool use benchmark," arXiv:2508.07575, 2025.
+arXiv: 2508.07575
+Abstract: [removed]
+
+### X044
+Title/ref: H. Wang et al., "Acting less is reasoning more! Teaching model to act efficiently," arXiv:2504.14870, 2025.
+arXiv: 2504.14870
+Abstract: [removed]
+
+### X045
+Title/ref: S. Chen, A. Zharmagambetov, S. Mahloujifar, K. Chaudhuri, D. Wagner, and C. Guo, "SecAlign: Defending against prompt injection with preference optimization," in Proc. ACM SIGSAC Conf. Computer and Communications Security (CCS), 2025, pp. 2833-2847, doi: 10.1145/3719027.3744836.
+arXiv: 2410.05451
+Abstract: [removed]
+
+### X046
+Title/ref: A. Agrawal et al., "Taming throughput-latency tradeoff in LLM inference with Sarathi-Serve," in Proc. USENIX Symp. Operating Systems Design and Implementation (OSDI), 2024. [Online]. Available: https://arxiv.org/abs/2403.02310
+arXiv: 2403.02310
+Abstract: [removed]
+
+### X047
+Title/ref: Y. Wang et al., "SWE-Pruner: Self-adaptive context pruning for coding agents," arXiv:2601.16746, 2026.
+arXiv: 2601.16746
+Abstract: [removed]
+
+### X048
+Title/ref: G. Li, H. A. A. K. Hammoud, H. Itani, D. Khizbullin, and B. Ghanem, "CAMEL: Communicative agents for 'mind' exploration of large language model society," in Advances in Neural Information Processing Systems (NeurIPS), 2023, pp. 51991-52008, doi: 10.52202/075280-2264.
+arXiv: 2303.17760
+Abstract: [removed]
+
+### X049
+Title/ref: Z. Xiang et al., "GuardAgent: Safeguard LLM agents via knowledge-enabled reasoning," in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2406.09187
+arXiv: 2406.09187
+Abstract: [removed]
+
+### X050
+Title/ref: A. Lynch et al., "Agentic Misalignment: How LLMs could be insider threats," arXiv:2510.05179, 2025.
+arXiv: 2510.05179
+Abstract: [removed]
+
+### X051
+Title/ref: H. An et al., "IPIGuard: A novel tool dependency graph-based defense against indirect prompt injection in LLM agents," in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2025, pp. 1023-1039, doi: 10.18653/v1/2025.emnlp-main.53.
+arXiv: 2508.15310
+Abstract: [removed]
+
+### X052
+Title/ref: F. Perez and I. Ribeiro, "Ignore previous prompt: Attack techniques for language models," in NeurIPS ML Safety Workshop, 2022. [Online]. Available: https://arxiv.org/abs/2211.09527
+arXiv: 2211.09527
+Abstract: [removed]
+
+### X053
+Title/ref: M. Pourreza and D. Rafiei, "DIN-SQL: Decomposed in-context learning of text-to-SQL with self-correction," in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2304.11015
+arXiv: 2304.11015
+Abstract: [removed]
+
+### X054
+Title/ref: H. Ye et al., "KVCOMM: Online cross-context KV-cache communication for efficient LLM-based multi-agent systems," in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2510.12872
+arXiv: 2510.12872
+Abstract: [removed]
+
+### X055
+Title/ref: L. Yang et al., "Buffer of thoughts: Thought-augmented reasoning with large language models," in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2406.04271
+arXiv: 2406.04271
+Abstract: [removed]
+
+### X056
+Title/ref: Y. Qu et al., "Supply-chain poisoning attacks against LLM coding agent skill ecosystems," arXiv:2604.03081, 2026.
+arXiv: 2604.03081
+Abstract: [removed]
+
+### X057
+Title/ref: Z. Chen, Z. Xiang, C. Xiao, D. Song, and B. Li, "AgentPoison: Red-teaming LLM agents via poisoning memory or knowledge bases," in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2407.12784
+arXiv: 2407.12784
+Abstract: [removed]
+
+### X058
+Title/ref: E. Li, T. Mallick, E. Rose, W. Robertson, A. Oprea, and C. Nita-Rotaru, "ACE: A security architecture for LLM-integrated app systems," in Proc. Network and Distributed System Security Symp. (NDSS), 2026, doi: 10.14722/ndss.2026.230352.
+arXiv: 2504.20984
+Abstract: [removed]
+
+### X059
+Title/ref: P. Chhikara, D. Khant, S. Aryan, T. Singh, and D. Yadav, "Mem0: Building production-ready AI agents with scalable long-term memory," in Proc. European Conf. Artificial Intelligence (ECAI), 2025, pp. 2993-3000.
+arXiv: 2504.19413
+Abstract: [removed]
+
+### X060
+Title/ref: M. Kang, J. Jeong, S. Lee, J. Cho, and S. J. Hwang, "Distilling LLM agent into small models with retrieval and code tools," in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2505.17612
+arXiv: 2505.17612
+Abstract: [removed]
+

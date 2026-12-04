@@ -1,0 +1,29 @@
+key	decision	note
+mao2025agentsafe	INC	defense success rate under adversarial interaction reported (above 80%), security quantified
+srivastava2025memorygraft	INC	attack effectiveness quantified (share of poisoned records retrieved and imitated)
+chen2024internet	INC	method targets interoperability (agent integration protocol), evaluated by integrating heterogeneous third-party agents
+su2026skill	EC5	cost is coded from the abstract, but the evaluation reports retrieval and task accuracy only; no cost, token or latency measurement
+halloran2025mcp	INC	security targeted: exploits (code execution, remote access, credential theft) demonstrated against MCP servers
+rondon2025evaluating	INC	evaluation validity measured: plausibility versus validity of agent patches, contamination-controlled sampling window
+zhou2025guardian	INC	reliability and safety quantified: accuracy under hallucination amplification and error injection
+chezelles2024the	INC	evaluation validity targeted: unified, reproducible benchmarking ecosystem with standardized observation and action spaces
+zhu2025scaling	EC5	compute budget is held fixed and only accuracy is reported; the coded cost property is not measured
+wang2026rethinking	INC	evaluation validity measured: re-examines reported harness-evolution gains against test-time sampling baselines
+yu2025utboost	INC	evaluation validity measured: augmented unit tests expose incorrect patches accepted by SWE-bench
+tur2025safearena	INC	safety measured: harmful-task completion rates of web agents
+zhong2025impossiblebe	INC	evaluation validity measured: rate at which agents exploit test cases instead of solving tasks
+r57	INC	cost quantified: inference compute compared with self-consistency and other strategies
+r78	INC	citation route (at least 500 citations); efficiency (time per query) also reported
+r94	INC	evaluation validity targeted: reproducible environment with durable, programmatic reward signals
+r133	INC	citation route (at least 500 citations); sandboxed execution described
+ridnik2024alphacodium	INC	cost quantified: number of LLM calls compared with AlphaCode (orders of magnitude fewer)
+awsbench	INC	documentation retrieved (repository README and announcement); appraised as released benchmark documentation
+chang2025sagallm	EC5	IC4 audit, precision sample: evaluation is qualitative case studies; no reliability or consistency measure is quantified
+gao2024agentscope	EC5	IC4 audit, precision sample: no evaluation section; fault tolerance is described but not measured
+beurerkellner2025design	EC5	IC4 audit, full reading: design guidance with ten qualitative case studies; no attack success or utility is measured
+doshi2026towards	EC3	IC4 audit, full reading: new-ideas (vision) paper; only a preliminary formal model, no measurement
+liu2026claudecode	EC5	IC4 audit, full reading: design-space analysis of a production system; no production property is measured
+roman2026orchestral	EC5	IC4 audit, full reading: framework description without an evaluation section; reliability and observability are described, not measured
+shi2025retrieval	EC5	IC4 audit, full reading: tool-retrieval benchmark; the matching numbers are corpus statistics, and no production property is measured
+souza2025provagent	EC5	IC4 audit, full reading: provenance capture demonstrated on a use case; nothing is measured
+yang2025agentnet	EC5	IC4 audit, full reading: scalability reported only as accuracy against the number of agents; reliability and privacy are not measured

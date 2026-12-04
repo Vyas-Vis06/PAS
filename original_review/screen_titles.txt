@@ -1,0 +1,721 @@
+S001|2023|453|plan|EmbodiedGPT: Vision-Language Pre-Training via Embodied Chain of Thought
+S002|2023|184|plan|TaskBench: Benchmarking Large Language Models for Task Automation
+S003|2024|387|gove,plan,prod,tool|Personal LLM Agents: Insights and Survey about the Capability, Efficiency and Security
+S004|2024|123|plan|WorldCoder, a Model-Based LLM Agent: Building World Models by Writing Code and Interacting with the Environment
+S005|2023|449|plan|An Embodied Generalist Agent in 3D World
+S006|2024|190|plan|Embodied intelligence in manufacturing: leveraging large language models for autonomous industrial robotics
+S007|2023|297|plan|PromptAgent: Strategic Planning with Language Models Enables Expert-level Prompt Optimization
+S008|2024|148|plan,tool|AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls
+S009|2024|128|gove,plan|GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning
+S010|2023|218|plan|A Language Agent for Autonomous Driving
+S011|2023|528|plan|SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Task Planning
+S012|2023|1433|plan|Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate
+S013|2023|340|plan|Reflexion: an autonomous agent with dynamic memory and self-reflection
+S014|2024|433|orch,plan|AFlow: Automating Agentic Workflow Generation
+S015|2023|198|plan|TPTU: Task Planning and Tool Usage of Large Language Model-based AI Agents
+S016|2023|1192|plan|Reasoning with Language Model is Planning with World Model
+S017|2024|204|orch,plan|Agent S: An Open Agentic Framework that Uses Computers Like a Human
+S018|2024|105|eval,gove,orch,plan|PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety
+S019|2024|177|plan|AutoWebGLM: A Large Language Model-based Web Navigating Agent
+S020|2023|180|plan,prod|Language Models Meet World Models: Embodied Experiences Enhance Language Models
+S021|2023|327|plan|SMART-LLM: Smart Multi-Agent Robot Task Planning using Large Language Models
+S022|2024|134|plan|Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation
+S023|2023|141|plan,tool|ToolChain*: Efficient Action Space Navigation in Large Language Models with A* Search
+S024|2024|531|plan|Understanding the planning of LLM agents: A survey
+S025|2024|156|orch,plan|SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement
+S026|2024|405|plan|Empowering Biomedical Discovery with AI Agents
+S027|2023|255|plan|AdaPlanner: Adaptive Planning from Feedback with Language Models
+S028|2023|131|plan|Large language models for chemistry robotics
+S029|2023|116|orch,plan,prod|Towards autonomous system: flexible modular production system enhanced with large language model agents
+S030|2023|418|plan|A Real-World WebAgent with Planning, Long Context Understanding, and Program Synthesis
+S031|2024|132|eval,plan|SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents
+S032|2024|222|eval,plan|Agent Q: Advanced Reasoning and Learning for Autonomous AI Agents
+S033|2024|527|know,memo,plan|AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases
+S034|2024|186|plan|CRISPR-GPT for agentic automation of gene-editing experiments
+S035|2024|138|gove,plan,prod|GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning
+S036|2024|124|plan|WebPilot: A Versatile and Autonomous Multi-Agent System for Web Task Execution with Strategic Exploration
+S037|2023|285|memo,plan,tool|Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations
+S038|2024|254|plan|Survey on Large Language Model-Enhanced Reinforcement Learning: Concept, Taxonomy, and Methods
+S039|2023|304|eval,plan|RoCo: Dialectic Multi-Robot Collaboration with Large Language Models
+S040|2023|521|plan|Describe, Explain, Plan and Select: Interactive Planning with Large Language Models Enables Open-World Multi-Task Agents
+S041|2023|1778|plan|HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face
+S042|2024|149|plan|Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents
+S043|2023|506|plan|On the Planning Abilities of Large Language Models - A Critical Investigation
+S044|2023|137|plan|Embodied Task Planning with Large Language Models
+S045|2023|2181|plan|WebArena: A Realistic Web Environment for Building Autonomous Agents
+S046|2022|501|plan|PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change
+S047|2023|293|plan|ChatEDA: A Large Language Model Powered Autonomous Agent for EDA
+S048|2024|137|plan,tool|Small LLMs Are Weak Tool Learners: A Multi-LLM Agent
+S049|2025|42|plan,prod|Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents
+S050|2025|44|gove,memo,plan,prod,tool|A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents
+S051|2025|82|orch,plan|SagaLLM: Context Management, Validation, and Transaction Guarantees for Multi-Agent LLM Planning
+S052|2025|269|know,plan|DeepResearcher: Scaling Deep Research via Reinforcement Learning in Real-world Environments
+S053|2025|78|orch,plan,tool|OctoTools: An Agentic Framework with Extensible Tools for Complex Reasoning
+S054|2025|73|eval,plan|Tree Search for LLM Agent Reinforcement Learning
+S055|2025|134|plan|Scaling Long-Horizon LLM Agent via Context-Folding
+S056|2025|212|plan|AIDE: AI-Driven Exploration in the Space of Code
+S057|2025|69|plan|A Survey on (M)LLM-Based GUI Agents
+S058|2025|223|plan|Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks
+S059|2025|41|plan|Safety Aware Task Planning via Large Language Models in Robotics
+S060|2025|81|orch,plan|Internet of Agents: Fundamentals, Applications, and Challenges
+S061|2025|73|orch,plan|SWE-Exp: Experience-Driven Software Issue Resolution
+S062|2025|47|gove,plan|AgentVigil: Generic Black-Box Red-teaming for Indirect Prompt Injection against LLM Agents
+S063|2025|582|know,orch,plan,prod|AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges
+S064|2026|63|plan|Automated Conjecture Resolution with Formal Verification
+S065|2025|50|know,plan,prod|Reasoning Language Models: A Blueprint
+S066|2025|40|eval,plan|Robotouille: An Asynchronous Planning Benchmark for LLM Agents
+S067|2025|73|plan,tool|SE-Agent: Self-Evolution Trajectory Optimization in Multi-Step Reasoning with LLM-Based Agents
+S068|2025|48|eval,gove,plan,tool|MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents
+S069|2025|108|obse,plan|El Agente: An Autonomous Agent for Quantum Chemistry
+S070|2025|158|eval,orch,plan|OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation
+S071|2025|45|know,plan|DeepMMSearch-R1: Empowering Multimodal LLMs in Multimodal Web Search
+S072|2025|165|obse,plan,prod|A Survey on Code Generation with LLM-based Agents
+S073|2026|43|eval,plan,tool|DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints
+S074|2025|68|plan,prod,tool|In-the-Flow Agentic System Optimization for Effective Planning and Tool Use
+S075|2025|64|plan|SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective Agent
+S076|2025|42|plan,prod|ReflAct: World-Grounded Decision Making in LLM Agents via Goal-State Reflection
+S077|2025|129|memo,plan|In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents
+S078|2025|89|plan,prod|Automated Movie Generation via Multi-Agent CoT Planning
+S079|2025|43|eval,plan|MPO: Boosting LLM Agents with Meta Plan Optimization
+S080|2025|52|obse,plan|CODESIM: Multi-Agent Code Generation and Problem Solving through Simulation-Driven Planning and Debugging
+S081|2025|91|plan|Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant
+S082|2025|78|eval,plan|Agent-R: Training Language Model Agents to Reflect via Iterative Self-Training
+S083|2025|44|orch,plan|CodeCoR: An LLM-Based Self-Reflective Multi-Agent Framework for Code Generation
+S084|2025|81|plan|InfiGUIAgent: A Multimodal Generalist GUI Agent with Native Reasoning and Reflection
+S085|2024|102|know,plan,tool|A Review of Prominent Paradigms for LLM-Based Agents: Tool Use, Planning (Including RAG), and Feedback Learning
+S086|2024|107|plan|The Benefits of a Concise Chain of Thought on Problem-Solving in Large Language Models
+S087|2024|132|plan|Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization
+S088|2024|100|know,memo,plan,prod|RAP: Retrieval-Augmented Planning with Contextual Memory for Multimodal LLM Agents
+S089|2024|495|eval,plan,tool|TravelPlanner: A Benchmark for Real-World Planning with Language Agents
+S090|2024|102|plan|AutoAct: Automatic Agent Learning from Scratch for QA via Self-Planning
+S091|2022|800|plan|LLM-Planner: Few-Shot Grounded Planning for Embodied Agents with Large Language Models
+S092|2023|5744|memo|Reflexion: language agents with verbal reinforcement learning
+S093|2024|932|eval,know,memo|Evaluating Very Long-Term Conversational Memory of LLM Agents
+S094|2024|432|eval,gove,memo|Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents
+S095|2024|169|memo|LLM Multi-Agent Systems: Challenges and Open Problems
+S096|2024|292|memo,tool|VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding
+S097|2024|395|memo|OpenEQA: Embodied Question Answering in the Era of Foundation Models
+S098|2024|122|memo|Memory Matters: The Need to Improve Long-Term Memory in LLM-Agents
+S099|2024|124|eval,memo|HiAgent: Hierarchical Working Memory Management for Solving Long-Horizon Agent Tasks with Large Language Model
+S100|2024|831|memo|A Survey on the Memory Mechanism of Large Language Model-based Agents
+S101|2024|174|memo|A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts
+S102|2024|119|know,memo|AriGraph: Learning Knowledge Graph World Models with Episodic Memory for LLM Agents
+S103|2023|100|memo|SCM: Enhancing Large Language Model with Self-Controlled Memory Framework
+S104|2024|127|memo,prod|AIOS: LLM Agent Operating System
+S105|2025|393|know,memo,prod|Zep: A Temporal Knowledge Graph Architecture for Agent Memory
+S106|2026|66|gove,memo|Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers
+S107|2025|727|know,memo,prod|Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory
+S108|2025|1122|memo|A-MEM: Agentic Memory for LLM Agents
+S109|2025|53|memo|WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
+S110|2025|134|memo,prod|Unveiling Privacy Risks in LLM Agent Memory
+S111|2025|59|memo,prod|ML-Master: Towards AI-for-AI via Integration of Exploration and Reasoning
+S112|2025|109|memo|Memento: Fine-tuning LLM Agents without Fine-tuning LLMs
+S113|2026|132|memo|MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+S114|2025|65|memo,prod|Hierarchical Memory for High-Efficiency Long-Term Reasoning in LLM Agents
+S115|2026|54|memo|MAGMA: A Multi-Graph based Agentic Memory Architecture for AI Agents
+S116|2025|85|memo,orch|A Survey on LLM-powered Agents for Recommender Systems
+S117|2025|102|memo|MemGen: Weaving Generative Latent Memory for Self-Evolving Agents
+S118|2025|141|gove,memo|Memory Injection Attacks on LLM Agents via Query-Only Interaction
+S119|2026|40|gove,memo,prod|Memory Poisoning Attack and Defense on Memory Based LLM-Agents
+S120|2026|44|memo|Zombie Agents: Persistent Control of Self-Evolving LLM Agents via Self-Reinforcing Injections
+S121|2025|84|memo|PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory
+S122|2025|56|eval,memo|Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks
+S123|2025|145|memo|Memory OS of AI Agent
+S124|2026|43|memo|A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents
+S125|2025|108|memo|How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Following Behavior
+S126|2025|378|memo,prod|Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models
+S127|2025|246|memo|ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory
+S128|2025|219|memo|Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning
+S129|2026|50|eval,memo|AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications
+S130|2025|164|memo,orch|MIRIX: Multi-Agent Memory System for LLM-Based Agents
+S131|2025|48|memo|AgentSafe: Safeguarding Large Language Model-based Multi-agent Systems via Hierarchical Data Management
+S132|2025|52|eval,memo|AppAgentX: Evolving GUI Agents as Proficient Smartphone Users
+S133|2025|71|gove,know,memo|MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval
+S134|2025|435|gove,know,memo,orch,tool|Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG
+S135|2025|44|memo|General Agentic Memory Via Deep Research
+S136|2025|91|memo|MemInsight: Autonomous Memory Augmentation for LLM Agents
+S137|2026|45|eval,memo|Mem-Gallery: Benchmarking Multimodal Long-Term Conversational Memory for MLLM Agents
+S138|2025|91|eval,memo|MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
+S139|2025|52|know,memo,orch,prod|Intent-Driven Network Management with Multi-Agent LLMs: The Confucius Framework
+S140|2025|284|know,memo|Memory in the Age of AI Agents
+S141|2025|63|memo,orch|Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution
+S142|2025|106|memo,obse|G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems
+S143|2025|67|memo,orch|A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory
+S144|2025|246|eval,know,memo|Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
+S145|2025|55|eval,memo,tool|Magentic-UI: Towards Human-in-the-loop Agentic Systems
+S146|2025|86|memo|RepoAudit: An Autonomous LLM-Agent for Repository-Level Code Auditing
+S147|2025|42|memo,prod|The OpenHands Software Agent SDK: A Composable and Extensible Foundation for Production Agents
+S148|2025|59|memo|Supporting Our AI Overlords: Redesigning Data Systems to be Agent-First
+S149|2025|44|memo|Position: Episodic Memory is the Missing Piece for Long-Term LLM Agents
+S150|2025|84|eval,memo|MemEvolve: Meta-Evolution of Agent Memory Systems
+S151|2026|72|memo|Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents
+S152|2026|44|memo,prod|Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents
+S153|2026|69|gove,memo|Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering
+S154|2026|138|memo,prod|SimpleMem: Efficient Lifelong Memory for LLM Agents
+S155|2025|137|eval,memo,prod|Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory
+S156|2025|51|eval,memo,prod|HaluMem: Evaluating Hallucinations in Memory Systems of Agents
+S157|2025|79|memo|Memp: Exploring Agent Procedural Memory
+S158|2025|223|memo,prod|MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents
+S159|2025|62|memo,orch|Collaborative Memory: Multi-User Memory Sharing in LLM Agents with Dynamic Access Control
+S160|2024|103|know,memo|Optimus-1: Hybrid Multimodal Memory Empowered Agents Excel in Long-Horizon Tasks
+S161|2023|261|memo|FinMem: A Performance-Enhanced LLM Trading Agent With Layered Memory and Character Design
+S162|2023|364|memo|Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory
+S163|2024|102|know|SciAgents: Automating scientific discovery through multi-agent intelligent graph reasoning
+S164|2024|297|know,orch|Chain of Agents: Large Language Models Collaborating on Long-Context Tasks
+S165|2023|193|know,obse|RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models
+S166|2024|109|know|KG-RAG: Bridging the Gap Between Knowledge and Creativity
+S167|2023|326|know|LLMs for knowledge graph construction and reasoning: recent capabilities and future opportunities
+S168|2023|137|know|MechGPT, a language-based strategy for mechanics and materials modeling that connects knowledge across scales, disciplines and modalities
+S169|2024|116|know,orch|Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence
+S170|2023|139|know,prod,tool|An Automated Survey of Generative Artificial Intelligence: Large Language Models, Architectures, Protocols, and Applications
+S171|2023|363|know|Knowledge Graph Prompting for Multi-Document Question Answering
+S172|2024|112|know|Generate-on-Graph: Treat LLM as both Agent and KG for Incomplete Knowledge Graph Question Answering
+S173|2024|286|know|Generative AI Agents With Large Language Model for Satellite Networks via a Mixture of Experts Transmission
+S174|2023|222|know|PaperQA: Retrieval-Augmented Generative Agent for Scientific Research
+S175|2024|216|know|FinBen: A Holistic Financial Benchmark for Large Language Models
+S176|2023|342|know,prod|Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph
+S177|2024|279|know,prod|SciAgents: Automating Scientific Discovery Through Bioinspired Multi‐Agent Intelligent Graph Reasoning
+S178|2023|1564|know|SGLang: Efficient Execution of Structured Language Model Programs
+S179|2024|108|know,orch|PentestAgent: Incorporating LLM Agents to Automated Penetration Testing
+S180|2024|146|know,orch,prod|KG-Agent: An Efficient Autonomous Agent Framework for Complex Reasoning over Knowledge Graph
+S181|2025|94|eval,gove,know|AgentAuditor: Human-Level Safety and Security Evaluation for LLM Agents
+S182|2025|45|know|A Survey of Personalization: From RAG to Agent
+S183|2025|47|know|ChatExosome: An Artificial Intelligence (AI) Agent Based on Deep Learning of Exosomes Spectroscopy for Hepatocellular Carcinoma (HCC) Diagnosis.
+S184|2025|76|know,obse,prod|A Systematic Review of Key Retrieval-Augmented Generation (RAG) Systems: Progress, Gaps, and Future Directions
+S185|2025|52|know|DeepDive: Advancing Deep Search Agents with Knowledge Graphs and Multi-Turn RL
+S186|2025|99|eval,know,orch,prod|Learn-by-interact: A Data-Centric Framework for Self-Adaptive Agents in Realistic Environments
+S187|2025|81|know|Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation
+S188|2025|85|know|OpenFOAMGPT: A retrieval-augmented large language model (LLM) agent for OpenFOAM-based computational fluid dynamics
+S189|2025|41|know,prod|KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems
+S190|2025|63|gove,know|HM-RAG: Hierarchical Multi-Agent Multimodal Retrieval Augmented Generation
+S191|2025|54|know,orch|AI Hiring with LLMs: A Context-Aware and Explainable Multi-Agent Framework for Resume Screening
+S192|2025|47|know|Improving Retrieval-Augmented Generation through Multi-Agent Reinforcement Learning
+S193|2025|44|know,orch,tool|Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges
+S194|2025|85|know|Process vs. Outcome Reward: Which is Better for Agentic RAG Reinforcement Learning
+S195|2025|41|know|KARMA: Leveraging Multi-Agent LLMs for Automated Knowledge Graph Enrichment
+S196|2025|59|know|Towards Agentic RAG with Deep Reasoning: A Survey of RAG-Reasoning Systems in LLMs
+S197|2025|58|know,orch|Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning
+S198|2025|87|know,orch,tool|SciToolAgent: a knowledge-graph-driven scientific agent for multitool integration
+S199|2025|204|know|Improving large language model applications in biomedicine with retrieval-augmented generation: a systematic review, meta-analysis, and clinical development guidelines
+S200|2025|41|know|LLM-empowered knowledge graph construction: A survey
+S201|2025|55|know|s3: You Don't Need That Much Data to Train a Search Agent via RL
+S202|2025|103|know,orch|AgentNet: Decentralized Evolutionary Coordination for LLM-based Multi-Agent Systems
+S203|2025|163|know|Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs
+S204|2025|60|eval,know,orch,prod|AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents
+S205|2025|58|eval,know|LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners
+S206|2025|138|know,orch,prod,tool|Agentic Reasoning: A Streamlined Framework for Enhancing LLM Reasoning with Agentic Tools
+S207|2025|93|know,obse,prod,tool|Agent Lightning: Train ANY AI Agents with Reinforcement Learning
+S208|2025|59|know,prod|A Comprehensive Survey of Large AI Models for Future Communications: Foundations, Applications, and Challenges
+S209|2025|89|know|Retrieval-Augmented Generation with Conflicting Evidence
+S210|2025|81|know,orch|MDocAgent: A Multi-Modal Multi-Agent Framework for Document Understanding
+S211|2025|60|know|Large language model agents can use tools to perform clinical calculations
+S212|2025|45|know,orch|MA-RAG: Multi-Agent Retrieval-Augmented Generation via Collaborative Chain-of-Thought Reasoning
+S213|2025|160|know|A Survey of Context Engineering for Large Language Models
+S214|2025|58|know|Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems
+S215|2025|190|know,orch|WebWalker: Benchmarking LLMs in Web Traversal
+S216|2026|62|gove,know,prod,tool|Prompt Injection Attacks in Large Language Models and AI Agent Systems: A Comprehensive Review of Vulnerabilities, Attack Vectors, and Defense Mechanisms
+S217|2025|65|know,tool|Command A: An Enterprise-Ready Large Language Model
+S218|2025|50|know,prod|Hallucination to truth: a review of fact-checking and factuality evaluation in large language models
+S219|2025|78|know|LLM Agents for Smart City Management: Enhancing Decision Support Through Multi-Agent AI Systems
+S220|2025|87|gove,know|Beyond Single-Turn: A Survey on Multi-Turn Interactions with Large Language Models
+S221|2026|42|eval,know,prod|SkillRet: A Large-Scale Benchmark for Skill Retrieval in LLM Agents
+S222|2026|47|know|Skill Retrieval Augmentation for Agentic AI
+S223|2026|56|know|Graph of Skills: Dependency-Aware Structural Retrieval for Massive Agent Skills
+S224|2025|51|know,prod,tool|Distilling LLM Agent into Small Models with Retrieval and Code Tools
+S225|2025|43|know|A Survey of Large Language Model Empowered Agents for Recommendation and Search: Towards Next-Generation Information Retrieval
+S226|2024|241|tool|ToolACE: Winning the Points of LLM Function Calling
+S227|2024|227|tool|Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects
+S228|2024|391|eval,tool|AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents
+S229|2024|124|tool|EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records
+S230|2023|433|tool|ToolAlpaca: Generalized Tool Learning for Language Models with 3000 Simulated Cases
+S231|2024|103|eval,prod,tool|GTA: A Benchmark for General Tool Agents
+S232|2023|1045|tool|ExpeL: LLM Agents Are Experiential Learners
+S233|2023|4386|tool|Qwen Technical Report
+S234|2024|302|eval,gove,prod,tool|Agent-SafetyBench: Evaluating the Safety of LLM Agents
+S235|2023|2804|tool|AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
+S236|2024|121|eval,tool|xLAM: A Family of Large Action Models to Empower AI Agent Systems
+S237|2023|328|tool|ToRA: A Tool-Integrated Reasoning Agent for Mathematical Problem Solving
+S238|2023|168|tool|Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia
+S239|2023|112|eval,prod,tool|AgentSims: An Open-Source Sandbox for Large Language Model Evaluation
+S240|2024|170|prod,tool|LLM Agents can Autonomously Hack Websites
+S241|2024|161|tool|AgentSquare: Automatic LLM Agent Search in Modular Design Space
+S242|2025|60|tool|TOUCAN: Synthesizing 1.5M Tool-Agentic Data from Real-World MCP Environments
+S243|2025|53|orch,tool|MCP-RADAR: A Multi-Dimensional Benchmark for Evaluating Tool Use Capabilities in Large Language Models
+S244|2026|51|tool|Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning
+S245|2025|69|obse,tool|LLM Agents Making Agent Tools
+S246|2025|45|orch,tool|AutoHMA-LLM: Efficient Task Coordination and Execution in Heterogeneous Multi-Agent Systems Using Hybrid Large Language Models
+S247|2025|43|eval,tool|MCPToolBench++: A Large Scale AI Agent Model Context Protocol MCP Tool Use Benchmark
+S248|2025|112|tool|LLM-Based Agents for Tool Learning: A Survey
+S249|2025|165|orch,prod,tool|A survey of agent interoperability protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP)
+S250|2025|236|eval,orch,tool|Survey on Evaluation of LLM-based Agents
+S251|2025|121|gove,orch,tool|From Prompt Injections to Protocol Exploits: Threats in LLM-Powered AI Agents Workflows
+S252|2025|786|eval,tool|DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models
+S253|2025|42|eval,orch,tool|ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration
+S254|2025|57|prod,tool|LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?
+S255|2025|125|tool|EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle
+S256|2026|71|tool|Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation
+S257|2026|41|gove,orch,prod,tool|Towards Verifiably Safe Tool Use for LLM Agents
+S258|2025|43|eval,tool|StockBench: Can LLM Agents Trade Stocks Profitably In Real-world Markets?
+S259|2025|218|obse,tool|The Landscape of Agentic Reinforcement Learning for LLMs: A Survey
+S260|2025|134|eval,tool|BrowseComp-ZH: Benchmarking Web Browsing Ability of Large Language Models in Chinese
+S261|2025|85|tool|MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers
+S262|2026|41|tool|Code as Agent Harness
+S263|2025|75|prod,tool|AI Agents: Evolution, Architecture, and Real-World Applications
+S264|2025|46|obse,prod,tool|The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management
+S265|2025|147|tool|Agentic Reinforced Policy Optimization
+S266|2025|45|eval,tool|Synthetic Data Generation & Multi-Step RL for Reasoning & Tool Use
+S267|2025|115|orch,prod,tool|MCP safety audit: LLMs with the model context protocol allow major security exploits
+S268|2025|42|tool|JarvisArt: Liberating Human Artistic Creativity via an Intelligent Photo Retouching Agent
+S269|2025|44|tool|Magnet: Multi-turn Tool-use Data Synthesis and Distillation via Graph Translation
+S270|2025|113|eval,orch,tool|MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers
+S271|2025|77|tool|Acting Less is Reasoning More! Teaching Model to Act Efficiently
+S272|2025|236|orch,tool|From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review
+S273|2025|106|tool|MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers
+S274|2025|118|gove,orch,prod,tool|TRiSM for Agentic AI: A Review of Trust, Risk, and Security Management in LLM-based Agentic Multi-Agent Systems
+S275|2025|61|eval,tool|Evaluating Agent-Based Program Repair at Google
+S276|2025|111|obse,tool|Reinforcement Learning for Long-Horizon Interactive LLM Agents
+S277|2025|48|tool|AI Agents in Clinical Medicine: A Systematic Review
+S278|2025|121|tool|Alita: Generalist Agent Enabling Scalable Agentic Reasoning with Minimal Predefinition and Maximal Self-Evolution
+S279|2025|53|tool|Training-Free Group Relative Policy Optimization
+S280|2025|51|obse,orch,prod,tool|PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows
+S281|2026|44|gove,tool|Prompt Injection Attacks on Agentic Coding Assistants: A Systematic Analysis of Vulnerabilities in Skills, Tools, and Protocol Ecosystems
+S282|2026|41|orch,prod,tool|REDSearcher: A Scalable and Cost-Efficient Framework for Long-Horizon Search Agents
+S283|2025|46|eval,tool|ThinkGeo: Evaluating Tool-Augmented Agents for Remote Sensing Tasks
+S284|2025|51|eval,gove,tool|Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges
+S285|2025|65|tool|SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution
+S286|2025|129|obse,tool|Where LLM Agents Fail and How They can Learn From Failures
+S287|2025|40|eval,tool|MCPWorld: A Unified Benchmarking Testbed for API, GUI, and Hybrid Computer Use Agents
+S288|2025|72|tool|Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning
+S289|2026|46|tool|Zooming without Zooming: Region-to-Image Distillation for Fine-Grained Multimodal Perception
+S290|2026|127|gove,tool|SoK: Agentic Skills - Beyond Tool Use in LLM Agents
+S291|2025|199|orch,tool|Agentic Large Language Models, a survey
+S292|2025|43|tool|MCP-Zero: Active Tool Discovery for Autonomous LLM Agents
+S293|2025|54|prod,tool|MPMA: Preference Manipulation Attack Against Model Context Protocol
+S294|2025|46|tool|ScaleMCP: Dynamic and Auto-Synchronizing Model Context Protocol Tools for LLM Agents
+S295|2025|71|eval,tool|UserBench: An Interactive Gym Environment for User-Centric Agents
+S296|2026|106|gove,prod,tool|Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward
+S297|2025|85|tool|TxAgent: An AI Agent for Therapeutic Reasoning Across a Universe of Tools
+S298|2025|55|eval,prod,tool|Towards General Agentic Intelligence via Environment Scaling
+S299|2026|48|orch,prod,tool|MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers
+S300|2025|95|tool|VerlTool: Towards Holistic Agentic Reinforcement Learning with Tool Use
+S301|2025|66|tool|MCPSecBench: A Systematic Security Benchmark and Playground for Testing Model Context Protocols
+S302|2025|57|tool|Retrieval Models Aren't Tool-Savvy: Benchmarking Tool Retrieval for Large Language Models
+S303|2025|582|tool|The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models
+S304|2025|100|tool|Agentic Reasoning and Tool Integration for LLMs via Reinforcement Learning
+S305|2025|41|eval,tool|MCPEval: Automatic MCP-based Deep Evaluation for AI Agent Models
+S306|2025|141|tool|Deep Research Agents: A Systematic Examination And Roadmap
+S307|2025|70|tool|SMART: Self-Aware Agent for Tool Overuse Mitigation
+S308|2025|41|eval,prod,tool|Privacy in Action: Towards Realistic Privacy Mitigation and Evaluation for LLM-Powered Agents
+S309|2025|74|tool|ARPO:End-to-End Policy Optimization for GUI Agents with Experience Replay
+S310|2025|46|eval,tool|Scaling Agents via Continual Pre-training
+S311|2025|52|eval,tool|Self-Challenging Language Model Agents
+S312|2025|60|tool|Agent RL Scaling Law: Agent RL with Spontaneous Code Execution for Mathematical Problem Solving
+S313|2026|63|prod,tool|Seed1.8 Model Card: Towards Generalized Real-World Agency
+S314|2025|86|tool|DeepAgent: A General Reasoning Agent with Scalable Toolsets
+S315|2025|92|orch,tool|Deep Video Discovery: Agentic Search with Tool Use for Long-form Video Understanding
+S316|2026|60|orch,prod,tool|Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework
+S317|2025|47|eval,prod,tool|TRAJECT-Bench:A Trajectory-Aware Benchmark for Evaluating Agentic Tool Use
+S318|2025|48|tool|Scaling LLM Multi-turn RL with End-to-end Summarization-based Context Management
+S319|2026|45|eval,gove,tool|AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations
+S320|2026|70|gove,prod,tool|ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback
+S321|2026|42|eval,tool|EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis
+S322|2025|76|tool|From language to action: a review of large language models as autonomous agents and tool users
+S323|2025|64|gove,prod,tool|IPIGuard: A Novel Tool Dependency Graph-Based Defense Against Indirect Prompt Injection in LLM Agents
+S324|2025|65|prod,tool|PyVision: Agentic Vision with Dynamic Tooling
+S325|2025|182|gove,tool|Prompt Injection Attack to Tool Selection in LLM Agents
+S326|2024|164|tool|MMedAgent: Learning to Use Medical Tools with Multi-modal Agent
+S327|2024|676|eval,gove,prod,tool|InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents
+S328|2024|397|tool|CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges
+S329|2024|201|tool|EASYTOOL: Enhancing LLM-based Agents with Concise Tool Instruction
+S330|2023|161|prod,tool|RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Large Language Models
+S331|2024|208|orch|MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution
+S332|2024|245|orch|Mobile-Agent-v2: Mobile Device Operation Assistant with Effective Navigation via Multi-Agent Collaboration
+S333|2024|197|orch|FinCon: A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement for Enhanced Financial Decision Making
+S334|2023|460|orch|AgentCoder: Multi-Agent-based Code Generation with Iterative Testing and Optimisation
+S335|2024|282|orch|Scaling Large-Language-Model-based Multi-Agent Collaboration
+S336|2024|104|orch,prod|MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding
+S337|2024|258|orch,prod|CHESS: Contextual Harnessing for Efficient SQL Synthesis
+S338|2023|407|orch|ReConcile: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs
+S339|2023|293|orch|AutoAgents: A Framework for Automatic Agent Generation
+S340|2023|107|orch|LLMind: Orchestrating AI and IoT with LLM for Complex Task Execution
+S341|2023|123|orch|Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents
+S342|2023|2559|orch|MetaGPT: Meta Programming for Multi-Agent Collaborative Framework
+S343|2024|158|orch,prod|The Ultimate Guide to Fine-Tuning LLMs from Basics to Breakthroughs: An Exhaustive Review of Technologies, Research, Best Practices, Applied Research Challenges and Opportunities
+S344|2024|290|orch|MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making
+S345|2024|118|orch|ProtAgents: protein discovery via large language model multi-agent collaborations combining physics and machine learning
+S346|2023|105|orch|WhiteFox: White-Box Compiler Fuzzing Empowered by Large Language Models
+S347|2023|1264|obse,orch|ChatDev: Communicative Agents for Software Development
+S348|2024|141|orch,prod|AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents
+S349|2023|117|orch|TradingGPT: Multi-Agent System with Layered Memory and Distinct Characters for Enhanced Financial Trading Performance
+S350|2023|149|orch|Conversational Health Agents: A Personalized LLM-Powered Agent Framework
+S351|2024|123|orch,prod|MACRec: A Multi-Agent Collaboration Framework for Recommendation
+S352|2023|804|orch,prod|AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors in Agents
+S353|2024|155|orch,prod|Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems
+S354|2024|122|orch|On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents
+S355|2024|111|orch|Self-Organized Agents: A LLM Multi-Agent Framework toward Ultra Large-Scale Code Generation and Optimization
+S356|2023|114|eval,orch|BOLAA: Benchmarking and Orchestrating LLM-augmented Autonomous Agents
+S357|2023|105|orch|OceanGPT: A Large Language Model for Ocean Science Tasks
+S358|2023|113|orch,prod|MindAgent: Emergent Gaming Interaction
+S359|2023|154|orch,prod|MechAgents: Large language model multi-agent collaborations can solve mechanics problems, generate new data, and integrate knowledge
+S360|2024|308|orch|Large Language Models for Cyber Security: A Systematic Literature Review
+S361|2024|151|eval,orch|AI Hospital: Benchmarking Large Language Models in a Multi-agent Medical Interaction Simulator
+S362|2023|190|orch|Theory of Mind for Multi-Agent Collaboration via Large Language Models
+S363|2024|227|orch|TradingAgents: Multi-Agents LLM Financial Trading Framework
+S364|2023|496|orch|Multi-Agent Collaboration: Harnessing the Power of Intelligent LLM Agents
+S365|2024|122|orch,prod|AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML
+S366|2025|184|orch|Multi-agent Architecture Search via Agentic Supernet
+S367|2025|106|orch|PlanGenLLMs: A Modern Survey of LLM Planning Capabilities
+S368|2025|132|gove,orch,prod|LlamaFirewall: An open source guardrail system for building secure AI agents
+S369|2025|67|orch,prod|Continuum: Efficient and Robust Multi-Turn LLM Agent Scheduling with KV Cache Time-to-Live
+S370|2026|63|eval,orch|Organizing, Orchestrating, and Benchmarking Agent Skills at Ecosystem Scale
+S371|2025|603|orch|Multi-Agent Collaboration Mechanisms: A Survey of LLMs
+S372|2025|41|orch,prod|Automating Evaluation of AI Text Generation in Healthcare with a Large Language Model (LLM)-as-a-Judge
+S373|2025|44|orch,prod|Fine-tuning a Large Language Model for Automating Computational Fluid Dynamics Simulations
+S374|2025|53|orch|EvoFlow: Evolving Diverse Agentic Workflows On The Fly
+S375|2025|46|orch|Advanced Smart Contract Vulnerability Detection via LLM-Powered Multi-Agent Systems
+S376|2025|42|orch,prod|A Comprehensive Survey on the Trustworthiness of Large Language Models in Healthcare
+S377|2026|52|eval,orch,prod|Claw-Eval: Towards Trustworthy Evaluation of Autonomous Agents
+S378|2025|55|eval,orch,prod|OdysseyBench: Evaluating LLM Agents on Long-Horizon Complex Office Application Workflows
+S379|2025|73|eval,orch|Chain-of-Agents: End-to-End Agent Foundation Models via Multi-Agent Distillation and Agentic RL
+S380|2025|42|orch|Spec2RTL-Agent: Automated Hardware Code Generation from Complex Specifications Using LLM Agent Systems
+S381|2025|64|orch|Hilbert: Recursively Building Formal Proofs with Informal Reasoning
+S382|2026|43|obse,orch,prod|Harness-Bench: Measuring Harness Effects across Models in Realistic Agent Workflows
+S383|2025|40|obse,orch|DREAMS: Density Functional Theory Based Research Engine for Agentic Materials Simulation
+S384|2025|44|eval,orch|Collab-Overcooked: Benchmarking and Evaluating Large Language Models as Collaborative Agents
+S385|2025|336|orch|Optimizing generative AI by backpropagating language model feedback
+S386|2025|47|orch|A Survey of Data Agents: Emerging Paradigm or Overstated Hype?
+S387|2025|71|orch|AgentRxiv: Towards Collaborative Autonomous Research
+S388|2025|41|gove,orch|AI, agentic models and lab automation for scientific discovery — the beginning of scAInce
+S389|2026|49|orch|Autonomous biomedical research with an artificial intelligence agent.
+S390|2025|129|orch|A Survey of Frontiers in LLM Reasoning: Inference Scaling, Learning to Reason, and Agentic Systems
+S391|2025|53|orch|CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization
+S392|2025|66|eval,orch,prod|WideSearch: Benchmarking Agentic Broad Info-Seeking
+S393|2025|58|gove,orch,prod|Multi-Agent Systems Execute Arbitrary Malicious Code
+S394|2025|69|gove,orch|Agentic Web: Weaving the Next Web with AI Agents
+S395|2025|80|orch|AgentOrchestra: A Hierarchical Multi-Agent Framework for General-Purpose Task Solving
+S396|2025|82|orch|VideoMind: A Chain-of-LoRA Agent for Long Video Reasoning
+S397|2025|45|orch|nvAgent: Automated Data Visualization from Natural Language via Collaborative Agent Workflow
+S398|2025|109|obse,orch|AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?
+S399|2025|232|orch|MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent
+S400|2025|99|orch|AI-Researcher: Autonomous Scientific Innovation
+S401|2025|69|obse,orch|Automatic building energy model development and debugging using large language models agentic workflow
+S402|2025|47|orch|R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization
+S403|2025|41|orch|AI Agents in Engineering Design: A Multi-Agent Framework for Aesthetic and Aerodynamic Car Design
+S404|2025|50|orch|Toward Robust Security Orchestration and Automated Response in Security Operations Centers with a Hyper-Automation Approach Using Agentic Artificial Intelligence
+S405|2025|67|orch,prod|Evaluating large language model agents for automation of atomic force microscopy
+S406|2025|41|eval,orch|MedAgentBoard: Benchmarking Multi-Agent Collaboration with Conventional Methods for Diverse Medical Tasks
+S407|2025|87|eval,orch|Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation
+S408|2025|47|orch|EnvBench: A Benchmark for Automated Environment Setup
+S409|2025|66|orch|MAM: Modular Multi-Agent Framework for Multi-Modal Medical Diagnosis via Role-Specialized Collaboration
+S410|2025|98|eval,obse,orch|TRAIL: Trace Reasoning and Agentic Issue Localization
+S411|2025|128|orch|Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies
+S412|2025|45|orch|EvoAgentX: An Automated Framework for Evolving Agentic Workflows
+S413|2025|106|obse,orch|Interactive Debugging and Steering of Multi-Agent AI Systems
+S414|2025|102|orch|MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning
+S415|2025|40|orch|Solving Formal Math Problems by Decomposition and Iterative Reflection
+S416|2025|52|orch,prod|The Cost of Dynamic Reasoning: Demystifying AI Agents and Test-Time Scaling from an AI Infrastructure Perspective
+S417|2025|40|orch|GUARDIAN: Safeguarding LLM Multi-Agent Collaborations with Temporal Graph Modeling
+S418|2025|83|eval,obse,orch,prod|AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds
+S419|2025|57|eval,orch,prod|A Self-Improving Coding Agent
+S420|2025|251|eval,orch|DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents
+S421|2025|77|orch,prod|LLM-powered Multi-agent Framework for Goal-oriented Learning in Intelligent Tutoring System
+S422|2025|76|orch,prod|KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows
+S423|2025|117|orch|Multi-Agent Collaboration via Evolving Orchestration
+S424|2025|64|orch|TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets
+S425|2025|52|orch|Open Deep Search: Democratizing Search with Open-source Reasoning Agents
+S426|2025|42|orch|Flow: Modularized Agentic Workflow Automation
+S427|2025|44|orch|ScoreFlow: Mastering LLM Agent Workflows via Score-based Preference Optimization
+S428|2025|48|orch|Table-Critic: A Multi-Agent Framework for Collaborative Criticism and Refinement in Table Reasoning
+S429|2025|42|orch,prod|Intent-Based Infrastructure and Service Orchestration Using Agentic-AI
+S430|2025|959|orch|AlphaEvolve: A coding agent for scientific and algorithmic discovery
+S431|2025|58|orch,prod|AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration
+S432|2025|62|orch|Latent Collaboration in Multi-Agent Systems
+S433|2025|59|eval,orch|AgentRL: Scaling Agentic Reinforcement Learning with a Multi-Turn, Multi-Task Framework
+S434|2025|48|orch|LLM Collaboration With Multi-Agent Reinforcement Learning
+S435|2025|77|eval,gove,orch,prod|OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety
+S436|2025|45|eval,orch|ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows
+S437|2025|40|eval,orch|CartoAgent: a multimodal large language model-powered multi-agent cartographic framework for map style transfer and evaluation
+S438|2025|74|orch|Scenethesis: A Language and Vision Agentic Framework for 3D Scene Generation
+S439|2025|59|gove,orch|Securing Agentic AI: A Comprehensive Threat Model and Mitigation Framework for Generative AI Agents
+S440|2025|40|eval,orch|EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework
+S441|2025|166|orch,prod|Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems
+S442|2025|41|orch,prod|MathAgent: Leveraging a Mixture-of-Math-Agent Framework for Real-World Multimodal Mathematical Error Detection
+S443|2025|103|orch|SWEET-RL: Training Multi-Turn LLM Agents on Collaborative Reasoning Tasks
+S444|2025|43|orch|MedicalAgentsBench for complex medical reasoning: Comparing internalized reasoning models versus externalized agent-based frameworks
+S445|2025|41|orch|PersonaX: A Recommendation Agent Oriented User Modeling Framework for Long Behavior Sequence
+S446|2025|216|eval,orch|MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents
+S447|2025|112|eval,orch|MLGym: A New Framework and Benchmark for Advancing AI Research Agents
+S448|2025|70|orch|UXAgent: An LLM Agent-Based Usability Testing Framework for Web Design
+S449|2025|92|orch|Process Reward Models for LLM Agents: Practical Framework and Directions
+S450|2025|62|orch|OrcaLoca: An LLM Agent Framework for Software Issue Localization
+S451|2025|60|orch|VulnBot: Autonomous Penetration Testing for A Multi-Agent Collaborative Framework
+S452|2024|181|eval,orch|Large Language Models as Urban Residents: An LLM Agent Framework for Personal Mobility Generation
+S453|2024|153|orch|Editable Scene Simulation for Autonomous Driving via Collaborative LLM-Agents
+S454|2023|312|eval,orch|MAC-SQL: A Multi-Agent Collaborative Framework for Text-to-SQL
+S455|2023|105|orch|TaskWeaver: A Code-First Agent Framework
+S456|2023|133|orch|Stance Detection with Collaborative Role-Infused LLM-Based Agents
+S457|2023|230|orch|AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems
+S458|2023|348|orch|A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration
+S459|2023|289|orch|Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View
+S460|2023|151|orch,prod|Agents: An Open-source Framework for Autonomous Language Agents
+S461|2023|326|orch|Unleashing the Emergent Cognitive Synergy in Large Language Models: A Task-Solving Agent through Multi-Persona Self-Collaboration
+S462|2024|194|eval,prod|Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
+S463|2023|293|eval|Grounding Large Language Models in Interactive Environments with Online Reinforcement Learning
+S464|2024|336|eval,gove|R-Judge: Benchmarking Safety Risk Awareness for LLM Agents
+S465|2024|268|eval|AgentClinic: a multimodal agent benchmark to evaluate AI in simulated clinical environments
+S466|2024|110|eval|Watch Every Step! LLM Agent Learning via Iterative Step-level Process Refinement
+S467|2023|295|eval,prod|DiLu: A Knowledge-Driven Approach to Autonomous Driving with Large Language Models
+S468|2023|388|eval|AgentTuning: Enabling Generalized Agent Abilities for LLMs
+S469|2023|1422|eval|AgentBench: Evaluating LLMs as Agents
+S470|2024|236|eval|ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL
+S471|2024|466|eval,gove|AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents
+S472|2024|108|eval|VisualWebBench: How Far Have Multimodal LLMs Evolved in Web Page Understanding and Grounding?
+S473|2024|102|eval|Agent-FLAN: Designing Data and Methods of Effective Agent Tuning for Large Language Models
+S474|2022|1741|eval|Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents
+S475|2024|171|eval|The BrowserGym Ecosystem for Web Agent Research
+S476|2024|363|eval,obse|AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents
+S477|2024|150|eval,gove|AgentDojo: A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents
+S478|2024|159|eval,gove,prod|BadAgent: Inserting and Activating Backdoor Attacks in LLM Agents
+S479|2024|102|eval|Aligning LLM Agents by Learning Latent Preference from User Edits
+S480|2024|1276|eval|OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments
+S481|2025|413|eval|Kimi K2: Open Agentic Intelligence
+S482|2025|60|eval|Scaling Test-time Compute for LLM Agents
+S483|2025|44|eval|Training Proactive and Personalized LLM Agents
+S484|2025|353|eval|RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning
+S485|2026|45|eval,prod|SkillOS: Learning Skill Curation for Self-Evolving Agents
+S486|2025|47|eval|Agentic Reinforcement Learning with Implicit Step Rewards
+S487|2025|77|eval|A Survey on the Optimization of Large Language Model-based Agents
+S488|2025|85|eval,gove,prod|SEC-bench: Automated Benchmarking of LLM Agents on Real-World Software Security Tasks
+S489|2025|50|eval|SkyRL-Agent: Efficient RL Training for Multi-turn LLM Agent
+S490|2025|52|eval|FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction
+S491|2025|163|eval,prod|UI-R1: Enhancing Efficient Action Prediction of GUI Agents by Reinforcement Learning
+S492|2025|141|eval|Towards a Science of Scaling Agent Systems
+S493|2025|63|eval,gove,prod|SAGA: A Security Architecture for Governing AI Agentic Systems
+S494|2025|128|eval,obse,prod|ACON: Optimizing Context Compression for Long-horizon LLM Agents
+S495|2025|52|eval|AgentRefine: Enhancing Agent Generalization through Refinement Tuning
+S496|2025|66|eval|MedAgentBench: A Realistic Virtual EHR Environment to Benchmark Medical LLM Agents
+S497|2025|66|eval,obse|VAGEN: Reinforcing World Model Reasoning for Multi-Turn VLM Agents
+S498|2025|477|eval|Group-in-Group Policy Optimization for LLM Agent Training
+S499|2025|140|eval,prod|A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence
+S500|2025|49|eval|DABstep: Data Agent Benchmark for Multi-step Reasoning
+S501|2026|71|eval|Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents
+S502|2025|52|eval,obse|Comprehensive Verilog Design Problems: A Next-Generation Benchmark Dataset for Evaluating Large Language Models and Agents on RTL Design and Verification
+S503|2025|58|eval|UI-R1: Enhancing Action Prediction of GUI Agents by Reinforcement Learning
+S504|2025|218|eval,prod|Evaluation and Benchmarking of LLM Agents: A Survey
+S505|2025|249|eval,gove,prod|AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents
+S506|2025|48|eval|MARFT: Multi-Agent Reinforcement Fine-Tuning
+S507|2025|65|eval|SPA-RL: Reinforcing LLM Agents via Stepwise Progress Attribution
+S508|2025|250|eval|GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents
+S509|2025|66|eval|DataSciBench: An LLM Agent Benchmark for Data Science
+S510|2025|46|eval|Harnessing Uncertainty: Entropy-Modulated Policy Gradients for Long-Horizon LLM Agents
+S511|2025|76|eval|AgentPRM: Process Reward Models for LLM Agents via Step-Wise Promise and Progress
+S512|2025|8718|eval|Qwen3 Technical Report
+S513|2025|48|eval|AGENTIF: Benchmarking Instruction Following of Large Language Models in Agentic Scenarios
+S514|2025|95|eval,gove,prod|AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection
+S515|2026|49|eval,obse|SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents
+S516|2025|43|eval|Compromising LLM Driven Embodied Agents With Contextual Backdoor Attacks
+S517|2025|468|eval|GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models
+S518|2026|41|eval|Mind the Sim2Real Gap in User Simulation for Agentic Tasks
+S519|2026|41|eval,prod|Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations
+S520|2025|117|eval,prod|Natural Emergent Misalignment from Reward Hacking in Production RL
+S521|2025|45|eval|ALYMPICS: LLM Agents Meet Game Theory
+S522|2025|78|eval,gove|Meta SecAlign: A Secure Foundation LLM Against Prompt Injection Attacks
+S523|2025|66|eval,prod|Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks
+S524|2025|58|eval|Reinforcing Multi-Turn Reasoning in LLM Agents via Fine-Grained Reward Structure and Credit Assignment
+S525|2026|41|eval|Rethinking the Evaluation of Harness Evolution for Agents
+S526|2026|47|eval|SkillLearnBench: Benchmarking Continual Learning Methods for Agent Skill Generation on Real-World Tasks
+S527|2026|61|eval|How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings
+S528|2026|287|eval|SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks
+S529|2025|83|eval|ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents
+S530|2025|41|eval,prod|VitaBench: Benchmarking LLM Agents with Versatile Interactive Tasks in Real-world Applications
+S531|2025|63|eval,prod|Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization
+S532|2025|202|eval|BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent
+S533|2025|64|eval|A Survey of LLM-based Deep Search Agents: Paradigm, Optimization, Evaluation, and Challenges
+S534|2025|115|eval,gove|OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents
+S535|2025|68|eval,obse,prod|SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents
+S536|2025|51|eval|UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench
+S537|2025|128|eval|SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents
+S538|2025|62|eval,prod|MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research
+S539|2025|46|eval,prod|REAL: Benchmarking Autonomous Agents on Deterministic Simulations of Real Websites
+S540|2025|103|eval|AgentRewardBench: Evaluating Automatic Evaluations of Web Agent Trajectories
+S541|2025|87|eval|SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents
+S542|2025|43|eval|SciReplicate-Bench: Benchmarking LLMs in Agent-driven Algorithmic Reproduction from Research Papers
+S543|2025|73|eval|Evaluating LLM-based Agents for Multi-turn Conversations: A Survey
+S544|2025|126|eval|CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities
+S545|2025|95|eval|AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents
+S546|2025|104|eval,gove|SafeArena: Evaluating the Safety of Autonomous Web Agents
+S547|2025|72|eval|Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories
+S548|2025|113|eval|BixBench: a Comprehensive Benchmark for LLM-based Agents in Computational Biology
+S549|2025|77|eval|Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents
+S550|2025|245|eval|EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents
+S551|2025|44|eval|Stop Overvaluing Multi-Agent Debate -- We Must Rethink Evaluation and Embrace Model Heterogeneity
+S552|2025|58|eval|EmbodiedEval: Evaluate Multimodal LLMs as Embodied Agents
+S553|2024|336|eval|TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+S554|2024|145|eval|BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games
+S555|2024|108|eval,prod|RedCode: Risky Code Execution and Generation Benchmark for Code Agents
+S556|2024|113|eval|AndroidLab: Training and Systematic Benchmarking of Android Autonomous Agents
+S557|2024|110|eval|DocETL: Agentic Query Rewriting and Evaluation for Complex Document Processing
+S558|2024|255|eval|Agent-as-a-Judge: Evaluate Agents with Agents
+S559|2024|188|eval|Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making
+S560|2024|219|eval|Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale
+S561|2024|124|eval|PersonaGym: Evaluating Persona Agents and LLMs
+S562|2024|172|eval|OmniACT: A Dataset and Benchmark for Enabling Multimodal Generalist Autonomous Agents for Desktop and Web
+S563|2024|135|eval,obse|MatPlotAgent: Method and Evaluation for LLM-Based Agentic Scientific Data Visualization
+S564|2024|162|eval|InfiAgent-DABench: Evaluating Agents on Data Analysis Tasks
+S565|2024|188|eval|CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation
+S566|2023|247|eval|InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews
+S567|2023|429|eval|SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents
+S568|2023|148|eval|SmartPlay : A Benchmark for LLMs as Intelligent Agents
+S569|2023|1010|eval|ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate
+S570|2023|102|eval|SpokenWOZ: A Large-Scale Speech-Text Benchmark for Spoken Task-Oriented Dialogue Agents
+S571|2023|2106|obse|The Rise and Potential of Large Language Model Based Agents: A Survey
+S572|2024|229|obse|ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery
+S573|2024|139|obse|OptiMUS: Scalable Optimization Modeling with (MI)LP Solvers and Large Language Models
+S574|2024|681|obse|Executable Code Actions Elicit Better LLM Agents
+S575|2024|289|obse|MapCoder: Multi-Agent Code Generation for Competitive Problem Solving
+S576|2024|105|obse|AgentFL: Scaling LLM-based Fault Localization to Project-Level Context
+S577|2025|47|obse|AI Agentic Programming: A Survey of Techniques, Challenges, and Opportunities
+S578|2025|79|obse|MAGE: A Multi-Agent Engine for Automated RTL Code Generation
+S579|2025|57|gove,obse,prod|Commercial LLM Agents Are Already Vulnerable to Simple Yet Dangerous Attacks
+S580|2025|156|obse|OVO-Bench: How Far is Your Video-LLMs from Real-World Online Video Understanding?
+S581|2025|83|obse|Vibe Coding vs. Agentic Coding: Fundamentals and Practical Implications of Agentic AI
+S582|2025|189|obse|Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems
+S583|2026|56|obse|AgentRx: Diagnosing AI Agent Failures from Execution Trajectories
+S584|2025|49|obse|Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents
+S585|2025|41|gove,obse|AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against Prompt Injection
+S586|2024|221|prod|LLM Agents can Autonomously Exploit One-day Vulnerabilities
+S587|2024|370|prod|JudgeBench: A Benchmark for Evaluating LLM-based Judges
+S588|2024|123|prod|G-Designer: Architecting Multi-agent Communication Topologies via Graph Neural Networks
+S589|2023|123|prod|Charting the Evolution and Future of Conversational Agents: A Research Agenda Along Five Waves and New Frontiers
+S590|2024|176|gove,prod|Evaluating large language models as agents in the clinic
+S591|2022|160|prod|GPT-3-Driven Pedagogical Agents to Train Children’s Curious Question-Asking Skills
+S592|2024|106|prod|Building LLM-based AI Agents in Social Virtual Reality
+S593|2023|5092|prod|A Survey of Large Language Models
+S594|2024|187|prod|A Complete Survey on LLM-based AI Chatbots
+S595|2024|214|gove,prod|The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies
+S596|2023|114|prod|Data-Copilot: Bridging Billions of Data and Humans with Autonomous Workflow
+S597|2024|106|prod|Symbolic Learning Enables Self-Evolving Agents
+S598|2024|102|prod|On Verbalized Confidence Scores for LLMs
+S599|2023|172|prod|Large Language Models can Strategically Deceive their Users when Put Under Pressure
+S600|2024|126|prod|LLMs Still Can't Plan; Can LRMs? A Preliminary Evaluation of OpenAI's o1 on PlanBench
+S601|2024|181|prod|RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning
+S602|2024|295|prod|Large Language Models for Mental Health Applications: Systematic Review
+S603|2024|116|prod|Escalation Risks from Language Models in Military and Diplomatic Decision-Making
+S604|2024|149|prod|When Large Language Model Agents Meet 6G Networks: Perception, Grounding, and Alignment
+S605|2024|117|prod|RAG-Driver: Generalisable Driving Explanations with Retrieval-Augmented In-Context Learning in Multi-Modal Large Language Model
+S606|2024|158|prod|DS-Agent: Automated Data Science by Empowering Large Language Models with Case-Based Reasoning
+S607|2024|121|gove,prod|The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection in LLM Agents
+S608|2023|256|prod|Personality Traits in Large Language Models
+S609|2022|1134|prod|Ignore Previous Prompt: Attack Techniques For Language Models
+S610|2023|199|prod|Deception abilities emerged in large language models
+S611|2024|136|prod|SpecRover: Code Intent Extraction via LLMs
+S612|2023|241|prod|MetaTool Benchmark for Large Language Models: Deciding Whether to Use Tools and Which to Use
+S613|2024|168|prod|Exploring LLM-Based Agents for Root Cause Analysis
+S614|2024|483|prod|RepairAgent: An Autonomous, LLM-Based Agent for Program Repair
+S615|2024|105|prod|Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplification
+S616|2023|107|prod|Do LLMs Understand Social Knowledge? Evaluating the Sociability of Large Language Models with SocKET Benchmark
+S617|2024|150|prod|Insight-V: Exploring Long-Chain Visual Reasoning with Multimodal Large Language Models
+S618|2023|463|prod|Principle-Driven Self-Alignment of Language Models from Scratch with Minimal Human Supervision
+S619|2023|124|gove,prod|Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents
+S620|2023|169|prod|OpenAgents: An Open Platform for Language Agents in the Wild
+S621|2023|160|prod|Chatlaw: A Multi-Agent Legal Assistant based on a Role-Aligned Mixture-of-Experts Architecture
+S622|2024|143|prod|AgentScope: A Flexible yet Robust Multi-Agent Platform
+S623|2026|78|prod|SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?
+S624|2025|154|prod|StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling
+S625|2025|155|gove,prod|Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents
+S626|2025|57|prod|CityNavAgent: Aerial Vision-and-Language Navigation with Hierarchical Semantic Planning and Global Memory
+S627|2025|136|gove,prod|A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment
+S628|2025|51|prod|FLEX: Continuous Agent Evolution via Forward Learning from Experience
+S629|2025|178|prod|A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand.
+S630|2025|65|prod|A Survey of LLM-based Automated Program Repair: Taxonomies, Design Paradigms, and Applications
+S631|2026|70|prod|Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it)
+S632|2025|71|prod|Mutation-Guided LLM-based Test Generation at Meta
+S633|2025|67|gove,prod|Safety at Scale: A Comprehensive Survey of Large Model Safety
+S634|2025|48|prod|AgentCPM-GUI: Building Mobile-Use Agents with Reinforcement Fine-Tuning
+S635|2025|190|prod|Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving
+S636|2025|519|prod|Agent Laboratory: Using LLM Agents as Research Assistants
+S637|2025|62|prod|GIScience in the era of Artificial Intelligence: a research agenda towards Autonomous GIS
+S638|2026|73|prod|SkillClaw: Let Skills Evolve Collectively with Agentic Evolver
+S639|2025|80|prod|MedRAX: Medical Reasoning Agent for Chest X-ray
+S640|2025|201|prod|A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems
+S641|2025|90|prod|Reinforcement Learning for Self-Improving Agent with Skill Library
+S642|2026|145|prod|A Survey of On-Policy Distillation for Large Language Models
+S643|2025|246|prod|An evaluation framework for clinical use of large language models in patient interaction tasks
+S644|2025|49|prod|Conversational health agents: a personalized large language model-powered agent framework
+S645|2025|50|prod|LLM-Attacker: Enhancing Closed-Loop Adversarial Scenario Generation for Autonomous Driving With Large Language Models
+S646|2025|102|prod|An automated framework for assessing how well LLMs cite relevant medical references
+S647|2025|92|prod|When Embodied AI Meets Industry 5.0: Human-Centered Smart Manufacturing
+S648|2025|66|prod|Generative AI and LLMs for Critical Infrastructure Protection: Evaluation Benchmarks, Agentic AI, Challenges, and Opportunities
+S649|2025|74|gove,prod|Safety at Scale: A Comprehensive Survey of Large Model and Agent Safety
+S650|2025|42|gove,prod|Defending Against Prompt Injection with DataFilter
+S651|2025|43|prod|Advancing Mobile GUI Agents: A Verifier-Driven Approach to Practical Deployment
+S652|2026|119|prod|SkillOpt: Executive Strategy for Self-Evolving Agent Skills
+S653|2025|89|prod|Beyond Self-Talk: A Communication-Centric Survey of LLM-Based Multi-Agent Systems
+S654|2025|81|prod|Evaluating clinical AI summaries with large language models as judges
+S655|2025|54|prod|CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation
+S656|2025|65|prod|LLM-based Agents Suffer from Hallucinations: A Survey of Taxonomy, Methods, and Directions
+S657|2025|56|gove,prod|VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation
+S658|2025|44|prod|Measuring Agents in Production
+S659|2025|115|prod|A Survey of AI Agent Protocols
+S660|2025|41|prod|VideoAgent2: Enhancing the LLM-Based Agent System for Long-Form Video Understanding by Uncertainty-Aware CoT
+S661|2026|51|prod|AgentLeak: A Full-Stack Benchmark for Privacy Leakage in Multi-Agent LLM Systems
+S662|2025|60|prod|Astra: A Multi-Agent System for GPU Kernel Performance Optimization
+S663|2025|60|prod|A psychometric framework for evaluating and shaping personality traits in large language models
+S664|2025|155|prod|The benefits and dangers of anthropomorphic conversational agents
+S665|2025|41|gove,prod|Trustworthy agentic AI systems: a cross-layer review of architectures, threat models, and governance strategies for real-world deployment
+S666|2025|49|prod|EvolveSearch: An Iterative Self-Evolving Search Agent
+S667|2025|40|prod|Mechanistic interpretability for steering vision-language-action models
+S668|2026|46|prod|SkillForge: Forging Domain-Specific, Self-Evolving Agent Skills in Cloud Technical Support
+S669|2025|199|prod|The Rise of Agentic AI: A Review of Definitions, Frameworks, Architectures, Applications, Evaluation Metrics, and Challenges
+S670|2025|43|prod|Towards Reliable Generative AI-Driven Scaffolding: Reducing Hallucinations and Enhancing Quality in Self-Regulated Learning Support
+S671|2026|50|prod|EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning
+S672|2025|194|prod|Agentic Misalignment: How LLMs Could Be Insider Threats
+S673|2025|48|prod|A Survey on Large Language Model Benchmarks
+S674|2025|66|prod|Large language models for multi-robot systems: a survey
+S675|2025|67|gove,prod|Can LLM feedback enhance review quality? A randomized study of 20K reviews at ICLR 2025
+S676|2025|391|prod|Small Language Models are the Future of Agentic AI
+S677|2025|328|gove,prod|Defeating Prompt Injections by Design
+S678|2025|120|gove,prod|Large Language Models Often Know When They Are Being Evaluated
+S679|2025|94|prod|Roles and potential of Large language models in healthcare: A comprehensive review
+S680|2025|55|prod|ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases
+S681|2025|154|prod|LLM Agents for Education: Advances and Applications
+S682|2025|70|prod|Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis
+S683|2025|74|prod|AgentEvolver: Towards Efficient Self-Evolving Agent System
+S684|2025|73|prod|TxGemma: Efficient and Agentic LLMs for Therapeutics
+S685|2025|59|prod|Agentic Reward Modeling: Integrating Human Preferences with Verifiable Correctness Signals for Reliable Reward Systems
+S686|2025|78|prod|Autellix: An Efficient Serving Engine for LLM Agents as General Programs
+S687|2024|132|prod|If LLM Is the Wizard, Then Code Is the Wand: A Survey on How Code Empowers Large Language Models to Serve as Intelligent Agents
+S688|2024|152|gove|Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems
+S689|2024|231|gove|AutoDAN-Turbo: A Lifelong Agent for Strategy Self-Exploration to Jailbreak LLMs
+S690|2023|291|gove|Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks
+S691|2024|149|gove|Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents
+S692|2024|186|gove|AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks
+S693|2024|178|gove|Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast
+S694|2023|860|gove|Automatic Prompt Optimization with "Gradient Descent" and Beam Search
+S695|2026|105|gove|Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale
+S696|2025|158|gove|ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning
+S697|2025|71|gove|G-Safeguard: A Topology-Guided Security Lens and Treatment on LLM-based Multi-agent Systems
+S698|2025|129|gove|PromptArmor: Simple yet Effective Prompt Injection Defenses
+S699|2025|115|gove|From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery
+S700|2025|56|gove|Manipulating Multimodal Agents via Cross-Modal Prompt Injection
+S701|2025|92|gove|MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents
+S702|2025|42|gove|A Closer Look at System Prompt Robustness
+S703|2025|59|gove|ACE: A Security Architecture for LLM-Integrated App Systems
+S704|2025|48|gove|Agentic LLM-based robotic systems for real-world applications: a review on their agenticness and ethics
+S705|2025|93|gove|Design Patterns for Securing LLM Agents against Prompt Injections
+S706|2025|78|gove|RTBAS: Defending LLM Agents Against Prompt Injection and Privacy Leakage
+S707|2025|180|gove|DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks
+S708|2025|63|gove|Delegation to artificial intelligence can increase dishonest behaviour
+S709|2025|144|gove|Progent: Securing AI Agents with Privilege Control
+S710|2025|75|gove|DRIFT: Dynamic Rule-Based Defense with Injection Isolation for Securing LLM Agents
+S711|2025|62|gove|WebInject: Prompt Injection Attack to Web Agents
+S712|2025|92|gove|Prompt Flow Integrity to Prevent Privilege Escalation in LLM Agents
+S713|2026|88|gove|Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks
+S714|2025|41|gove|AGENTVIGIL: Automatic Black-Box Red-teaming for Indirect Prompt Injection against LLM Agents
+S715|2025|47|gove|BlindGuard: Safeguarding LLM-based Multi-Agent Systems under Unknown Attacks
+S716|2026|42|gove|Supply-Chain Poisoning Attacks Against LLM Coding Agent Skill Ecosystems
+S717|2025|85|gove|A Survey of LLM-Driven AI Agent Communication: Protocols, Security Risks, and Defense Countermeasures
+S718|2025|46|gove|Agents Under Siege: Breaking Pragmatic Multi-Agent LLM Systems with Optimized Prompt Attacks
+S719|2025|147|gove|Red-Teaming LLM Multi-Agent Systems via Communication Attacks
+S720|2024|597|gove|Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training
+S721|2023|127|gove|Evil Geniuses: Delving into the Safety of LLM-based Agents

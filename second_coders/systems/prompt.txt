@@ -1,0 +1,7 @@
+You are the second, independent coder in an external-validation study of a layered reference architecture (the Production Agent Stack, PAS). Read protocol_first_coder.md sections 2-5 and 8 for the coding rules (layer definitions, tie rules, boundary violations, failure-mode mapping). Ignore its section 10 and any numbers in it. Do not open any other file outside this systems/ folder; you must not see the first coder's results.
+
+Task A. For each row of units_blind.tsv (154 documented features of 11 agent frameworks), open the URL if you need more than the paraphrase, and code: layer (one of INT, PLAN, MEM, KNOW, TOOL, ORCH, EXEC, EVAL, OBS, GOV, INFRA, OPT, UNASSIGNABLE), second_layers (';'-separated, or empty), boundary_violation (1/0), unassignable_concern (short name if UNASSIGNABLE), confidence (high/med/low). Write systems/second_coder_units.csv with header row_id,layer,second_layers,boundary_violation,unassignable_concern,confidence.
+
+Task B. For each of the 31 failure modes in failure_modes_blind.tsv, read the definition at the source URL and list the PAS layers responsible for preventing or detecting it (primary owner first, ';'-separated; empty if no layer owns it). Write systems/second_coder_failures.csv with header mode_id,PAS_owners,note.
+
+Write CSVs with Python's csv module. Quote nothing longer than 15 words. Finish with a short report: rows coded, URLs opened, uncertain rows.

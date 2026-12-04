@@ -1,0 +1,155 @@
+row_id	system	unit	url	paraphrase
+S001	LangGraph	Graph runtime (state, nodes, edges)	https://docs.langchain.com/oss/python/langgraph/overview	Workflows are graphs of shared state, nodes and edges; deterministic and model-driven nodes mix
+S002	LangGraph	Subgraphs	https://docs.langchain.com/oss/python/langgraph/persistence	Nested graphs with their own checkpoint namespace
+S003	LangGraph	Checkpointers (thread state)	https://docs.langchain.com/oss/python/langgraph/persistence	Same component gives thread-scoped short-term memory, fault tolerance, HITL resume and time travel
+S004	LangGraph	Stores (long-term memory)	https://docs.langchain.com/oss/python/langgraph/persistence	Cross-thread durable memory outside graph state
+S005	LangGraph	Threads (thread_id)	https://docs.langchain.com/oss/python/langgraph/persistence	Identifies separate conversations or runs
+S006	LangGraph	Time travel	https://docs.langchain.com/oss/python/langgraph/persistence	Inspect or return to earlier checkpointed states
+S007	LangGraph	interrupt() human-in-the-loop	https://docs.langchain.com/oss/python/langgraph/interrupts	Runtime suspends and resumes; the application decides what counts as approval; can sit inside a tool before it acts
+S008	LangGraph	Streaming	https://docs.langchain.com/oss/python/langgraph/overview	Emits tokens, state updates and events during the run
+S009	LangGraph	LangSmith observability (tracing, evaluation, monitoring)	https://docs.langchain.com/oss/python/langgraph/overview	One product traces requests, evaluates outputs and monitors deployments
+S010	LangGraph	LangSmith Engine	https://docs.langchain.com/oss/python/langgraph/overview	Detects issues in traces and proposes fixes that can become pull requests
+S011	LangGraph	LangSmith Agent Server	https://docs.langchain.com/oss/python/langgraph/overview	Deploys and scales stateful agents; handles checkpoint storage
+S012	LangGraph	Studio / Fleet (visual and no-code authoring)	https://docs.langchain.com/oss/python/langgraph/overview	Visual prototyping and no-code agent builder
+S013	LangGraph	Deep Agents harness	https://docs.langchain.com/oss/python/langgraph/overview	Built on LangGraph; adds planning, subagents, filesystem tools and context management
+S014	AutoGen	Agent runtime (standalone)	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Handles agent messaging, identity and lifecycle and enforces security and privacy boundaries
+S015	AutoGen	Distributed runtime (host servicer, workers, gateways)	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Multi-process runtime routing messages between workers on different machines
+S016	AutoGen	Agents and messages	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Agents exchange messages through the runtime
+S017	AutoGen	Agent identity and lifecycle	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Separate page (navigation only)
+S018	AutoGen	Topics and subscriptions	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Topic-based messaging (navigation only)
+S019	AutoGen	Model clients	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Clients for connecting to AI models
+S020	AutoGen	Tools and Workbench (MCP)	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Functions the model can call; workbench with MCP support
+S021	AutoGen	Code execution sandboxes	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Isolated environments for running generated code
+S022	AutoGen	Model context stores	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Storage for model context
+S023	AutoGen	Multi-agent design patterns (group chat, handoffs, sequential, concurrent)	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Pattern pages listed in navigation
+S024	AutoGen	Reflection pattern	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Listed in design-pattern navigation
+S025	AutoGen	Intervention handler (termination, user approval for tool execution)	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Cookbook entries in navigation only; page not read
+S026	AutoGen	Logging and OpenTelemetry	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Navigation entries only
+S027	AutoGen	Component config (declarative serialization)	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Navigation entry only
+S028	MS Agent Framework	Agents (LLM + tools + MCP)	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	Agents use LLMs to process input, call tools and MCP servers and answer
+S029	MS Agent Framework	Harness Agent	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	One opinionated agent bundles planning/todos, compaction, memory, tool approval and observability
+S030	MS Agent Framework	Workflows (executors, edges, supersteps)	https://learn.microsoft.com/en-us/agent-framework/concepts/workflows/	Graph workflows with checkpoints at superstep boundaries
+S031	MS Agent Framework	Workflow human-in-the-loop (request_info)	https://learn.microsoft.com/en-us/agent-framework/concepts/workflows/	Human input requested through a workflow executor
+S032	MS Agent Framework	Agent session (state)	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	Session for state management
+S033	MS Agent Framework	Context providers (agent memory)	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	Providers supply agent memory
+S034	MS Agent Framework	Agent middleware	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Generic interceptor for logging, security validation and error handling around a run
+S035	MS Agent Framework	Function middleware	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Intercepts each tool call for validation and execution control; can terminate
+S036	MS Agent Framework	Chat middleware	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Intercepts every request to the model
+S037	MS Agent Framework	Middleware termination	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Raising MiddlewareTermination stops the chain, e.g. for security checks
+S038	MS Agent Framework	Agent Hooks (fail-closed control boundary)	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Described as a standardized fail-closed boundary spanning agent, chat and function middleware
+S039	MS Agent Framework	Tool approval mode	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Sample notes approval_mode should be always_require in production
+S040	MS Agent Framework	Model clients	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	Chat completion and responses clients
+S041	MS Agent Framework	Declarative agents	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	Mentioned as not implemented in Go
+S042	CrewAI	Flows (event-driven process, state, control logic)	https://docs.crewai.com/en/introduction	Backbone process definition with state, events, conditionals and loops
+S043	CrewAI	Crews and task delegation	https://docs.crewai.com/en/introduction	Teams of agents; tasks assigned by capability
+S044	CrewAI	Agents (role, goal, tools)	https://docs.crewai.com/en/introduction	Role-based specialists
+S045	CrewAI	Tools	https://docs.crewai.com/en/introduction	Connect agents to APIs, databases, utilities
+S046	CrewAI	Enterprise security	https://docs.crewai.com/en/introduction	Named, but page gives no details
+S047	CrewAI	Task guardrails	https://docs.crewai.com/en/concepts/tasks	Validates task output before the next task, retries on failure
+S048	CrewAI	Task human input	https://docs.crewai.com/en/concepts/tasks	Person reviews the agent final answer
+S049	CrewAI	Structured output (pydantic/json)	https://docs.crewai.com/en/concepts/tasks	Converts answer to a schema; non-blocking
+S050	CrewAI	Task callbacks, context passing	https://docs.crewai.com/en/concepts/tasks	Function after task; outputs of earlier tasks passed as input
+S051	CrewAI	Async task execution	https://docs.crewai.com/en/concepts/tasks	Task runs in background; later task waits on it
+S052	CrewAI	Unified memory (scopes, slices, consolidation)	https://docs.crewai.com/en/concepts/memory	Hierarchical scopes, read-only slices, private flags, consolidation
+S053	CrewAI	Knowledge (sources, vector store, query rewriting)	https://docs.crewai.com/en/concepts/knowledge	Sources indexed in local vector DB; LLM rewrites query
+S054	CrewAI	Observability via third-party tools	https://docs.crewai.com/en/observability/overview	Page lists only external tracing platforms
+S055	CrewAI	Evaluation via third-party service	https://docs.crewai.com/en/observability/overview	One external service named for QA
+S056	OpenAI Agents SDK	Agents (instructions, tools, built-in loop)	https://openai.github.io/openai-agents-python/	LLM with instructions and tools run in a loop until done
+S057	OpenAI Agents SDK	Runner and Results	https://openai.github.io/openai-agents-python/	Runner executes agents; results carry interruptions and resume state
+S058	OpenAI Agents SDK	Handoffs and Python-first orchestration	https://openai.github.io/openai-agents-python/	Delegation between agents; coordination in ordinary code
+S059	OpenAI Agents SDK	Agents as tools	https://openai.github.io/openai-agents-python/	One agent delegates a subtask as a tool
+S060	OpenAI Agents SDK	Function tools, MCP tools, hosted tools	https://openai.github.io/openai-agents-python/	Schemas generated from functions; remote MCP; vendor-hosted tools
+S061	OpenAI Agents SDK	Input and output guardrails	https://openai.github.io/openai-agents-python/guardrails/	Input check only for first agent, output only for the final one; tripwire halts run
+S062	OpenAI Agents SDK	Tool guardrails	https://openai.github.io/openai-agents-python/guardrails/	Run before and after function tools; can skip call; handoffs and hosted tools excluded
+S063	OpenAI Agents SDK	Human approval (needs_approval)	https://openai.github.io/openai-agents-python/human_in_the_loop/	Runner pauses before the tool runs; approve or reject then resume
+S064	OpenAI Agents SDK	Sessions	https://openai.github.io/openai-agents-python/	Persistent working context across turns
+S065	OpenAI Agents SDK	Tracing (traces, spans, processors)	https://openai.github.io/openai-agents-python/tracing/	Spans include agent, generation, function, guardrail, handoff; external exporters
+S066	OpenAI Agents SDK	Trace-linked evaluation/fine-tuning	https://openai.github.io/openai-agents-python/	Tracing links to vendor evaluation and fine-tuning tools
+S067	OpenAI Agents SDK	Sandbox agents	https://openai.github.io/openai-agents-python/	Agents work in isolated workspaces with manifests and resumable sessions
+S068	OpenAI Agents SDK	Realtime and voice agents	https://openai.github.io/openai-agents-python/	Low-latency voice with interruption handling
+S069	OpenAI Agents SDK	Model providers	https://openai.github.io/openai-agents-python/	OpenAI and other providers
+S070	Google ADK	LLM agents	https://adk.dev/	Agents from name, model, instruction
+S071	Google ADK	Workflow agents (sequential, loop, parallel)	https://adk.dev/	Template patterns for execution order
+S072	Google ADK	Graph workflows (ADK 2.0)	https://adk.dev/	Graph orchestration with routes, human input and retries
+S073	Google ADK	Tools (function, MCP, OpenAPI, auth)	https://adk.dev/	Tool types and tool authentication
+S074	Google ADK	Search grounding	https://adk.dev/	Google Search grounding
+S075	Google ADK	Sessions, state, events	https://adk.dev/sessions/	Session history and per-session state; services manage them
+S076	Google ADK	Long-term memory (MemoryService)	https://adk.dev/sessions/	Searchable store spanning past sessions
+S077	Google ADK	Context management	https://adk.dev/	Compresses older turns and caches model context
+S078	Google ADK	Artifacts	https://adk.dev/	Files produced or used during runs
+S079	Google ADK	Skills	https://adk.dev/	Reusable capabilities agents can use
+S080	Google ADK	Callbacks and plugins	https://adk.dev/	Hooks at defined execution points; plugins add behavior
+S081	Google ADK	Before Tool Callback	https://adk.dev/safety/	Per-agent hook before a tool call runs
+S082	Google ADK	In-tool guardrails	https://adk.dev/safety/	Policy values in tool context checked inside the tool before the query
+S083	Google ADK	Safety plugins (Gemini-as-judge, Model Armor, PII redaction)	https://adk.dev/safety/	Runner-level plugins on inputs, tool I/O and responses
+S084	Google ADK	Agent-Auth and User Auth	https://adk.dev/safety/	Service identity or user OAuth token used when a tool acts
+S085	Google ADK	Gemini content filters, output escaping	https://adk.dev/safety/	Model-output filters; escaping at UI rendering
+S086	Google ADK	Sandboxed code execution	https://adk.dev/safety/	Hosted or custom executor listed as a safety mechanism
+S087	Google ADK	VPC Service Controls	https://adk.dev/safety/	Network perimeter set by cloud administrator
+S088	Google ADK	Evaluation (evalsets, criteria, user simulation)	https://adk.dev/evaluate/	Trajectory and response scoring, LLM-judged metrics, simulation, CLI/pytest
+S089	Google ADK	Observability (logging, metrics, tracing)	https://adk.dev/	Listed feature
+S090	Google ADK	Deployment (containers, Agent Runtime, Cloud Run, GKE)	https://adk.dev/	Managed and self-hosted options
+S091	Google ADK	A2A protocol	https://adk.dev/	Standard for agent-to-agent communication
+S092	Google ADK	Live and voice agents; web UI/API server	https://adk.dev/	Real-time speech; runtime interfaces
+S093	Google ADK	Visual builder, Agents CLI	https://adk.dev/	Scaffold, build, test, deploy
+S094	Google ADK	Models and model routing	https://adk.dev/	Many providers plus routing
+S095	Bedrock AgentCore	Harness (managed agent loop)	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Single API call handles orchestration, tool execution, memory and response in isolated microVM
+S096	Bedrock AgentCore	Runtime	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Serverless runtime with session isolation and built-in identity
+S097	Bedrock AgentCore	Memory	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Short-term and long-term memory, shareable across agents
+S098	Bedrock AgentCore	Gateway	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Converts APIs and Lambda into MCP tools; connects MCP servers
+S099	Bedrock AgentCore	Identity	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Agent identity, access and authentication compatible with existing IdPs
+S100	Bedrock AgentCore	Code Interpreter	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Isolated sandbox for executing code
+S101	Bedrock AgentCore	Browser	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Managed cloud browser runtime
+S102	Bedrock AgentCore	Observability	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Trace, debug and monitor via OTEL-compatible telemetry
+S103	Bedrock AgentCore	Payments	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Agent payments with spending limits and buyer approval
+S104	Bedrock AgentCore	Evaluations	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Evaluates sessions, traces and spans before and after deployment
+S105	Bedrock AgentCore	Optimization (recommendations, config bundles, A/B)	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/optimization.html	Uses traces and evaluators to change versioned prompt/tool-description config; A/B traffic split
+S106	Bedrock AgentCore	Policy	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html	Cedar policies intercept every tool call at Gateway before execution; decisions logged
+S107	Bedrock AgentCore	Registry	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Catalog of agents, MCP servers and tools with publish/review/approve workflow
+S108	Semantic Kernel	Kernel (model-request to function-call middleware)	https://learn.microsoft.com/en-us/semantic-kernel/overview/	Translates model requests into function calls and returns results
+S109	Semantic Kernel	Plugins (existing code and OpenAPI)	https://learn.microsoft.com/en-us/semantic-kernel/overview/	Existing APIs exposed to models
+S110	Semantic Kernel	Function invocation filter	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/filters	Can override results, retry, handle exceptions; without next() the call does not run
+S111	Semantic Kernel	Prompt render filter	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/filters	Modify or block prompt; examples PII redaction, RAG, semantic caching
+S112	Semantic Kernel	Auto function invocation filter	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/filters	Can terminate the automatic function-calling loop
+S113	Semantic Kernel	Logs, metrics, traces (OpenTelemetry)	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/observability/	Spans per function, model call and auto-invocation loop
+S114	Semantic Kernel	Agent types	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	Abstract Agent with several concrete types
+S115	Semantic Kernel	AgentThread	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	Conversation state abstraction
+S116	Semantic Kernel	Agent orchestration (concurrent, sequential, handoff, group chat, Magentic)	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	Prebuilt patterns, data transforms, optional human participation
+S117	Semantic Kernel	Templating	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	Templated agent instructions
+S118	Semantic Kernel	Declarative YAML spec	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	Experimental spec to build agents
+S119	Semantic Kernel	AI connectors	https://learn.microsoft.com/en-us/semantic-kernel/overview/	Connectors to models
+S120	LlamaIndex agents	FunctionAgent, ReActAgent, CodeActAgent	https://developers.llamaindex.ai/python/framework/understanding/agent/	Agent types with different tool-calling strategies
+S121	LlamaIndex agents	AgentWorkflow and multi-agent patterns	https://developers.llamaindex.ai/python/framework/understanding/agent/	Prebuilt multi-agent management
+S122	LlamaIndex agents	Workflows (branches, loops, concurrency, errors) and state	https://developers.llamaindex.ai/python/framework/understanding/agent/	Custom agentic flows with state across steps
+S123	LlamaIndex agents	Tools (functions or query engines)	https://developers.llamaindex.ai/python/framework/understanding/agent/	A tool may be a full query engine
+S124	LlamaIndex agents	Streaming	https://developers.llamaindex.ai/python/framework/understanding/agent/	Streams output and events
+S125	LlamaIndex agents	Human in the loop	https://developers.llamaindex.ai/python/framework/understanding/agent/human_in_the_loop/	Tool emits input-required event and waits; app decides; context can be saved and resumed
+S126	LlamaIndex agents	Structured output	https://developers.llamaindex.ai/python/framework/understanding/agent/	Responses in a defined format
+S127	LlamaIndex agents	Agent memory	https://developers.llamaindex.ai/python/framework/understanding/agent/	Covered under deployment guides (navigation only)
+S128	LlamaIndex agents	Observability callbacks	https://developers.llamaindex.ai/python/framework/understanding/agent/	Callbacks and instrumentation
+S129	LlamaIndex agents	Evaluation	https://developers.llamaindex.ai/python/framework/understanding/agent/	Measuring agent quality (listed)
+S130	LlamaIndex agents	Deployment (servers, llamactl, LlamaCloud)	https://developers.llamaindex.ai/python/framework/understanding/agent/	Workflows as servers
+S131	OpenHands	Agent (reasoning-action loop)	https://docs.openhands.dev/sdk/arch/overview	Calls LLM and executes tools
+S132	OpenHands	Conversation	https://docs.openhands.dev/sdk/arch/overview	Tracks conversation state and lifecycle
+S133	OpenHands	Tool system and MCP	https://docs.openhands.dev/sdk/arch/overview	Typed action, observation and executor blocks
+S134	OpenHands	Skills	https://docs.openhands.dev/sdk/arch/overview	Reusable prompts activated by triggers
+S135	OpenHands	Condenser	https://docs.openhands.dev/sdk/arch/overview	Compresses history to control tokens
+S136	OpenHands	Security analyzer	https://docs.openhands.dev/sdk/guides/security	Rates each action LOW/MEDIUM/HIGH before it runs; classifies but does not block
+S137	OpenHands	Confirmation policy	https://docs.openhands.dev/sdk/guides/security	AlwaysConfirm, NeverConfirm, ConfirmRisky; conversation waits for approval
+S138	OpenHands	Event stream	https://docs.openhands.dev/openhands/usage/architecture/runtime	Carries actions to runtime and observations back
+S139	OpenHands	Docker sandbox and action execution server	https://docs.openhands.dev/openhands/usage/architecture/runtime	Container where all actions run; protects host and isolates projects
+S140	OpenHands	Runtime plugins (Jupyter, VS Code)	https://docs.openhands.dev/openhands/usage/architecture/runtime	Extensions loaded in the action server
+S141	OpenHands	Workspace	https://docs.openhands.dev/sdk/arch/overview	Local or remote place where the agent runs
+S142	OpenHands	LLM interface	https://docs.openhands.dev/sdk/arch/overview	Provider-agnostic with retry and telemetry
+S143	Dify	Workflow and Chatflow engine (If-Else, Iteration, Loop)	https://docs.dify.ai/en/learn/key-concepts	Visual workflow; chatflow adds memory and streaming
+S144	Dify	Agent app / Agent node	https://docs.dify.ai/en/learn/key-concepts	Agent apps run on same engine
+S145	Dify	Knowledge base and Knowledge Retrieval node	https://docs.dify.ai/en/use-dify/knowledge/readme	Chunking, index methods, retrieval settings, external KB, pipelines
+S146	Dify	Tool nodes, HTTP Request, Plugins	https://docs.dify.ai/en/use-dify/getting-started/introduction	Plugins add tools, models and integrations
+S147	Dify	Conversation variables / memory	https://docs.dify.ai/en/learn/key-concepts	Chatflow-only values persisting across turns
+S148	Dify	Environment variables (Secret type)	https://docs.dify.ai/en/learn/key-concepts	Secret type keeps API keys out of exports
+S149	Dify	Human Input node	https://docs.dify.ai/en/cloud/use-dify/nodes/human-input	Pauses workflow, sends form by web or email, decision selects path
+S150	Dify	Logs (runs, node traces, feedback)	https://docs.dify.ai/en/use-dify/monitor/logs	Node-by-node traces, token and latency, ratings and feedback
+S151	Dify	Annotations	https://docs.dify.ai/en/use-dify/monitor/logs	Improved replies paired with questions and reused as annotated reply
+S152	Dify	Publishing (web app, REST API, MCP server)	https://docs.dify.ai/en/use-dify/getting-started/introduction	Apps exposed via web app or API
+S153	Dify	Cloud and self-host	https://docs.dify.ai/en/use-dify/getting-started/introduction	Managed platform or Docker Compose
+S154	Dify	DSL export, difyctl CLI	https://docs.dify.ai/en/learn/key-concepts	YAML app description and command-line runner

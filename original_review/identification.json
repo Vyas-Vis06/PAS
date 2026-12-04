@@ -1,0 +1,10 @@
+{
+ "records_s2": 895,
+ "records_arxiv": 7506,
+ "records_total": 8401,
+ "duplicates_removed": 2079,
+ "unique": 6322,
+ "auto_below_floor": 5588,
+ "auto_no_metadata": 12,
+ "to_screening": 722
+}

@@ -1,0 +1,5 @@
+Replication of a blind open coding. Input: ../open_coding/blind_llm/studies.txt (299 studies, ids B001-B299, title and abstract only). Do not open any other file in ../open_coding/ or elsewhere in the revision folder (the earlier coding and the layer labels must stay unseen). Do not use any predefined list of architecture layers.
+Pass 1: for each study write 2-4 short free codes describing what it contributes (open_codes2/pass1.csv: id,codes).
+Pass 2: group the codes into 8-16 categories of your own; write open_codes2/categories.md with a name, a one-line definition, include/exclude rules and sizes.
+Pass 3: assign each study to exactly one category: open_codes2/assign.csv with header id,category.
+Work in chunks of about 50 studies; write files with Python's csv module. Report the categories with sizes.

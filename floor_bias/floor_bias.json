@@ -1,0 +1,252 @@
+{
+ "screened": 5588,
+ "eligible": 2191,
+ "eligible_share": 0.3921,
+ "reasons": {
+  "IC": 2191,
+  "EC5": 1462,
+  "EC1": 1387,
+  "EC2": 173,
+  "EC3": 201,
+  "EC4": 172,
+  "EC6": 2
+ },
+ "layer": {
+  "core": {
+   "Governance": 88,
+   "Evaluation": 47,
+   "Memory": 31,
+   "Tools": 30,
+   "Planning": 26,
+   "Knowledge": 23,
+   "Orchestration": 22,
+   "Infrastructure": 17,
+   "Execution": 11,
+   "Observability": 9,
+   "Interaction": 0
+  },
+  "below": {
+   "Planning": 61,
+   "Orchestration": 312,
+   "Execution": 106,
+   "Knowledge": 69,
+   "Memory": 312,
+   "Governance": 479,
+   "Observability": 144,
+   "Evaluation": 394,
+   "Infrastructure": 147,
+   "Tools": 131,
+   "Interaction": 36
+  },
+  "combined": {
+   "Governance": 567,
+   "Evaluation": 441,
+   "Memory": 343,
+   "Tools": 161,
+   "Planning": 87,
+   "Knowledge": 92,
+   "Orchestration": 334,
+   "Infrastructure": 164,
+   "Execution": 117,
+   "Observability": 153,
+   "Interaction": 36
+  },
+  "core_share": {
+   "Governance": 0.2895,
+   "Evaluation": 0.1546,
+   "Memory": 0.102,
+   "Tools": 0.0987,
+   "Planning": 0.0855,
+   "Knowledge": 0.0757,
+   "Orchestration": 0.0724,
+   "Infrastructure": 0.0559,
+   "Execution": 0.0362,
+   "Observability": 0.0296,
+   "Interaction": 0.0
+  },
+  "below_share": {
+   "Planning": 0.0278,
+   "Orchestration": 0.1424,
+   "Execution": 0.0484,
+   "Knowledge": 0.0315,
+   "Memory": 0.1424,
+   "Governance": 0.2186,
+   "Observability": 0.0657,
+   "Evaluation": 0.1798,
+   "Infrastructure": 0.0671,
+   "Tools": 0.0598,
+   "Interaction": 0.0164
+  }
+ },
+ "prop": {
+  "core": {
+   "Cost": 66,
+   "Security": 64,
+   "Evaluation validity": 42,
+   "Memory integrity": 37,
+   "Safety": 25,
+   "Latency": 25,
+   "Interoperability": 15,
+   "Reliability": 11,
+   "Throughput": 10,
+   "Observability": 9,
+   "Privacy": 7
+  },
+  "below": {
+   "Reliability": 333,
+   "Cost": 465,
+   "Memory integrity": 81,
+   "Security": 459,
+   "Observability": 149,
+   "Evaluation validity": 209,
+   "Safety": 190,
+   "Privacy": 63,
+   "Latency": 165,
+   "Throughput": 46,
+   "Interoperability": 31
+  },
+  "combined": {
+   "Cost": 531,
+   "Security": 523,
+   "Evaluation validity": 251,
+   "Memory integrity": 118,
+   "Safety": 215,
+   "Latency": 190,
+   "Interoperability": 46,
+   "Reliability": 344,
+   "Throughput": 56,
+   "Observability": 158,
+   "Privacy": 70
+  },
+  "core_share": {
+   "Cost": 0.2122,
+   "Security": 0.2058,
+   "Evaluation validity": 0.135,
+   "Memory integrity": 0.119,
+   "Safety": 0.0804,
+   "Latency": 0.0804,
+   "Interoperability": 0.0482,
+   "Reliability": 0.0354,
+   "Throughput": 0.0322,
+   "Observability": 0.0289,
+   "Privacy": 0.0225
+  },
+  "below_share": {
+   "Reliability": 0.152,
+   "Cost": 0.2122,
+   "Memory integrity": 0.037,
+   "Security": 0.2095,
+   "Observability": 0.068,
+   "Evaluation validity": 0.0954,
+   "Safety": 0.0867,
+   "Privacy": 0.0288,
+   "Latency": 0.0753,
+   "Throughput": 0.021,
+   "Interoperability": 0.0141
+  }
+ },
+ "type": {
+  "core": {
+   "Method": 158,
+   "System": 46,
+   "Empirical": 26,
+   "Benchmark": 69,
+   "Specification": 5
+  },
+  "below": {
+   "Empirical": 309,
+   "Method": 1104,
+   "Benchmark": 366,
+   "System": 401,
+   "Specification": 11
+  }
+ },
+ "rank": {
+  "layer_core": [
+   "Governance",
+   "Evaluation",
+   "Memory",
+   "Tools",
+   "Planning",
+   "Knowledge",
+   "Orchestration",
+   "Infrastructure",
+   "Execution",
+   "Observability",
+   "Interaction"
+  ],
+  "layer_below": [
+   "Governance",
+   "Evaluation",
+   "Orchestration",
+   "Memory",
+   "Infrastructure",
+   "Observability",
+   "Tools",
+   "Execution",
+   "Knowledge",
+   "Planning",
+   "Interaction"
+  ],
+  "layer_comb": [
+   "Governance",
+   "Evaluation",
+   "Memory",
+   "Orchestration",
+   "Infrastructure",
+   "Tools",
+   "Observability",
+   "Execution",
+   "Knowledge",
+   "Planning",
+   "Interaction"
+  ],
+  "prop_core": [
+   "Cost",
+   "Security",
+   "Evaluation validity",
+   "Memory integrity",
+   "Safety",
+   "Latency",
+   "Interoperability",
+   "Reliability",
+   "Throughput",
+   "Observability",
+   "Privacy"
+  ],
+  "prop_below": [
+   "Cost",
+   "Security",
+   "Reliability",
+   "Evaluation validity",
+   "Safety",
+   "Latency",
+   "Observability",
+   "Memory integrity",
+   "Privacy",
+   "Throughput",
+   "Interoperability"
+  ],
+  "prop_comb": [
+   "Cost",
+   "Security",
+   "Reliability",
+   "Evaluation validity",
+   "Safety",
+   "Latency",
+   "Observability",
+   "Memory integrity",
+   "Privacy",
+   "Throughput",
+   "Interoperability"
+  ]
+ },
+ "findings": {
+  "F11 governance largest layer": true,
+  "F03 observability least-studied populated layer": false,
+  "F02 interaction has no primary studies": false,
+  "F05 cost most targeted property": true,
+  "F04 methods outnumber systems": true,
+  "F14 memory largest functional layer": true
+ }
+}

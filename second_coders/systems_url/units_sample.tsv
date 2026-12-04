@@ -1,0 +1,45 @@
+row_id	system	unit	url	paraphrase
+S016	AutoGen	Agents and messages	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Agents exchange messages through the runtime
+S026	AutoGen	Logging and OpenTelemetry	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Navigation entries only
+S015	AutoGen	Distributed runtime (host servicer, workers, gateways)	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Multi-process runtime routing messages between workers on different machines
+S027	AutoGen	Component config (declarative serialization)	https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/core-concepts/architecture.html	Navigation entry only
+S097	Bedrock AgentCore	Memory	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Short-term and long-term memory, shareable across agents
+S105	Bedrock AgentCore	Optimization (recommendations, config bundles, A/B)	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/optimization.html	Uses traces and evaluators to change versioned prompt/tool-description config; A/B traffic split
+S100	Bedrock AgentCore	Code Interpreter	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Isolated sandbox for executing code
+S099	Bedrock AgentCore	Identity	https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html	Agent identity, access and authentication compatible with existing IdPs
+S046	CrewAI	Enterprise security	https://docs.crewai.com/en/introduction	Named, but page gives no details
+S043	CrewAI	Crews and task delegation	https://docs.crewai.com/en/introduction	Teams of agents; tasks assigned by capability
+S042	CrewAI	Flows (event-driven process, state, control logic)	https://docs.crewai.com/en/introduction	Backbone process definition with state, events, conditionals and loops
+S054	CrewAI	Observability via third-party tools	https://docs.crewai.com/en/observability/overview	Page lists only external tracing platforms
+S152	Dify	Publishing (web app, REST API, MCP server)	https://docs.dify.ai/en/use-dify/getting-started/introduction	Apps exposed via web app or API
+S154	Dify	DSL export, difyctl CLI	https://docs.dify.ai/en/learn/key-concepts	YAML app description and command-line runner
+S148	Dify	Environment variables (Secret type)	https://docs.dify.ai/en/learn/key-concepts	Secret type keeps API keys out of exports
+S145	Dify	Knowledge base and Knowledge Retrieval node	https://docs.dify.ai/en/use-dify/knowledge/readme	Chunking, index methods, retrieval settings, external KB, pipelines
+S087	Google ADK	VPC Service Controls	https://adk.dev/safety/	Network perimeter set by cloud administrator
+S090	Google ADK	Deployment (containers, Agent Runtime, Cloud Run, GKE)	https://adk.dev/	Managed and self-hosted options
+S077	Google ADK	Context management	https://adk.dev/	Compresses older turns and caches model context
+S070	Google ADK	LLM agents	https://adk.dev/	Agents from name, model, instruction
+S011	LangGraph	LangSmith Agent Server	https://docs.langchain.com/oss/python/langgraph/overview	Deploys and scales stateful agents; handles checkpoint storage
+S004	LangGraph	Stores (long-term memory)	https://docs.langchain.com/oss/python/langgraph/persistence	Cross-thread durable memory outside graph state
+S007	LangGraph	interrupt() human-in-the-loop	https://docs.langchain.com/oss/python/langgraph/interrupts	Runtime suspends and resumes; the application decides what counts as approval; can sit inside a tool before it acts
+S013	LangGraph	Deep Agents harness	https://docs.langchain.com/oss/python/langgraph/overview	Built on LangGraph; adds planning, subagents, filesystem tools and context management
+S122	LlamaIndex agents	Workflows (branches, loops, concurrency, errors) and state	https://developers.llamaindex.ai/python/framework/understanding/agent/	Custom agentic flows with state across steps
+S123	LlamaIndex agents	Tools (functions or query engines)	https://developers.llamaindex.ai/python/framework/understanding/agent/	A tool may be a full query engine
+S129	LlamaIndex agents	Evaluation	https://developers.llamaindex.ai/python/framework/understanding/agent/	Measuring agent quality (listed)
+S128	LlamaIndex agents	Observability callbacks	https://developers.llamaindex.ai/python/framework/understanding/agent/	Callbacks and instrumentation
+S034	MS Agent Framework	Agent middleware	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Generic interceptor for logging, security validation and error handling around a run
+S037	MS Agent Framework	Middleware termination	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Raising MiddlewareTermination stops the chain, e.g. for security checks
+S038	MS Agent Framework	Agent Hooks (fail-closed control boundary)	https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/	Described as a standardized fail-closed boundary spanning agent, chat and function middleware
+S040	MS Agent Framework	Model clients	https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview	Chat completion and responses clients
+S068	OpenAI Agents SDK	Realtime and voice agents	https://openai.github.io/openai-agents-python/	Low-latency voice with interruption handling
+S063	OpenAI Agents SDK	Human approval (needs_approval)	https://openai.github.io/openai-agents-python/human_in_the_loop/	Runner pauses before the tool runs; approve or reject then resume
+S066	OpenAI Agents SDK	Trace-linked evaluation/fine-tuning	https://openai.github.io/openai-agents-python/	Tracing links to vendor evaluation and fine-tuning tools
+S069	OpenAI Agents SDK	Model providers	https://openai.github.io/openai-agents-python/	OpenAI and other providers
+S135	OpenHands	Condenser	https://docs.openhands.dev/sdk/arch/overview	Compresses history to control tokens
+S137	OpenHands	Confirmation policy	https://docs.openhands.dev/sdk/guides/security	AlwaysConfirm, NeverConfirm, ConfirmRisky; conversation waits for approval
+S133	OpenHands	Tool system and MCP	https://docs.openhands.dev/sdk/arch/overview	Typed action, observation and executor blocks
+S142	OpenHands	LLM interface	https://docs.openhands.dev/sdk/arch/overview	Provider-agnostic with retry and telemetry
+S117	Semantic Kernel	Templating	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	Templated agent instructions
+S112	Semantic Kernel	Auto function invocation filter	https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/filters	Can terminate the automatic function-calling loop
+S118	Semantic Kernel	Declarative YAML spec	https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture	Experimental spec to build agents
+S108	Semantic Kernel	Kernel (model-request to function-call middleware)	https://learn.microsoft.com/en-us/semantic-kernel/overview/	Translates model requests into function calls and returns results

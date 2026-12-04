@@ -1,0 +1,192 @@
+{
+ "unique": 6322,
+ "below": 5588,
+ "kept": 722,
+ "by_band": {
+  "2022-2024": {
+   "records": 696,
+   "below": 450
+  },
+  "2025-2026": {
+   "records": 5626,
+   "below": 5138
+  }
+ },
+ "by_layer": {
+  "evaluation": {
+   "records": 1554,
+   "below": 1361
+  },
+  "governance": {
+   "records": 852,
+   "below": 752
+  },
+  "knowledge": {
+   "records": 547,
+   "below": 464
+  },
+  "memory": {
+   "records": 693,
+   "below": 617
+  },
+  "observability": {
+   "records": 378,
+   "below": 335
+  },
+  "orchestration": {
+   "records": 2129,
+   "below": 1943
+  },
+  "planning": {
+   "records": 525,
+   "below": 434
+  },
+  "production": {
+   "records": 848,
+   "below": 622
+  },
+  "tools": {
+   "records": 643,
+   "below": 513
+  }
+ },
+ "below_cites": {
+  "zero": 1495,
+  "median": 2,
+  "within_half_of_floor": 391
+ },
+ "other_methods": {
+  "primary": 91,
+  "by_status": {
+   "above the floor": 75,
+   "before 2022 (outside the search window)": 9,
+   "below the floor": 7
+  },
+  "found_by_search_but_removed_by_floor": [
+   "gupta2026reliabilitybench",
+   "mohammadi2026atomix"
+  ]
+ },
+ "ic4": {
+  "auto_included": 231,
+  "manual": 19,
+  "grid": {
+   "60/1": {
+    "auto_still_pass": 231,
+    "manual_would_pass": 5
+   },
+   "60/3": {
+    "auto_still_pass": 222,
+    "manual_would_pass": 0
+   },
+   "60/5": {
+    "auto_still_pass": 212,
+    "manual_would_pass": 0
+   },
+   "120/1": {
+    "auto_still_pass": 231,
+    "manual_would_pass": 8
+   },
+   "120/3": {
+    "auto_still_pass": 231,
+    "manual_would_pass": 0
+   },
+   "120/5": {
+    "auto_still_pass": 216,
+    "manual_would_pass": 0
+   },
+   "240/1": {
+    "auto_still_pass": 231,
+    "manual_would_pass": 8
+   },
+   "240/3": {
+    "auto_still_pass": 231,
+    "manual_would_pass": 3
+   },
+   "240/5": {
+    "auto_still_pass": 226,
+    "manual_would_pass": 0
+   }
+  }
+ },
+ "floor_audit": {
+  "n": 150,
+  "eligible": 49,
+  "share": 0.32666666666666666,
+  "ci95": [
+   0.2567570339087464,
+   0.40523296099510275
+  ],
+  "projected": [
+   1435,
+   1825,
+   2264
+  ],
+  "by_band": {
+   "2022-2024": {
+    "n": 13,
+    "eligible": 2
+   },
+   "2025-2026": {
+    "n": 137,
+    "eligible": 47
+   }
+  },
+  "reasons": {
+   "E5": 45,
+   "E1": 40,
+   "E3": 9,
+   "E4": 4,
+   "E2": 3
+  },
+  "by_type": {
+   "Empirical": 10,
+   "Method": 20,
+   "Benchmark": 12,
+   "System": 7
+  },
+  "by_property": {
+   "Cost": 9,
+   "Reliability": 5,
+   "Safety": 5,
+   "Security": 11,
+   "Throughput": 1,
+   "Evaluation validity": 6,
+   "Observability": 3,
+   "Privacy": 2,
+   "Memory integrity": 6,
+   "Latency": 1
+  },
+  "borderline_inc": 8,
+  "borderline_exc": 8
+ },
+ "ic4_precision": {
+  "n": 40,
+  "measured": 38,
+  "precision": 0.95,
+  "ci95": [
+   0.834958291820748,
+   0.9861796228538989
+  ],
+  "not_measured": [
+   "chang2025sagallm",
+   "gao2024agentscope"
+  ]
+ },
+ "ic4_census": {
+  "read": 231,
+  "failed": 9,
+  "failed_keys": [
+   "beurerkellner2025design",
+   "doshi2026towards",
+   "liu2026claudecode",
+   "roman2026orchestral",
+   "shi2025retrieval",
+   "souza2025provagent",
+   "yang2025agentnet",
+   "chang2025sagallm",
+   "gao2024agentscope"
+  ],
+  "borderline": 14
+ }
+}

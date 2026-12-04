@@ -1,0 +1,750 @@
+### N0001
+Title: Affordances-Oriented Planning using Foundation Models for Continuous Vision-Language Navigation
+Year: 2024
+Abstract: [removed]
+
+### N0010
+Title: UFO2: The Desktop AgentOS
+Year: 2025
+Abstract: [removed]
+
+### N0012
+Title: RHO: Your Coding Agent is Secretly a Roboticist
+Year: 2026
+Abstract: [removed]
+
+### N0018
+Title: MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers
+Year: 2025
+Abstract: [removed]
+
+### N0022
+Title: A Survey of Vibe Coding with Large Language Models
+Year: 2025
+Abstract: [removed]
+
+### N0024
+Title: Semantic-Aware Logical Reasoning via a Semiotic Framework
+Year: 2025
+Abstract: [removed]
+
+### N0029
+Title: ScreenCoder: Advancing Visual-to-Code Generation for Front-End Automation via Modular Multimodal Agents
+Year: 2025
+Abstract: [removed]
+
+### N0031
+Title: OST-Bench: Evaluating the Capabilities of MLLMs in Online Spatio-temporal Scene Understanding
+Year: 2025
+Abstract: [removed]
+
+### N0033
+Title: CitySim: Modeling Urban Behaviors and City Dynamics with Large-Scale LLM-Driven Agent Simulation
+Year: 2025
+Abstract: [removed]
+
+### N0034
+Title: From Web Search towards Agentic Deep Research: Incentivizing Search with Reasoning Agents
+Year: 2025
+Abstract: [removed]
+
+### N0039
+Title: From Debate to Equilibrium: Belief-Driven Multi-Agent LLM Reasoning via Bayesian Nash Equilibrium
+Year: 2025
+Abstract: [removed]
+
+### N0043
+Title: BeliefMapNav: 3D Voxel-Based Belief Map for Zero-Shot Object Navigation
+Year: 2025
+Abstract: [removed]
+
+### N0045
+Title: lmgame-Bench: How Good are LLMs at Playing Games?
+Year: 2025
+Abstract: [removed]
+
+### N0048
+Title: From Mind to Machine: The Rise of Manus AI as a Fully Autonomous Digital Agent
+Year: 2025
+Abstract: [removed]
+
+### N0065
+Title: STeCa: Step-level Trajectory Calibration for LLM Agent Learning
+Year: 2025
+Abstract: [removed]
+
+### N0068
+Title: Otter: Generating Tests from Issues to Validate SWE Patches
+Year: 2025
+Abstract: [removed]
+
+### N0069
+Title: Classroom Simulacra: Building Contextual Student Generative Agents in Online Education for Learning Behavioral Simulation
+Year: 2025
+Abstract: [removed]
+
+### N0070
+Title: ReFoRCE: A Text-to-SQL Agent with Self-Refinement, Consensus Enforcement, and Column Exploration
+Year: 2025
+Abstract: [removed]
+
+### N0071
+Title: Incalmo: an Autonomous Llm-Assisted System for Red Teaming Multi-Host Networks
+Year: 2025
+Abstract: [removed]
+
+### N0076
+Title: CRMArena: Understanding the Capacity of LLM Agents to Perform Professional CRM Tasks in Realistic Environments
+Year: 2024
+Abstract: [removed]
+
+### N0077
+Title: CycleResearcher: Improving Automated Research via Automated Review
+Year: 2024
+Abstract: [removed]
+
+### N0079
+Title: From News to Forecast: Integrating Event Analysis in LLM-Based Time Series Forecasting with Reflection
+Year: 2024
+Abstract: [removed]
+
+### N0080
+Title: MarsCode Agent: AI-native Automated Bug Fixing
+Year: 2024
+Abstract: [removed]
+
+### N0085
+Title: A review of large language models and autonomous agents in chemistry
+Year: 2024
+Abstract: [removed]
+
+### N0094
+Title: A Taxonomy for Human-LLM Interaction Modes: An Initial Exploration
+Year: 2024
+Abstract: [removed]
+
+### N0101
+Title: Planning, Creation, Usage: Benchmarking LLMs for Comprehensive Tool Utilization in Real-World Complex Scenarios
+Year: 2024
+Abstract: [removed]
+
+### N0107
+Title: Large Language Models Play StarCraft II: Benchmarks and A Chain of Summarization Approach
+Year: 2023
+Abstract: [removed]
+
+### N0109
+Title: Large Language Model Enhanced Multi-Agent Systems for 6G Communications
+Year: 2023
+Abstract: [removed]
+
+### N0111
+Title: ADaPT: As-Needed Decomposition and Planning with Language Models
+Year: 2023
+Abstract: [removed]
+
+### N0113
+Title: EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities
+Year: 2023
+Abstract: [removed]
+
+### N0116
+Title: How AI Processing Delays Foster Creativity: Exploring Research Question Co-Creation with an LLM-based Agent
+Year: 2023
+Abstract: [removed]
+
+### N0119
+Title: You Only Look at Screens: Multimodal Chain-of-Action Agents
+Year: 2023
+Abstract: [removed]
+
+### N0133
+Title: Emergent autonomous scientific research capabilities of large language models
+Year: 2023
+Abstract: [removed]
+
+### N0135
+Title: On the Planning Abilities of Large Language Models (A Critical Investigation with a Proposed Benchmark)
+Year: 2023
+Abstract: [removed]
+
+### N0138
+Title: Mem-α: Learning Memory Construction via Reinforcement Learning
+Year: 2025
+Abstract: [removed]
+
+### N0140
+Title: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
+Year: 2026
+Abstract: [removed]
+
+### N0143
+Title: Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills
+Year: 2026
+Abstract: [removed]
+
+### N0144
+Title: EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery
+Year: 2026
+Abstract: [removed]
+
+### N0148
+Title: SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning
+Year: 2026
+Abstract: [removed]
+
+### N0163
+Title: Lifelong Learning of Large Language Model Based Agents: A Roadmap
+Year: 2025
+Abstract: [removed]
+
+### N0165
+Title: UAVs Meet LLMs: Overviews and Perspectives Toward Agentic Low-Altitude Mobility
+Year: 2025
+Abstract: [removed]
+
+### N0175
+Title: Prompted LLMs as Chatbot Modules for Long Open-domain Conversation
+Year: 2023
+Abstract: [removed]
+
+### N0177
+Title: Graph-constrained Reasoning: Faithful Reasoning on Knowledge Graphs with Large Language Models
+Year: 2024
+Abstract: [removed]
+
+### N0190
+Title: Meta-Harness: End-to-End Optimization of Model Harnesses
+Year: 2026
+Abstract: [removed]
+
+### N0192
+Title: Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality
+Year: 2026
+Abstract: [removed]
+
+### N0194
+Title: Search Self-play: Pushing the Frontier of Agent Capability without Supervision
+Year: 2025
+Abstract: [removed]
+
+### N0196
+Title: WebShaper: Agentically Data Synthesizing via Information-Seeking Formalization
+Year: 2025
+Abstract: [removed]
+
+### N0197
+Title: KramaBench: A Benchmark for AI Systems on Data-to-Insight Pipelines over Data Lakes
+Year: 2025
+Abstract: [removed]
+
+### N0205
+Title: A Survey of Model Architectures in Information Retrieval
+Year: 2025
+Abstract: [removed]
+
+### N0206
+Title: MDCrow: automating molecular dynamics workflows with large language models
+Year: 2025
+Abstract: [removed]
+
+### N0210
+Title: CodexGraph: Bridging Large Language Models and Code Repositories via Code Graph Databases
+Year: 2024
+Abstract: [removed]
+
+### N0218
+Title: WebLINX: Real-World Website Navigation with Multi-Turn Dialogue
+Year: 2024
+Abstract: [removed]
+
+### N0222
+Title: Voyager: An Open-Ended Embodied Agent with Large Language Models
+Year: 2023
+Abstract: [removed]
+
+### N0223
+Title: Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agent
+Year: 2023
+Abstract: [removed]
+
+### N0226
+Title: Step-GUI Technical Report
+Year: 2025
+Abstract: [removed]
+
+### N0228
+Title: SEED: Self-Evolving On-Policy Distillation for Agentic Reinforcement Learning
+Year: 2026
+Abstract: [removed]
+
+### N0230
+Title: Optimizing Model Selection for Compound AI Systems
+Year: 2025
+Abstract: [removed]
+
+### N0235
+Title: Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use
+Year: 2026
+Abstract: [removed]
+
+### N0236
+Title: EXAONE 4.0: Unified Large Language Models Integrating Non-reasoning and Reasoning Modes
+Year: 2025
+Abstract: [removed]
+
+### N0237
+Title: Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens
+Year: 2026
+Abstract: [removed]
+
+### N0241
+Title: Agentic Much? Adoption of Coding Agents on GitHub
+Year: 2026
+Abstract: [removed]
+
+### N0246
+Title: Structured Uncertainty guided Clarification for LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### N0250
+Title: SR-Scientist: Scientific Equation Discovery With Agentic AI
+Year: 2025
+Abstract: [removed]
+
+### N0251
+Title: MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use
+Year: 2025
+Abstract: [removed]
+
+### N0260
+Title: An agentic system for rare disease diagnosis with traceable reasoning
+Year: 2025
+Abstract: [removed]
+
+### N0262
+Title: SealQA: Raising the Bar for Reasoning in Search-Augmented Language Models
+Year: 2025
+Abstract: [removed]
+
+### N0264
+Title: Contextual Integrity in LLMs via Reasoning and Reinforcement Learning
+Year: 2025
+Abstract: [removed]
+
+### N0267
+Title: Web-Bench: A LLM Code Benchmark Based on Web Standards and Frameworks
+Year: 2025
+Abstract: [removed]
+
+### N0269
+Title: EmoAgent: Assessing and Safeguarding Human-AI Interaction for Mental Health Safety
+Year: 2025
+Abstract: [removed]
+
+### N0274
+Title: Beyond Code Generation: LLM-supported Exploration of the Program Design Space
+Year: 2025
+Abstract: [removed]
+
+### N0276
+Title: Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination
+Year: 2025
+Abstract: [removed]
+
+### N0281
+Title: Agentic AI Software Engineers: Programming with Trust
+Year: 2025
+Abstract: [removed]
+
+### N0282
+Title: Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering
+Year: 2025
+Abstract: [removed]
+
+### N0283
+Title: ACEBench: Who Wins the Match Point in Tool Usage?
+Year: 2025
+Abstract: [removed]
+
+### N0288
+Title: GIS Copilot: towards an autonomous GIS agent for spatial analysis
+Year: 2024
+Abstract: [removed]
+
+### N0289
+Title: Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System
+Year: 2024
+Abstract: [removed]
+
+### N0293
+Title: BioDiscoveryAgent: An AI Agent for Designing Genetic Perturbation Experiments
+Year: 2024
+Abstract: [removed]
+
+### N0294
+Title: AnalogCoder: Analog Circuit Design via Training-Free Code Generation
+Year: 2024
+Abstract: [removed]
+
+### N0297
+Title: AppAgent: Multimodal Agents as Smartphone Users
+Year: 2023
+Abstract: [removed]
+
+### N0298
+Title: Large language models empowered agent-based modeling and simulation: a survey and perspectives
+Year: 2023
+Abstract: [removed]
+
+### N0313
+Title: Exploring Personalized Health Support through Data-Driven, Theory-Guided LLMs: A Case Study in Sleep Health
+Year: 2025
+Abstract: [removed]
+
+### N0316
+Title: Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning
+Year: 2026
+Abstract: [removed]
+
+### N0317
+Title: LLM-as-a-Verifier: A General-Purpose Verification Framework
+Year: 2026
+Abstract: [removed]
+
+### N0324
+Title: FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems
+Year: 2026
+Abstract: [removed]
+
+### N0325
+Title: GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators
+Year: 2025
+Abstract: [removed]
+
+### N0340
+Title: AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning
+Year: 2025
+Abstract: [removed]
+
+### N0341
+Title: Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?
+Year: 2025
+Abstract: [removed]
+
+### N0346
+Title: UProp: Investigating the Uncertainty Propagation of LLMs in Multi-Step Agentic Decision-Making
+Year: 2025
+Abstract: [removed]
+
+### N0348
+Title: Understanding the Information Propagation Effects of Communication Topologies in LLM-based Multi-Agent Systems
+Year: 2025
+Abstract: [removed]
+
+### N0359
+Title: Multi-agent Embodied AI: Advances and Future Directions
+Year: 2025
+Abstract: [removed]
+
+### N0365
+Title: Towards Trustworthy GUI Agents: A Survey
+Year: 2025
+Abstract: [removed]
+
+### N0367
+Title: Why Do Multi-Agent LLM Systems Fail?
+Year: 2025
+Abstract: [removed]
+
+### N0375
+Title: Protecting Users From Themselves: Safeguarding Contextual Privacy in Interactions with Conversational Agents
+Year: 2025
+Abstract: [removed]
+
+### N0382
+Title: TimeCAP: Learning to Contextualize, Augment, and Predict Time Series Events with Large Language Model Agents
+Year: 2025
+Abstract: [removed]
+
+### N0385
+Title: Automated Hypothesis Validation with Agentic Sequential Falsifications
+Year: 2025
+Abstract: [removed]
+
+### N0389
+Title: Benchmarking Prompt Engineering Techniques for Secure Code Generation with GPT Models
+Year: 2025
+Abstract: [removed]
+
+### N0392
+Title: Hypothesis Generation for Materials Discovery and Design Using Goal-Driven and Constraint-Guided LLM Agents
+Year: 2025
+Abstract: [removed]
+
+### N0393
+Title: When language and vision meet road safety: leveraging multimodal large language models for video-based traffic accident analysis
+Year: 2025
+Abstract: [removed]
+
+### N0394
+Title: SDPO: Segment-Level Direct Preference Optimization for Social Agents
+Year: 2025
+Abstract: [removed]
+
+### N0397
+Title: GUI Agents with Foundation Models: A Comprehensive Survey
+Year: 2024
+Abstract: [removed]
+
+### N0399
+Title: Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance
+Year: 2024
+Abstract: [removed]
+
+### N0407
+Title: Improving Multi-Agent Debate with Sparse Communication Topology
+Year: 2024
+Abstract: [removed]
+
+### N0415
+Title: DriveDreamer-2: LLM-Enhanced World Models for Diverse Driving Video Generation
+Year: 2024
+Abstract: [removed]
+
+### N0417
+Title: Data Interpreter: An LLM Agent For Data Science
+Year: 2024
+Abstract: [removed]
+
+### N0419
+Title: Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?
+Year: 2024
+Abstract: [removed]
+
+### N0426
+Title: Risks of AI scientists: prioritizing safeguarding over autonomy
+Year: 2024
+Abstract: [removed]
+
+### N0428
+Title: Designing Heterogeneous LLM Agents for Financial Sentiment Analysis
+Year: 2024
+Abstract: [removed]
+
+### N0429
+Title: LLMLight: Large Language Models as Traffic Signal Control Agents
+Year: 2023
+Abstract: [removed]
+
+### N0434
+Title: Better to Ask in English: Cross-Lingual Evaluation of Large Language Models for Healthcare Queries
+Year: 2023
+Abstract: [removed]
+
+### N0437
+Title: Avalon's Game of Thoughts: Battle Against Deception through Recursive Contemplation
+Year: 2023
+Abstract: [removed]
+
+### N0438
+Title: HuntGPT: Integrating Machine Learning-Based Anomaly Detection and Explainable AI with Large Language Models (LLMs)
+Year: 2023
+Abstract: [removed]
+
+### N0439
+Title: A survey on large language model based autonomous agents
+Year: 2023
+Abstract: [removed]
+
+### N0441
+Title: Secrets of RLHF in Large Language Models Part I: PPO
+Year: 2023
+Abstract: [removed]
+
+### N0448
+Title: Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning
+Year: 2026
+Abstract: [removed]
+
+### N0449
+Title: MedAgentBench: A Virtual EHR Environment to Benchmark Medical LLM Agents.
+Year: 2025
+Abstract: [removed]
+
+### N0453
+Title: Advancing Mathematics Research with AI-Driven Formal Proof Search
+Year: 2026
+Abstract: [removed]
+
+### N0463
+Title: WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios
+Year: 2025
+Abstract: [removed]
+
+### N0466
+Title: Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols
+Year: 2025
+Abstract: [removed]
+
+### N0469
+Title: Challenging the Evaluator: LLM Sycophancy Under User Rebuttal
+Year: 2025
+Abstract: [removed]
+
+### N0478
+Title: ReasonMed: A 370K Multi-Agent Generated Dataset for Advancing Medical Reasoning
+Year: 2025
+Abstract: [removed]
+
+### N0485
+Title: The Truth Becomes Clearer Through Debate! Multi-Agent Systems with Large Language Models Unmask Fake News
+Year: 2025
+Abstract: [removed]
+
+### N0486
+Title: Seed1.5-VL Technical Report
+Year: 2025
+Abstract: [removed]
+
+### N0490
+Title: An Evaluation of Cultural Value Alignment in LLM
+Year: 2025
+Abstract: [removed]
+
+### N0497
+Title: MAS-GPT: Training LLMs to Build LLM-based Multi-Agent Systems
+Year: 2025
+Abstract: [removed]
+
+### N0500
+Title: Demonstrating specification gaming in reasoning models
+Year: 2025
+Abstract: [removed]
+
+### N0504
+Title: Audio Large Language Models Can Be Descriptive Speech Quality Evaluators
+Year: 2025
+Abstract: [removed]
+
+### N0508
+Title: ChatTS: Aligning Time Series with LLMs via Synthetic Data for Enhanced Understanding and Reasoning
+Year: 2024
+Abstract: [removed]
+
+### N0512
+Title: SWE-Bench+: Enhanced Coding Benchmark for LLMs
+Year: 2024
+Abstract: [removed]
+
+### N0513
+Title: Navigating the Digital World as Humans Do: Universal Visual Grounding for GUI Agents
+Year: 2024
+Abstract: [removed]
+
+### N0521
+Title: SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents
+Year: 2024
+Abstract: [removed]
+
+### N0522
+Title: A Survey on Vision--Language--Action Models for Embodied AI
+Year: 2024
+Abstract: [removed]
+
+### N0523
+Title: Traj-LLM: A New Exploration for Empowering Trajectory Prediction with Pre-trained Large Language Models
+Year: 2024
+Abstract: [removed]
+
+### N0525
+Title: Long-form factuality in large language models
+Year: 2024
+Abstract: [removed]
+
+### N0526
+Title: SOTOPIA-π: Interactive Learning of Socially Intelligent Language Agents
+Year: 2024
+Abstract: [removed]
+
+### N0531
+Title: More Agents Is All You Need
+Year: 2024
+Abstract: [removed]
+
+### N0535
+Title: Towards Learning a Generalist Model for Embodied Navigation
+Year: 2023
+Abstract: [removed]
+
+### N0542
+Title: Driving with LLMs: Fusing Object-Level Vector Modality for Explainable Autonomous Driving
+Year: 2023
+Abstract: [removed]
+
+### N0544
+Title: Teach AI How to Code: Using Large Language Models as Teachable Agents for Programming Education
+Year: 2023
+Abstract: [removed]
+
+### N0545
+Title: Understanding the Benefits and Challenges of Using Large Language Model-based Conversational Agents for Mental Well-being Support
+Year: 2023
+Abstract: [removed]
+
+### N0546
+Title: S3: Social-network Simulation System with Large Language Model-Empowered Agents
+Year: 2023
+Abstract: [removed]
+
+### N0549
+Title: Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions
+Year: 2023
+Abstract: [removed]
+
+### N0555
+Title: Do As I Can, Not As I Say: Grounding Language in Robotic Affordances
+Year: 2022
+Abstract: [removed]
+
+### N0558
+Title: AutoHarness: improving LLM agents by automatically synthesizing a code harness
+Year: 2026
+Abstract: [removed]
+
+### N0560
+Title: LLMs are Greedy Agents: Effects of RL Fine-tuning on Decision-Making Abilities
+Year: 2025
+Abstract: [removed]
+
+### N0569
+Title: Mathemyths: Leveraging Large Language Models to Teach Mathematical Language through Child-AI Co-Creative Storytelling
+Year: 2024
+Abstract: [removed]
+
+### N0573
+Title: Visual Language Maps for Robot Navigation
+Year: 2022
+Abstract: [removed]
+
+### N0575
+Title: Reasoning with large language models in medicine: a systematic review of techniques, challenges and clinical integration
+Year: 2025
+Abstract: [removed]
+
+### N0578
+Title: SALM-Duplex: Efficient and Direct Duplex Modeling for Speech-to-Speech Language Model
+Year: 2025
+Abstract: [removed]
+
+### N0587
+Title: Exploring User Security and Privacy Attitudes and Concerns Toward the Use of General-Purpose LLM Chatbots for Mental Health
+Year: 2025
+Abstract: [removed]
+
+### N0590
+Title: Beyond Turn-Based Interfaces: Synchronous LLMs as Full-Duplex Dialogue Agents
+Year: 2024
+Abstract: [removed]
+

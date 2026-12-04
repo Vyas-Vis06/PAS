@@ -1,0 +1,60 @@
+S2 planning 2022-2024 None 243
+S2 planning 2022-2024 100 50
+S2 planning 2025-2026 None 989
+S2 planning 2025-2026 40 35
+arXiv planning 4686
+S2 memory 2022-2024 None 71
+S2 memory 2022-2024 100 15
+S2 memory 2025-2026 None 1038
+S2 memory 2025-2026 40 67
+arXiv memory 3095
+S2 knowledge 2022-2024 None 363
+S2 knowledge 2022-2024 100 27
+S2 knowledge 2025-2026 None 3218
+S2 knowledge 2025-2026 40 62
+arXiv knowledge 4386
+S2 tools 2022-2024 None 129
+S2 tools 2022-2024 100 27
+S2 tools 2025-2026 None 2580
+S2 tools 2025-2026 40 121
+arXiv tools 6207
+S2 orchestration 2022-2024 None 391
+S2 orchestration 2022-2024 100 44
+S2 orchestration 2025-2026 None 5650
+S2 orchestration 2025-2026 40 136
+arXiv orchestration 13767
+S2 evaluation 2022-2024 None 126
+S2 evaluation 2022-2024 100 30
+S2 evaluation 2025-2026 None 1195
+S2 evaluation 2025-2026 40 99
+arXiv evaluation 15049
+S2 observability 2022-2024 None 99
+S2 observability 2022-2024 100 14
+S2 observability 2025-2026 None 1773
+S2 observability 2025-2026 40 42
+arXiv observability 6895
+S2 production 2022-2024 None 625
+S2 production 2022-2024 100 73
+S2 production 2025-2026 None 9141
+S2 production 2025-2026 40 214
+arXiv production 10193
+S2 governance 2022-2024 None 114
+S2 governance 2022-2024 100 18
+S2 governance 2025-2026 None 2626
+S2 governance 2025-2026 40 90
+arXiv governance 4407
+S2 interaction 2022-2024 None 102
+S2 interaction 2022-2024 100 11
+S2 interaction 2025-2026 None 1584
+S2 interaction 2025-2026 40 30
+arXiv interaction 1621
+S2 execution 2022-2024 None 43
+S2 execution 2022-2024 100 12
+S2 execution 2025-2026 None 1050
+S2 execution 2025-2026 40 24
+arXiv execution 1737
+S2 infrastructure 2022-2024 None 83
+S2 infrastructure 2022-2024 100 7
+S2 infrastructure 2025-2026 None 1741
+S2 infrastructure 2025-2026 40 40
+arXiv infrastructure 2452

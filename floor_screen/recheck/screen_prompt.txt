@@ -1,0 +1,35 @@
+SCREENING PROTOCOL (title and abstract stage of a systematic review of production LLM-agent systems)
+
+Decide for each record, from its title, year and abstract only, whether it should go forward to full-text assessment.
+Decision = include if, as far as the title and abstract show, the record meets every inclusion criterion and no exclusion criterion.
+Decision = exclude otherwise, with the single most relevant exclusion code. When in doubt about a criterion the abstract cannot settle, prefer include.
+Citation counts are not given; judge IC4 on the production-property route only.
+
+Criteria:
+Code | Criterion
+IC1 | The study concerns an LLM-based agent system (an LLM that plans and acts through tools, memory, retrieval or other agents), or a component, serving infrastructure or evaluation method that such systems use
+IC2 | The study is primary research (method, system, benchmark or dataset, empirical study) or an official specification of a protocol or standard
+IC3 | The contribution is usable outside a single application domain (see the domain rule in the text)
+IC4 | The study's method targets, or its evaluation measures, a production property (cost, latency, reliability, security or privacy, observability, interoperability, memory integrity, evaluation validity), or the study has at least 500 citations at the search date
+IC5 | Written in English with the full text publicly available
+EC1 | Contribution specific to an application domain outside the general-purpose domains
+EC2 | Embodied, robotic, game or video agents whose contribution lies in perception or control
+EC3 | Secondary study (survey, review, systematization of knowledge, position or vision paper); used for citation chasing and positioning only
+EC4 | Not about agent systems or their components (model technical reports, properties of base LLMs, social or psychological behavior of LLMs)
+EC5 | Capability-only study: fails IC4
+EC6 | Duplicate record or superseded version of an included study
+
+IC4 in detail: A study meets it when its own method targets, or its own evaluation measures, at least one of the following: cost, latency or throughput; reliability under faults or repeated runs; safety, security or privacy; observability or failure attribution; interoperability through a protocol; integrity or lifecycle of memory; or the validity of an evaluation (contamination, judge reliability, verification of end state). A benchmark that only defines a new task, without such a property, counts as capability-only. Because each layer also has a small number of studies that define its design space, IC4 can also be met by a study with at least 500 citations at the search date.
+
+Domain rule (EC1): We treat web browsing, graphical user interface (GUI) and operating-system control, mobile control, software engineering, office and enterprise workflows, and cloud and IT operations as general-purpose task domains, because the agents in them use the same layers that this review studies. Studies whose contribution is specific to another domain (medicine, the natural sciences, mathematics, finance, law, education, hardware design, recommendation, telecommunications, offensive security, driving, robotics or games) were excluded.
+
+CODING (include decisions only). For every record you include, also code, from the title and abstract only:
+ - layer: the single primary concern, one of Interaction, Planning, Memory, Knowledge, Tools, Orchestration, Execution, Evaluation, Observability, Governance, Infrastructure
+ - type: one of Method, System, Benchmark, Empirical, Specification
+ - property: the single production property the study targets or measures, one of Cost, Latency, Throughput, Reliability, Security, Privacy, Safety, Observability, Interoperability, Memory integrity, Evaluation validity
+For excluded records leave layer, type and property empty.
+
+OUTPUT: one CSV line per record, in input order, with header  record,decision,reason,layer,type,property
+ - decision is exactly include or exclude
+ - reason is IC (for include) or one of EC1, EC2, EC3, EC4, EC5, EC6
+ - every record in the batch gets exactly one line; do not skip or merge records

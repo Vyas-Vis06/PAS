@@ -1,0 +1,355 @@
+{
+ "metrics": {
+  "NMI": {
+   "obs": 0.6919,
+   "null_mean": 0.0948,
+   "null_p95": 0.1114,
+   "null_max": 0.1294,
+   "p": 0.001
+  },
+  "ARI": {
+   "obs": 0.4707,
+   "null_mean": -0.0,
+   "null_p95": 0.0085,
+   "null_max": 0.0212,
+   "p": 0.001
+  },
+  "purity": {
+   "obs": 0.5719,
+   "null_mean": 0.1629,
+   "null_p95": 0.1806,
+   "null_max": 0.194,
+   "p": 0.001
+  }
+ },
+ "layers": [
+  "EV",
+  "EX",
+  "GV",
+  "IN",
+  "KN",
+  "ME",
+  "OB",
+  "OR",
+  "PL",
+  "TO"
+ ],
+ "clusters": [
+  "Agent capability benchmarks and environments",
+  "Agent memory and context management",
+  "Attacks and red-teaming",
+  "Coding, GUI and operations agents",
+  "Defenses, guardrails and runtime enforcement",
+  "Failure diagnosis and evaluation methodology",
+  "Learning from feedback and experience",
+  "Memory evaluation benchmarks",
+  "Multi-agent collaboration",
+  "Reasoning and planning prompting",
+  "Retrieval and RAG components",
+  "Safety and security risk benchmarks",
+  "Serving, inference efficiency and routing",
+  "Tool use and tool protocols"
+ ],
+ "contingency": [
+  [
+   21,
+   0,
+   0,
+   2,
+   0,
+   15,
+   0,
+   8,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   2
+  ],
+  [
+   0,
+   0,
+   30,
+   0,
+   35,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   20,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   17,
+   0
+  ],
+  [
+   1,
+   1,
+   0,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   17,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   28,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   2,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   19,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   6,
+   0,
+   0,
+   17,
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   12,
+   0,
+   0,
+   4,
+   0,
+   0,
+   1,
+   0,
+   1,
+   2,
+   0,
+   0,
+   0,
+   8
+  ]
+ ],
+ "verdicts": {
+  "EV": {
+   "verdict": "split",
+   "n": 47,
+   "main_topic": "Agent capability benchmarks and environments",
+   "p_main": 0.447,
+   "q_main": 0.6,
+   "max_lift": 6.36,
+   "top_clusters": {
+    "Agent capability benchmarks and environments": 0.447,
+    "Failure diagnosis and evaluation methodology": 0.319,
+    "Memory evaluation benchmarks": 0.17
+   }
+  },
+  "EX": {
+   "verdict": "split",
+   "n": 11,
+   "main_topic": "Serving, inference efficiency and routing",
+   "p_main": 0.455,
+   "q_main": 0.208,
+   "max_lift": 5.66,
+   "top_clusters": {
+    "Serving, inference efficiency and routing": 0.455,
+    "Coding, GUI and operations agents": 0.273,
+    "Tool use and tool protocols": 0.182
+   }
+  },
+  "GV": {
+   "verdict": "split",
+   "n": 86,
+   "main_topic": "Defenses, guardrails and runtime enforcement",
+   "p_main": 0.407,
+   "q_main": 1.0,
+   "max_lift": 3.48,
+   "top_clusters": {
+    "Defenses, guardrails and runtime enforcement": 0.407,
+    "Attacks and red-teaming": 0.349,
+    "Safety and security risk benchmarks": 0.233
+   }
+  },
+  "IN": {
+   "verdict": "recovered",
+   "n": 17,
+   "main_topic": "Serving, inference efficiency and routing",
+   "p_main": 1.0,
+   "q_main": 0.708,
+   "max_lift": 12.46,
+   "top_clusters": {
+    "Serving, inference efficiency and routing": 1.0,
+    "Agent capability benchmarks and environments": 0.0,
+    "Attacks and red-teaming": 0.0
+   }
+  },
+  "KN": {
+   "verdict": "recovered",
+   "n": 23,
+   "main_topic": "Retrieval and RAG components",
+   "p_main": 0.739,
+   "q_main": 0.944,
+   "max_lift": 12.28,
+   "top_clusters": {
+    "Retrieval and RAG components": 0.739,
+    "Coding, GUI and operations agents": 0.13,
+    "Agent memory and context management": 0.043
+   }
+  },
+  "ME": {
+   "verdict": "recovered",
+   "n": 31,
+   "main_topic": "Agent memory and context management",
+   "p_main": 0.903,
+   "q_main": 0.966,
+   "max_lift": 9.31,
+   "top_clusters": {
+    "Agent memory and context management": 0.903,
+    "Learning from feedback and experience": 0.032,
+    "Retrieval and RAG components": 0.032
+   }
+  },
+  "OB": {
+   "verdict": "merged",
+   "n": 8,
+   "main_topic": "Failure diagnosis and evaluation methodology",
+   "p_main": 0.75,
+   "q_main": 0.25,
+   "max_lift": 9.34,
+   "top_clusters": {
+    "Failure diagnosis and evaluation methodology": 0.75,
+    "Coding, GUI and operations agents": 0.25,
+    "Agent memory and context management": 0.0
+   }
+  },
+  "OR": {
+   "verdict": "recovered",
+   "n": 22,
+   "main_topic": "Multi-agent collaboration",
+   "p_main": 0.864,
+   "q_main": 0.905,
+   "max_lift": 12.3,
+   "top_clusters": {
+    "Multi-agent collaboration": 0.864,
+    "Agent capability benchmarks and environments": 0.045,
+    "Failure diagnosis and evaluation methodology": 0.045
+   }
+  },
+  "PL": {
+   "verdict": "recovered",
+   "n": 26,
+   "main_topic": "Reasoning and planning prompting",
+   "p_main": 0.654,
+   "q_main": 0.895,
+   "max_lift": 10.29,
+   "top_clusters": {
+    "Reasoning and planning prompting": 0.654,
+    "Learning from feedback and experience": 0.231,
+    "Serving, inference efficiency and routing": 0.077
+   }
+  },
+  "TO": {
+   "verdict": "split",
+   "n": 28,
+   "main_topic": "Agent capability benchmarks and environments",
+   "p_main": 0.429,
+   "q_main": 0.343,
+   "max_lift": 8.54,
+   "top_clusters": {
+    "Agent capability benchmarks and environments": 0.429,
+    "Tool use and tool protocols": 0.286,
+    "Coding, GUI and operations agents": 0.143
+   }
+  }
+ },
+ "emergent_clusters": [
+  "Coding, GUI and operations agents"
+ ],
+ "n": 299,
+ "n_perm": 1000,
+ "n_categories": 14,
+ "missing_ids": [],
+ "unknown_ids": []
+}

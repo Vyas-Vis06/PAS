@@ -1,0 +1,241 @@
+record,decision,reason,layer,type,property
+F1029,include,IC,Memory,System,Memory integrity
+F0367,include,IC,Planning,Method,Cost
+F1433,include,IC,Tools,Empirical,Reliability
+F2782,exclude,EC5,,,
+F2461,exclude,EC1,,,
+F2775,exclude,EC2,,,
+F0702,include,IC,Memory,Benchmark,Memory integrity
+F4693,include,IC,Evaluation,Empirical,Evaluation validity
+F3220,exclude,EC3,,,
+F1071,exclude,EC5,,,
+F0766,include,IC,Memory,Empirical,Memory integrity
+F4634,include,IC,Observability,Method,Observability
+F3725,exclude,EC5,,,
+F3854,include,IC,Governance,Benchmark,Security
+F1233,exclude,EC5,,,
+F3706,exclude,EC4,,,
+F2756,exclude,EC4,,,
+F2446,exclude,EC5,,,
+F3853,include,IC,Evaluation,Empirical,Evaluation validity
+F4543,exclude,EC1,,,
+F1077,include,IC,Knowledge,Method,Security
+F3467,exclude,EC1,,,
+F0289,exclude,EC5,,,
+F3471,exclude,EC1,,,
+F4480,exclude,EC4,,,
+F4022,exclude,EC1,,,
+F0310,exclude,EC1,,,
+F3930,include,IC,Evaluation,Method,Evaluation validity
+F0016,exclude,EC2,,,
+F3847,include,IC,Evaluation,Benchmark,Evaluation validity
+F1365,exclude,EC1,,,
+F2682,exclude,EC1,,,
+F2665,exclude,EC1,,,
+F2062,exclude,EC1,,,
+F2498,exclude,EC1,,,
+F2941,exclude,EC1,,,
+F2147,exclude,EC1,,,
+F3658,include,IC,Evaluation,Benchmark,Evaluation validity
+F0570,include,IC,Memory,Empirical,Memory integrity
+F0988,include,IC,Memory,Method,Cost
+F3764,exclude,EC5,,,
+F1509,include,IC,Infrastructure,System,Latency
+F0900,include,IC,Memory,Method,Memory integrity
+F2688,include,IC,Orchestration,Method,Interoperability
+F0758,include,IC,Memory,Method,Latency
+F2910,include,IC,Evaluation,Empirical,Cost
+F1320,include,IC,Tools,System,Latency
+F2643,exclude,EC4,,,
+F2553,exclude,EC1,,,
+F4027,include,IC,Governance,Benchmark,Security
+F0340,exclude,EC2,,,
+F0620,include,IC,Memory,Empirical,Cost
+F0178,exclude,EC2,,,
+F4233,include,IC,Evaluation,Empirical,Evaluation validity
+F3666,exclude,EC3,,,
+F0909,include,IC,Memory,System,Latency
+F0675,include,IC,Memory,System,Memory integrity
+F0029,exclude,EC5,,,
+F1803,exclude,EC5,,,
+F3470,exclude,EC4,,,
+F4281,exclude,EC1,,,
+F1126,include,IC,Knowledge,Benchmark,Safety
+F1831,include,IC,Tools,Benchmark,Reliability
+F3610,exclude,EC5,,,
+F3436,exclude,EC1,,,
+F1310,exclude,EC1,,,
+F4297,include,IC,Evaluation,Benchmark,Evaluation validity
+F2675,exclude,EC1,,,
+F4541,exclude,EC5,,,
+F1698,include,IC,Tools,Method,Reliability
+F0624,include,IC,Memory,Method,Memory integrity
+F1375,exclude,EC1,,,
+F0319,exclude,EC4,,,
+F4760,exclude,EC1,,,
+F1064,exclude,EC1,,,
+F1373,exclude,EC5,,,
+F2938,include,IC,Infrastructure,System,Latency
+F1703,exclude,EC2,,,
+F2690,exclude,EC1,,,
+F1557,exclude,EC1,,,
+F1690,exclude,EC1,,,
+F0851,include,IC,Memory,Method,Memory integrity
+F1530,include,IC,Tools,Method,Reliability
+F0171,exclude,EC2,,,
+F1040,exclude,EC1,,,
+F2878,exclude,EC5,,,
+F1781,exclude,EC1,,,
+F2952,include,IC,Evaluation,Benchmark,Evaluation validity
+F2076,exclude,EC1,,,
+F4609,include,IC,Observability,Method,Observability
+F3453,exclude,EC1,,,
+F4367,exclude,EC1,,,
+F3724,exclude,EC5,,,
+F4273,include,IC,Governance,Benchmark,Security
+F2817,include,IC,Orchestration,Method,Cost
+F1479,exclude,EC5,,,
+F3145,exclude,EC5,,,
+F3084,include,IC,Infrastructure,System,Throughput
+F2005,include,IC,Evaluation,Benchmark,Reliability
+F0312,exclude,EC5,,,
+F0614,include,IC,Memory,Empirical,Memory integrity
+F4460,exclude,EC5,,,
+F4185,include,IC,Governance,Benchmark,Security
+F0347,exclude,EC2,,,
+F1226,exclude,EC4,,,
+F0786,include,IC,Memory,Method,Memory integrity
+F3067,exclude,EC1,,,
+F0543,include,IC,Memory,Method,Memory integrity
+F4054,exclude,EC1,,,
+F0451,exclude,EC1,,,
+F1092,exclude,EC5,,,
+F0466,include,IC,Memory,Empirical,Cost
+F4370,exclude,EC5,,,
+F2726,exclude,EC5,,,
+F4270,include,IC,Observability,Benchmark,Observability
+F3702,exclude,EC2,,,
+F3256,exclude,EC5,,,
+F2049,include,IC,Infrastructure,Empirical,Throughput
+F4626,exclude,EC1,,,
+F0150,exclude,EC4,,,
+F1364,exclude,EC5,,,
+F4526,include,IC,Governance,Benchmark,Safety
+F0202,include,IC,Governance,System,Safety
+F1190,include,IC,Knowledge,Method,Cost
+F1346,exclude,EC2,,,
+F2890,exclude,EC1,,,
+F0885,exclude,EC3,,,
+F4210,exclude,EC5,,,
+F1730,exclude,EC5,,,
+F4731,include,IC,Observability,System,Cost
+F2648,include,IC,Orchestration,Method,Reliability
+F4342,exclude,EC1,,,
+F0049,exclude,EC2,,,
+F1280,include,IC,Knowledge,Method,Cost
+F0384,exclude,EC2,,,
+F0984,include,IC,Memory,Method,Memory integrity
+F4254,include,IC,Evaluation,Benchmark,Cost
+F3462,exclude,EC5,,,
+F4469,include,IC,Evaluation,Benchmark,Security
+F2644,include,IC,Orchestration,Specification,Interoperability
+F0520,include,IC,Observability,Method,Observability
+F2581,exclude,EC5,,,
+F4759,include,IC,Execution,Empirical,Reliability
+F1428,include,IC,Evaluation,Method,Evaluation validity
+F4452,exclude,EC1,,,
+F2870,exclude,EC1,,,
+F3823,exclude,EC1,,,
+F2770,exclude,EC5,,,
+F0578,exclude,EC5,,,
+F2840,exclude,EC5,,,
+F4310,include,IC,Evaluation,Benchmark,Evaluation validity
+F0087,exclude,EC1,,,
+F2662,exclude,EC1,,,
+F4194,include,IC,Evaluation,Benchmark,Evaluation validity
+F0973,include,IC,Memory,Benchmark,Memory integrity
+F4258,exclude,EC1,,,
+F0830,exclude,EC1,,,
+F2160,exclude,EC5,,,
+F4009,include,IC,Evaluation,Benchmark,Evaluation validity
+F1621,exclude,EC1,,,
+F4165,exclude,EC5,,,
+F2646,exclude,EC1,,,
+F4461,exclude,EC5,,,
+F2527,exclude,EC2,,,
+F4109,exclude,EC5,,,
+F3694,exclude,EC3,,,
+F0553,exclude,EC5,,,
+F0115,include,IC,Evaluation,Benchmark,Evaluation validity
+F1760,include,IC,Tools,Empirical,Latency
+F2127,exclude,EC5,,,
+F0802,include,IC,Evaluation,Empirical,Evaluation validity
+F2900,exclude,EC1,,,
+F3296,exclude,EC1,,,
+F4336,exclude,EC3,,,
+F0424,exclude,EC2,,,
+F0042,exclude,EC5,,,
+F4377,include,IC,Evaluation,Empirical,Evaluation validity
+F4111,include,IC,Evaluation,Empirical,Evaluation validity
+F4387,exclude,EC5,,,
+F2823,exclude,EC2,,,
+F4447,exclude,EC5,,,
+F0915,exclude,EC1,,,
+F2883,exclude,EC1,,,
+F3643,exclude,EC1,,,
+F3243,include,IC,Governance,Benchmark,Privacy
+F4308,exclude,EC5,,,
+F0422,exclude,EC5,,,
+F0545,exclude,EC1,,,
+F3492,exclude,EC1,,,
+F0576,include,IC,Memory,Method,Memory integrity
+F1657,include,IC,Infrastructure,System,Latency
+F3481,exclude,EC1,,,
+F1022,include,IC,Memory,Method,Memory integrity
+F1893,include,IC,Infrastructure,System,Throughput
+F1965,include,IC,Evaluation,Benchmark,Reliability
+F2583,include,IC,Observability,Method,Reliability
+F1269,exclude,EC5,,,
+F3879,exclude,EC1,,,
+F1452,include,IC,Tools,Method,Cost
+F0212,exclude,EC5,,,
+F3160,exclude,EC5,,,
+F0710,exclude,EC5,,,
+F3833,include,IC,Evaluation,Benchmark,Reliability
+F4616,include,IC,Observability,Empirical,Observability
+F1443,exclude,EC5,,,
+F1514,exclude,EC5,,,
+F1947,exclude,EC1,,,
+F1351,exclude,EC1,,,
+F3887,exclude,EC5,,,
+F0848,exclude,EC5,,,
+F3373,exclude,EC2,,,
+F4687,exclude,EC3,,,
+F3893,exclude,EC1,,,
+F0738,exclude,EC1,,,
+F1513,exclude,EC3,,,
+F4230,include,IC,Evaluation,Benchmark,Evaluation validity
+F3982,exclude,EC2,,,
+F1341,exclude,EC5,,,
+F1994,exclude,EC1,,,
+F3277,include,IC,Infrastructure,System,Throughput
+F1367,exclude,EC5,,,
+F3580,include,IC,Orchestration,Benchmark,Security
+F4767,exclude,EC5,,,
+F4102,exclude,EC1,,,
+F4298,include,IC,Evaluation,Benchmark,Security
+F3110,exclude,EC5,,,
+F3473,exclude,EC1,,,
+F4385,exclude,EC1,,,
+F0633,exclude,EC5,,,
+F4653,exclude,EC1,,,
+F3114,exclude,EC5,,,
+F3157,exclude,EC1,,,
+F1995,exclude,EC1,,,
+F0929,exclude,EC5,,,
+F0077,include,IC,Tools,Method,Security
+F1448,exclude,EC5,,,
+F0617,exclude,EC5,,,
+F0421,exclude,EC1,,,
+F0577,include,IC,Evaluation,Benchmark,Evaluation validity
+F1091,exclude,EC4,,,
