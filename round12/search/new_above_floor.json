@@ -17157,12 +17157,12 @@
      "name": "B. Erickson"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "title": "A Current Review of Generative AI in Medicine: Core Concepts, Applications, and Current Limitations",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "auto": "passed"
  },
  {
@@ -21939,12 +21939,12 @@
      "name": "Jiachi Chen"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "title": "Beyond the Protocol: Unveiling Attack Vectors in the Model Context Protocol Ecosystem",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "auto": "passed"
  },
  {
@@ -29990,12 +29990,12 @@
      "name": "Yi Zhao"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "title": "Empowering AI data scientists using a multi-agent LLM framework with self-evolving capabilities for autonomous, tool-aware biomedical data analyses.",
   "year": 2026,
-  "abstract": "",
+  "abstract": null,
   "auto": "passed"
  },
  {
@@ -42865,12 +42865,12 @@
      "name": "Jonathan H. Chen"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "title": "MedAgentBench: A Virtual EHR Environment to Benchmark Medical LLM Agents.",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "auto": "passed"
  },
  {
@@ -55098,12 +55098,12 @@
      "name": "M. Fraz"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "title": "Reasoning with large language models in medicine: a systematic review of techniques, challenges and clinical integration",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "auto": "passed"
  },
  {
@@ -56226,12 +56226,12 @@
      "name": "Yisroel Mirsky"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "title": "Cloak, Honey, Trap: Proactive Defenses Against LLM Agents",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "auto": "passed"
  },
  {
@@ -57161,12 +57161,12 @@
      "name": "Zhiwei Chu"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "title": "Multi-agent large language models as evolutionary optimizers for scheduling optimization",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "auto": "passed"
  }
 ]

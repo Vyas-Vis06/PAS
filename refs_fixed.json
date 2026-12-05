@@ -1,0 +1,578 @@
+{
+ "r1": {
+  "text": "A. Vaswani et al., \"Attention is all you need,\" in Advances in Neural Information Processing Systems (NeurIPS), 2017. [Online]. Available: https://arxiv.org/abs/1706.03762",
+  "change": "authors: \"A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, L. Kaiser, and I. Polosukhin\" -> \"A. Vaswani et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r2": {
+  "text": "T. B. Brown et al., \"Language models are few-shot learners,\" in Advances in Neural Information Processing Systems (NeurIPS), 2020. [Online]. Available: https://arxiv.org/abs/2005.14165",
+  "change": "authors: \"T. B. Brown, B. Mann, N. Ryder, M. Subbiah et al.\" -> \"T. B. Brown et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r3": {
+  "text": "J. Hoffmann et al., \"Training compute-optimal large language models,\" in Advances in Neural Information Processing Systems (NeurIPS), 2022, pp. 30016-30030, doi: 10.52202/068431-2176.",
+  "change": "authors: \"J. Hoffmann, S. Borgeaud, A. Mensch, E. Buchatskaya, T. Cai et al.\" -> \"J. Hoffmann et al.\"; pages/doi from Crossref"
+ },
+ "r4": {
+  "text": "L. Ouyang et al., \"Training language models to follow instructions with human feedback,\" in Advances in Neural Information Processing Systems (NeurIPS), 2022, pp. 27730-27744, doi: 10.52202/068431-2011.",
+  "change": "authors: \"L. Ouyang, J. Wu, X. Jiang, D. Almeida et al.\" -> \"L. Ouyang et al.\"; pages/doi from Crossref"
+ },
+ "r5": {
+  "text": "R. Rafailov, A. Sharma, E. Mitchell, S. Ermon, C. D. Manning, and C. Finn, \"Direct preference optimization: Your language model is secretly a reward model,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023, pp. 53728-53741, doi: 10.52202/075280-2338.",
+  "change": "pages/doi from Crossref"
+ },
+ "r7": {
+  "text": "J. Wei et al., \"Chain-of-thought prompting elicits reasoning in large language models,\" in Advances in Neural Information Processing Systems (NeurIPS), 2022, pp. 24824-24837, doi: 10.52202/068431-1800.",
+  "change": "authors: \"J. Wei, X. Wang, D. Schuurmans, M. Bosma, B. Ichter, F. Xia, E. Chi, Q. Le, and D. Zhou\" -> \"J. Wei et al.\"; pages/doi from Crossref"
+ },
+ "r8": {
+  "text": "T. Kojima, S. S. Gu, M. Reid, Y. Matsuo, and Y. Iwasawa, \"Large language models are zero-shot reasoners,\" in Advances in Neural Information Processing Systems (NeurIPS), 2022, pp. 22199-22213, doi: 10.52202/068431-1613.",
+  "change": "pages/doi from Crossref"
+ },
+ "r9": {
+  "text": "J. Wei et al., \"Emergent abilities of large language models,\" Transactions on Machine Learning Research (TMLR), 2022. [Online]. Available: https://arxiv.org/abs/2206.07682",
+  "change": "authors: \"J. Wei, Y. Tay, R. Bommasani, C. Raffel et al.\" -> \"J. Wei et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r10": {
+  "text": "P. Lewis et al., \"Retrieval-augmented generation for knowledge-intensive NLP tasks,\" in Advances in Neural Information Processing Systems (NeurIPS), 2020. [Online]. Available: https://arxiv.org/abs/2005.11401",
+  "change": "authors: \"P. Lewis, E. Perez, A. Piktus, F. Petroni, V. Karpukhin, N. Goyal, H. Küttler, M. Lewis, W.-t. Yih, T. Rocktäschel, S. Riedel, and D. Kiela\" -> \"P. Lewis et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r11": {
+  "text": "V. Karpukhin et al., \"Dense passage retrieval for open-domain question answering,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2020, pp. 6769-6781, doi: 10.18653/v1/2020.emnlp-main.550.",
+  "change": "authors: \"V. Karpukhin, B. Oğuz, S. Min, P. Lewis, L. Wu, S. Edunov, D. Chen, and W.-t. Yih\" -> \"V. Karpukhin et al.\"; pages/doi from Crossref"
+ },
+ "r12": {
+  "text": "K. Guu, K. Lee, Z. Tung, P. Pasupat, and M.-W. Chang, \"REALM: Retrieval-augmented language model pre-training,\" in Proc. Int. Conf. Machine Learning (ICML), 2020. [Online]. Available: https://arxiv.org/abs/2002.08909",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r13": {
+  "text": "S. Borgeaud et al., \"Improving language models by retrieving from trillions of tokens,\" in Proc. Int. Conf. Machine Learning (ICML), 2022. [Online]. Available: https://arxiv.org/abs/2112.04426",
+  "change": "authors: \"S. Borgeaud, A. Mensch, J. Hoffmann, T. Cai, E. Rutherford et al.\" -> \"S. Borgeaud et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r14": {
+  "text": "A. Asai, Z. Wu, Y. Wang, A. Sil, and H. Hajishirzi, \"Self-RAG: Learning to retrieve, generate, and critique through self-reflection,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2310.11511",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r15": {
+  "text": "Z. Jiang et al., \"Active retrieval augmented generation,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2023, pp. 7969-7992, doi: 10.18653/v1/2023.emnlp-main.495.",
+  "change": "authors: \"Z. Jiang, F. F. Xu, L. Gao, Z. Sun, Q. Liu, J. Dwivedi-Yu, Y. Yang, J. Callan, and G. Neubig\" -> \"Z. Jiang et al.\"; pages/doi from Crossref"
+ },
+ "r16": {
+  "text": "P. Sarthi, S. Abdullah, A. Tuli, S. Khanna, A. Goldie, and C. D. Manning, \"RAPTOR: Recursive abstractive processing for tree-organized retrieval,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2401.18059",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r17": {
+  "text": "B. J. Gutiérrez, Y. Shu, Y. Gu, M. Yasunaga, and Y. Su, \"HippoRAG: Neurobiologically inspired long-term memory for large language models,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2405.14831",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r19": {
+  "text": "S. Yao et al., \"ReAct: Synergizing reasoning and acting in language models,\" in Proc. Int. Conf. Learning Representations (ICLR), 2023. [Online]. Available: https://arxiv.org/abs/2210.03629",
+  "change": "authors: \"S. Yao, J. Zhao, D. Yu, N. Du, I. Shafran, K. Narasimhan, and Y. Cao\" -> \"S. Yao et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r20": {
+  "text": "T. Schick et al., \"Toolformer: Language models can teach themselves to use tools,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2302.04761",
+  "change": "authors: \"T. Schick, J. Dwivedi-Yu, R. Dessì, R. Raileanu, M. Lomeli, L. Zettlemoyer, N. Cancedda, and T. Scialom\" -> \"T. Schick et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r21": {
+  "text": "S. Yao et al., \"Tree of thoughts: Deliberate problem solving with large language models,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2305.10601",
+  "change": "authors: \"S. Yao, D. Yu, J. Zhao, I. Shafran, T. L. Griffiths, Y. Cao, and K. Narasimhan\" -> \"S. Yao et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r22": {
+  "text": "M. Besta et al., \"Graph of thoughts: Solving elaborate problems with large language models,\" in Proc. AAAI Conf. Artificial Intelligence (AAAI), 2024, pp. 17682-17690, doi: 10.1609/aaai.v38i16.29720.",
+  "change": "authors: \"M. Besta, N. Blach, A. Kubicek, R. Gerstenberger, M. Podstawski et al.\" -> \"M. Besta et al.\"; pages/doi from Crossref"
+ },
+ "r23": {
+  "text": "N. Shinn, F. Cassano, E. Berman, A. Gopinath, K. Narasimhan, and S. Yao, \"Reflexion: Language agents with verbal reinforcement learning,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023, pp. 8634-8652, doi: 10.52202/075280-0377.",
+  "change": "pages/doi from Crossref"
+ },
+ "r24": {
+  "text": "Q. Wu et al., \"AutoGen: Enabling next-gen LLM applications via multi-agent conversation,\" in Conference on Language Modeling (COLM), 2024. [Online]. Available: https://arxiv.org/abs/2308.08155",
+  "change": "authors: \"Q. Wu, G. Bansal, J. Zhang, Y. Wu, B. Li, E. Zhu, L. Jiang, X. Zhang, S. Zhang, J. Liu, A. H. Awadallah, R. W. White, D. Burger, and C. Wang\" -> \"Q. Wu et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r25": {
+  "text": "J. S. Park, J. C. O'Brien, C. J. Cai, M. R. Morris, P. Liang, and M. S. Bernstein, \"Generative agents: Interactive simulacra of human behavior,\" in Proc. ACM Symp. User Interface Software and Technology (UIST), 2023, pp. 1-22, doi: 10.1145/3586183.3606763.",
+  "change": "pages/doi from Crossref"
+ },
+ "r26": {
+  "text": "L. Wang et al., \"A survey on large language model based autonomous agents,\" Frontiers of Computer Science, vol. 18, no. 6, Art. no. 186345, 2024, doi: 10.1007/s11704-024-40231-1.",
+  "change": "authors: \"L. Wang, C. Ma, X. Feng, Z. Zhang, H. Yang et al.\" -> \"L. Wang et al.\"; pages/doi from Crossref"
+ },
+ "r28": {
+  "text": "T. R. Sumers, S. Yao, K. Narasimhan, and T. L. Griffiths, \"Cognitive architectures for language agents,\" Transactions on Machine Learning Research (TMLR), 2024. [Online]. Available: https://arxiv.org/abs/2309.02427",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r29": {
+  "text": "G. Li, H. A. A. K. Hammoud, H. Itani, D. Khizbullin, and B. Ghanem, \"CAMEL: Communicative agents for 'mind' exploration of large language model society,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023, pp. 51991-52008, doi: 10.52202/075280-2264.",
+  "change": "pages/doi from Crossref"
+ },
+ "r30": {
+  "text": "S. Hong et al., \"MetaGPT: Meta programming for a multi-agent collaborative framework,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2308.00352",
+  "change": "authors: \"S. Hong, X. Zheng, J. Chen, Y. Cheng, J. Wang et al.\" -> \"S. Hong et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r31": {
+  "text": "H. He et al., \"WebVoyager: Building an end-to-end web agent with large multimodal models,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2024, pp. 6864-6890, doi: 10.18653/v1/2024.acl-long.371.",
+  "change": "authors: \"H. He, W. Yao, K. Ma, W. Yu, Y. Dai, H. Zhang, Z. Lan, and D. Yu\" -> \"H. He et al.\"; pages/doi from Crossref"
+ },
+ "r32": {
+  "text": "L. Wang et al., \"Plan-and-solve prompting: Improving zero-shot chain-of-thought reasoning by large language models,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2023, pp. 2609-2634, doi: 10.18653/v1/2023.acl-long.147.",
+  "change": "authors: \"L. Wang, W. Xu, Y. Lan, Z. Hu, Y. Lan, R. K.-W. Lee, and E.-P. Lim\" -> \"L. Wang et al.\"; pages/doi from Crossref"
+ },
+ "r33": {
+  "text": "Y. Shen, K. Song, X. Tan, D. Li, W. Lu, and Y. Zhuang, \"HuggingGPT: Solving AI tasks with ChatGPT and its friends in Hugging Face,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2303.17580",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r34": {
+  "text": "S. Kim et al., \"An LLM compiler for parallel function calling,\" in Proc. Int. Conf. Machine Learning (ICML), 2024. [Online]. Available: https://arxiv.org/abs/2312.04511",
+  "change": "authors: \"S. Kim, S. Moon, R. Tabrizi, N. Lee, M. W. Mahoney, K. Keutzer, and A. Gholami\" -> \"S. Kim et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r35": {
+  "text": "X. Liu et al., \"AgentBench: Evaluating LLMs as agents,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2308.03688",
+  "change": "authors: \"X. Liu, H. Yu, H. Zhang, Y. Xu, X. Lei et al.\" -> \"X. Liu et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r36": {
+  "text": "G. Mialon, C. Fourrier, C. Swift, T. Wolf, Y. LeCun, and T. Scialom, \"GAIA: A benchmark for general AI assistants,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2311.12983",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r37": {
+  "text": "C. E. Jimenez et al., \"SWE-bench: Can language models resolve real-world GitHub issues?\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2310.06770",
+  "change": "authors: \"C. E. Jimenez, J. Yang, A. Wettig, S. Yao, K. Pei, O. Press, and K. Narasimhan\" -> \"C. E. Jimenez et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r38": {
+  "text": "S. Zhou et al., \"WebArena: A realistic web environment for building autonomous agents,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2307.13854",
+  "change": "authors: \"S. Zhou, F. F. Xu, H. Zhu, X. Zhou, R. Lo et al.\" -> \"S. Zhou et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r39": {
+  "text": "T. Xie et al., \"OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2404.07972",
+  "change": "authors: \"T. Xie, D. Zhang, J. Chen, X. Li, S. Zhao et al.\" -> \"T. Xie et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r40": {
+  "text": "S. Yao, N. Shinn, P. Razavi, and K. Narasimhan, \"τ -bench: A benchmark for tool-agent-user interaction in real-world domains,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2406.12045",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r41": {
+  "text": "K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, and M. Fritz, \"Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection,\" in Proc. ACM Workshop on Artificial Intelligence and Security (AISec), 2023, pp. 79-90, doi: 10.1145/3605764.3623985.",
+  "change": "pages/doi from Crossref"
+ },
+ "r42": {
+  "text": "T. Rebedea, R. Dinu, M. Sreedhar, C. Parisien, and J. Cohen, \"NeMo Guardrails: A toolkit for controllable and safe LLM applications with programmable rails,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), System Demonstrations, 2023, pp. 431-445, doi: 10.18653/v1/2023.emnlp-demo.40.",
+  "change": "pages/doi from Crossref"
+ },
+ "r43": {
+  "text": "N. F. Liu et al., \"Lost in the middle: How language models use long contexts,\" Transactions of the Association for Computational Linguistics (TACL), vol. 12, pp. 157-173, 2024, doi: 10.1162/tacl_a_00638.",
+  "change": "authors: \"N. F. Liu, K. Lin, J. Hewitt, A. Paranjape, M. Bevilacqua, F. Petroni, and P. Liang\" -> \"N. F. Liu et al.\"; pages/doi from Crossref"
+ },
+ "r44": {
+  "text": "C. Qian et al., \"ChatDev: Communicative agents for software development,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2024, pp. 15174-15186, doi: 10.18653/v1/2024.acl-long.810.",
+  "change": "authors: \"C. Qian, W. Liu, H. Liu, N. Chen, Y. Dang et al.\" -> \"C. Qian et al.\"; pages/doi from Crossref"
+ },
+ "r45": {
+  "text": "X. Wang et al., \"Self-consistency improves chain of thought reasoning in language models,\" in Proc. Int. Conf. Learning Representations (ICLR), 2023. [Online]. Available: https://arxiv.org/abs/2203.11171",
+  "change": "authors: \"X. Wang, J. Wei, D. Schuurmans, Q. Le, E. Chi, S. Narang, A. Chowdhery, and D. Zhou\" -> \"X. Wang et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r46": {
+  "text": "D. Zhou et al., \"Least-to-most prompting enables complex reasoning in large language models,\" in Proc. Int. Conf. Learning Representations (ICLR), 2023. [Online]. Available: https://arxiv.org/abs/2205.10625",
+  "change": "authors: \"D. Zhou, N. Schärli, L. Hou, J. Wei, N. Scales et al.\" -> \"D. Zhou et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r47": {
+  "text": "A. Zhou, K. Yan, M. Shlapentokh-Rothman, H. Wang, and Y.-X. Wang, \"Language agent tree search unifies reasoning, acting, and planning in language models,\" in Proc. Int. Conf. Machine Learning (ICML), 2024. [Online]. Available: https://arxiv.org/abs/2310.04406",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r48": {
+  "text": "S. Hao et al., \"Reasoning with language model is planning with world model,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2023, pp. 8154-8173, doi: 10.18653/v1/2023.emnlp-main.507.",
+  "change": "authors: \"S. Hao, Y. Gu, H. Ma, J. J. Hong, Z. Wang, D. Z. Wang, and Z. Hu\" -> \"S. Hao et al.\"; pages/doi from Crossref"
+ },
+ "r49": {
+  "text": "A. Madaan et al., \"Self-refine: Iterative refinement with self-feedback,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2303.17651",
+  "change": "authors: \"A. Madaan, N. Tandon, P. Gupta, S. Hallinan, L. Gao et al.\" -> \"A. Madaan et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r50": {
+  "text": "E. Zelikman, Y. Wu, J. Mu, and N. D. Goodman, \"STaR: Bootstrapping reasoning with reasoning,\" in Advances in Neural Information Processing Systems (NeurIPS), 2022. [Online]. Available: https://arxiv.org/abs/2203.14465",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r51": {
+  "text": "X. Ning, Z. Lin, Z. Zhou, Z. Wang, H. Yang, and Y. Wang, \"Skeleton-of-thought: Prompting LLMs for efficient parallel generation,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2307.15337",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r52": {
+  "text": "A. Prasad et al., \"ADaPT: As-needed decomposition and planning with language models,\" in Findings of the Assoc. Computational Linguistics: NAACL, 2024, pp. 4226-4252, doi: 10.18653/v1/2024.findings-naacl.264.",
+  "change": "authors: \"A. Prasad, A. Koller, M. Hartmann, P. Clark, A. Sabharwal, M. Bansal, and T. Khot\" -> \"A. Prasad et al.\"; pages/doi from Crossref"
+ },
+ "r53": {
+  "text": "Z. Wang, S. Cai, G. Chen, A. Liu, X. Ma, and Y. Liang, \"Describe, explain, plan and select: Interactive planning with large language models enables open-world multi-task agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2302.01560",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r54": {
+  "text": "Z. Gou et al., \"CRITIC: Large language models can self-correct with tool-interactive critiquing,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2305.11738",
+  "change": "authors: \"Z. Gou, Z. Shao, Y. Gong, Y. Shen, Y. Yang, N. Duan, and W. Chen\" -> \"Z. Gou et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r55": {
+  "text": "H. Lightman et al., \"Let's verify step by step,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2305.20050",
+  "change": "authors: \"H. Lightman, V. Kosaraju, Y. Burda, H. Edwards, B. Baker, T. Lee, J. Leike, J. Schulman, I. Sutskever, and K. Cobbe\" -> \"H. Lightman et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r56": {
+  "text": "S. Dhuliawala et al., \"Chain-of-verification reduces hallucination in large language models,\" in Findings of the Assoc. Computational Linguistics: ACL, 2024, pp. 3563-3578, doi: 10.18653/v1/2024.findings-acl.212.",
+  "change": "authors: \"S. Dhuliawala, M. Komeili, J. Xu, R. Raileanu, X. Li, A. Celikyilmaz, and J. Weston\" -> \"S. Dhuliawala et al.\"; pages/doi from Crossref"
+ },
+ "r57": {
+  "text": "P. Zhou et al., \"Self-discover: Large language models self-compose reasoning structures,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2402.03620",
+  "change": "authors: \"P. Zhou, J. Pujara, X. Ren, X. Chen, H.-T. Cheng et al.\" -> \"P. Zhou et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r58": {
+  "text": "L. Yang et al., \"Buffer of thoughts: Thought-augmented reasoning with large language models,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2406.04271",
+  "change": "authors: \"L. Yang, Z. Yu, T. Zhang, S. Cao, M. Xu, W. Zhang, J. E. Gonzalez, and B. Cui\" -> \"L. Yang et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r59": {
+  "text": "E. Zelikman, G. Harik, Y. Shao, V. Jayasiri, N. Haber, and N. D. Goodman, \"Quiet-STaR: Language models can teach themselves to think before speaking,\" in Conference on Language Modeling (COLM), 2024. [Online]. Available: https://arxiv.org/abs/2403.09629",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r60": {
+  "text": "A. Zeng et al., \"AgentTuning: Enabling generalized agent abilities for LLMs,\" in Findings of the Assoc. Computational Linguistics: ACL, 2024, pp. 3053-3077, doi: 10.18653/v1/2024.findings-acl.181.",
+  "change": "authors: \"A. Zeng, M. Liu, R. Lu, B. Wang, X. Liu, Y. Dong, and J. Tang\" -> \"A. Zeng et al.\"; pages/doi from Crossref"
+ },
+ "r61": {
+  "text": "A. Zhao, D. Huang, Q. Xu, M. Lin, Y.-J. Liu, and G. Huang, \"ExpeL: LLM agents are experiential learners,\" in Proc. AAAI Conf. Artificial Intelligence (AAAI), 2024. [Online]. Available: https://arxiv.org/abs/2308.10144",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r62": {
+  "text": "Z. Z. Wang, J. Mao, D. Fried, and G. Neubig, \"Agent workflow memory,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2409.07429",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r63": {
+  "text": "B. Brown et al., \"Large language monkeys: Scaling inference compute with repeated sampling,\" arXiv:2407.21787, 2024.",
+  "change": "authors: \"B. Brown, J. Juravsky, R. Ehrlich, R. Clark, Q. V. Le, C. Ré, and A. Mirhoseini\" -> \"B. Brown et al.\""
+ },
+ "r64": {
+  "text": "C. Snell, J. Lee, K. Xu, and A. Kumar, \"Scaling LLM test-time compute optimally can be more effective than scaling parameters for reasoning,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2408.03314",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r65": {
+  "text": "J. Xie et al., \"TravelPlanner: A benchmark for real-world planning with language agents,\" in Proc. Int. Conf. Machine Learning (ICML), 2024. [Online]. Available: https://arxiv.org/abs/2402.01622",
+  "change": "authors: \"J. Xie, K. Zhang, J. Chen, T. Zhu, R. Lou, Y. Tian, Y. Xiao, and Y. Su\" -> \"J. Xie et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r66": {
+  "text": "W. Zhong, L. Guo, Q. Gao, H. Ye, and Y. Wang, \"MemoryBank: Enhancing large language models with long-term memory,\" in Proc. AAAI Conf. Artificial Intelligence (AAAI), 2024. [Online]. Available: https://arxiv.org/abs/2305.10250",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r67": {
+  "text": "W. Xu, Z. Liang, K. Mei, H. Gao, J. Tan, and Y. Zhang, \"A-MEM: Agentic memory for LLM agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2502.12110",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r68": {
+  "text": "C.-P. Hsieh et al., \"RULER: What's the real context size of your long-context language models?\" in Conference on Language Modeling (COLM), 2024. [Online]. Available: https://arxiv.org/abs/2404.06654",
+  "change": "authors: \"C.-P. Hsieh, S. Sun, S. Kriman, S. Acharya, D. Rekesh, F. Jia, and B. Ginsburg\" -> \"C.-P. Hsieh et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r69": {
+  "text": "H. Qian et al., \"MemoRAG: Boosting long context processing with global memory-enhanced retrieval augmentation,\" in Proc. ACM Web Conference (WWW), 2025, pp. 2366-2377, doi: 10.1145/3696410.3714805.",
+  "change": "authors: \"H. Qian, Z. Liu, K. Mao, Y. Zhou, and Z. Dou\" -> \"H. Qian et al.\"; pages/doi from Crossref"
+ },
+ "r70": {
+  "text": "A. Maharana, D.-H. Lee, S. Tulyakov, M. Bansal, F. Barbieri, and Y. Fang, \"Evaluating very long-term conversational memory of LLM agents,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2024, pp. 13851-13870, doi: 10.18653/v1/2024.acl-long.747.",
+  "change": "pages/doi from Crossref"
+ },
+ "r71": {
+  "text": "D. Wu, H. Wang, W. Yu, Y. Zhang, K.-W. Chang, and D. Yu, \"LongMemEval: Benchmarking chat assistants on long-term interactive memory,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2410.10813",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r72": {
+  "text": "O. Khattab and M. Zaharia, \"ColBERT: Efficient and effective passage search via contextualized late interaction over BERT,\" in Proc. Int. ACM SIGIR Conf. Research and Development in Information Retrieval (SIGIR), 2020, pp. 39-48, doi: 10.1145/3397271.3401075.",
+  "change": "pages/doi from Crossref"
+ },
+ "r73": {
+  "text": "G. Izacard et al., \"Unsupervised dense information retrieval with contrastive learning,\" Transactions on Machine Learning Research (TMLR), 2022. [Online]. Available: https://arxiv.org/abs/2112.09118",
+  "change": "authors: \"G. Izacard, M. Caron, L. Hosseini, S. Riedel, P. Bojanowski, A. Joulin, and E. Grave\" -> \"G. Izacard et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r74": {
+  "text": "G. Izacard and E. Grave, \"Leveraging passage retrieval with generative models for open domain question answering,\" in Proc. European Chapter Assoc. Computational Linguistics (EACL), 2021, pp. 874-880, doi: 10.18653/v1/2021.eacl-main.74.",
+  "change": "pages/doi from Crossref"
+ },
+ "r75": {
+  "text": "M. Pourreza and D. Rafiei, \"DIN-SQL: Decomposed in-context learning of text-to-SQL with self-correction,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2304.11015",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r76": {
+  "text": "L. Gao, X. Ma, J. Lin, and J. Callan, \"Precise zero-shot dense retrieval without relevance labels,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2023, pp. 1762-1777, doi: 10.18653/v1/2023.acl-long.99.",
+  "change": "pages/doi from Crossref"
+ },
+ "r77": {
+  "text": "W. Yu, H. Zhang, X. Pan, K. Ma, H. Wang, and D. Yu, \"Chain-of-note: Enhancing robustness in retrieval-augmented language models,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2024, pp. 14672-14685, doi: 10.18653/v1/2024.emnlp-main.813.",
+  "change": "pages/doi from Crossref"
+ },
+ "r78": {
+  "text": "S. Jeong, J. Baek, S. Cho, S. J. Hwang, and J. C. Park, \"Adaptive-RAG: Learning to adapt retrieval-augmented large language models through question complexity,\" in Proc. Conf. North American Chapter Assoc. Computational Linguistics (NAACL), 2024, pp. 7036-7050, doi: 10.18653/v1/2024.naacl-long.389.",
+  "change": "pages/doi from Crossref"
+ },
+ "r79": {
+  "text": "C.-M. Chan et al., \"RQ-RAG: Learning to refine queries for retrieval augmented generation,\" in Conference on Language Modeling (COLM), 2024. [Online]. Available: https://arxiv.org/abs/2404.00610",
+  "change": "authors: \"C.-M. Chan, C. Xu, R. Yuan, H. Luo, W. Xue, Y. Guo, and J. Fu\" -> \"C.-M. Chan et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r80": {
+  "text": "W. Shi et al., \"REPLUG: Retrieval-augmented black-box language models,\" in Proc. Conf. North American Chapter Assoc. Computational Linguistics (NAACL), 2024, pp. 8371-8384, doi: 10.18653/v1/2024.naacl-long.463.",
+  "change": "authors: \"W. Shi, S. Min, M. Yasunaga, M. Seo, R. James, M. Lewis, L. Zettlemoyer, and W.-t. Yih\" -> \"W. Shi et al.\"; pages/doi from Crossref"
+ },
+ "r81": {
+  "text": "X. V. Lin et al., \"RA-DIT: Retrieval-augmented dual instruction tuning,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2310.01352",
+  "change": "authors: \"X. V. Lin, X. Chen, M. Chen, W. Shi, M. Lomeli et al.\" -> \"X. V. Lin et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r82": {
+  "text": "T. Chen et al., \"Dense X retrieval: What retrieval granularity should we use?\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2024, pp. 15159-15177, doi: 10.18653/v1/2024.emnlp-main.845.",
+  "change": "authors: \"T. Chen, H. Wang, S. Chen, W. Yu, K. Ma, X. Zhao, H. Zhang, and D. Yu\" -> \"T. Chen et al.\"; pages/doi from Crossref"
+ },
+ "r84": {
+  "text": "K. Santhanam, O. Khattab, J. Saad-Falcon, C. Potts, and M. Zaharia, \"ColBERTv2: Effective and efficient retrieval via lightweight late interaction,\" in Proc. Conf. North American Chapter Assoc. Computational Linguistics (NAACL), 2022, pp. 3715-3734, doi: 10.18653/v1/2022.naacl-main.272.",
+  "change": "pages/doi from Crossref"
+ },
+ "r85": {
+  "text": "T. Yu et al., \"Spider: A large-scale human-labeled dataset for complex and cross-domain semantic parsing and text-to-SQL task,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2018, pp. 3911-3921, doi: 10.18653/v1/D18-1425.",
+  "change": "authors: \"T. Yu, R. Zhang, K. Yang, M. Yasunaga, D. Wang et al.\" -> \"T. Yu et al.\"; pages/doi from Crossref"
+ },
+ "r86": {
+  "text": "N. Muennighoff, N. Tazi, L. Magne, and N. Reimers, \"MTEB: Massive text embedding benchmark,\" in Proc. European Chapter Assoc. Computational Linguistics (EACL), 2023, pp. 2014-2037, doi: 10.18653/v1/2023.eacl-main.148.",
+  "change": "pages/doi from Crossref"
+ },
+ "r87": {
+  "text": "S. Es, J. James, L. Espinosa-Anke, and S. Schockaert, \"RAGAS: Automated evaluation of retrieval augmented generation,\" in Proc. European Chapter Assoc. Computational Linguistics (EACL), System Demonstrations, 2024, pp. 150-158, doi: 10.18653/v1/2024.eacl-demo.16.",
+  "change": "pages/doi from Crossref"
+ },
+ "r88": {
+  "text": "X. Yang et al., \"CRAG – comprehensive RAG benchmark,\" in Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2024. [Online]. Available: https://arxiv.org/abs/2406.04744",
+  "change": "authors: \"X. Yang, K. Sun, H. Xin, Y. Sun, N. Bhalla et al.\" -> \"X. Yang et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r89": {
+  "text": "M. Li et al., \"API-Bank: A comprehensive benchmark for tool-augmented LLMs,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2023, pp. 3102-3116, doi: 10.18653/v1/2023.emnlp-main.187.",
+  "change": "authors: \"M. Li, Y. Zhao, B. Yu, F. Song, H. Li et al.\" -> \"M. Li et al.\"; pages/doi from Crossref"
+ },
+ "r90": {
+  "text": "X. Wang et al., \"Executable code actions elicit better LLM agents,\" in Proc. Int. Conf. Machine Learning (ICML), 2024. [Online]. Available: https://arxiv.org/abs/2402.01030",
+  "change": "authors: \"X. Wang, Y. Chen, L. Yuan, Y. Zhang, Y. Li, H. Peng, and H. Ji\" -> \"X. Wang et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r91": {
+  "text": "Y. Qin et al., \"ToolLLM: Facilitating large language models to master 16000+ real-world APIs,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2307.16789",
+  "change": "authors: \"Y. Qin, S. Liang, Y. Ye, K. Zhu, L. Yan et al.\" -> \"Y. Qin et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r92": {
+  "text": "W. Hong et al., \"CogAgent: A visual language model for GUI agents,\" in Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR), 2024, pp. 14281-14290, doi: 10.1109/CVPR52733.2024.01354.",
+  "change": "authors: \"W. Hong, W. Wang, Q. Lv, J. Xu, W. Yu et al.\" -> \"W. Hong et al.\"; pages/doi from Crossref"
+ },
+ "r93": {
+  "text": "J. Y. Koh et al., \"VisualWebArena: Evaluating multimodal agents on realistic visual web tasks,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2024, pp. 881-905, doi: 10.18653/v1/2024.acl-long.50.",
+  "change": "authors: \"J. Y. Koh, R. Lo, L. Jang, V. Duvvur, M. C. Lim et al.\" -> \"J. Y. Koh et al.\"; pages/doi from Crossref"
+ },
+ "r94": {
+  "text": "C. Rawles et al., \"AndroidWorld: A dynamic benchmarking environment for autonomous agents,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2405.14573",
+  "change": "authors: \"C. Rawles, S. Clinckemaillie, Y. Chang, J. Waltz, G. Lau et al.\" -> \"C. Rawles et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r95": {
+  "text": "S. Hao, T. Liu, Z. Wang, and Z. Hu, \"ToolkenGPT: Augmenting frozen language models with massive tools via tool embeddings,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2305.11554",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r96": {
+  "text": "P. Lu et al., \"Chameleon: Plug-and-play compositional reasoning with large language models,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2304.09842",
+  "change": "authors: \"P. Lu, B. Peng, H. Cheng, M. Galley, K.-W. Chang, Y. N. Wu, S.-C. Zhu, and J. Gao\" -> \"P. Lu et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r97": {
+  "text": "H. Trivedi et al., \"AppWorld: A controllable world of apps and people for benchmarking interactive coding agents,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2024, pp. 16022-16076, doi: 10.18653/v1/2024.acl-long.850.",
+  "change": "authors: \"H. Trivedi, T. Khot, M. Hartmann, R. Manku, V. Dong, E. Li, S. Gupta, A. Sabharwal, and N. Balasubramanian\" -> \"H. Trivedi et al.\"; pages/doi from Crossref"
+ },
+ "r98": {
+  "text": "Y. Ruan et al., \"Identifying the risks of LM agents with an LM-emulated sandbox,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2309.15817",
+  "change": "authors: \"Y. Ruan, H. Dong, A. Wang, S. Pitis, Y. Zhou, J. Ba, Y. Dubois, C. J. Maddison, and T. Hashimoto\" -> \"Y. Ruan et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r99": {
+  "text": "Z. Liu et al., \"APIGen: Automated pipeline for generating verifiable and diverse function-calling datasets,\" in Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2024. [Online]. Available: https://arxiv.org/abs/2406.18518",
+  "change": "authors: \"Z. Liu, T. Hoang, J. Zhang, M. Zhu, T. Lan et al.\" -> \"Z. Liu et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r100": {
+  "text": "W. Chen et al., \"AgentVerse: Facilitating multi-agent collaboration and exploring emergent behaviors,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2308.10848",
+  "change": "authors: \"W. Chen, Y. Su, J. Zuo, C. Yang, C. Yuan et al.\" -> \"W. Chen et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r101": {
+  "text": "J. Wang, J. Wang, B. Athiwaratkun, C. Zhang, and J. Zou, \"Mixture-of-agents enhances large language model capabilities,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2406.04692",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r102": {
+  "text": "C.-M. Chan et al., \"ChatEval: Towards better LLM-based evaluators through multi-agent debate,\" in Proc. Int. Conf. Learning Representations (ICLR), 2024. [Online]. Available: https://arxiv.org/abs/2308.07201",
+  "change": "authors: \"C.-M. Chan, W. Chen, Y. Su, J. Yu, W. Xue, S. Zhang, J. Fu, and Z. Liu\" -> \"C.-M. Chan et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r103": {
+  "text": "Z. Liu, Y. Zhang, P. Li, Y. Liu, and D. Yang, \"A dynamic LLM-powered agent network for task-oriented agent collaboration,\" in Conference on Language Modeling (COLM), 2024. [Online]. Available: https://arxiv.org/abs/2310.02170",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r104": {
+  "text": "C. Qian et al., \"Scaling large language model-based multi-agent collaboration,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2406.07155",
+  "change": "authors: \"C. Qian, Z. Xie, Y. Wang, W. Liu, Y. Dang et al.\" -> \"C. Qian et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r105": {
+  "text": "C. Ma et al., \"AgentBoard: An analytical evaluation board of multi-turn LLM agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2401.13178",
+  "change": "authors: \"C. Ma, J. Zhang, Z. Zhu, C. Yang, Y. Yang et al.\" -> \"C. Ma et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r106": {
+  "text": "L. Zheng et al., \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,\" in Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2023, pp. 46595-46623, doi: 10.52202/075280-2020.",
+  "change": "authors: \"L. Zheng, W.-L. Chiang, Y. Sheng, S. Zhuang, Z. Wu et al.\" -> \"L. Zheng et al.\"; pages/doi from Crossref"
+ },
+ "r107": {
+  "text": "P. Liang et al., \"Holistic evaluation of language models,\" Transactions on Machine Learning Research (TMLR), 2023. [Online]. Available: https://arxiv.org/abs/2211.09110",
+  "change": "authors: \"P. Liang, R. Bommasani, T. Lee, D. Tsipras, D. Soylu et al.\" -> \"P. Liang et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r108": {
+  "text": "E. Debenedetti, J. Zhang, M. Balunović, L. Beurer-Kellner, M. Fischer, and F. Tramèr, \"AgentDojo: A dynamic environment to evaluate prompt injection attacks and defenses for LLM agents,\" in Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2024. [Online]. Available: https://arxiv.org/abs/2406.13352",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r109": {
+  "text": "Y. Leviathan, M. Kalman, and Y. Matias, \"Fast inference from transformers via speculative decoding,\" in Proc. Int. Conf. Machine Learning (ICML), 2023. [Online]. Available: https://arxiv.org/abs/2211.17192",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r110": {
+  "text": "L. Chen, M. Zaharia, and J. Zou, \"FrugalGPT: How to use large language models while reducing cost and improving performance,\" Transactions on Machine Learning Research (TMLR), 2024. [Online]. Available: https://arxiv.org/abs/2305.05176",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r111": {
+  "text": "I. Ong et al., \"RouteLLM: Learning to route LLMs from preference data,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2406.18665",
+  "change": "authors: \"I. Ong, A. Almahairi, V. Wu, W.-L. Chiang, T. Wu et al.\" -> \"I. Ong et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r112": {
+  "text": "W. Kwon et al., \"Efficient memory management for large language model serving with PagedAttention,\" in Proc. ACM Symp. Operating Systems Principles (SOSP), 2023, pp. 611-626, doi: 10.1145/3600006.3613165.",
+  "change": "authors: \"W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng et al.\" -> \"W. Kwon et al.\"; pages/doi from Crossref"
+ },
+ "r113": {
+  "text": "T. Dao, D. Y. Fu, S. Ermon, A. Rudra, and C. Ré, \"FlashAttention: Fast and memory-efficient exact attention with IO-awareness,\" in Advances in Neural Information Processing Systems (NeurIPS), 2022, pp. 16344-16359, doi: 10.52202/068431-1189.",
+  "change": "pages/doi from Crossref"
+ },
+ "r114": {
+  "text": "Y. Zhong et al., \"DistServe: Disaggregating prefill and decoding for goodput-optimized large language model serving,\" in Proc. USENIX Symp. Operating Systems Design and Implementation (OSDI), 2024. [Online]. Available: https://arxiv.org/abs/2401.09670",
+  "change": "authors: \"Y. Zhong, S. Liu, J. Chen, J. Hu, Y. Zhu, X. Liu, X. Jin, and H. Zhang\" -> \"Y. Zhong et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r115": {
+  "text": "E. Frantar, S. Ashkboos, T. Hoefler, and D. Alistarh, \"GPTQ: Accurate post-training quantization for generative pre-trained transformers,\" in Proc. Int. Conf. Learning Representations (ICLR), 2023. [Online]. Available: https://arxiv.org/abs/2210.17323",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r116": {
+  "text": "J. Lin et al., \"AWQ: Activation-aware weight quantization for LLM compression and acceleration,\" in Proc. Machine Learning and Systems (MLSys), 2024, pp. 12-17, doi: 10.1145/3714983.3714987.",
+  "change": "authors: \"J. Lin, J. Tang, H. Tang, S. Yang, X. Dang, and S. Han\" -> \"J. Lin et al.\"; pages/doi from Crossref"
+ },
+ "r117": {
+  "text": "L. Zheng et al., \"SGLang: Efficient execution of structured language model programs,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024, pp. 62557-62583, doi: 10.52202/079017-2000.",
+  "change": "authors: \"L. Zheng, L. Yin, Z. Xie, C. Sun, J. Huang et al.\" -> \"L. Zheng et al.\"; pages/doi from Crossref"
+ },
+ "r118": {
+  "text": "Y. Sheng et al., \"S-LoRA: Serving thousands of concurrent LoRA adapters,\" in Proc. Machine Learning and Systems (MLSys), 2024. [Online]. Available: https://arxiv.org/abs/2311.03285",
+  "change": "authors: \"Y. Sheng, S. Cao, D. Li, C. Hooper, N. Lee et al.\" -> \"Y. Sheng et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r119": {
+  "text": "R. Qin et al., \"Mooncake: A KVCache-centric disaggregated architecture for LLM serving,\" in Proc. USENIX Conf. File and Storage Technologies (FAST), 2025, pp. 1-38, doi: 10.1145/3773772.",
+  "change": "authors: \"R. Qin, Z. Li, W. He, M. Zhang, Y. Wu, W. Zheng, and X. Xu\" -> \"R. Qin et al.\"; pages/doi from Crossref"
+ },
+ "r120": {
+  "text": "A. Agrawal et al., \"Taming throughput-latency tradeoff in LLM inference with Sarathi-Serve,\" in Proc. USENIX Symp. Operating Systems Design and Implementation (OSDI), 2024. [Online]. Available: https://arxiv.org/abs/2403.02310",
+  "change": "authors: \"A. Agrawal, N. Kedia, A. Panwar, J. Mohan, N. Kwatra, B. S. Gulavani, A. Tumanov, and R. Ramjee\" -> \"A. Agrawal et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r121": {
+  "text": "P. Aggarwal et al., \"AutoMix: Automatically mixing language models,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2310.12963",
+  "change": "authors: \"P. Aggarwal, A. Madaan, A. Anand, S. P. Potharaju, S. Mishra et al.\" -> \"P. Aggarwal et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r122": {
+  "text": "F. Perez and I. Ribeiro, \"Ignore previous prompt: Attack techniques for language models,\" in NeurIPS ML Safety Workshop, 2022. [Online]. Available: https://arxiv.org/abs/2211.09527",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r124": {
+  "text": "W. Zou, R. Geng, B. Wang, and J. Jia, \"PoisonedRAG: Knowledge corruption attacks to retrieval-augmented generation of large language models,\" in Proc. USENIX Security Symposium, 2025. [Online]. Available: https://arxiv.org/abs/2402.07867",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r125": {
+  "text": "Z. Chen, Z. Xiang, C. Xiao, D. Song, and B. Li, \"AgentPoison: Red-teaming LLM agents via poisoning memory or knowledge bases,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2407.12784",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r126": {
+  "text": "S. Chen, A. Zharmagambetov, S. Mahloujifar, K. Chaudhuri, D. Wagner, and C. Guo, \"SecAlign: Defending against prompt injection with preference optimization,\" in Proc. ACM SIGSAC Conf. Computer and Communications Security (CCS), 2025, pp. 2833-2847, doi: 10.1145/3719027.3744836.",
+  "change": "pages/doi from Crossref"
+ },
+ "r127": {
+  "text": "S. Chen, J. Piet, C. Sitawarin, and D. Wagner, \"StruQ: Defending against prompt injection with structured queries,\" in Proc. USENIX Security Symposium, 2025. [Online]. Available: https://arxiv.org/abs/2402.06363",
+  "change": "arXiv identifier added (venue has no page numbers)"
+ },
+ "r128": {
+  "text": "Q. Zhan, Z. Liang, Z. Ying, and D. Kang, \"InjecAgent: Benchmarking indirect prompt injections in tool-integrated large language model agents,\" in Findings of the Assoc. Computational Linguistics: ACL, 2024, pp. 10471-10506, doi: 10.18653/v1/2024.findings-acl.624.",
+  "change": "pages/doi from Crossref"
+ },
+ "r129": {
+  "text": "J. Yang et al., \"SWE-agent: Agent-computer interfaces enable automated software engineering,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2405.15793",
+  "change": "authors: \"J. Yang, C. E. Jimenez, A. Wettig, K. Lieret, S. Yao, K. Narasimhan, and O. Press\" -> \"J. Yang et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r130": {
+  "text": "Y. Zhang, H. Ruan, Z. Fan, and A. Roychoudhury, \"AutoCodeRover: Autonomous program improvement,\" in Proc. ACM SIGSOFT Int. Symp. Software Testing and Analysis (ISSTA), 2024, pp. 1592-1604, doi: 10.1145/3650212.3680384.",
+  "change": "pages/doi from Crossref"
+ },
+ "r131": {
+  "text": "X. Deng et al., \"Mind2Web: Towards a generalist agent for the web,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2306.06070",
+  "change": "authors: \"X. Deng, Y. Gu, B. Zheng, S. Chen, S. Stevens, B. Wang, H. Sun, and Y. Su\" -> \"X. Deng et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r133": {
+  "text": "X. Wang et al., \"OpenHands: An open platform for AI software developers as generalist agents,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2407.16741",
+  "change": "authors: \"X. Wang, B. Li, Y. Song, F. F. Xu, X. Tang et al.\" -> \"X. Wang et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "r134": {
+  "text": "M. R. Morris et al., \"Levels of AGI for operationalizing progress on the path to AGI,\" in Proc. Int. Conf. Machine Learning (ICML), 2024. [Online]. Available: https://arxiv.org/abs/2311.02462",
+  "change": "authors: \"M. R. Morris, J. Sohl-Dickstein, N. Fiedel, T. Warkentin, A. Dafoe, A. Faust, C. Farabet, and S. Legg\" -> \"M. R. Morris et al.\"; arXiv identifier added (venue has no page numbers)"
+ },
+ "xi2023": {
+  "text": "Z. Xi et al., \"The rise and potential of large language model based agents: A survey,\" arXiv:2309.07864, 2023.",
+  "change": "authors: \"Z. Xi, W. Chen, X. Guo et al.\" -> \"Z. Xi et al.\""
+ },
+ "gao2023rag": {
+  "text": "Y. Gao et al., \"Retrieval-augmented generation for large language models: A survey,\" arXiv:2312.10997, 2023.",
+  "change": "authors: \"Y. Gao, Y. Xiong, X. Gao et al.\" -> \"Y. Gao et al.\""
+ },
+ "singh2025": {
+  "text": "A. Singh, A. Ehtesham, S. Kumar, T. T. Khoei, and A. V. Vasilakos, \"Agentic retrieval-augmented generation: A survey on agentic RAG,\" arXiv:2501.09136, 2025.",
+  "change": "authors: \"A. Singh, A. Ehtesham, S. Kumar et al.\" -> \"A. Singh, A. Ehtesham, S. Kumar, T. T. Khoei, and A. V. Vasilakos\""
+ },
+ "yang2025protocols": {
+  "text": "Y. Yang et al., \"A survey of AI agent protocols,\" arXiv:2504.16736, 2025.",
+  "change": "authors: \"Y. Yang, H. Chai, Y. Song et al.\" -> \"Y. Yang et al.\""
+ },
+ "zhang2024memory": {
+  "text": "Z. Zhang et al., \"A survey on the memory mechanism of large language model based agents,\" arXiv:2404.13501, vol. 43, no. 6, pp. 1-47, 2024, doi: 10.1145/3748302.",
+  "change": "authors: \"Z. Zhang, X. Bo, C. Ma et al.\" -> \"Z. Zhang et al.\"; pages/doi from Crossref"
+ },
+ "huang2024planning": {
+  "text": "X. Huang et al., \"Understanding the planning of LLM agents: A survey,\" arXiv:2402.02716, 2024.",
+  "change": "authors: \"X. Huang, W. Liu et al.\" -> \"X. Huang et al.\""
+ },
+ "edge2024graphrag": {
+  "text": "D. Edge et al., \"From local to global: A graph RAG approach to query-focused summarization,\" arXiv:2404.16130, 2024.",
+  "change": "authors: \"D. Edge, H. Trinh, N. Cheng et al.\" -> \"D. Edge et al.\""
+ },
+ "yan2024crag": {
+  "text": "S.-Q. Yan, J.-C. Gu, Y. Zhu, and Z.-H. Ling, \"Corrective retrieval augmented generation,\" arXiv:2401.15884, 2024.",
+  "change": "authors: \"S.-Q. Yan, J.-C. Gu, Y. Zhu et al.\" -> \"S.-Q. Yan, J.-C. Gu, Y. Zhu, and Z.-H. Ling\""
+ },
+ "liu2023llmp": {
+  "text": "B. Liu et al., \"LLM+P: Empowering large language models with optimal planning proficiency,\" arXiv:2304.11477, 2023.",
+  "change": "authors: \"B. Liu, Y. Jiang, X. Zhang et al.\" -> \"B. Liu et al.\""
+ },
+ "xu2023rewoo": {
+  "text": "B. Xu, Z. Peng, B. Lei, S. Mukherjee, Y. Liu, and D. Xu, \"ReWOO: Decoupling reasoning from observations for efficient augmented language models,\" arXiv:2305.18323, 2023.",
+  "change": "authors: \"B. Xu, Z. Peng, B. Lei et al.\" -> \"B. Xu, Z. Peng, B. Lei, S. Mukherjee, Y. Liu, and D. Xu\""
+ },
+ "liu2023tim": {
+  "text": "L. Liu et al., \"Think-in-memory: Recalling and post-thinking enable LLMs with long-term memory,\" arXiv:2311.08719, 2023.",
+  "change": "authors: \"L. Liu, X. Yang, Y. Shen et al.\" -> \"L. Liu et al.\""
+ },
+ "rasmussen2025zep": {
+  "text": "P. Rasmussen, P. Paliychuk, T. Beauvais, J. Ryan, and D. Chalef, \"Zep: A temporal knowledge graph architecture for agent memory,\" arXiv:2501.13956, 2025.",
+  "change": "authors: \"P. Rasmussen, P. Paliychuk, T. Beauvais et al.\" -> \"P. Rasmussen, P. Paliychuk, T. Beauvais, J. Ryan, and D. Chalef\""
+ },
+ "mou2026toolsafe": {
+  "text": "Y. Mou et al., \"ToolSafe: Enhancing tool invocation safety of LLM-based agents via proactive step-level guardrail and feedback,\" arXiv:2601.10156, 2026.",
+  "change": "authors: \"Y. Mou, Z. Xue, L. Li, P. Liu, S. Zhang, W. Ye, and J. Shao\" -> \"Y. Mou et al.\""
+ },
+ "chen2026polarmem": {
+  "text": "Z. Chen et al., \"PolarMem: A training-free polarized latent graph memory for verifiable vision-language models,\" arXiv:2602.00415, 2026.",
+  "change": "authors: \"Z. Chen, T. Wu, Z. Zhou et al.\" -> \"Z. Chen et al.\""
+ },
+ "wu2026kair": {
+  "text": "M. Wu et al., \"Finding what matters: Anchoring context knowledge with evolving indices for iterative retrieval,\" arXiv:2601.16462v2, 2026. (Version 1 of this preprint was titled \"Graph-anchored knowledge indexing for retrieval-augmented generation\" and named the method GraphAnchor.)",
+  "change": "authors: \"M. Wu, Z. Liu, X. Li et al.\" -> \"M. Wu et al.\""
+ },
+ "jia2025osworldmcp": {
+  "text": "H. Jia et al., \"OSWorld-MCP: Benchmarking MCP tool invocation in computer-use agents,\" arXiv:2510.24563, 2025.",
+  "change": "authors: \"H. Jia, J. Liao, X. Zhang et al.\" -> \"H. Jia et al.\""
+ }
+}

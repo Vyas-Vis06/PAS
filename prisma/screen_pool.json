@@ -573,13 +573,13 @@
      "name": "Bingbing Li"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "Embodied intelligence in manufacturing: leveraging large language models for autonomous industrial robotics",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "sid": "S006"
  },
  {
@@ -1137,13 +1137,13 @@
      "name": "A. Gopinath"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "Reflexion: an autonomous agent with dynamic memory and self-reflection",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "sid": "S013"
  },
  {
@@ -1346,13 +1346,13 @@
      "name": "Rui Zhao"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "TPTU: Task Planning and Tool Usage of Large Language Model-based AI Agents",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "sid": "S015"
  },
  {
@@ -3154,13 +3154,13 @@
      "name": "Bo Li"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "sid": "S035"
  },
  {
@@ -8721,13 +8721,13 @@
      "name": "A. Rajeswaran"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "OpenEQA: Embodied Question Answering in the Era of Foundation Models",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "sid": "S097"
  },
  {
@@ -28958,13 +28958,13 @@
      "name": "Joseph Gonzalez"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S303"
  },
  {
@@ -31804,13 +31804,13 @@
      "name": "Heming Cui"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "AgentCoder: Multi-Agent-based Code Generation with Iterative Testing and Optimisation",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "sid": "S334"
  },
  {
@@ -36504,13 +36504,13 @@
      "name": "James Zou"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "Optimizing generative AI by backpropagating language model feedback",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S385"
  },
  {
@@ -37498,13 +37498,13 @@
      "name": "Bo An"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "AgentOrchestra: A Hierarchical Multi-Agent Framework for General-Purpose Task Solving",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S395"
  },
  {
@@ -37565,13 +37565,13 @@
      "name": "M. Shou"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "VideoMind: A Chain-of-LoRA Agent for Long Video Reasoning",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S396"
  },
  {
@@ -37978,13 +37978,13 @@
      "name": "Jian-Li Chen"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "Automatic building energy model development and debugging using large language models agentic workflow",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S401"
  },
  {
@@ -48571,13 +48571,13 @@
      "name": "Hongsheng Li"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "UI-R1: Enhancing Action Prediction of GUI Agents by Reinforcement Learning",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S503"
  },
  {
@@ -51042,13 +51042,13 @@
      "name": "Fu-Ru Wei"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "ALYMPICS: LLM Agents Meet Game Theory",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S521"
  },
  {
@@ -51110,13 +51110,13 @@
      "name": "Chuan Guo"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "Meta SecAlign: A Secure Foundation LLM Against Prompt Injection Attacks",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S522"
  },
  {
@@ -62937,13 +62937,13 @@
      "name": "P. Rajpurkar"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "An evaluation framework for clinical use of large language models in patient interaction tasks",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "sid": "S643"
  },
  {
@@ -64763,13 +64763,13 @@
      "name": "Godwin Badu-Marfo"
     }
    ],
-   "abstract": ""
+   "abstract": null
   },
   "arxiv": null,
   "auto": "passed",
   "title": "AgentLeak: A Full-Stack Benchmark for Privacy Leakage in Multi-Agent LLM Systems",
   "year": 2026,
-  "abstract": "",
+  "abstract": null,
   "sid": "S661"
  },
  {

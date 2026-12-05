@@ -17,6 +17,7 @@ from fetch_refs import norm, title_of  # noqa: E402
 import refformat  # noqa: E402
 
 CONTENT = os.path.join(REV, 'content')
+os.makedirs(CONTENT, exist_ok=True)
 LAYER = dict(IA='Interaction', PL='Planning', ME='Memory', KN='Knowledge', TO='Tools', OR='Orchestration',
              EX='Execution', EV='Evaluation', OB='Observability', GV='Governance', IN='Infrastructure')
 TYPE = dict(M='Method', S='System', B='Benchmark', E='Empirical', P='Specification')

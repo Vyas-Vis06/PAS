@@ -17,7 +17,12 @@
   "E4": 48,
   "E7": 4
  },
- "abstract": "",
+ "abstract": {
+  "E5": 176,
+  "INC": 217,
+  "E3": 3,
+  "E1": 1
+ },
  "db_included": 208,
  "db_abstract_included": 217,
  "om_assessed": 142,

@@ -102,22 +102,26 @@ import unsupervised as U
 from sklearn.feature_extraction.text import TfidfVectorizer, ENGLISH_STOP_WORDS
 from sklearn.metrics import normalized_mutual_info_score as nmi, adjusted_rand_score as ari
 ids, texts = U.read_blocks(os.path.join(R, 'round12', 'open_coding', 'blind_llm', 'studies.txt'))
-lab = U.read_labels(os.path.join(R, 'round12', 'open_coding', 'blind_map.tsv'))
-vec = TfidfVectorizer(stop_words=sorted(ENGLISH_STOP_WORDS | U.GENERIC), ngram_range=(1, 2), min_df=4, max_df=0.5, sublinear_tf=True,
-                      token_pattern=r'(?u)\b[a-zA-Z][a-zA-Z\-]{2,}\b')
-X = vec.fit_transform(texts); terms = vec.get_feature_names_out()
-keep = [i for i, t in enumerate(terms) if not (set(t.split()) & U.GENERIC)]; X = X[:, keep]
-y = np.array([lab.get(i, '?') for i in ids]); ok = y != '?'
-byk = {}
-for k in range(6, 17):
-    m, W = min((U.nmf_fit(X, k, s) for s in range(U.NRESTART)), key=lambda r: r[0].reconstruction_err_)
-    c = W.argmax(1); byk[k] = dict(nmi=round(float(nmi(y[ok], c[ok])), 4), ari=round(float(ari(y[ok], c[ok])), 4))
-rng = np.random.default_rng(20261206); boot = []
-for b in range(100):
-    idx = rng.choice(len(ids), len(ids), replace=True)
-    m, W = U.nmf_fit(X[idx], 9, b)
-    c = W.argmax(1); yy = y[idx]; o = yy != '?'
-    boot.append(float(nmi(yy[o], c[o])))
-out['T5_nmf'] = dict(nmi_by_k=byk, bootstrap_k9=dict(mean=round(float(np.mean(boot)), 4), ci=[round(float(np.percentile(boot, 2.5)), 4), round(float(np.percentile(boot, 97.5)), 4)]))
+if any(t.endswith('[removed]') for t in texts):   # public repository copy: abstracts are not redistributed
+    print('T5 skipped: blind_llm/studies.txt holds no abstracts (not redistributed); the published T5 values are kept')
+    out['T5_nmf'] = json.load(open(os.path.join(H, 'stats_r12.json'), encoding='utf-8'))['T5_nmf']
+else:
+    lab = U.read_labels(os.path.join(R, 'round12', 'open_coding', 'blind_map.tsv'))
+    vec = TfidfVectorizer(stop_words=sorted(ENGLISH_STOP_WORDS | U.GENERIC), ngram_range=(1, 2), min_df=4, max_df=0.5, sublinear_tf=True,
+                          token_pattern=r'(?u)\b[a-zA-Z][a-zA-Z\-]{2,}\b')
+    X = vec.fit_transform(texts); terms = vec.get_feature_names_out()
+    keep = [i for i, t in enumerate(terms) if not (set(t.split()) & U.GENERIC)]; X = X[:, keep]
+    y = np.array([lab.get(i, '?') for i in ids]); ok = y != '?'
+    byk = {}
+    for k in range(6, 17):
+        m, W = min((U.nmf_fit(X, k, s) for s in range(U.NRESTART)), key=lambda r: r[0].reconstruction_err_)
+        c = W.argmax(1); byk[k] = dict(nmi=round(float(nmi(y[ok], c[ok])), 4), ari=round(float(ari(y[ok], c[ok])), 4))
+    rng = np.random.default_rng(20261206); boot = []
+    for b in range(100):
+        idx = rng.choice(len(ids), len(ids), replace=True)
+        m, W = U.nmf_fit(X[idx], 9, b)
+        c = W.argmax(1); yy = y[idx]; o = yy != '?'
+        boot.append(float(nmi(yy[o], c[o])))
+    out['T5_nmf'] = dict(nmi_by_k=byk, bootstrap_k9=dict(mean=round(float(np.mean(boot)), 4), ci=[round(float(np.percentile(boot, 2.5)), 4), round(float(np.percentile(boot, 97.5)), 4)]))
 json.dump(out, open(os.path.join(H, 'stats_r12.json'), 'w'), indent=1, default=float)
 print(json.dumps({k: (v if k != 'T6_below_floor_layer_by_year' else '...') for k, v in out.items()}, default=float)[:4000])

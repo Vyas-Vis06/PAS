@@ -1,3 +1,7 @@
+content/
+figs/
+prisma/crossref_cache.json
+prisma/openreview_cache.json
 __pycache__/
 *.pyc
 ~$*

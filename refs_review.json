@@ -1,0 +1,774 @@
+{
+ "xiang2024guardagent": {
+  "text": "Z. Xiang et al., \"GuardAgent: Safeguard LLM agents via knowledge-enabled reasoning,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2406.09187",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R009)"
+ },
+ "liang2023encouraging": {
+  "text": "T. Liang et al., \"Encouraging divergent thinking in large language models through multi-agent debate,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2024, pp. 17889-17904, doi: 10.18653/v1/2024.emnlp-main.992.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2024.emnlp-main.992 (search record R012)"
+ },
+ "zhang2024aflow": {
+  "text": "J. Zhang et al., \"AFlow: Automating agentic workflow generation,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2410.10762",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R014)"
+ },
+ "zhang2024psysafe": {
+  "text": "Z. Zhang et al., \"PsySafe: A comprehensive framework for psychological-based attack, defense, and evaluation of multi-agent system safety,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2024, pp. 15202-15231, doi: 10.18653/v1/2024.acl-long.812.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2024.acl-long.812 (search record R018)"
+ },
+ "zhuang2023toolchain": {
+  "text": "Y. Zhuang et al., \"ToolChain*: Efficient action space navigation in large language models with A* search,\" arXiv:2310.13227, 2023.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R023)"
+ },
+ "gu2024is": {
+  "text": "Y. Gu et al., \"Is your LLM secretly a world model of the Internet? Model-based planning for web agents,\" Transactions on Machine Learning Research (TMLR), 2025. [Online]. Available: https://arxiv.org/abs/2411.06559",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (TMLR 2025) (search record R042)"
+ },
+ "valmeekam2023on": {
+  "text": "K. Valmeekam, M. Marquez, S. Sreedharan, and S. Kambhampati, \"On the planning abilities of large language models - A critical investigation,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023. [Online]. Available: https://arxiv.org/abs/2305.15771",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2023) (search record R043)"
+ },
+ "kambhampati2022planbench": {
+  "text": "K. Valmeekam, M. Marquez, A. Olmo, S. Sreedharan, and S. Kambhampati, \"PlanBench: An extensible benchmark for evaluating large language models on planning and reasoning about change,\" in Advances in Neural Information Processing Systems (NeurIPS), 2023, pp. 38975-38987, doi: 10.52202/075280-1693.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.52202/075280-1693 (search record R046)"
+ },
+ "shao2025divisionofth": {
+  "text": "C. Shao, X. Hu, Y. Lin, and F. Xu, \"Division-of-Thoughts: Harnessing hybrid language model synergy for efficient on-device agents,\" in Proc. ACM Web Conference (WWW), 2025, pp. 1822-1833, doi: 10.1145/3696410.3714765.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3696410.3714765 (search record R049)"
+ },
+ "chang2025sagallm": {
+  "text": "E. Y. Chang and L. Geng, \"SagaLLM: Context management, validation, and transaction guarantees for multi-agent LLM planning,\" Proc. VLDB Endowment, vol. 18, no. 12, 2025, pp. 4874-4886, doi: 10.14778/3750601.3750611.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.14778/3750601.3750611 (search record R051)"
+ },
+ "sun2025scaling": {
+  "text": "W. Sun et al., \"Scaling long-horizon LLM agent via context-folding,\" arXiv:2510.11967, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R055)"
+ },
+ "wang2025agentvigil": {
+  "text": "Z. Wang et al., \"AgentVigil: Generic black-box red-teaming for indirect prompt injection against LLM agents,\" arXiv:2505.05849, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R062)"
+ },
+ "zhang2025mcp": {
+  "text": "D. Zhang, Z. Li, X. Luo, X. Liu, P. Li, and W. Xu, \"MCP Security Bench (MSB): Benchmarking attacks against Model Context Protocol in LLM agents,\" arXiv:2510.15994, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R068)"
+ },
+ "tan2025in": {
+  "text": "Z. Tan et al., \"In Prospect and Retrospect: Reflective memory management for long-term personalized dialogue agents,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 8416-8439, doi: 10.18653/v1/2025.acl-long.413.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.413 (search record R077)"
+ },
+ "zhang2024agent": {
+  "text": "H. Zhang et al., \"Agent Security Bench (ASB): Formalizing and benchmarking attacks and defenses in LLM-based agents,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2410.02644",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R094)"
+ },
+ "hu2024hiagent": {
+  "text": "M. Hu, T. Chen, Q. Chen, Y. Mu, W. Shao, and P. Luo, \"HiAgent: Hierarchical working memory management for solving long-horizon agent tasks with large language model,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 32779-32798, doi: 10.18653/v1/2025.acl-long.1575.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.1575 (search record R099)"
+ },
+ "lee2024a": {
+  "text": "K.-H. Lee, X. Chen, H. Furuta, J. Canny, and I. Fischer, \"A human-inspired reading agent with gist memory of very long contexts,\" in Proc. Int. Conf. Machine Learning (ICML), 2024. [Online]. Available: https://arxiv.org/abs/2402.09727",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2024) (search record R101)"
+ },
+ "wang2023scm": {
+  "text": "B. Wang et al., \"SCM: Enhancing large language model with self-controlled memory framework,\" in Proc. Int. Conf. Database Systems for Advanced Applications (DASFAA), 2026, pp. 188-203, doi: 10.1007/978-981-95-4158-4_12.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1007/978-981-95-4158-4_12 (search record R103)"
+ },
+ "mei2024aios": {
+  "text": "K. Mei et al., \"AIOS: LLM agent operating system,\" arXiv:2403.16971, 2024.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R104)"
+ },
+ "chhikara2025mem0": {
+  "text": "P. Chhikara, D. Khant, S. Aryan, T. Singh, and D. Yadav, \"Mem0: Building production-ready AI agents with scalable long-term memory,\" in Proc. European Conf. Artificial Intelligence (ECAI), 2025, pp. 2993-3000.",
+  "verified": "Semantic Scholar record (search record R107)"
+ },
+ "wang2025unveiling": {
+  "text": "B. Wang et al., \"Unveiling privacy risks in LLM agent memory,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 25241-25260, doi: 10.18653/v1/2025.acl-long.1227.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.1227 (search record R110)"
+ },
+ "zhou2025memento": {
+  "text": "H. Zhou et al., \"Memento: Fine-tuning LLM agents without fine-tuning LLMs,\" arXiv:2508.16153, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R112)"
+ },
+ "zhang2026memskill": {
+  "text": "H. Zhang et al., \"MemSkill: Learning and evolving memory skills for self-evolving agents,\" arXiv:2602.02474, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R113)"
+ },
+ "sun2025hierarchical": {
+  "text": "H. Sun and S. Zeng, \"Hierarchical memory for high-efficiency long-term reasoning in LLM agents,\" in Proc. Conf. European Chapter Assoc. Computational Linguistics (EACL), 2025, pp. 341-350.",
+  "verified": "Semantic Scholar record (search record R114)"
+ },
+ "dong2025memory": {
+  "text": "S. Dong et al., \"Memory injection attacks on LLM agents via query-only interaction,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025, pp. 52119-52153, doi: 10.52202/085713-1554.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.52202/085713-1554 (search record R118)"
+ },
+ "sunil2026memory": {
+  "text": "B. D. Sunil, I. Sinha, P. Maheshwari, S. Todmal, S. Mallik, and S. Mishra, \"Memory poisoning attack and defense on memory based LLM-agents,\" arXiv:2601.05504, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R119)"
+ },
+ "yang2026zombie": {
+  "text": "X. Yang, Y. He, S. Ji, B. Hooi, and J. S. Dong, \"Zombie Agents: Persistent control of self-evolving LLM agents via self-reinforcing injections,\" arXiv:2602.15654, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R120)"
+ },
+ "zhang2025memory": {
+  "text": "Y. Zhang, J. Shu, Y. Ma, X. Lin, S. Wu, and J. Sang, \"Memory as Action: Autonomous context curation for long-horizon agentic tasks,\" in Findings Assoc. Computational Linguistics: ACL, 2026, pp. 19149-19164, doi: 10.18653/v1/2026.findings-acl.956.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.findings-acl.956 (search record R122)"
+ },
+ "kang2025memory": {
+  "text": "J. Kang, M. Ji, Z. Zhao, and T. Bai, \"Memory OS of AI agent,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2025, pp. 25961-25970, doi: 10.18653/v1/2025.emnlp-main.1318.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.emnlp-main.1318 (search record R123)"
+ },
+ "xiong2025how": {
+  "text": "Z. Xiong et al., \"How Memory Management Impacts LLM Agents: An empirical study of experience-following behavior,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 623-645, doi: 10.18653/v1/2026.acl-long.27.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.acl-long.27 (search record R125)"
+ },
+ "zhang2025agentic": {
+  "text": "Q. Zhang et al., \"Agentic Context Engineering: Evolving contexts for self-improving language models,\" arXiv:2510.04618, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R126)"
+ },
+ "yan2025memoryr1": {
+  "text": "S. Yan et al., \"Memory-R1: Enhancing large language model agents to manage and utilize memories via reinforcement learning,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 12805-12825, doi: 10.18653/v1/2026.acl-long.583.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.acl-long.583 (search record R128)"
+ },
+ "zhao2026amabench": {
+  "text": "Y. Zhao et al., \"AMA-Bench: Evaluating long-horizon memory for agentic applications,\" arXiv:2602.22769, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R129)"
+ },
+ "mao2025agentsafe": {
+  "text": "J. Mao et al., \"AgentSafe: Safeguarding large language model-based multi-agent systems via hierarchical data management,\" arXiv:2503.04392, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R131)"
+ },
+ "jiang2025appagentx": {
+  "text": "W. Jiang, Y. Zhuang, C. Song, X. Yang, J. T. Zhou, and C. Zhang, \"AppAgentX: Evolving GUI agents as proficient smartphone users,\" arXiv:2503.02268, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R132)"
+ },
+ "srivastava2025memorygraft": {
+  "text": "S. S. Srivastava and H. He, \"MemoryGraft: Persistent compromise of LLM agents via poisoned experience retrieval,\" arXiv:2512.16962, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R133)"
+ },
+ "bei2026memgallery": {
+  "text": "Y. Bei et al., \"Mem-Gallery: Benchmarking multimodal long-term conversational memory for MLLM agents,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 40750-40784, doi: 10.18653/v1/2026.acl-long.1892.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.acl-long.1892 (search record R137)"
+ },
+ "tan2025membench": {
+  "text": "H. Tan, Z. Zhang, C. Ma, X. Chen, Q. Dai, and Z. Dong, \"MemBench: Towards more comprehensive evaluation on the memory of LLM-based agents,\" in Findings Assoc. Computational Linguistics: ACL, 2025, pp. 19336-19352, doi: 10.18653/v1/2025.findings-acl.989.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.findings-acl.989 (search record R138)"
+ },
+ "cao2025remember": {
+  "text": "Z. Cao et al., \"Remember Me, Refine Me: A dynamic procedural memory framework for experience-driven agent evolution,\" in Findings Assoc. Computational Linguistics: ACL, 2026, pp. 16803-16822, doi: 10.18653/v1/2026.findings-acl.829.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.findings-acl.829 (search record R141)"
+ },
+ "wei2025amemguard": {
+  "text": "Q. Wei et al., \"A-MemGuard: A proactive defense framework for LLM-based agent memory,\" arXiv:2510.02373, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R143)"
+ },
+ "hu2025evaluating": {
+  "text": "Y. Hu, Y. Wang, and J. McAuley, \"Evaluating memory in LLM agents via incremental multi-turn interactions,\" arXiv:2507.05257, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R144)"
+ },
+ "mozannar2025magenticui": {
+  "text": "H. Mozannar et al., \"Magentic-UI: Towards human-in-the-loop agentic systems,\" arXiv:2507.22358, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R145)"
+ },
+ "wang2025the": {
+  "text": "X. Wang et al., \"The OpenHands Software Agent SDK: A composable and extensible foundation for production agents,\" arXiv:2511.03690, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R147)"
+ },
+ "yu2026agentic": {
+  "text": "Y. Yu et al., \"Agentic Memory: Learning unified long-term and short-term memory management for large language model agents,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 21457-21483, doi: 10.18653/v1/2026.acl-long.981.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.acl-long.981 (search record R151)"
+ },
+ "liu2026simplemem": {
+  "text": "J. Liu et al., \"SimpleMem: Efficient lifelong memory for LLM agents,\" arXiv:2601.02553, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R154)"
+ },
+ "wei2025evomemory": {
+  "text": "T. Wei et al., \"Evo-Memory: Benchmarking LLM agent test-time learning with self-evolving memory,\" arXiv:2511.20857, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R155)"
+ },
+ "chen2025halumem": {
+  "text": "D. Chen et al., \"HaluMem: Evaluating hallucinations in memory systems of agents,\" arXiv:2511.03506, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R156)"
+ },
+ "fang2025memp": {
+  "text": "R. Fang et al., \"Memp: Exploring agent procedural memory,\" in Findings Assoc. Computational Linguistics: ACL, 2026, pp. 17490-17502, doi: 10.18653/v1/2026.findings-acl.866.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.findings-acl.866 (search record R157)"
+ },
+ "zhou2025mem1": {
+  "text": "Z. Zhou et al., \"MEM1: Learning to synergize memory and reasoning for efficient long-horizon agents,\" arXiv:2506.15841, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R158)"
+ },
+ "rezazadeh2025collaborativ": {
+  "text": "A. Rezazadeh, Z. Li, A. Lou, Y. Zhao, W. Wei, and Y. Bao, \"Collaborative Memory: Multi-user memory sharing in LLM agents with dynamic access control,\" arXiv:2505.18279, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R159)"
+ },
+ "chen2024internet": {
+  "text": "W. Chen et al., \"Internet of Agents: Weaving a web of heterogeneous agents for collaborative intelligence,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2407.07061",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R169)"
+ },
+ "luo2025agentauditor": {
+  "text": "H. Luo et al., \"AgentAuditor: Human-level safety and security evaluation for LLM agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2506.00641",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R181)"
+ },
+ "ye2025kvcomm": {
+  "text": "H. Ye et al., \"KVCOMM: Online cross-context KV-cache communication for efficient LLM-based multi-agent systems,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2510.12872",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R189)"
+ },
+ "yang2025agentnet": {
+  "text": "Y. Yang et al., \"AgentNet: Decentralized evolutionary coordination for LLM-based multi-agent systems,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2504.00587",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R202)"
+ },
+ "cho2026skillret": {
+  "text": "R. Kang, H. Cho, and Y. Kim, \"SkillRet: A large-scale benchmark for skill retrieval in LLM agents,\" arXiv:2605.05726, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R221)"
+ },
+ "su2026skill": {
+  "text": "W. Su et al., \"Skill retrieval augmentation for agentic AI,\" arXiv:2604.24594, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R222)"
+ },
+ "liu2026graph": {
+  "text": "D. Liu et al., \"Graph of Skills: Dependency-aware structural retrieval for massive agent skills,\" arXiv:2604.05333, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R223)"
+ },
+ "kang2025distilling": {
+  "text": "M. Kang, J. Jeong, S. Lee, J. Cho, and S. J. Hwang, \"Distilling LLM agent into small models with retrieval and code tools,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2505.17612",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R224)"
+ },
+ "zhang2024agentsafetyb": {
+  "text": "Z. Zhang et al., \"Agent-SafetyBench: Evaluating the safety of LLM agents,\" arXiv:2412.14470, 2024.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R234)"
+ },
+ "gao2025mcpradar": {
+  "text": "X. Gao, S. Xie, J. Zhai, S. Ma, and C. Shen, \"MCP-RADAR: A multi-dimensional benchmark for evaluating tool use capabilities in large language models,\" arXiv:2505.16700, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R243)"
+ },
+ "fan2025mcptoolbench": {
+  "text": "S. Fan, X. Ding, L. Zhang, and L. Mo, \"MCPToolBench++: A large scale AI agent Model Context Protocol MCP tool use benchmark,\" arXiv:2508.07575, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R247)"
+ },
+ "su2025toolorchestr": {
+  "text": "H. Su et al., \"ToolOrchestra: Elevating intelligence via efficient model and tool orchestration,\" arXiv:2511.21689, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R253)"
+ },
+ "mo2025livemcpbench": {
+  "text": "G. Mo et al., \"LiveMCPBench: Can agents navigate an ocean of MCP tools?,\" in Proc. ACM SIGKDD Conf. Knowledge Discovery and Data Mining (KDD), 2026, pp. 9581-9592, doi: 10.1145/3770855.3817478.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3770855.3817478 (search record R254)"
+ },
+ "doshi2026towards": {
+  "text": "A. Doshi, Y. Hong, C. Xu, E. Kang, A. Kapravelos, and C. Kästner, \"Towards verifiably safe tool use for LLM agents,\" in Proc. IEEE/ACM Int. Conf. Software Engineering: New Ideas and Emerging Results (ICSE-NIER), 2026, pp. 201-205, doi: 10.1145/3786582.3786839.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3786582.3786839 (search record R257)"
+ },
+ "wang2025mcptox": {
+  "text": "Z. Wang et al., \"MCPTox: A benchmark for tool poisoning attack on real-world MCP servers,\" in Proc. AAAI Conf. Artificial Intelligence (AAAI), 2026, pp. 35811-35819, doi: 10.1609/aaai.v40i42.40895.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1609/aaai.v40i42.40895 (search record R261)"
+ },
+ "lindenbauer2025the": {
+  "text": "T. Lindenbauer, I. Slinko, L. Felder, E. Bogomolov, and Y. Zharov, \"The Complexity Trap: Simple observation masking is as efficient as LLM summarization for agent context management,\" arXiv:2508.21433, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R264)"
+ },
+ "halloran2025mcp": {
+  "text": "B. Radosevich and J. Halloran, \"MCP safety audit: LLMs with the model context protocol allow major security exploits,\" in Proc. SPIE Defense + Security, 2026, pp. 140460A - 140460A-27, doi: 10.1117/12.3097390.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1117/12.3097390 (search record R267)"
+ },
+ "wang2025mcpbench": {
+  "text": "Z. Wang et al., \"MCP-Bench: Benchmarking tool-using LLM agents with complex real-world tasks via MCP servers,\" arXiv:2508.20453, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R270)"
+ },
+ "wang2025acting": {
+  "text": "H. Wang et al., \"Acting less is reasoning more! Teaching model to act efficiently,\" arXiv:2504.14870, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R271)"
+ },
+ "luo2025mcpuniverse": {
+  "text": "Z. Luo et al., \"MCP-Universe: Benchmarking large language models with real-world Model Context Protocol servers,\" arXiv:2508.14704, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R273)"
+ },
+ "rondon2025evaluating": {
+  "text": "P. Rondon et al., \"Evaluating agent-based program repair at Google,\" in Proc. IEEE/ACM Int. Conf. Software Engineering: Software Engineering in Practice (ICSE-SEIP), 2025, pp. 365-376, doi: 10.1109/ICSE-SEIP66354.2025.00038.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1109/ICSE-SEIP66354.2025.00038 (search record R275)"
+ },
+ "souza2025provagent": {
+  "text": "R. Souza et al., \"PROV-AGENT: Unified provenance for tracking AI agent interactions in agentic workflows,\" in Proc. IEEE Int. Conf. e-Science, 2025, pp. 467-473, doi: 10.1109/eScience65000.2025.00093.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1109/eScience65000.2025.00093 (search record R280)"
+ },
+ "zhu2025where": {
+  "text": "K. Zhu et al., \"Where LLM agents fail and how they can learn from failures,\" arXiv:2509.25370, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R286)"
+ },
+ "yan2025mcpworld": {
+  "text": "Y. Yan et al., \"MCPWorld: A unified benchmarking testbed for API, GUI, and hybrid computer use agents,\" arXiv:2506.07672, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R287)"
+ },
+ "fei2025mcpzero": {
+  "text": "X. Fei, X. Zheng, and H. Feng, \"MCP-Zero: Active tool discovery for autonomous LLM agents,\" arXiv:2506.01056, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R292)"
+ },
+ "wang2025mpma": {
+  "text": "Z. Wang et al., \"MPMA: Preference manipulation attack against Model Context Protocol,\" in Proc. AAAI Conf. Artificial Intelligence (AAAI), 2025, pp. 35838-35846.",
+  "verified": "Semantic Scholar record (search record R293)"
+ },
+ "lumer2025scalemcp": {
+  "text": "E. Lumer, A. Gulati, V. K. Subbiah, P. H. Basavaraju, and J. A. Burke, \"ScaleMCP: Dynamic and auto-synchronizing Model Context Protocol tools for LLM agents,\" in Proc. Int. Joint Conf. Computational Intelligence (IJCCI), 2025. [Online]. Available: https://arxiv.org/abs/2505.06416",
+  "verified": "Semantic Scholar record (search record R294)"
+ },
+ "bandi2026mcpatlas": {
+  "text": "C. Bandi et al., \"MCP-Atlas: A large-scale benchmark for tool-use competency with real MCP servers,\" arXiv:2602.00933, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R299)"
+ },
+ "yang2025mcpsecbench": {
+  "text": "Y. Yang, C. Gao, D. Wu, Y. Chen, Y. Li, and S. Wang, \"MCPSecBench: A systematic security benchmark and playground for testing Model Context protocols,\" arXiv:2508.13220, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R301)"
+ },
+ "shi2025retrieval": {
+  "text": "Z. Shi et al., \"Retrieval Models Aren't Tool-Savvy: Benchmarking tool retrieval for large language models,\" in Findings Assoc. Computational Linguistics: ACL, 2025, pp. 24497-24524, doi: 10.18653/v1/2025.findings-acl.1258.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.findings-acl.1258 (search record R302)"
+ },
+ "patil2025the": {
+  "text": "S. G. Patil et al., \"The Berkeley Function Calling Leaderboard (BFCL): From tool use to agentic evaluation of large language models,\" in Proc. Int. Conf. Machine Learning (ICML), 2025.",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R303)"
+ },
+ "liu2025mcpeval": {
+  "text": "Z. Liu et al., \"MCPEval: Automatic MCP-based deep evaluation for AI agent models,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2025, pp. 373-402, doi: 10.18653/v1/2025.emnlp-demos.27.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.emnlp-demos.27 (search record R305)"
+ },
+ "qian2025smart": {
+  "text": "C. Qian et al., \"SMART: Self-aware agent for tool overuse mitigation,\" in Findings Assoc. Computational Linguistics: ACL, 2025, pp. 4604-4621, doi: 10.18653/v1/2025.findings-acl.239.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.findings-acl.239 (search record R307)"
+ },
+ "wang2025privacy": {
+  "text": "S. Wang et al., \"Privacy in Action: Towards realistic privacy mitigation and evaluation for LLM-powered agents,\" in Findings Assoc. Computational Linguistics: EMNLP, 2025, pp. 17055-17074, doi: 10.18653/v1/2025.findings-emnlp.925.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.findings-emnlp.925 (search record R308)"
+ },
+ "ji2026taming": {
+  "text": "Z. Ji et al., \"Taming Various Privilege Escalation in LLM-Based Agent Systems: A mandatory access control framework,\" arXiv:2601.11893, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R316)"
+ },
+ "he2025trajectbench": {
+  "text": "P. He et al., \"TRAJECT-Bench:A trajectory-aware benchmark for evaluating agentic tool use,\" arXiv:2510.04550, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R317)"
+ },
+ "he2026attriguard": {
+  "text": "Y. He et al., \"AttriGuard: Defeating indirect prompt injection in LLM agents via causal attribution of tool invocations,\" arXiv:2603.10749, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R319)"
+ },
+ "an2025ipiguard": {
+  "text": "H. An et al., \"IPIGuard: A novel tool dependency graph-based defense against indirect prompt injection in LLM agents,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2025, pp. 1023-1039, doi: 10.18653/v1/2025.emnlp-main.53.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.emnlp-main.53 (search record R323)"
+ },
+ "shi2025prompt": {
+  "text": "J. Shi, Z. Yuan, G. Tie, P. Zhou, N. Z. Gong, and L. Sun, \"Prompt injection attack to tool selection in LLM agents,\" in Proc. Network and Distributed System Security Symp. (NDSS), 2025. [Online]. Available: https://arxiv.org/abs/2504.19793",
+  "verified": "Semantic Scholar record (search record R325)"
+ },
+ "yuan2024easytool": {
+  "text": "S. Yuan et al., \"EASYTOOL: Enhancing LLM-based agents with concise tool instruction,\" in Proc. Conf. North American Chapter Assoc. Computational Linguistics (NAACL), 2025, pp. 951-972, doi: 10.18653/v1/2025.naacl-long.44.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.naacl-long.44 (search record R329)"
+ },
+ "wang2023rcagent": {
+  "text": "Z. Wang et al., \"RCAgent: Cloud root cause analysis by autonomous agents with tool-augmented large language models,\" in Proc. ACM Int. Conf. Information and Knowledge Management (CIKM), 2024, pp. 4966-4974, doi: 10.1145/3627673.3680016.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3627673.3680016 (search record R330)"
+ },
+ "sadhukhan2024magicdec": {
+  "text": "R. Sadhukhan et al., \"MagicDec: Breaking the latency-throughput tradeoff for long context generation with speculative decoding,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2408.11049",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R336)"
+ },
+ "talaei2024chess": {
+  "text": "S. Talaei, M. Pourreza, Y.-C. Chang, A. Mirhoseini, and A. Saberi, \"CHESS: Contextual harnessing for efficient SQL synthesis,\" arXiv:2405.16755, 2024.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R337)"
+ },
+ "zhang2024cut": {
+  "text": "G. Zhang et al., \"Cut the Crap: An economical communication pipeline for LLM-based multi-agent systems,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2410.02506",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R353)"
+ },
+ "huang2024on": {
+  "text": "J.-T. Huang et al., \"On the resilience of LLM-based multi-agent collaboration with faulty agents,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2408.00989",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R354)"
+ },
+ "zhang2025multiagent": {
+  "text": "G. Zhang, L. Niu, J. Fang, K. Wang, L. Bai, and X. Wang, \"Multi-agent architecture search via agentic supernet,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2502.04180",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R366)"
+ },
+ "chennabasappa2025llamafirewal": {
+  "text": "S. Chennabasappa et al., \"LlamaFirewall: An open source guardrail system for building secure AI agents,\" arXiv:2505.03574, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R368)"
+ },
+ "li2025continuum": {
+  "text": "H. Li et al., \"Continuum: Efficient and robust multi-turn LLM agent scheduling with KV cache time-to-live,\" arXiv:2511.02230, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R369)"
+ },
+ "zhang2025evoflow": {
+  "text": "G. Zhang et al., \"EvoFlow: Evolving diverse agentic workflows on the fly,\" arXiv:2502.07373, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R374)"
+ },
+ "ye2026claweval": {
+  "text": "B. Ye et al., \"Claw-Eval: Towards trustworthy evaluation of autonomous agents,\" arXiv:2604.06132, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R377)"
+ },
+ "yao2026harnessbench": {
+  "text": "Y. Yao et al., \"Harness-Bench: Measuring harness effects across models in realistic agent workflows,\" arXiv:2605.27922, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R382)"
+ },
+ "triedman2025multiagent": {
+  "text": "H. Triedman, R. Jha, and V. Shmatikov, \"Multi-agent systems execute arbitrary malicious code,\" arXiv:2503.12188, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R393)"
+ },
+ "zhang2025agentracer": {
+  "text": "G. Zhang, J. Wang, J. Chen, W. Zhou, K. Wang, and S. Yan, \"AgenTracer: Who is inducing failure in the LLM agentic systems?,\" arXiv:2509.03312, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R398)"
+ },
+ "yu2025memagent": {
+  "text": "H. Yu et al., \"MemAgent: Reshaping long-context LLM with multi-conv RL-based memory agent,\" arXiv:2507.02259, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R399)"
+ },
+ "kapoor2025holistic": {
+  "text": "S. Kapoor et al., \"Holistic Agent Leaderboard: The missing infrastructure for AI agent evaluation,\" arXiv:2510.11977, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R407)"
+ },
+ "deshpande2025trail": {
+  "text": "D. Deshpande, V. Gangal, H. Mehta, J. Krishnan, A. Kannappan, and R. Qian, \"TRAIL: Trace reasoning and agentic issue localization,\" arXiv:2505.08638, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R410)"
+ },
+ "epperson2025interactive": {
+  "text": "W. Epperson et al., \"Interactive debugging and steering of multi-agent AI systems,\" in Proc. CHI Conf. Human Factors in Computing Systems (CHI), 2025, pp. 1-15, doi: 10.1145/3706598.3713581.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3706598.3713581 (search record R413)"
+ },
+ "kim2025the": {
+  "text": "J. Kim, B. Shin, J. Chung, and M. Rhu, \"The Cost of Dynamic Reasoning: Demystifying AI agents and test-time scaling from an AI infrastructure perspective,\" in Proc. IEEE Int. Symp. High-Performance Computer Architecture (HPCA), 2026, pp. 1-16, doi: 10.1109/HPCA68181.2026.11408569.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1109/HPCA68181.2026.11408569 (search record R416)"
+ },
+ "zhou2025guardian": {
+  "text": "J. Zhou, L. Wang, and X. Yang, \"GUARDIAN: Safeguarding LLM multi-agent collaborations with temporal graph modeling,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2505.19234",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R417)"
+ },
+ "chen2025aiopslab": {
+  "text": "Y. Chen et al., \"AIOpsLab: A holistic framework to evaluate AI agents for enabling autonomous clouds,\" in Proc. Machine Learning and Systems (MLSys), 2025. [Online]. Available: https://arxiv.org/abs/2501.06706",
+  "verified": "Semantic Scholar record (search record R418)"
+ },
+ "pan2025kvflow": {
+  "text": "Z. Pan et al., \"KVFlow: Efficient prefix caching for accelerating LLM-based multi-agent workflows,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2507.07400",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R422)"
+ },
+ "dang2025multiagent": {
+  "text": "Y. Dang et al., \"Multi-agent collaboration via evolving orchestration,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2505.19591",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R423)"
+ },
+ "wang2025agentdropout": {
+  "text": "Z. Wang et al., \"AgentDropout: Dynamic agent elimination for token-efficient and high-performance LLM-based multi-agent collaboration,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 24013-24035, doi: 10.18653/v1/2025.acl-long.1170.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.1170 (search record R431)"
+ },
+ "zou2025latent": {
+  "text": "J. Zou et al., \"Latent collaboration in multi-agent systems,\" arXiv:2511.20639, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R432)"
+ },
+ "vijayvargiya2025openagentsaf": {
+  "text": "S. Vijayvargiya et al., \"OpenAgentSafety: A comprehensive framework for evaluating real-world AI agent safety,\" arXiv:2507.06134, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R435)"
+ },
+ "yang2024watch": {
+  "text": "W. Yang, X. Bi, Y. Lin, S. Chen, J. Zhou, and X. Sun, \"Watch out for your agents! Investigating backdoor threats to LLM-based agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2402.11208",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2024) (search record R462)"
+ },
+ "yuan2024rjudge": {
+  "text": "T. Yuan et al., \"R-Judge: Benchmarking safety risk awareness for LLM agents,\" in Findings Assoc. Computational Linguistics: EMNLP, 2024, pp. 1467-1490, doi: 10.18653/v1/2024.findings-emnlp.79.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2024.findings-emnlp.79 (search record R464)"
+ },
+ "andriushchenko2024agentharm": {
+  "text": "M. Andriushchenko et al., \"AgentHarm: A benchmark for measuring harmfulness of LLM agents,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2410.09024",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R471)"
+ },
+ "chezelles2024the": {
+  "text": "T. L. S. De Chezelles et al., \"The BrowserGym ecosystem for web agent research,\" Transactions on Machine Learning Research (TMLR), 2025. [Online]. Available: https://arxiv.org/abs/2412.05467",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (TMLR 2025) (search record R475)"
+ },
+ "wang2024badagent": {
+  "text": "Y. Wang, D. Xue, S. Zhang, and S. Qian, \"BadAgent: Inserting and activating backdoor attacks in LLM agents,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2024, pp. 9811-9827, doi: 10.18653/v1/2024.acl-long.530.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2024.acl-long.530 (search record R478)"
+ },
+ "zhu2025scaling": {
+  "text": "K. Zhu et al., \"Scaling test-time compute for LLM agents,\" arXiv:2506.12928, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R482)"
+ },
+ "zeng2025futurex": {
+  "text": "Z. Zeng et al., \"FutureX: An advanced live benchmark for LLM agents in future prediction,\" arXiv:2508.11987, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R490)"
+ },
+ "kim2025towards": {
+  "text": "Y. Kim et al., \"Towards a science of scaling agent systems,\" arXiv:2512.08296, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R492)"
+ },
+ "syros2025saga": {
+  "text": "G. Syros, A. Suri, J. Ginesin, C. Nita-Rotaru, and A. Oprea, \"SAGA: A security architecture for governing AI agentic systems,\" in Proc. Network and Distributed System Security Symp. (NDSS), 2025. [Online]. Available: https://arxiv.org/abs/2504.21034",
+  "verified": "Semantic Scholar record (search record R493)"
+ },
+ "kang2025acon": {
+  "text": "M. Kang et al., \"ACON: Optimizing context compression for long-horizon LLM agents,\" arXiv:2510.00615, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R494)"
+ },
+ "wang2025agentspec": {
+  "text": "H. Wang, C. M. Poskitt, and J. Sun, \"AgentSpec: Customizable runtime enforcement for safe and reliable LLM agents,\" in Proc. IEEE/ACM Int. Conf. Software Engineering (ICSE), 2026, pp. 2938-2950, doi: 10.1145/3744916.3764546.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3744916.3764546 (search record R505)"
+ },
+ "luo2025agrail": {
+  "text": "W. Luo et al., \"AGrail: A lifelong agent guardrail with effective and adaptive safety detection,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 8104-8139, doi: 10.18653/v1/2025.acl-long.399.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.399 (search record R514)"
+ },
+ "wang2026swepruner": {
+  "text": "Y. Wang et al., \"SWE-Pruner: Self-adaptive context pruning for coding agents,\" arXiv:2601.16746, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R515)"
+ },
+ "zhou2026mind": {
+  "text": "X. Zhou et al., \"Mind the Sim2Real gap in user simulation for agentic tasks,\" arXiv:2603.11245, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R518)"
+ },
+ "seshadri2026lost": {
+  "text": "P. Seshadri, S. Cahyawijaya, A. Odumakinde, S. Singh, and S. Goldfarb-Tarrant, \"Lost in Simulation: LLM-simulated users are unreliable proxies for human users in agentic evaluations,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 47423-47439, doi: 10.18653/v1/2026.acl-long.2192.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.acl-long.2192 (search record R519)"
+ },
+ "chen2025meta": {
+  "text": "S.-Z. Chen, A. Zharmagambetov, D. A. Wagner, and C. Guo, \"Meta SecAlign: A secure foundation LLM against prompt injection attacks,\" 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R522)"
+ },
+ "wang2026rethinking": {
+  "text": "Y. Wang et al., \"Rethinking the evaluation of harness evolution for agents,\" arXiv:2607.12227, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R525)"
+ },
+ "chen2025browsecomppl": {
+  "text": "Z. Chen et al., \"BrowseComp-Plus: A more fair and transparent evaluation benchmark of deep-research agent,\" arXiv:2508.06600, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R532)"
+ },
+ "kuntz2025osharm": {
+  "text": "T. Kuntz et al., \"OS-Harm: A benchmark for measuring safety of computer use agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2506.14866",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R534)"
+ },
+ "kutasov2025shadearena": {
+  "text": "J. Kutasov et al., \"SHADE-Arena: Evaluating sabotage and monitoring in LLM agents,\" arXiv:2506.15740, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R535)"
+ },
+ "yu2025utboost": {
+  "text": "B. Yu, Y. Zhu, P. He, and D. Kang, \"UTBoost: Rigorous evaluation of coding agents on SWE-bench,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 3762-3774, doi: 10.18653/v1/2025.acl-long.189.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.189 (search record R536)"
+ },
+ "badertdinov2025swerebench": {
+  "text": "I. Badertdinov et al., \"SWE-rebench: An automated pipeline for task collection and decontaminated evaluation of software engineering agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2505.20411",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R537)"
+ },
+ "garg2025real": {
+  "text": "D. Garg et al., \"REAL: Benchmarking autonomous agents on deterministic simulations of real websites,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2504.11543",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R539)"
+ },
+ "l2025agentrewardb": {
+  "text": "X. H. Lù et al., \"AgentRewardBench: Evaluating automatic evaluations of web agent trajectories,\" arXiv:2504.08942, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R540)"
+ },
+ "zharmagambetov2025agentdam": {
+  "text": "A. Zharmagambetov, C. Guo, I. Evtimov, M. Pavlova, R. Salakhutdinov, and K. Chaudhuri, \"AgentDAM: Privacy leakage evaluation for autonomous web agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2503.09780",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R545)"
+ },
+ "tur2025safearena": {
+  "text": "A. D. Tur et al., \"SafeArena: Evaluating the safety of autonomous web agents,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2503.04957",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R546)"
+ },
+ "backlund2025vendingbench": {
+  "text": "A. Backlund and L. Petersson, \"Vending-Bench: A benchmark for long-term coherence of autonomous agents,\" arXiv:2502.15840, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R549)"
+ },
+ "zhang2025stop": {
+  "text": "H. Zhang et al., \"Stop overvaluing multi-agent debate -- we must rethink evaluation and embrace model heterogeneity,\" arXiv:2502.08788, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R551)"
+ },
+ "xu2024theagentcomp": {
+  "text": "F. F. Xu et al., \"TheAgentCompany: Benchmarking LLM agents on consequential real world tasks,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2412.14161",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R553)"
+ },
+ "guo2024redcode": {
+  "text": "C. Guo et al., \"RedCode: Risky code execution and generation benchmark for code agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2024. [Online]. Available: https://arxiv.org/abs/2411.07781",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2024) (search record R555)"
+ },
+ "zhuge2024agentasajudg": {
+  "text": "M. Zhuge et al., \"Agent-as-a-Judge: Evaluate agents with agents,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2410.10934",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R558)"
+ },
+ "bonatti2024windows": {
+  "text": "R. Bonatti et al., \"Windows Agent Arena: Evaluating multi-modal OS agents at scale,\" in Proc. Int. Conf. Machine Learning (ICML), 2024. [Online]. Available: https://arxiv.org/abs/2409.08264",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2024) (search record R560)"
+ },
+ "li2025commercial": {
+  "text": "A. Li, Y. Zhou, V. C. Raghuram, T. Goldstein, and M. Goldblum, \"Commercial LLM agents are already vulnerable to simple yet dangerous attacks,\" arXiv:2502.08586, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R580)"
+ },
+ "zhang2025which": {
+  "text": "S. Zhang et al., \"Which agent causes task failures and when? On automated failure attribution of LLM multi-agent systems,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2505.00212",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R583)"
+ },
+ "barke2026agentrx": {
+  "text": "S. Barke, A. Goyal, A. Khare, A. Singh, S. Nath, and C. Bansal, \"AgentRx: Diagnosing AI agent failures from execution trajectories,\" arXiv:2602.02475, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R584)"
+ },
+ "wang2025agentarmor": {
+  "text": "P. Wang et al., \"AgentArmor: Enforcing program analysis on agent runtime trace to defend against prompt injection,\" arXiv:2508.01249, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R586)"
+ },
+ "tan2024judgebench": {
+  "text": "S. Tan et al., \"JudgeBench: A benchmark for evaluating LLM-based judges,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2410.12784",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R588)"
+ },
+ "zhang2024gdesigner": {
+  "text": "G. Zhang et al., \"G-Designer: Architecting multi-agent communication topologies via graph neural networks,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2410.11782",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R589)"
+ },
+ "jia2024the": {
+  "text": "F. Jia, T. Wu, X. Qin, and A. Squicciarini, \"The Task Shield: Enforcing task alignment to defend against indirect prompt injection in LLM agents,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 29680-29697, doi: 10.18653/v1/2025.acl-long.1435.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.1435 (search record R608)"
+ },
+ "ruan2024specrover": {
+  "text": "H. Ruan, Y. Zhang, and A. Roychoudhury, \"SpecRover: Code intent extraction via LLMs,\" in Proc. IEEE/ACM Int. Conf. Software Engineering (ICSE), 2025, pp. 963-974, doi: 10.1109/ICSE55347.2025.00080.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1109/ICSE55347.2025.00080 (search record R612)"
+ },
+ "roy2024exploring": {
+  "text": "D. Roy et al., \"Exploring LLM-based agents for root cause analysis,\" in Companion Proc. ACM Int. Conf. Foundations of Software Engineering (FSE), 2024, pp. 208-219, doi: 10.1145/3663529.3663841.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3663529.3663841 (search record R614)"
+ },
+ "zhang2024breaking": {
+  "text": "B. Zhang et al., \"Breaking Agents: Compromising autonomous LLM agents through malfunction amplification,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2025, pp. 34952-34964, doi: 10.18653/v1/2025.emnlp-main.1771.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.emnlp-main.1771 (search record R616)"
+ },
+ "gao2024agentscope": {
+  "text": "D. Gao et al., \"AgentScope: A flexible yet robust multi-agent platform,\" arXiv:2402.14034, 2024.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R623)"
+ },
+ "zhan2025adaptive": {
+  "text": "Q. Zhan, R. Fang, H. S. Panchal, and D. Kang, \"Adaptive attacks break defenses against indirect prompt injection attacks on LLM agents,\" in Findings Assoc. Computational Linguistics: NAACL, 2025, pp. 7101-7117, doi: 10.18653/v1/2025.findings-naacl.395.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.findings-naacl.395 (search record R626)"
+ },
+ "wang2025defending": {
+  "text": "Y. Wang, S. Chen, R. Alkhudair, B. Alomair, and D. Wagner, \"Defending against prompt injection with DataFilter,\" in Proc. IEEE Conf. Secure and Trustworthy Machine Learning (SaTML), 2026, pp. 139-157, doi: 10.1109/SaTML68715.2026.00017.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1109/SaTML68715.2026.00017 (search record R651)"
+ },
+ "dai2025advancing": {
+  "text": "G. Dai et al., \"Advancing Mobile GUI Agents: A verifier-driven approach to practical deployment,\" arXiv:2503.15937, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R652)"
+ },
+ "pitre2025consensagent": {
+  "text": "P. Pitre, N. Ramakrishnan, and X. Wang, \"CONSENSAGENT: Towards efficient and effective consensus in multi-agent LLM interactions through sycophancy mitigation,\" in Findings Assoc. Computational Linguistics: ACL, 2025, pp. 22112-22133, doi: 10.18653/v1/2025.findings-acl.1141.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.findings-acl.1141 (search record R656)"
+ },
+ "miculicich2025veriguard": {
+  "text": "L. Miculicich et al., \"VeriGuard: Enhancing LLM agent safety via verified code generation,\" arXiv:2510.05156, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R658)"
+ },
+ "pan2025measuring": {
+  "text": "M. Z. Pan et al., \"Measuring agents in production,\" arXiv:2512.04123, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R659)"
+ },
+ "yagoubi2026agentleak": {
+  "text": "F. E. Yagoubi, R. A. Mallah, and G. Badu-Marfo, \"AgentLeak: A full-stack benchmark for privacy leakage in multi-agent LLM systems,\" 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R662)"
+ },
+ "hu2026evermemos": {
+  "text": "C. Hu et al., \"EverMemOS: A self-organizing memory operating system for structured long-horizon reasoning,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 45836-45853, doi: 10.18653/v1/2026.acl-long.2125.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.acl-long.2125 (search record R672)"
+ },
+ "lynch2025agentic": {
+  "text": "A. Lynch et al., \"Agentic Misalignment: How LLMs could be insider threats,\" arXiv:2510.05179, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R673)"
+ },
+ "debenedetti2025defeating": {
+  "text": "E. Debenedetti et al., \"Defeating prompt injections by design,\" in Proc. IEEE Conf. Secure and Trustworthy Machine Learning (SaTML), 2026, pp. 587-618, doi: 10.1109/SaTML68715.2026.00040.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1109/SaTML68715.2026.00040 (search record R678)"
+ },
+ "zhong2025impossiblebe": {
+  "text": "Z. Zhong, A. Raghunathan, and N. Carlini, \"ImpossibleBench: Measuring LLMs' propensity of exploiting test cases,\" arXiv:2510.20270, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R681)"
+ },
+ "luo2025autellix": {
+  "text": "M. Luo et al., \"Autellix: An efficient serving engine for LLM agents as general programs,\" arXiv:2502.13965, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R687)"
+ },
+ "lee2024prompt": {
+  "text": "D. Lee and M. Tiwari, \"Prompt Infection: LLM-to-LLM prompt injection within multi-agent systems,\" arXiv:2410.07283, 2024.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R689)"
+ },
+ "zeng2024autodefense": {
+  "text": "Y. Zeng, Y. Wu, X. Zhang, H. Wang, and Q. Wu, \"AutoDefense: Multi-agent LLM defense against jailbreak attacks,\" arXiv:2403.04783, 2024.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R693)"
+ },
+ "gu2024agent": {
+  "text": "X. Gu et al., \"Agent Smith: A single image can jailbreak one million multimodal LLM agents exponentially fast,\" in Proc. Int. Conf. Machine Learning (ICML), 2024, pp. 16647-16672.",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2024) (search record R694)"
+ },
+ "liu2026agent": {
+  "text": "Y. Liu et al., \"Agent Skills in the Wild: An empirical study of security vulnerabilities at scale,\" arXiv:2601.10338, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R696)"
+ },
+ "chen2025shieldagent": {
+  "text": "Z. Chen, M. Kang, and B. Li, \"ShieldAgent: Shielding agents via verifiable safety policy reasoning,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2503.22738",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R697)"
+ },
+ "wang2025gsafeguard": {
+  "text": "S. Wang et al., \"G-Safeguard: A topology-guided security lens and treatment on LLM-based multi-agent systems,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 7261-7276, doi: 10.18653/v1/2025.acl-long.359.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.359 (search record R698)"
+ },
+ "shi2025promptarmor": {
+  "text": "T. Shi et al., \"PromptArmor: Simple yet effective prompt injection defenses,\" arXiv:2507.15219, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R699)"
+ },
+ "wang2025manipulating": {
+  "text": "L. Wang et al., \"Manipulating multimodal agents via cross-modal prompt injection,\" in Proc. ACM Int. Conf. Multimedia (MM), 2025, pp. 10955-10964, doi: 10.1145/3746027.3755211.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3746027.3755211 (search record R701)"
+ },
+ "zhu2025melon": {
+  "text": "K. Zhu, X. Yang, J. Wang, W. Guo, and W. Y. Wang, \"MELON: Provable defense against indirect prompt injection attacks in AI agents,\" in Proc. Int. Conf. Machine Learning (ICML), 2025. [Online]. Available: https://arxiv.org/abs/2502.05174",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICML 2025) (search record R702)"
+ },
+ "li2025ace": {
+  "text": "E. Li, T. Mallick, E. Rose, W. Robertson, A. Oprea, and C. Nita-Rotaru, \"ACE: A security architecture for LLM-integrated app systems,\" in Proc. Network and Distributed System Security Symp. (NDSS), 2026, doi: 10.14722/ndss.2026.230352.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.14722/ndss.2026.230352 (search record R704)"
+ },
+ "beurerkellner2025design": {
+  "text": "L. Beurer-Kellner et al., \"Design patterns for securing LLM agents against prompt injections,\" arXiv:2506.08837, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R706)"
+ },
+ "zhong2025rtbas": {
+  "text": "P. Y. Zhong et al., \"RTBAS: Defending LLM agents against prompt injection and privacy leakage,\" arXiv:2502.08966, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R707)"
+ },
+ "liu2025datasentinel": {
+  "text": "Y. Liu, Y. Jia, J. Jia, D. Song, and N. Z. Gong, \"DataSentinel: A game-theoretic detection of prompt injection attacks,\" in Proc. IEEE Symp. Security and Privacy (S&P), 2025, pp. 2190-2208, doi: 10.1109/SP61157.2025.00250.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1109/SP61157.2025.00250 (search record R708)"
+ },
+ "shi2025progent": {
+  "text": "T. Shi et al., \"Progent: Securing AI agents with privilege control,\" arXiv:2504.11703, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R710)"
+ },
+ "li2025drift": {
+  "text": "H. Li, X. Liu, H.-C. Chiu, D. Li, N. Zhang, and C. Xiao, \"DRIFT: Dynamic rule-based defense with injection isolation for securing LLM agents,\" in Advances in Neural Information Processing Systems (NeurIPS), 2025. [Online]. Available: https://arxiv.org/abs/2506.12104",
+  "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (NeurIPS 2025) (search record R711)"
+ },
+ "wang2025webinject": {
+  "text": "X. Wang, J. Bloch, Z. Shao, Y. Hu, S. Zhou, and N. Z. Gong, \"WebInject: Prompt injection attack to web agents,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2025, pp. 2010-2030, doi: 10.18653/v1/2025.emnlp-main.104.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.emnlp-main.104 (search record R712)"
+ },
+ "kim2025prompt": {
+  "text": "J. Kim, W. Choi, and B. Lee, \"Prompt flow integrity to prevent privilege escalation in LLM agents,\" arXiv:2503.15547, 2025.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R713)"
+ },
+ "schmotz2026skillinject": {
+  "text": "D. Schmotz, L. Beurer-Kellner, S. Abdelnabi, and M. Andriushchenko, \"Skill-Inject: Measuring agent vulnerability to skill file attacks,\" arXiv:2602.20156, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R714)"
+ },
+ "miao2025blindguard": {
+  "text": "R. Miao et al., \"BlindGuard: Safeguarding LLM-based multi-agent systems under unknown attacks,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2026, pp. 39215-39234, doi: 10.18653/v1/2026.acl-long.1819.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2026.acl-long.1819 (search record R716)"
+ },
+ "qu2026supplychain": {
+  "text": "Y. Qu et al., \"Supply-chain poisoning attacks against LLM coding agent skill ecosystems,\" arXiv:2604.03081, 2026.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R717)"
+ },
+ "khan2025agents": {
+  "text": "R. M. S. Khan, Z. Tan, S. Yun, C. Fleming, and T. Chen, \"Agents Under Siege: Breaking pragmatic multi-agent LLM systems with optimized prompt attacks,\" in Proc. Annu. Meeting Assoc. Computational Linguistics (ACL), 2025, pp. 9661-9674, doi: 10.18653/v1/2025.acl-long.476.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.acl-long.476 (search record R719)"
+ },
+ "he2025redteaming": {
+  "text": "P. He, Y. Lin, S. Dong, H. Xu, Y. Xing, and H. Liu, \"Red-teaming LLM multi-agent systems via communication attacks,\" in Findings Assoc. Computational Linguistics: ACL, 2025, pp. 6726-6747, doi: 10.18653/v1/2025.findings-acl.349.",
+  "verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2025.findings-acl.349 (search record R720)"
+ },
+ "tian2023evil": {
+  "text": "Y. Tian, X. Yang, J. Zhang, Y. Dong, and H. Su, \"Evil Geniuses: Delving into the safety of LLM-based agents,\" arXiv:2311.11855, 2023.",
+  "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R722)"
+ }
+}

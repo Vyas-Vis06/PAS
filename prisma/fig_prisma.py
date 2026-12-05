@@ -83,6 +83,7 @@ def main():
     for f in (fdb, fom):
         assert f['sought'] - f['not_retrieved'] == f['assessed'] and f['assessed'] - sum(f['excluded'].values()) == f['included']
     assert c['om_assessed'] - om_ex == fom['sought'] and fdb['included'] + fom['included'] == c['total']
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
     fig.savefig(OUT, dpi=600, bbox_inches='tight', pad_inches=0.03, facecolor='white')
     print('wrote', OUT)
 

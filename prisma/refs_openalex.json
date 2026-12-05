@@ -13318,7 +13318,9 @@
      "pmid": "https://pubmed.ncbi.nlm.nih.gov/40962978"
     },
     "abstract_inverted_index": {
-     "Abstract": "",
+     "Abstract": [
+      0
+     ],
      "General": [
       1
      ],
@@ -31759,7 +31761,9 @@
      "doi": "https://doi.org/10.1007/s11704-024-40231-1"
     },
     "abstract_inverted_index": {
-     "Abstract": "",
+     "Abstract": [
+      0
+     ],
      "Autonomous": [
       1
      ],
@@ -45966,7 +45970,9 @@
      "doi": "https://doi.org/10.1162/tacl_a_00638"
     },
     "abstract_inverted_index": {
-     "Abstract": "",
+     "Abstract": [
+      0
+     ],
      "While": [
       1
      ],
@@ -75386,7 +75392,9 @@
      "campaign": [
       124
      ],
-     "summary": "",
+     "summary": [
+      125
+     ],
      "Licensing:": [
       126
      ],

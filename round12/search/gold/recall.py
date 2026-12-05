@@ -13,6 +13,8 @@ def keyset(r):
     return {k for k in ks if k[1]}
 
 def load(path):  # -> list of (keys, passed_floor)
+    if not os.path.exists(path) and path.endswith('records_r12.json'):
+        return load_ids(os.path.join(os.path.dirname(path), 'records_r12_ids.tsv'))
     out = []
     for w in json.load(open(path, encoding='utf-8')):
         ks = set()
@@ -21,6 +23,15 @@ def load(path):  # -> list of (keys, passed_floor)
         ks.add(('t', norm(w.get('title'))))
         out.append((ks, w.get('auto') == 'passed'))
     return out
+
+def load_ids(path):  # same keys from the identifier table of the replication package
+    out = []
+    for r in csv.DictReader(open(path, encoding='utf-8'), delimiter='\t'):
+        ks = {('ax', r['arxiv'] or None), ('doi', r['doi'].lower() or None), ('p', r['s2_paperId'] or None)}
+        ks |= {('t', norm(r[c])) for c in ('title', 's2_title', 'arxiv_title') if r.get(c)}
+        out.append(({k for k in ks if k[1]}, r['floor_status'] == 'passed'))
+    return out
+
 
 def gkeys(x):
     ext = x.get('externalIds') or {}

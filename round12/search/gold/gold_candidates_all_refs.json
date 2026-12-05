@@ -1880,7 +1880,7 @@
   },
   "title": "World of Bits: An Open-Domain Platform for Web-Based Agents",
   "year": 2017,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 390
  },
  {
@@ -1919,7 +1919,7 @@
   "externalIds": null,
   "title": ". Harbor: A framework for evaluating and optimizing agents and models in container environments",
   "year": 2026,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -1931,7 +1931,7 @@
   },
   "title": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 66
  },
  {
@@ -1940,7 +1940,7 @@
   "externalIds": null,
   "title": "Agentevals: Evaluating agent trajectories",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -1949,7 +1949,7 @@
   "externalIds": null,
   "title": ". Mastering multi-agent evaluation systems in 2025",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -1962,7 +1962,7 @@
   },
   "title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 890
  },
  {
@@ -1989,7 +1989,7 @@
   },
   "title": "Reflection-Bench: probing AI intelligence with reflection",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 9
  },
  {
@@ -1998,7 +1998,7 @@
   "externalIds": null,
   "title": "Introducing the model context protocol",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2007,7 +2007,7 @@
   "externalIds": null,
   "title": "Langsmith",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2019,7 +2019,7 @@
   },
   "title": "QASA: Advanced Question Answering on Scientific Articles",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 96
  },
  {
@@ -2028,7 +2028,7 @@
   "externalIds": null,
   "title": "Weights&Biases",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2037,7 +2037,7 @@
   "externalIds": null,
   "title": "2023. Autoplanbench: Automatically generating benchmarks for llm planners from pddl",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2046,7 +2046,7 @@
   "externalIds": null,
   "title": "2023. On the tool manipulation capability of open-source large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2055,7 +2055,7 @@
   "externalIds": null,
   "title": "2025. Hal: A holistic agent leader-board for centralized and reproducible agent evaluation",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2064,7 +2064,7 @@
   "externalIds": null,
   "title": "2024b. Ai agents that matter",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2073,7 +2073,7 @@
   "externalIds": null,
   "title": "2021a. Action-based conversations dataset: A corpus for building more in-depth task-oriented dialogue systems",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2082,7 +2082,7 @@
   "externalIds": null,
   "title": "2023. We-barena: A realistic web environment for building autonomous agents",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2091,7 +2091,7 @@
   "externalIds": null,
   "title": "2022. Medmcqa : A large-scale multi-subject multi-choice dataset for medical domain question answering",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2100,7 +2100,7 @@
   "externalIds": null,
   "title": "Automated testing and evaluation platform for generative ai applications",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2109,7 +2109,7 @@
   "externalIds": null,
   "title": "2026b. Agentic systems should be general",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2118,7 +2118,7 @@
   "externalIds": null,
   "title": "2024a. From llm to conversational agent: A memory enhanced architecture with fine-tuning of large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2127,7 +2127,7 @@
   "externalIds": null,
   "title": ". 2023. Mosaic ai agent evaluation: Assessing ai application performance",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2136,7 +2136,7 @@
   "externalIds": null,
   "title": "2024. Webvoyager: Building an end-to-end web agent with large multimodal models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2145,7 +2145,7 @@
   "externalIds": null,
   "title": "2025. τ 2 -bench: Evaluating conversational agents in a dual-control",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2154,7 +2154,7 @@
   "externalIds": null,
   "title": "2024. Autogen studio: A no-code developer tool for building and debugging multi-agent systems",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2163,7 +2163,7 @@
   "externalIds": null,
   "title": "2023. Nexusraven-v2: Surpassing gpt-4 for zero-shot function calling",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2172,7 +2172,7 @@
   "externalIds": null,
   "title": "2025. When benchmarks talk: Re-evaluating code llms with interactive feed-back",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2181,7 +2181,7 @@
   "externalIds": null,
   "title": "2025a. The berkeley function calling leaderboard (bfcl): From tool use to agentic evaluation of large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2190,7 +2190,7 @@
   "externalIds": null,
   "title": "SWE-bench Lite",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2199,7 +2199,7 @@
   "externalIds": null,
   "title": "2022. Folio: Natural language reasoning with first-order logic",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2208,7 +2208,7 @@
   "externalIds": null,
   "title": "2025. Evaluate your ai agents with vertex gen ai evaluation service",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2217,7 +2217,7 @@
   "externalIds": null,
   "title": "2025. Agent evaluation",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2226,7 +2226,7 @@
   "externalIds": null,
   "title": "large-scale benchmarking on tool learning of large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2235,7 +2235,7 @@
   "externalIds": null,
   "title": "2024a. The benefits of a concise chain of thought on problem-solving in large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2244,7 +2244,7 @@
   "externalIds": null,
   "title": "2025. Introducing terminal-bench",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2253,7 +2253,7 @@
   "externalIds": null,
   "title": "2024. Self-reflection in llm agents: Effects on problem-solving performance",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2262,7 +2262,7 @@
   "externalIds": null,
   "title": "2025. Episodic memories generation and evaluation benchmark for large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -2275,7 +2275,7 @@
   },
   "title": "Safeguarding Decentralized Social Media: LLM Agents for Automating Community Rule Compliance",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 4
  },
  {
@@ -3506,7 +3506,7 @@
   },
   "title": "Cooperative Multi-Agent Learning: The State of the Art",
   "year": 2005,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 1492
  },
  {
@@ -3519,7 +3519,7 @@
   },
   "title": "TrustRAG: Enhancing Robustness and Trustworthiness in RAG",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 53
  },
  {
@@ -3528,7 +3528,7 @@
   "externalIds": null,
   "title": "Certifiablyrobustragagainstretrievalcorruption",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3568,7 +3568,7 @@
   },
   "title": "Securing Multi-turn Conversational Language Models From Distributed Backdoor Attacks",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 18
  },
  {
@@ -3577,7 +3577,7 @@
   "externalIds": null,
   "title": ". PrivAgent: Agentic-based Red-teaming for LLM Privacy Leakage",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3590,7 +3590,7 @@
   },
   "title": "RiskAwareBench: Towards Evaluating Physical Risk Awareness for High-level Planning of LLM-based Embodied Agents",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 10
  },
  {
@@ -3599,7 +3599,7 @@
   "externalIds": null,
   "title": "Pandora:Detailedllmjailbreakingviacollaboratedphishingagentswithdecomposedreasoning",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3608,7 +3608,7 @@
   "externalIds": null,
   "title": "Survey on Trustworthy LLM Agents: Threats and Countermeasures topological safety of multi-agent networks",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3621,7 +3621,7 @@
   },
   "title": "Describe, Explain, Plan and Select: Interactive Planning with LLMs Enables Open-World Multi-Task Agents",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 200
  },
  {
@@ -3630,7 +3630,7 @@
   "externalIds": null,
   "title": "2024. Breakingagents:Compromisingautonomous llm agents through malfunction amplification",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3639,7 +3639,7 @@
   "externalIds": null,
   "title": "2024. Moral Alignment for LLM Agents",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3648,7 +3648,7 @@
   "externalIds": null,
   "title": "level, hallucinations are exacerbated by tool misuse (e.g., faulty returns) or environmental misalignment",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3657,7 +3657,7 @@
   "externalIds": null,
   "title": "Truthfulness ensures the accurate and reliable generation of information across MAS, maintaining consistency and avoiding mis-information propagation among agents",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3666,7 +3666,7 @@
   "externalIds": null,
   "title": "[ data in RAG pipelines) and tool access disparities (e.g., privileged agents in industrial control systems)",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3675,7 +3675,7 @@
   "externalIds": null,
   "title": "2024. Self-alignment of large language models via multi-agent social simulation",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3684,7 +3684,7 @@
   "externalIds": null,
   "title": "2024. Audit-LLM: Multi-Agent Collaboration for Log-based Insider Threat Detection",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3693,7 +3693,7 @@
   "externalIds": null,
   "title": "2024. FRACTURED-SORRY-Bench: Framework for Revealing Attacks in Conversational Turns Undermining Refusal Efficacy and Defenses over SORRY-Bench (Automated Multi-shot Jailbreaks)",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3702,7 +3702,7 @@
   "externalIds": null,
   "title": "2024. S-eval: Automatic and adaptive test generation for benchmarking safety evaluation of large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3711,7 +3711,7 @@
   "externalIds": null,
   "title": "2024. Gptswarm: Language agents as optimizable graphs",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3720,7 +3720,7 @@
   "externalIds": null,
   "title": "2024. LLM agents in interaction: Measuring personality consistency and linguistic alignment in interacting populations of large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3729,7 +3729,7 @@
   "externalIds": null,
   "title": "Ad-dressing fairness requires dynamic resource game-theoretic approaches) and federated reward",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3738,7 +3738,7 @@
   "externalIds": null,
   "title": "2025. Position: Standard Benchmarks Fail–LLM Agents Present Overlooked Risks for Financial Applications",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3747,7 +3747,7 @@
   "externalIds": null,
   "title": "2024. Easytool: Enhancing llm-based agents with",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3756,7 +3756,7 @@
   "externalIds": null,
   "title": "concise tool instruction",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3765,7 +3765,7 @@
   "externalIds": null,
   "title": "2024. Rag-thief: Scalable extraction of private data from retrieval-augmented generation applications with agent-based attacks",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3774,7 +3774,7 @@
   "externalIds": null,
   "title": "2024. Chatscene: Knowledge-enabled safety-criticalscenariogenerationforautonomousvehicles",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3783,7 +3783,7 @@
   "externalIds": null,
   "title": "2024. Navigating the risks: A surveyofsecurity,privacy,andethicsthreatsinllm-basedagents",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3792,7 +3792,7 @@
   "externalIds": null,
   "title": "2025. MasRouter:LearningtoRouteLLMsforMulti-Agent Systems",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3801,7 +3801,7 @@
   "externalIds": null,
   "title": "2024. Autonomous Industrial Control using an Agentic Framework with Large Language Models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3810,7 +3810,7 @@
   "externalIds": null,
   "title": "agents dominating API access in financial systems) and task allocation biases",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3819,7 +3819,7 @@
   "externalIds": null,
   "title": "2024. Improved techniques for optimization-based jailbreaking on large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3828,7 +3828,7 @@
   "externalIds": null,
   "title": "2024. SELP: Generating safe and efficient task plans for robot agents with large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3837,7 +3837,7 @@
   "externalIds": null,
   "title": "2025.Theriseandpotential oflargelanguagemodelbasedagents:Asurvey",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3846,7 +3846,7 @@
   "externalIds": null,
   "title": "2024.Aiagentsunderthreat:Asurveyofkeysecurity challengesandfuturepathways",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3855,7 +3855,7 @@
   "externalIds": null,
   "title": "2023. Prompt Injec-tionattackagainstLLM-integratedApplications",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3864,7 +3864,7 @@
   "externalIds": null,
   "title": "2024. SafeAgentBench:ABenchmarkforSafeTaskPlanningofEmbodiedLLMAgents",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3873,7 +3873,7 @@
   "externalIds": null,
   "title": "2024. Shieldlm:Empoweringllmsasaligned, customizable and explainable safety detectors",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3882,7 +3882,7 @@
   "externalIds": null,
   "title": "2024. Automaticanduniversalpromptinjectionattacksagainstlargelanguagemodels",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3891,7 +3891,7 @@
   "externalIds": null,
   "title": "2024. Llmdefensesare not robust to multi-turn human jailbreaks yet",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3900,7 +3900,7 @@
   "externalIds": null,
   "title": "2024. From Allies to Adversaries: Manipulating LLMTool-CallingthroughAdversarialInjection",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3909,7 +3909,7 @@
   "externalIds": null,
   "title": "2023. Autogen: En-ablingnext-genllmapplicationsviamulti-agentconversationframework",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3918,7 +3918,7 @@
   "externalIds": null,
   "title": "2024.Prioritiz-ingsafeguardingoverautonomy:Risksofllmagentsforscience",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3927,7 +3927,7 @@
   "externalIds": null,
   "title": "2024. Large Model Agents: State-of-the-Art, Cooperation Paradigms, Security and Privacy, and Future Trends",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3936,7 +3936,7 @@
   "externalIds": null,
   "title": "Safety in agents and MAS prevents harmful actions, protecting against adversarial behaviors and system failures",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3945,7 +3945,7 @@
   "externalIds": null,
   "title": "unauthorized access or leakage",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3954,7 +3954,7 @@
   "externalIds": null,
   "title": "infectious attacks",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3963,7 +3963,7 @@
   "externalIds": null,
   "title": ", ethics (aligning with human values), transparency (revealing internal logic), and explainability (justifying actions)",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3972,7 +3972,7 @@
   "externalIds": null,
   "title": "KDD ’25, August 3–7, 2025, Toronto,",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3981,7 +3981,7 @@
   "externalIds": null,
   "title": "dimensions (safety, privacy, truthfulness, fairness and robustness) of agent trustworthiness which we consider in TrustAgent for guideline",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3990,7 +3990,7 @@
   "externalIds": null,
   "title": "2025. CORBA: Contagious Recursive Blocking Attacks on Multi-AgentSystemsBasedonLargeLanguageModels",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -3999,7 +3999,7 @@
   "externalIds": null,
   "title": "2024. Large language models: A survey",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -4008,7 +4008,7 @@
   "externalIds": null,
   "title": "2024. Haicosystem:Anecosystemforsandboxingsafetyrisksinhuman-aiinteractions",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -4017,7 +4017,7 @@
   "externalIds": null,
   "title": "2024. The land-scapeofemergingaiagentarchitecturesforreasoning,planning,andtoolcalling:Asurvey",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -4026,7 +4026,7 @@
   "externalIds": null,
   "title": "2024.Toolsword:Unveilingsafetyissues oflargelanguagemodelsintoollearningacrossthreestages",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -4035,7 +4035,7 @@
   "externalIds": null,
   "title": "2024. LargeLanguageModelAssisstedMulti-AgentDialogueforOntologyAlignment",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -4044,7 +4044,7 @@
   "externalIds": null,
   "title": "2024.Polaris:Asafety-focusedllmconstellationarchitectureforhealthcare",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -4053,7 +4053,7 @@
   "externalIds": null,
   "title": "2025. G-Safeguard: A Topology-Guided SecurityLensandTreatmentonLLM-basedMulti-agentSystems",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -4736,7 +4736,7 @@
   },
   "title": "Thought Management System for long-horizon, goal-driven LLM agents",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 6
  },
  {
@@ -6494,7 +6494,7 @@
   },
   "title": "Memory in LLM-Based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence",
   "year": 2026,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 17
  },
  {
@@ -6507,7 +6507,7 @@
   },
   "title": "MRAG: A Modular Retrieval Framework for Time-Sensitive Question Answering",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 18
  },
  {
@@ -6520,7 +6520,7 @@
   },
   "title": "RoboMemory: A Brain-inspired Multi-memory Agentic Framework for Lifelong Learning in Physical Embodied Systems",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 16
  },
  {
@@ -6533,7 +6533,7 @@
   },
   "title": "Beyond Context Limits: Subconscious Threads for Long-Horizon Reasoning",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 5
  },
  {
@@ -6546,7 +6546,7 @@
   },
   "title": "RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Systems with Structured Memory",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 25
  },
  {
@@ -6585,7 +6585,7 @@
   },
   "title": "Rethinking Expert Trajectory Utilization in LLM Post-training",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 2
  },
  {
@@ -6625,7 +6625,7 @@
   },
   "title": "DialSim: A Real-Time Simulator for Evaluating Long-Term Dialogue Understanding of Conversational Agents",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 14
  },
  {
@@ -6634,7 +6634,7 @@
   "externalIds": null,
   "title": "2025a. Fact-audit: An adaptive multi-agent framework for dynamic fact-checking evaluation of large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6643,7 +6643,7 @@
   "externalIds": null,
   "title": "2023. Generative agents: Interactive sim-ulacra of human behavior",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6652,7 +6652,7 @@
   "externalIds": null,
   "title": "2023. Enhancing llm intelligence with arm-rag: Auxiliary rationale memory for retrieval augmented generation",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6661,7 +6661,7 @@
   "externalIds": null,
   "title": "2025a. Cas-cade: Cumulative agentic skill creation through autonomous development and evolution",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6670,7 +6670,7 @@
   "externalIds": null,
   "title": "2024. Hiagent: Hierarchical working memory management for solving long-horizon agent tasks with large language model",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6679,7 +6679,7 @@
   "externalIds": null,
   "title": "2023. Calibrated language models must hallucinate",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6688,7 +6688,7 @@
   "externalIds": null,
   "title": "2025f. Agent learning via early experience",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6697,7 +6697,7 @@
   "externalIds": null,
   "title": "A Overview We first provide a formal definition for the operational framework of LLM agents and the evolutionary",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6706,7 +6706,7 @@
   "externalIds": null,
   "title": "2025. Memory os of ai agent",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6715,7 +6715,7 @@
   "externalIds": null,
   "title": "2023. Cognitive architectures for language agents",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6724,7 +6724,7 @@
   "externalIds": null,
   "title": "2025. Mem0: Building production-ready ai agents with scalable long-term memory",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6733,7 +6733,7 @@
   "externalIds": null,
   "title": "2025a. On the value of cross-modal mis-alignment in multimodal representation learning",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6742,7 +6742,7 @@
   "externalIds": null,
   "title": "2024. Self-reflection in large language model agents: Effects on problem-solving performance",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6751,7 +6751,7 @@
   "externalIds": null,
   "title": "2024. Mem-llm: Finetuning llms to use an explicit read-write memory",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6760,7 +6760,7 @@
   "externalIds": null,
   "title": "2025b. Rethinking memory in ai: Taxonomy, operations, topics, and future directions",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6769,7 +6769,7 @@
   "externalIds": null,
   "title": "2025a Memory-r1: Enhancing large language model agents to manage and utilize memories via reinforcement learning",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6778,7 +6778,7 @@
   "externalIds": null,
   "title": "2025b. A survey Learning embodied intelligence from physical simulators",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6787,7 +6787,7 @@
   "externalIds": null,
   "title": "2023. Think-in-memory: Recalling and post-thinking enable llms with long-term memory",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6796,7 +6796,7 @@
   "externalIds": null,
   "title": "2025b. Analyzing and inter-nalizing complex policy documents for llm agents",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6805,7 +6805,7 @@
   "externalIds": null,
   "title": "2025a. Youtu-agent: Scaling agent productivity with automated generation and hybrid policy",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6814,7 +6814,7 @@
   "externalIds": null,
   "title": "2026. Mma: Multimodal memory agent",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6823,7 +6823,7 @@
   "externalIds": null,
   "title": "2023. Recurrent-gpt: Interactive generation of (arbitrarily) long text",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6832,7 +6832,7 @@
   "externalIds": null,
   "title": "2025. Reason-ingbank",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6841,7 +6841,7 @@
   "externalIds": null,
   "title": "2025. Quantifying cross-modality memorization in vision-language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6850,7 +6850,7 @@
   "externalIds": null,
   "title": "2025a. Seeing, listening, remembering, and reasoning: A multimodal agent with long-term memory",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6859,7 +6859,7 @@
   "externalIds": null,
   "title": "2025b. Memp: Exploring agent procedural memory",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6868,7 +6868,7 @@
   "externalIds": null,
   "title": "2024d. Agent workflow memory",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6877,7 +6877,7 @@
   "externalIds": null,
   "title": "2025b. Embodied ai: From llms to world models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6886,7 +6886,7 @@
   "externalIds": null,
   "title": "2024. Graphreader: Building graph-based agent to enhance long-context abilities of large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6895,7 +6895,7 @@
   "externalIds": null,
   "title": "2023b. H2o: Heavy-hitter oracle for efficient generative inference of large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6904,7 +6904,7 @@
   "externalIds": null,
   "title": "2023. Tree of thoughts: Deliberate problem solving with large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -6913,7 +6913,7 @@
   "externalIds": null,
   "title": "2026. Modality gap-driven subspace alignment training paradigm for multimodal large language models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -7912,7 +7912,7 @@
   "externalIds": null,
   "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8345,7 +8345,7 @@
   },
   "title": "Cooperative AI: machines must learn to find common ground",
   "year": 2021,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 316
  },
  {
@@ -8404,7 +8404,7 @@
   },
   "title": "Autonomous Crowdsourcing through Human-Machine Collaborative Learning",
   "year": 2017,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 16
  },
  {
@@ -8447,7 +8447,7 @@
   },
   "title": "Theory of mind.",
   "year": 2005,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 3906
  },
  {
@@ -8459,7 +8459,7 @@
   },
   "title": "Enhancing Human-AI Collaboration Through Logic-Guided Reasoning",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 9
  },
  {
@@ -8471,7 +8471,7 @@
   },
   "title": "Chain-of-Experts: When LLMs Meet Complex Operations Research Problems",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 237
  },
  {
@@ -8484,7 +8484,7 @@
   },
   "title": "Rethinking Generative Semantic Communication for Multi-User Systems with Multi-Modal LLM",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 20
  },
  {
@@ -8506,7 +8506,7 @@
   "externalIds": null,
   "title": "2024. Tool Learning with Foundation Models",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8555,7 +8555,7 @@
   "externalIds": null,
   "title": "Federated Learning and Privacy: Building privacy-preserving systems for machine learning and data science on decentralized data",
   "year": 2021,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8568,7 +8568,7 @@
   },
   "title": "Multi-Agent Systems: A Survey",
   "year": 2010,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 736
  },
  {
@@ -8581,7 +8581,7 @@
   },
   "title": "Collective Intelligence",
   "year": 2010,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 490
  },
  {
@@ -8592,7 +8592,7 @@
   },
   "title": "Introduction to Multi-Agent Systems",
   "year": 2002,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 1246
  },
  {
@@ -8617,7 +8617,7 @@
   },
   "title": "AgentSpeak: a framework for agent-based modeling with integrated large language models; Case study: analyzing policy interventions in electric vehicle adoption",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 3
  },
  {
@@ -8628,7 +8628,7 @@
   },
   "title": "Swarm Intelligence: A Novel and Unconventional Approach to Dance Choreography Creation",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 8
  },
  {
@@ -8637,7 +8637,7 @@
   "externalIds": null,
   "title": "2023. Gpt-4 technical report",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8646,7 +8646,7 @@
   "externalIds": null,
   "title": "Multi-Agent Collaboration Mechanisms",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8655,7 +8655,7 @@
   "externalIds": null,
   "title": "2023. When Foundation Model Meets Federated Learning: Motivations, Challenges, and Future Directions",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8664,7 +8664,7 @@
   "externalIds": null,
   "title": "2024. GPTSwarm: Language Agents as Optimizable Graphs",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8673,7 +8673,7 @@
   "externalIds": null,
   "title": "2023. Generative Agents: Interactive Simulacra of Human Behavior (UIST ’23)",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8682,7 +8682,7 @@
   "externalIds": null,
   "title": "2024. Artificial Leviathan: Exploring Social Evolution of LLM Agents Through the Lens of Hobbesian Social Contract Theory",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8691,7 +8691,7 @@
   "externalIds": null,
   "title": "2023. Anthropomorphization of AI: Opportunities and Risks",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8700,7 +8700,7 @@
   "externalIds": null,
   "title": "2024. LLM-Augmented Agent-Based Modelling for Social Simulations: Challenges and Opportunities",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8709,7 +8709,7 @@
   "externalIds": null,
   "title": "2024. AI-driven learning analytics applications and tools in computer-supported collaborative learning: A systematic review",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8718,7 +8718,7 @@
   "externalIds": null,
   "title": "2023. Agents meet OKR: An Object and Key Results Driven Agent System with Hierarchical Self-Collaboration and Self-Evaluation",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8727,7 +8727,7 @@
   "externalIds": null,
   "title": "2024. A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8736,7 +8736,7 @@
   "externalIds": null,
   "title": "2024. CASIT: Collective Intelligent Agent System for Internet of Things",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8745,7 +8745,7 @@
   "externalIds": null,
   "title": "2023. Multi-Agent Consensus Seeking via Large Language Models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8754,7 +8754,7 @@
   "externalIds": null,
   "title": "2024. LLM-Based Multi-Agent Systems for Software Engineering: Vision and the Road Ahead",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -8763,7 +8763,7 @@
   "externalIds": null,
   "title": "2024. ProAgent: Building Proactive Cooperative Agents with Large Language Models",
   "year": null,
-  "abstract": "",
+  "abstract": null,
   "citationCount": null
  },
  {
@@ -9625,7 +9625,7 @@
   },
   "title": "Navigating ASEAN Region Artificial Intelligence (AI) Governance Readiness in Healthcare",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 27
  },
  {
@@ -9738,7 +9738,7 @@
   },
   "title": "Leveraging Knowledge Graphs for AI System Auditing and Transparency",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 15
  },
  {
@@ -10008,7 +10008,7 @@
   },
   "title": "The EU's AI act: A framework for collaborative governance",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 135
  },
  {
@@ -10257,7 +10257,7 @@
   },
   "title": "Bayesian and stochastic game joint approach for Cross-Layer optimal defensive Decision-Making in industrial Cyber-Physical systems",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 33
  },
  {
@@ -10424,7 +10424,7 @@
   },
   "title": "Advancing accountability in AI",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 13
  },
  {
@@ -10463,7 +10463,7 @@
   },
   "title": "Making sense of the conceptual nonsense ‘trustworthy AI’",
   "year": 2022,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 47
  },
  {
@@ -10476,7 +10476,7 @@
   },
   "title": "Accountability in multi-agent organizations: from conceptual design to agent programming",
   "year": 2022,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 27
  },
  {
@@ -10525,7 +10525,7 @@
   },
   "title": "Blockchain Enabled Intelligence of Federated Systems (BELIEFS): An attack-tolerant trustable distributed intelligence paradigm",
   "year": 2021,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 9
  },
  {
@@ -10667,7 +10667,7 @@
   },
   "title": "Inclusive AI in Recruiting. Multi-agent Systems Architecture for Ethical and Legal Auditing",
   "year": 2019,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 2
  },
  {
@@ -10781,7 +10781,7 @@
   },
   "title": "The Path of Robotics Law",
   "year": 2015,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 76
  },
  {
@@ -10795,7 +10795,7 @@
   },
   "title": "Layered security architecture for threat management using multi-agent system",
   "year": 2011,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 9
  },
  {
@@ -10809,7 +10809,7 @@
   },
   "title": "Reflections on the Nature of Multi-Agent Coordination and Its Implications for an Agent Architecture",
   "year": 2009,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 117
  },
  {
@@ -10823,7 +10823,7 @@
   },
   "title": "Industrial deployment of multi-agent technologies: review and selected case studies",
   "year": 2008,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 272
  },
  {
@@ -10849,7 +10849,7 @@
   },
   "title": "A proposal for an incident regime that tracks and counters threats to national security posed by AI systems",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 1
  },
  {
@@ -10888,7 +10888,7 @@
   },
   "title": "REALM-Bench: A Real-World Planning Benchmark for LLMs and Multi-Agent Systems",
   "year": 2025,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 18
  },
  {
@@ -10901,7 +10901,7 @@
   },
   "title": "Towards Action Hijacking of Large Language Model-based Agent",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 19
  },
  {
@@ -10926,7 +10926,7 @@
   },
   "title": "On the ETHOS of AI Agents: An Ethical Technology and Holistic Oversight System",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 14
  },
  {
@@ -10962,7 +10962,7 @@
   },
   "title": "Artificial Intelligence (AI) Governance: An Overview",
   "year": 2024,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 12
  },
  {
@@ -10987,7 +10987,7 @@
   },
   "title": "On the Governance of Federated Platforms",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 4
  },
  {
@@ -11011,7 +11011,7 @@
   },
   "title": "On the risks and benefits of episodic memory in AI agents",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 3
  },
  {
@@ -11023,7 +11023,7 @@
   },
   "title": "Exploring the Synergy of Generative and Distributed AI in Multi-agent Systems",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 2
  },
  {
@@ -11036,7 +11036,7 @@
   },
   "title": "Exploring the Risks of General-Purpose AI: The Role of the Brain's Reward Mechanism and Nearsighted Goals in Processes of Decision-Makings",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 1
  },
  {
@@ -11048,7 +11048,7 @@
   },
   "title": "Multi-agent Online Planning Architecture for Real-time Compliance",
   "year": 2023,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 8
  },
  {
@@ -11060,7 +11060,7 @@
   },
   "title": "The Accountability Fabric: A Suite of Semantic Tools For Managing AI System Accountability and Audit",
   "year": 2021,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 9
  },
  {
@@ -11072,7 +11072,7 @@
   },
   "title": "Volitional Non-Malicious Insider Threats: At The Intersection of COVID-19, WFH and Cloud-Facilitated Shadow-Apps",
   "year": 2021,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 3
  },
  {
@@ -11085,7 +11085,7 @@
   },
   "title": "Making Transparency Clear: The Dual Importance of Explainability and Auditability",
   "year": 2019,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 7
  },
  {
@@ -11098,7 +11098,7 @@
   },
   "title": "Agents and Multi-agent Coordination",
   "year": 2018,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 2
  },
  {
@@ -11111,7 +11111,7 @@
   },
   "title": "Consequentialism and Fairness",
   "year": 2013,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 26
  },
  {
@@ -11125,7 +11125,7 @@
   },
   "title": "Privacy-Aware Identity Lifecycle Management",
   "year": 2011,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 1
  },
  {
@@ -11136,7 +11136,7 @@
   },
   "title": "Cognitive Architectures and the Construction of Intelligent Agents",
   "year": 2004,
-  "abstract": "",
+  "abstract": null,
   "citationCount": 9
  }
 ]
