@@ -26,7 +26,7 @@ def ex(c):
 
 
 def main():
-    c = json.load(open(os.path.join(HERE, 'counts.json')))
+    c = json.load(open(os.path.join(HERE, 'counts.json'), encoding='utf-8'))
     i, t, a = c['ident'], c['title'], c['abstract']
     fdb, fom = c['fulltext']['DB'], c['fulltext']['OM']
     title_ex = sum(v for k, v in t.items() if k != 'I')

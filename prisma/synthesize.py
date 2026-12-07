@@ -303,7 +303,7 @@ def main():
         'Study | Arm | Layer | Type | Modality | Metric | Property | Q1 | Q2 | Q3 | Q4 | Q5 | Total\n' + '\n'.join(lines) + '\n::end\n')
 
     # ---- counts for the flow diagram and the RQ answers
-    ident = json.load(open(os.path.join(HERE, 'identification.json')))
+    ident = json.load(open(os.path.join(HERE, 'identification.json'), encoding='utf-8'))
     title = collections.Counter(s['title_decision'] for s in S.values())
     absc = collections.Counter(absdec.values())
     prim = [i for i in included if i['type'] != 'P']
@@ -398,14 +398,14 @@ def main():
         kf, lf = os.path.join(HERE, 'kappa_result.json'), os.path.join(HERE, 'llm_agreement.json')
         lead = f'A random sample of 145 of the {ident["to_screening"]} screened records (20%) was '
         if os.path.exists(kf):
-            k = json.load(open(kf))
+            k = json.load(open(kf, encoding='utf-8'))
             return (lead + 'drawn for independent screening by the second author, with the first-pass decisions hidden. '
                     f'Agreement with the first-pass decisions was {k["agreement"]:.0%} (Cohen\'s kappa {k["kappa"]:.2f}, n = {k["n"]}); '
                     f'the {k["n_disagree"]} disagreements were settled by discussion with the last author.')
         if not os.path.exists(lf):
             return (lead + 'drawn for independent screening, with the first-pass decisions hidden; no agreement statistic is '
                     'reported yet.')
-        g = json.load(open(lf))
+        g = json.load(open(lf, encoding='utf-8'))
         p = g['passes']
         ci = lambda d: f'{d["kappa"]:.2f} [{d["kappa_ci95"][0]:.2f}, {d["kappa_ci95"][1]:.2f}]'
         return (lead + 're-screened blind by three other LLMs (Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5), each given only the '

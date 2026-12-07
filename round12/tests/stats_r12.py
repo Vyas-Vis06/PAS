@@ -6,7 +6,8 @@ import csv, glob, json, os, sys, collections, random
 import numpy as np
 from scipy import stats
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, '..', '..')
-out = {}
+OUT = os.path.join(H, 'stats_r12.json')
+out = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}   # keeps keys written by other scripts (floor_recheck)
 
 def wilson(k, n, z=1.96):
     if n == 0: return (0, 0)
@@ -14,7 +15,7 @@ def wilson(k, n, z=1.96):
     return (round((c - h) / d, 4), round((c + h) / d, 4))
 
 # T1 utility weight sweep
-tel = json.load(open(os.path.join(R, 'sim', 'results_r12', 'telemetry.json')))['raw']
+tel = json.load(open(os.path.join(R, 'sim', 'results_r12', 'telemetry.json'), encoding='utf-8'))['raw']
 A, D, B = 'Loop, per-layer telemetry (a)', 'Defensive static', 'Loop, aggregate telemetry (b)'
 sweep = {}
 for mu in (0, 0.0005, 0.001, 0.002, 0.004, 0.008):
@@ -33,7 +34,7 @@ for mu in (0, 0.0005, 0.001, 0.002, 0.004, 0.008):
 out['T1_utility_sweep'] = sweep
 
 # T2 floor bias significance
-fb = json.load(open(os.path.join(R, 'round12', 'floor_bias', 'floor_bias.json')))
+fb = json.load(open(os.path.join(R, 'round12', 'floor_bias', 'floor_bias.json'), encoding='utf-8'))
 t2 = {}
 for block in ('layer', 'prop'):
     c, b = fb[block]['core'], fb[block]['below']
@@ -54,7 +55,7 @@ for block in ('layer', 'prop'):
 out['T2_floor_bias'] = t2
 
 # T3 recall CIs
-rec = json.load(open(os.path.join(R, 'round12', 'search', 'gold', 'recall_original.json')))
+rec = json.load(open(os.path.join(R, 'round12', 'search', 'gold', 'recall_original.json'), encoding='utf-8'))
 t3 = {}
 for grp, d in [('overall', rec['overall'])] + list(rec['by_survey'].items()):
     t3[grp] = dict(n=d['n'], before=round(d['recall_before_floor'], 4), before_ci=wilson(d['found_before_floor'], d['n']),

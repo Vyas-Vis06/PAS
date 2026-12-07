@@ -4,7 +4,7 @@ import csv, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(HERE, '..'); PR = os.path.join(S, '..', '..', 'prisma')
 norm = lambda t: re.sub(r'[^a-z0-9]', '', (t or '').lower())
 dec = {r['record']: r for r in csv.DictReader(open(os.path.join(HERE, 'gold_decisions.csv'), encoding='utf-8'))}
-cands = {x['gid']: x for x in json.load(open(os.path.join(HERE, 'gold_candidates.json')))}
+cands = {x['gid']: x for x in json.load(open(os.path.join(HERE, 'gold_candidates.json'), encoding='utf-8'))}
 gold = [x for g, x in cands.items() if dec[g]['decision'] == 'include']
 
 def keyset(r):

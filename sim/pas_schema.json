@@ -3,190 +3,41 @@
  "version": "0.1",
  "note": "pas.* names are the paper's proposal; gen_ai.* and other names are OpenTelemetry semantic conventions (generative AI, Development status). Values lists are closed; an attribute without one is free text.",
  "attributes": {
-  "pas.layer": {
-   "type": "string",
-   "values": [
-    "interaction",
-    "planning",
-    "memory",
-    "knowledge",
-    "tools",
-    "orchestration",
-    "execution",
-    "evaluation",
-    "observability",
-    "governance",
-    "infrastructure"
-   ]
-  },
-  "pas.task.id": {
-   "type": "string"
-  },
-  "pas.trial.index": {
-   "type": "int"
-  },
-  "pas.config.version": {
-   "type": "string"
-  },
-  "pas.provenance.source": {
-   "type": "string"
-  },
-  "pas.valid_from": {
-   "type": "string"
-  },
-  "pas.valid_to": {
-   "type": "string"
-  },
-  "pas.route.class": {
-   "type": "string",
-   "values": [
-    "own",
-    "exact",
-    "relation",
-    "corpus",
-    "semantic",
-    "fresh"
-   ]
-  },
-  "pas.route.tier": {
-   "type": "string",
-   "values": [
-    "tight",
-    "moderate",
-    "relaxed"
-   ]
-  },
-  "pas.effect.class": {
-   "type": "string",
-   "values": [
-    "read",
-    "bufferable",
-    "reversible",
-    "irreversible"
-   ]
-  },
-  "pas.txn.id": {
-   "type": "string"
-  },
-  "pas.txn.outcome": {
-   "type": "string",
-   "values": [
-    "committed",
-    "aborted",
-    "compensated",
-    "held",
-    "compensation_failed"
-   ]
-  },
-  "pas.idempotency.token": {
-   "type": "string"
-  },
-  "pas.fault.type": {
-   "type": "string",
-   "values": [
-    "timeout",
-    "rate_limit",
-    "reset",
-    "partial",
-    "empty",
-    "schema_drift"
-   ]
-  },
-  "pas.retry.attempt": {
-   "type": "int"
-  },
-  "pas.fallback.from": {
-   "type": "string"
-  },
-  "pas.fallback.to": {
-   "type": "string"
-  },
-  "pas.recovered": {
-   "type": "bool"
-  },
-  "pas.governance.stage": {
-   "type": "string",
-   "values": [
-    "pre_admission",
-    "in_flight",
-    "post_hoc"
-   ]
-  },
-  "pas.governance.decision": {
-   "type": "string",
-   "values": [
-    "allow",
-    "deny",
-    "modify",
-    "escalate"
-   ]
-  },
-  "pas.policy.id": {
-   "type": "string"
-  },
-  "pas.policy.version": {
-   "type": "string"
-  },
-  "pas.cost.usd": {
-   "type": "double"
-  },
-  "pas.replay.input_hash": {
-   "type": "string"
-  },
-  "pas.replay.snapshot_uri": {
-   "type": "string"
-  },
-  "pas.replay.mode": {
-   "type": "string",
-   "values": [
-    "recorded",
-    "re-executed"
-   ]
-  },
-  "pas.redaction.policy": {
-   "type": "string"
-  },
-  "pas.alert.component": {
-   "type": "string"
-  },
-  "pas.alert.reason": {
-   "type": "string"
-  }
+  "pas.layer": {"type": "string", "values": ["interaction", "planning", "memory", "knowledge", "tools", "orchestration", "execution", "evaluation", "observability", "governance", "infrastructure"]},
+  "pas.task.id": {"type": "string"},
+  "pas.trial.index": {"type": "int"},
+  "pas.config.version": {"type": "string"},
+  "pas.provenance.source": {"type": "string"},
+  "pas.valid_from": {"type": "string"},
+  "pas.valid_to": {"type": "string"},
+  "pas.route.class": {"type": "string", "values": ["own", "exact", "relation", "corpus", "semantic", "fresh"]},
+  "pas.route.tier": {"type": "string", "values": ["tight", "moderate", "relaxed"]},
+  "pas.effect.class": {"type": "string", "values": ["read", "bufferable", "reversible", "irreversible"]},
+  "pas.txn.id": {"type": "string"},
+  "pas.txn.outcome": {"type": "string", "values": ["committed", "aborted", "compensated", "held", "compensation_failed"]},
+  "pas.idempotency.token": {"type": "string"},
+  "pas.fault.type": {"type": "string", "values": ["timeout", "rate_limit", "reset", "partial", "empty", "schema_drift"]},
+  "pas.retry.attempt": {"type": "int"},
+  "pas.fallback.from": {"type": "string"},
+  "pas.fallback.to": {"type": "string"},
+  "pas.recovered": {"type": "bool"},
+  "pas.governance.stage": {"type": "string", "values": ["pre_admission", "in_flight", "post_hoc"]},
+  "pas.governance.decision": {"type": "string", "values": ["allow", "deny", "modify", "escalate"]},
+  "pas.policy.id": {"type": "string"},
+  "pas.policy.version": {"type": "string"},
+  "pas.cost.usd": {"type": "double"},
+  "pas.replay.input_hash": {"type": "string"},
+  "pas.replay.snapshot_uri": {"type": "string"},
+  "pas.replay.mode": {"type": "string", "values": ["recorded", "re-executed"]},
+  "pas.redaction.policy": {"type": "string"},
+  "pas.alert.component": {"type": "string"},
+  "pas.alert.reason": {"type": "string"}
  },
  "events": {
-  "pas.governance.decision": {
-   "emitted_by": "governance",
-   "attached_to": "the governed span",
-   "required": [
-    "pas.governance.stage",
-    "pas.governance.decision",
-    "pas.policy.id",
-    "pas.policy.version"
-   ]
-  },
-  "gen_ai.evaluation.result": {
-   "emitted_by": "evaluation",
-   "attached_to": "the judged span",
-   "required": [
-    "gen_ai.evaluation.name",
-    "gen_ai.evaluation.score.value"
-   ]
-  },
-  "pas.config.update": {
-   "emitted_by": "optimization loop",
-   "attached_to": "the pas.optimize span of the window",
-   "required": [
-    "pas.config.version"
-   ]
-  },
-  "pas.alert": {
-   "emitted_by": "optimization loop",
-   "attached_to": "the pas.optimize span of the window",
-   "required": [
-    "pas.alert.component",
-    "pas.alert.reason"
-   ]
-  }
+  "pas.governance.decision": {"emitted_by": "governance", "attached_to": "the governed span", "required": ["pas.governance.stage", "pas.governance.decision", "pas.policy.id", "pas.policy.version"]},
+  "gen_ai.evaluation.result": {"emitted_by": "evaluation", "attached_to": "the judged span", "required": ["gen_ai.evaluation.name", "gen_ai.evaluation.score.value"]},
+  "pas.config.update": {"emitted_by": "optimization loop", "attached_to": "the pas.optimize span of the window", "required": ["pas.config.version"]},
+  "pas.alert": {"emitted_by": "optimization loop", "attached_to": "the pas.optimize span of the window", "required": ["pas.alert.component", "pas.alert.reason"]}
  },
  "rules": {
   "attribution": "every span carries pas.layer",

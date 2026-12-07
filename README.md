@@ -11,9 +11,10 @@ Every count, table and figure of the article and of Online Resource 1 can be rec
     python reproduce.py              # reruns the analyses below and compares the key numbers with the article
     python reproduce.py --testbed    # also reruns the fault-injection testbed (about fifteen minutes)
 
-Run from the repository root (Python 3.10 or later, internet connection: prisma/synthesize.py looks up a few reference
-records on Crossref and OpenReview). reproduce.py prints PASS or FAIL per check and exits 1 on any FAIL. On a clean
-copy every result file it rewrites comes out identical to the committed one, so git diff stays empty.
+Run from the repository root (Python 3.10 or later; no internet connection needed, the Crossref and OpenReview
+lookups are cached in prisma/). reproduce.py prints PASS or FAIL per check and exits 1 on any FAIL. On a clean
+copy every result file it rewrites comes out identical to the committed one, so git diff stays empty (the
+testbed also writes ms_per_window, wall-clock time per decision window, which differs between machines and is not a result).
 The topic-model stability test (T5 in round12/tests/stats_r12.json) needs the abstracts of the included studies, which
 are not redistributed; without them stats_r12.py keeps the published T5 values and says so.
 

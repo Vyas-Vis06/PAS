@@ -1,0 +1,20 @@
+{
+ "title": "The Production Agent Stack: replication package",
+ "upload_type": "dataset",
+ "license": "MIT",
+ "creators": [
+  {
+   "name": "Viswanath, Vyas",
+   "affiliation": "Vellore Institute of Technology"
+  },
+  {
+   "name": "Nantish, Adhitya",
+   "affiliation": "Vellore Institute of Technology"
+  },
+  {
+   "name": "Vairavasundaram, Subramaniyaswamy",
+   "affiliation": "Vellore Institute of Technology"
+  }
+ ],
+ "description": "Data and code for \"The Production Agent Stack: a systematic review and layered reference architecture for production agentic AI systems\" (Artificial Intelligence Review, under review)."
+}

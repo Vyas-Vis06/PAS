@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+type: dataset
+title: "The Production Agent Stack: replication package"
+authors:
+  - family-names: "Viswanath"
+    given-names: "Vyas"
+  - family-names: "Nantish"
+    given-names: "Adhitya"
+  - family-names: "Vairavasundaram"
+    given-names: "Subramaniyaswamy"
+repository-code: "https://github.com/Vyas-Vis06/PAS"
+license: MIT

@@ -322,7 +322,7 @@ def table():
     if os.path.exists(lf):
         for e in json.load(open(lf, encoding='utf-8'))['runs']:
             hits.setdefault((e['db'], e['layer']), []).append((e['reported_total'], e['executed_utc'][11:19]))
-    P = '[PENDING: run]'
+    P = '(not run)'
     rows = []
     for k in C:
         s, a = hits.get(('Semantic Scholar', k)), hits.get(('arXiv', k))

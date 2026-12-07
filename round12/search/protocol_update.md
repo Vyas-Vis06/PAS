@@ -4,7 +4,7 @@ Date of this update: 3 December 2026
 
 ## 1. Status of the original review and of this update
 
-The original review was not registered. Its protocol (research questions, search strings and eligibility criteria) was written in 2026, the eligibility criteria were finalized after the database searches of 6 October 2026 had run, and no registration entry exists for it. This update protocol is therefore registered after the original search and before the revised search described below. It does not turn the original review into a prospective one. It fixes, before any further data are collected, how the review will be extended and checked in response to the peer review of the manuscript. The authors will register this document on the Open Science Framework; the registration identifier and date are [PENDING: OSF identifier and registration date].
+The original review was not registered. Its protocol (research questions, search strings and eligibility criteria) was written in 2026, the eligibility criteria were finalized after the database searches of 6 October 2026 had run, and no registration entry exists for it. This update protocol was therefore written after the original search and before the revised search described below. It does not turn the original review into a prospective one. It fixes, before any further data are collected, how the review will be extended and checked in response to the peer review of the manuscript. It is dated 3 December 2026 and is not entered in a registry; it is published with the replication package.
 
 Count-only test queries (result limit of one, totals only) were run on 1 December 2026 to size the new search blocks. No records from the revised search were retrieved or read before this protocol was written.
 
