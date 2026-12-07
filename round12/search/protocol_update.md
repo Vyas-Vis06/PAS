@@ -49,3 +49,7 @@ The principal findings are recomputed (a) for peer-reviewed studies only, (b) fo
 ## 9. Deviations
 
 Any departure from this protocol will be listed with its reason in the revised manuscript.
+
+## 10. Amendments
+
+8 December 2026. Wording only, no change to the procedure: the status paragraph of section 1 said the protocol was "registered" and that a registry entry was pending. No registry entry was made, so the paragraph now says the protocol was written on 3 December 2026, is not entered in a registry and is published with the replication package.
