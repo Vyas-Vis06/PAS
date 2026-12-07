@@ -52,4 +52,4 @@ Any departure from this protocol will be listed with its reason in the revised m
 
 ## 10. Amendments
 
-8 December 2026. Wording only, no change to the procedure: the status paragraph of section 1 said the protocol was "registered" and that a registry entry was pending. No registry entry was made, so the paragraph now says the protocol was written on 3 December 2026, is not entered in a registry and is published with the replication package.
+8 December 2026. Wording only, no change to the procedure: the status paragraph of section 1 said the protocol was "registered" and that a registry entry was pending. No registry entry was made, so the paragraph now says the protocol was written on 3 December 2026, is not entered in a registry and is published with the replication package. This is the only change made to the protocol since it was written on 3 December 2026.
