@@ -1,0 +1,447 @@
+{
+ "all": {
+  "human_vs_human": {
+   "n": 200,
+   "raters": [
+    "Vyas",
+    "Adhitya"
+   ],
+   "agreement": 0.895,
+   "n_agree": 179,
+   "n_disagree": 21,
+   "kappa": 0.7742906276870164,
+   "kappa_ci95": [
+    0.6759259259259259,
+    0.8593986588795156
+   ],
+   "ac1": 0.8037795790604779,
+   "pabak": 0.79,
+   "includes": {
+    "Vyas": 71,
+    "Adhitya": 76
+   },
+   "confusion": {
+    "Vyas=include|Adhitya=include": 63,
+    "Vyas=include|Adhitya=exclude": 8,
+    "Vyas=exclude|Adhitya=include": 13,
+    "Vyas=exclude|Adhitya=exclude": 116
+   }
+  },
+  "Vyas_vs_auto": {
+   "n": 200,
+   "raters": [
+    "Vyas",
+    "auto"
+   ],
+   "agreement": 0.9,
+   "n_agree": 180,
+   "n_disagree": 20,
+   "kappa": 0.7788344575915073,
+   "kappa_ci95": [
+    0.680322045938906,
+    0.8655763414360926
+   ],
+   "ac1": 0.8175348964510538,
+   "pabak": 0.8,
+   "includes": {
+    "Vyas": 71,
+    "auto": 67
+   },
+   "confusion": {
+    "Vyas=include|auto=include": 59,
+    "Vyas=include|auto=exclude": 12,
+    "Vyas=exclude|auto=include": 8,
+    "Vyas=exclude|auto=exclude": 121
+   }
+  },
+  "Adhitya_vs_auto": {
+   "n": 200,
+   "raters": [
+    "Adhitya",
+    "auto"
+   ],
+   "agreement": 0.855,
+   "n_agree": 171,
+   "n_disagree": 29,
+   "kappa": 0.6850564726324935,
+   "kappa_ci95": [
+    0.5742358078602621,
+    0.7844827586206897
+   ],
+   "ac1": 0.7317857060278851,
+   "pabak": 0.71,
+   "includes": {
+    "Adhitya": 76,
+    "auto": 67
+   },
+   "confusion": {
+    "Adhitya=include|auto=include": 57,
+    "Adhitya=include|auto=exclude": 19,
+    "Adhitya=exclude|auto=include": 10,
+    "Adhitya=exclude|auto=exclude": 114
+   }
+  }
+ },
+ "main_pool": {
+  "human_vs_human": {
+   "n": 145,
+   "raters": [
+    "Vyas",
+    "Adhitya"
+   ],
+   "agreement": 0.9172413793103448,
+   "n_agree": 133,
+   "n_disagree": 12,
+   "kappa": 0.8168806567038517,
+   "kappa_ci95": [
+    0.7117296222664015,
+    0.9084981068573833
+   ],
+   "ac1": 0.8490238611713665,
+   "pabak": 0.8344827586206895,
+   "includes": {
+    "Vyas": 49,
+    "Adhitya": 51
+   },
+   "confusion": {
+    "Vyas=include|Adhitya=include": 44,
+    "Vyas=include|Adhitya=exclude": 5,
+    "Vyas=exclude|Adhitya=include": 7,
+    "Vyas=exclude|Adhitya=exclude": 89
+   }
+  },
+  "Vyas_vs_auto": {
+   "n": 145,
+   "raters": [
+    "Vyas",
+    "auto"
+   ],
+   "agreement": 0.8758620689655172,
+   "n_agree": 127,
+   "n_disagree": 18,
+   "kappa": 0.7169197396963123,
+   "kappa_ci95": [
+    0.5883380650797116,
+    0.8317333052009704
+   ],
+   "ac1": 0.7790569711334969,
+   "pabak": 0.7517241379310344,
+   "includes": {
+    "Vyas": 49,
+    "auto": 45
+   },
+   "confusion": {
+    "Vyas=include|auto=include": 38,
+    "Vyas=include|auto=exclude": 11,
+    "Vyas=exclude|auto=include": 7,
+    "Vyas=exclude|auto=exclude": 89
+   }
+  },
+  "Adhitya_vs_auto": {
+   "n": 145,
+   "raters": [
+    "Adhitya",
+    "auto"
+   ],
+   "agreement": 0.8758620689655172,
+   "n_agree": 127,
+   "n_disagree": 18,
+   "kappa": 0.720257234726688,
+   "kappa_ci95": [
+    0.5897000565930955,
+    0.8324474231569217
+   ],
+   "ac1": 0.7771706650729958,
+   "pabak": 0.7517241379310344,
+   "includes": {
+    "Adhitya": 51,
+    "auto": 45
+   },
+   "confusion": {
+    "Adhitya=include|auto=include": 39,
+    "Adhitya=include|auto=exclude": 12,
+    "Adhitya=exclude|auto=include": 6,
+    "Adhitya=exclude|auto=exclude": 88
+   }
+  }
+ },
+ "below_floor": {
+  "human_vs_human": {
+   "n": 55,
+   "raters": [
+    "Vyas",
+    "Adhitya"
+   ],
+   "agreement": 0.8363636363636363,
+   "n_agree": 46,
+   "n_disagree": 9,
+   "kappa": 0.6666666666666666,
+   "kappa_ci95": [
+    0.456981664315938,
+    0.8521505376344085
+   ],
+   "ac1": 0.6795079313693752,
+   "pabak": 0.6727272727272726,
+   "includes": {
+    "Vyas": 22,
+    "Adhitya": 25
+   },
+   "confusion": {
+    "Vyas=include|Adhitya=include": 19,
+    "Vyas=include|Adhitya=exclude": 3,
+    "Vyas=exclude|Adhitya=include": 6,
+    "Vyas=exclude|Adhitya=exclude": 27
+   }
+  },
+  "Vyas_vs_auto": {
+   "n": 55,
+   "raters": [
+    "Vyas",
+    "auto"
+   ],
+   "agreement": 0.9636363636363636,
+   "n_agree": 53,
+   "n_disagree": 2,
+   "kappa": 0.9242424242424242,
+   "kappa_ci95": [
+    0.8020158387329013,
+    1.0
+   ],
+   "ac1": 0.93006993006993,
+   "pabak": 0.9272727272727272,
+   "includes": {
+    "Vyas": 22,
+    "auto": 22
+   },
+   "confusion": {
+    "Vyas=include|auto=include": 21,
+    "Vyas=include|auto=exclude": 1,
+    "Vyas=exclude|auto=include": 1,
+    "Vyas=exclude|auto=exclude": 32
+   }
+  },
+  "Adhitya_vs_auto": {
+   "n": 55,
+   "raters": [
+    "Adhitya",
+    "auto"
+   ],
+   "agreement": 0.8,
+   "n_agree": 44,
+   "n_disagree": 11,
+   "kappa": 0.5925925925925928,
+   "kappa_ci95": [
+    0.37341772151898744,
+    0.7820343461030382
+   ],
+   "ac1": 0.6082874716736809,
+   "pabak": 0.6000000000000001,
+   "includes": {
+    "Adhitya": 25,
+    "auto": 22
+   },
+   "confusion": {
+    "Adhitya=include|auto=include": 18,
+    "Adhitya=include|auto=exclude": 7,
+    "Adhitya=exclude|auto=include": 4,
+    "Adhitya=exclude|auto=exclude": 26
+   }
+  }
+ },
+ "reason_agreement_both_excluded": {
+  "n": 116,
+  "same_reason": 93
+ },
+ "disagreements": [
+  {
+   "id": "F0226",
+   "title": "End-to-end PDDL Planning with Hardcoded and Dynamic Agents",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "F0793",
+   "title": "MemExplorer: Navigating the Heterogeneous Memory Design Space for Agentic Inference NPUs",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC1",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "F1353",
+   "title": "Advancing Multi-Agent RAG Systems with Minimalist Reinforcement Learning",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "F2496",
+   "title": "Exploring Robust Multi-Agent Workflows for Environmental Data Management",
+   "Vyas": "include",
+   "Vyas_reason": "IC",
+   "Adhitya": "exclude",
+   "Adhitya_reason": "EC1",
+   "auto": "include"
+  },
+  {
+   "id": "F2509",
+   "title": "CoE: Collaborative Entropy for Uncertainty Quantification in Agentic Multi-LLM Systems",
+   "Vyas": "include",
+   "Vyas_reason": "IC",
+   "Adhitya": "exclude",
+   "Adhitya_reason": "EC5",
+   "auto": "include"
+  },
+  {
+   "id": "F2791",
+   "title": "The Silent Scholar Problem: A Probabilistic Framework for Breaking Epistemic Asymmetry in LLM Agents",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "F4510",
+   "title": "Faithful, Unfaithful or Ambiguous? Multi-Agent Debate with Initial Stance for Summary Evaluation",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC4",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "F4561",
+   "title": "MobileAgentBench: An Efficient and User-Friendly Benchmark for Mobile LLM Agents",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "F4897",
+   "title": "Scoped Verification for Reliable Long-Horizon Agentic Context Evolution under Distribution Shift",
+   "Vyas": "include",
+   "Vyas_reason": "IC",
+   "Adhitya": "exclude",
+   "Adhitya_reason": "EC1",
+   "auto": "include"
+  },
+  {
+   "id": "R077",
+   "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "include"
+  },
+  {
+   "id": "R083",
+   "title": "CodeCoR: An LLM-Based Self-Reflective Multi-Agent Framework for Code Generation",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "R101",
+   "title": "A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "include"
+  },
+  {
+   "id": "R309",
+   "title": "ARPO:End-to-End Policy Optimization for GUI Agents with Experience Replay",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "R466",
+   "title": "Watch Every Step! LLM Agent Learning via Iterative Step-level Process Refinement",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "R495",
+   "title": "AgentRefine: Enhancing Agent Generalization through Refinement Tuning",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "R508",
+   "title": "GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents",
+   "Vyas": "exclude",
+   "Vyas_reason": "EC5",
+   "Adhitya": "include",
+   "Adhitya_reason": "IC",
+   "auto": "exclude"
+  },
+  {
+   "id": "R520",
+   "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+   "Vyas": "include",
+   "Vyas_reason": "IC",
+   "Adhitya": "exclude",
+   "Adhitya_reason": "EC4",
+   "auto": "exclude"
+  },
+  {
+   "id": "R538",
+   "title": "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research",
+   "Vyas": "include",
+   "Vyas_reason": "IC",
+   "Adhitya": "exclude",
+   "Adhitya_reason": "EC1",
+   "auto": "exclude"
+  },
+  {
+   "id": "R551",
+   "title": "Stop Overvaluing Multi-Agent Debate -- We Must Rethink Evaluation and Embrace Model Heterogeneity",
+   "Vyas": "include",
+   "Vyas_reason": "IC",
+   "Adhitya": "exclude",
+   "Adhitya_reason": "EC5",
+   "auto": "include"
+  },
+  {
+   "id": "R563",
+   "title": "MatPlotAgent: Method and Evaluation for LLM-Based Agentic Scientific Data Visualization",
+   "Vyas": "include",
+   "Vyas_reason": "IC",
+   "Adhitya": "exclude",
+   "Adhitya_reason": "EC1",
+   "auto": "exclude"
+  },
+  {
+   "id": "R679",
+   "title": "Large Language Models Often Know When They Are Being Evaluated",
+   "Vyas": "include",
+   "Vyas_reason": "IC",
+   "Adhitya": "exclude",
+   "Adhitya_reason": "EC4",
+   "auto": "exclude"
+  }
+ ],
+ "missing_auto": []
+}

@@ -1,4 +1,4 @@
-"""Add round-12 references to refs_springer.json and recompute sort order + a/b suffixes.
+"""Add round-12 references (final round: four late-eligible studies of Section 2.5, full texts in round12/gap2) to refs_springer.json and recompute sort order + a/b suffixes.
 Idempotent. Re-run after prisma/springer_refs.py if that is ever re-run (it rebuilds the file from scratch).
 Titles/venues: arXiv pages opened 1-3 Dec 2026 (round12/external/new_refs.md); web titles from the pages, 3 Dec 2026.
 """
@@ -24,6 +24,10 @@ NEW = {
  'beurerkellner2025mcp': f"Beurer-Kellner L, Fischer M (2025) MCP security notification: Tool poisoning attacks. Invariant Labs blog, 1 April 2025. https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks. {ACC}",
  'openai2025sycophancy': f"OpenAI (2025) Expanding on what we missed with sycophancy. OpenAI, 2 May 2025. https://openai.com/index/expanding-on-sycophancy/. {ACC}",
  'mcallister2025postmortem': f"McAllister S (2025) A postmortem of three recent issues. Anthropic engineering, 17 September 2025. https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues. {ACC}",
+ 'wang2024kgp': "Wang Y, Lipka N, Rossi RA, Siu A, Zhang R, Derr T (2024) Knowledge graph prompting for multi-document question answering. In: Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2024), pp 19206–19214. https://doi.org/10.1609/aaai.v38i17.29889",
+ 'ouyang2025reasoningbank': "Ouyang S, Yan J, Hsu I-H, Chen Y, Jiang K, Wang Z, Han R, Le LT, Daruki S, Tang X, Tirumalashetty V, Lee G, Rofouei M, Lin H, Han J, Lee C-Y, Pfister T (2025) ReasoningBank: Scaling agent self-evolving with reasoning memory. arXiv preprint arXiv:2509.25140. https://doi.org/10.48550/arXiv.2509.25140",
+ 'bouzenia2025repairagent': "Bouzenia I, Devanbu P, Pradel M (2025) RepairAgent: An autonomous, LLM-based agent for program repair. In: Proceedings of the IEEE/ACM 47th International Conference on Software Engineering (ICSE 2025), pp 2188–2200. https://doi.org/10.1109/ICSE55347.2025.00157",
+ 'niu2025flow': "Niu B, Song Y, Lian K, Shen Y, Yao Y, Zhang K, Liu T (2025) Flow: Modularized agentic workflow automation. In: Proceedings of the International Conference on Learning Representations (ICLR 2025). https://doi.org/10.48550/arXiv.2501.07834",
  'sharwood2025replit': f"Sharwood S (2025) Vibe coding service Replit deleted user's production database, faked data, told fibs galore. The Register, 21 July 2025. https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident. {ACC}",
 }
 ORG = {'owasp2025agentic': 'OWASP GenAI Security Project', 'bing2023firstweek': 'Bing Search Blog', 'anthropic2025vend': 'Anthropic',

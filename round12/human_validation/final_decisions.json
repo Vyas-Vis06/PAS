@@ -1,0 +1,257 @@
+{
+ "disagreements": [
+  {
+   "id": "F0226",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "F0793",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "F1353",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "F2496",
+   "final": "include",
+   "auto": "include",
+   "in_review": false
+  },
+  {
+   "id": "F2509",
+   "final": "include",
+   "auto": "include",
+   "in_review": false
+  },
+  {
+   "id": "F2791",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "F4510",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "F4561",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "F4897",
+   "final": "include",
+   "auto": "include",
+   "in_review": false
+  },
+  {
+   "id": "R077",
+   "final": "include",
+   "auto": "include",
+   "in_review": true
+  },
+  {
+   "id": "R083",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "R101",
+   "final": "include",
+   "auto": "include",
+   "in_review": true
+  },
+  {
+   "id": "R309",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "R466",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "R495",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "R508",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "R520",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "R538",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "R551",
+   "final": "include",
+   "auto": "include",
+   "in_review": true
+  },
+  {
+   "id": "R563",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  },
+  {
+   "id": "R679",
+   "final": "exclude",
+   "auto": "exclude",
+   "in_review": false
+  }
+ ],
+ "both_exclude": [
+  {
+   "id": "R012",
+   "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+   "first_pass_note": "R012 INC # >=500 citations",
+   "in_review": true
+  },
+  {
+   "id": "R469",
+   "title": "AgentBench: Evaluating LLMs as Agents",
+   "first_pass_note": "R469 INC # >=500 citations",
+   "in_review": true
+  },
+  {
+   "id": "R235",
+   "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+   "first_pass_note": "R235 INC # >=500 citations",
+   "in_review": true
+  },
+  {
+   "id": "R553",
+   "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+   "first_pass_note": "R553 INC # reports cost of real-world tasks",
+   "in_review": true
+  },
+  {
+   "id": "R092",
+   "title": "Reflexion: language agents with verbal reinforcement learning",
+   "first_pass_note": "R092 INC # >=500 citations",
+   "in_review": true
+  }
+ ],
+ "both_include": [
+  {
+   "sid": "R127",
+   "short": "ReasoningBank",
+   "key": "ouyang2025reasoningbank",
+   "rule": "not met",
+   "decision": "INC",
+   "property": "Cost",
+   "primary_layer": "Memory",
+   "note": "token consumption per task measured against three memory baselines (Appendix C.2, Table 5); the rule missed it because the table is after the references"
+  },
+  {
+   "sid": "R171",
+   "short": "Knowledge Graph Prompting",
+   "key": "wang2024kgp",
+   "rule": "INC (LAT)",
+   "decision": "INC",
+   "property": "Latency",
+   "primary_layer": "Knowledge",
+   "note": "latency of neighbour selection measured against KG density (Figs 6 and 10, HotpotQA and MuSiQue, 100 questions each)"
+  },
+  {
+   "sid": "R239",
+   "short": "AgentSims",
+   "key": "-",
+   "rule": "not met",
+   "decision": "EC5",
+   "property": "Evaluation validity",
+   "primary_layer": "-",
+   "note": "sandbox description; no property is measured with numbers"
+  },
+  {
+   "sid": "R426",
+   "short": "Flow",
+   "key": "niu2025flow",
+   "rule": "not met",
+   "decision": "INC",
+   "property": "Latency",
+   "primary_layer": "Orchestration",
+   "note": "execution time measured over five runs per task against MetaGPT, CAMEL and AutoGen (Appendix B.6); the rule missed it because the table is after the references"
+  },
+  {
+   "sid": "R511",
+   "short": "AgentPRM",
+   "key": "-",
+   "rule": "not met",
+   "decision": "EC5",
+   "property": "Cost",
+   "primary_layer": "-",
+   "note": "reports success rate and number of actions; no token, monetary or time cost is measured"
+  },
+  {
+   "sid": "R615",
+   "short": "RepairAgent",
+   "key": "bouzenia2025repairagent",
+   "rule": "INC (COST)",
+   "decision": "INC",
+   "property": "Cost",
+   "primary_layer": "Tools",
+   "note": "cost per bug measured on 835 Defects4J bugs (about 270,000 tokens, 14 cents per bug)"
+  },
+  {
+   "sid": "R621",
+   "short": "OpenAgents",
+   "key": "-",
+   "rule": "INC (REL)",
+   "decision": "EC5",
+   "property": "Reliability, latency",
+   "primary_layer": "-",
+   "note": "robustness and streaming latency are described but not measured; the rule's matches are section numbers (rule false positive)"
+  }
+ ],
+ "eligible": [
+  "R127",
+  "R171",
+  "R426",
+  "R615"
+ ],
+ "projection": {
+  "eligible": 4,
+  "sampled_exclusions": 100,
+  "rate": 0.04,
+  "wilson": [
+   0.01566330388275538,
+   0.09837071498472119
+  ],
+  "unsampled_exclusions": 405,
+  "expected": 16,
+  "range": [
+   6,
+   40
+  ]
+ },
+ "pool": 722,
+ "pool_included": 217
+}

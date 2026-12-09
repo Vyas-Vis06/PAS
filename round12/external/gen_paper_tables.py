@@ -36,7 +36,7 @@ w('gen_tab_extsystems.md',
   '::table tab:extsystems | The architecture applied to eleven independently developed agent frameworks and platforms, coded from their official documentation (pages and access dates in the replication package). '
   'Units: documented, configurable features. Unplaced: units no layer owns. Layers present: layers (of eleven) with at least one unit. '
   'Boundary crossings: units that span two layers in a way the architecture separates. Pre-tool block: a documented hook that can stop a tool call before it runs. '
-  'Decision traced: the governance decision is written to the trace. Blank in the last row: not summed. Coded by an LLM coder; the boundary crossings are this coder\'s count, and the second and third coders found fewer (Section {sec:valsystems}). Two authors checked a sample of 38 units (Section {sec:humanval})\n' + '\n'.join(rows) + '\n::end\n')
+  'Decision traced: the governance decision is written to the trace. Blank in the last row: not summed. Coded by an LLM coder; the boundary crossings are this coder\'s count, and the second and third coders found fewer (Section {sec:valsystems})\n' + '\n'.join(rows) + '\n::end\n')
 
 # --- Table: failure coverage
 def cov(col):

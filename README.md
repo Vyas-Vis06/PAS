@@ -33,6 +33,8 @@ The folders keep the authors' working layout, so every path in the scripts resol
 | round12/external | Coding protocol, the 154 framework units, interface coding, reference-model matrix, failure-mode coverage, the per-layer cases with sources and access dates |
 | round12/qsens | The sixteen principal findings re-computed on the four quality subsets |
 | round12/tests | stats_r12.py (floor-bias tests, citation bands, recall intervals, topic-model stability, utility sweep), agree_r12.py (kappa, AC1, PABAK for every second coder), agreement_table.py |
+| round12/human_validation | The two authors' blind title-and-abstract screening of 200 records (screening_VV.xlsx, screening_AN.xlsx; abstracts removed), their 21 disagreements with the majority decision (disagreements.xlsx), human_agreement.py (kappa, AC1 and Wilson intervals; human_result.json) and final_decisions.py (majority rule and the projection of eligible records the first pass missed; final_decisions.json) |
+| round12/gap2 | Full-text assessment of the 7 records that both authors included against the first pass: gap2_fulltext.py (re-downloads the full texts) and gap2_decisions.tsv (decision, property and layer per record) |
 | sim | Fault-injection simulator, experiment protocols, telemetry ablation, circuit-breaker and window runs, reported results and archived superseded runs, OpenTelemetry exporter and schema, memory checker |
 | refs.py | Reference registry that prisma/synthesize.py imports (with refs_review.json, refs_fixed.json and round12/add_refs_r12.py) |
 
@@ -42,6 +44,7 @@ The folders keep the authors' working layout, so every path in the scripts resol
     python prisma/fig_prisma.py                   # PRISMA 2020 flow diagram (figs/)
     python round12/tests/stats_r12.py             # floor bias, citation bands, recall intervals, topic-model stability
     python round12/tests/agree_r12.py             # agreement of every automated second coder
+    python round12/human_validation/human_agreement.py   # agreement of the two authors' blind screening
     python round12/search/gold/recall.py          # recall of the original search on the reference set
     python round12/search/gold/recall.py --r12    # recall of both searches together
     python round12/search/screen_summary.py       # screen of the new above-floor records

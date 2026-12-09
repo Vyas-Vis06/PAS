@@ -1,0 +1,8 @@
+sid	arxiv	short	props	eval_heading	evidence	rule	q4_fulltext
+R239	2308.04026	AgentSims	EVAL	False	EVAL=2	not met	0
+R511	2502.10325	AgentPRM	COST	True	COST=2	not met	1
+R171	2308.11730	Knowledge Graph Prompting	LAT	True	LAT=4	INC (LAT)	1
+R127	2509.25140	ReasoningBank	COST	False	COST=1	not met	1
+R621	2310.10634	OpenAgents	LAT,REL	False	LAT=1; REL=4	INC (REL)	1
+R615	2403.17134	RepairAgent	COST	False	COST=38	INC (COST)	0
+R426	2501.07834	Flow	LAT,REL	True	LAT=2; REL=0	not met	1

@@ -1,0 +1,8 @@
+sid	short	key	rule	decision	property	primary_layer	note
+R171	Knowledge Graph Prompting	wang2024kgp	INC (LAT)	INC	Latency	Knowledge	latency of neighbour selection measured against KG density (Figs 6 and 10, HotpotQA and MuSiQue, 100 questions each)
+R127	ReasoningBank	ouyang2025reasoningbank	not met	INC	Cost	Memory	token consumption per task measured against three memory baselines (Appendix C.2, Table 5); the rule missed it because the table is after the references
+R615	RepairAgent	bouzenia2025repairagent	INC (COST)	INC	Cost	Tools	cost per bug measured on 835 Defects4J bugs (about 270,000 tokens, 14 cents per bug)
+R426	Flow	niu2025flow	not met	INC	Latency	Orchestration	execution time measured over five runs per task against MetaGPT, CAMEL and AutoGen (Appendix B.6); the rule missed it because the table is after the references
+R239	AgentSims	-	not met	EC5	Evaluation validity	-	sandbox description; no property is measured with numbers
+R511	AgentPRM	-	not met	EC5	Cost	-	reports success rate and number of actions; no token, monetary or time cost is measured
+R621	OpenAgents	-	INC (REL)	EC5	Reliability, latency	-	robustness and streaming latency are described but not measured; the rule's matches are section numbers (rule false positive)
