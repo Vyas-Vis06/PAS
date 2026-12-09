@@ -62,7 +62,7 @@ order = list(old)
 for k, t in NEW.items():
     info[k] = parse(k, t)
     kk = skey(*info[k])
-    pos = next((i for i, o in enumerate(order) if o not in NEW and skey(*info[o]) > kk), len(order))
+    pos = next((i for i, o in enumerate(order) if skey(*info[o]) > kk), len(order))
     order.insert(pos, k)
     d[k] = {'text': t, 'sources': ['round 12: page opened 1-3 Dec 2026']}
 
