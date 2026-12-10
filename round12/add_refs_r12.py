@@ -75,6 +75,7 @@ SUBS = {
  # journal names written out in full; Agentless gets its ACM DOI and the published FSE title (Crossref 10.1145/3715754)
  'cutler2024cedar': [('Proc. ACM Program. Lang 8', 'Proceedings of the ACM on Programming Languages 8')],
  'chang2025sagallm': [('Proc. VLDB Endowment 18', 'Proceedings of the VLDB Endowment 18')],
+ 'pan2025kvflow': [('PATEL AD', 'Patel AD')],
  'r132': [('Agentless: Demystifying', 'Demystifying'), ('Proc. ACM Softw. Eng 2(FSE)', 'Proceedings of the ACM on Software Engineering 2(FSE)'),
           ('https://doi.org/10.48550/arXiv.2407.01489', 'https://doi.org/10.1145/3715754')],
 }

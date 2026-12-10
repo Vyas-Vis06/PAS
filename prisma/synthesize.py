@@ -437,7 +437,7 @@ def main():
     txt = (
         f'The database searches returned {ident["records_total"]:,} records ({ident["records_s2"]:,} from Semantic Scholar and '
         f'{ident["records_arxiv"]:,} from arXiv). Removing {ident["duplicates_removed"]:,} duplicates left {ident["unique"]:,} unique records. '
-        f'Of these, {ident["auto_below_floor"]:,} fell below the citation floor and {ident["auto_no_metadata"]} had no Semantic Scholar record, so '
+        f'Of these, {ident["auto_below_floor"]:,} fell below the citation floor, and {ident["auto_no_metadata"]} were removed because they had no Semantic Scholar record and therefore no citation count against which the floor could be checked, so '
         f'{ident["to_screening"]} records went to title screening. Title screening excluded {title_ex} '
         f'(EC1 {ex_t.get("E1", 0)}, EC2 {ex_t.get("E2", 0)}, EC3 {ex_t.get("E3", 0)}, EC4 {ex_t.get("E4", 0)}, EC6 {ex_t.get("E7", 0)}). '
         f'The {ex_t["I"]} remaining records were screened on title and abstract against all criteria, which excluded {abs_ex} '

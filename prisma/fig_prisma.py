@@ -46,7 +46,7 @@ def main():
     box(ax, O, 7.35, X + XW - O, 0.24, 'Identification of studies via other methods', fc='#e7efe2', bold=True)
     box(ax, L, ys['id'], LW, 0.82, f'Records identified\n(6 Oct 2026):\nSemantic Scholar n = {i["records_s2"]:,}\narXiv n = {i["records_arxiv"]:,}')
     box(ax, R, ys['id'], RW, 0.82, f'Removed before screening:\nduplicates n = {i["duplicates_removed"]:,}\nbelow citation floor\n'
-                                   f'(automation) n = {i["auto_below_floor"]:,}\nno metadata n = {i["auto_no_metadata"]}')
+                                   f'(automation) n = {i["auto_below_floor"]:,}\nno citation count n = {i["auto_no_metadata"]}')
     box(ax, L, ys['t'], LW, h, f'Records screened\non title\nn = {i["to_screening"]}')
     box(ax, R, ys['t'], RW, h, f'Records excluded\nn = {title_ex}\nEC1 {t.get("E1", 0)}, EC2 {t.get("E2", 0)}, EC3 {t.get("E3", 0)},\n'
                                f'EC4 {t.get("E4", 0)}, EC6 {t.get("E7", 0)}')

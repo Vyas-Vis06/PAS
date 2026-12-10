@@ -49,11 +49,11 @@ fc = {m: cov(c) for m, c in [('PAS', 'PAS_n'), ('{@yu2026enterprise}', 'Yu_n'), 
 nm = sum(r['taxonomy'] == 'MAST' for r in fail); no = sum(r['taxonomy'] == 'OWASP-ATM' for r in fail)
 rows = ['Model | MAST: none | MAST: one | MAST: two or more | OWASP: none | OWASP: one | OWASP: two or more']
 for m, d in fc.items():
-    rows.append(f"{m} | " + ' | '.join(str(x) for x in d['MAST'] + d['OWASP-ATM']))
+    rows.append(f"{'PAS (before revision)' if m == 'PAS' else m} | " + ' | '.join(str(x) for x in d['MAST'] + d['OWASP-ATM']))
 w('gen_tab_failcov.md',
   f'::table tab:failcov | Number of owning components for each failure mode of two independent taxonomies: the {nm} modes of the MAST multi-agent failure taxonomy [@cemri2025mast] '
   f'and the {no} threats of the OWASP agentic threat list [@owasp2025agentic]. None: no layer or component is responsible; one: a single owner; two or more: shared responsibility. '
-  'Coded by one LLM coder who knew the architecture; the two comparison models were read through their papers. A blind second coder agreed on the primary owner of 74% of the modes but not on the number of owners (kappa 0.09), so the split between one owner and two or more depends on the coder\n' + '\n'.join(rows) + '\n::end\n')
+  'Coded by one LLM coder who knew the architecture; the two comparison models were read through their papers. A blind second coder agreed on the primary owner of 74% of the modes but not on the number of owners (kappa 0.09), so the split between one owner and two or more depends on the coder. The PAS row is the architecture before this revision: its one unowned OWASP threat, supply-chain compromise, is now owned by the governance layer (Section {sec:valchanges})\n' + '\n'.join(rows) + '\n::end\n')
 
 # --- Table: cases (short paraphrases written from cases.tsv what_happened / caveat)
 short = {
