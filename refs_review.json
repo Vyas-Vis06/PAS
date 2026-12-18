@@ -770,5 +770,33 @@
 "tian2023evil": {
 "text": "Y. Tian, X. Yang, J. Zhang, Y. Dong, and H. Su, \"Evil Geniuses: Delving into the safety of LLM-based agents,\" arXiv:2311.11855, 2023.",
 "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R722)"
+},
+"lin2023agentsims": {
+"text": "J. Lin, H. Zhao, A. Zhang, Y. Wu, H. Ping, and Q. Chen, \"AgentSims: An open-source sandbox for large language model evaluation,\" arXiv:2308.04026, 2023.",
+"verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R239)"
+},
+"xi2025agentprm": {
+"text": "Z. Xi et al., \"AgentPRM: Process reward models for LLM agents via step-wise promise and progress,\" in Proc. ACM Web Conference (WWW), 2026, pp. 4184-4195, doi: 10.1145/3774904.3792551.",
+"verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.1145/3774904.3792551 (search record R511)"
+},
+"xie2023openagents": {
+"text": "T. Xie et al., \"OpenAgents: An open platform for language agents in the wild,\" arXiv:2310.10634, 2023.",
+"verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R621)"
+},
+"lu2025arpo": {
+"text": "F. Lu, Z. Zhong, S. Liu, C.-W. Fu, and J. Jia, \"ARPO:End-to-end policy optimization for GUI agents with experience replay,\" arXiv:2505.16282, 2025.",
+"verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R309)"
+},
+"xiong2024watch": {
+"text": "W. Xiong et al., \"Watch every step! LLM agent learning via iterative step-level process refinement,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2024, pp. 1556-1572, doi: 10.18653/v1/2024.emnlp-main.93.",
+"verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2024.emnlp-main.93 (search record R466)"
+},
+"fu2025agentrefine": {
+"text": "D. Fu et al., \"AgentRefine: Enhancing agent generalization through refinement tuning,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2501.01702",
+"verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R495)"
+},
+"luo2025guir1": {
+"text": "R. Luo, L. Wang, W. He, L. Chen, J. Li, and X. Xia, \"GUI-R1 : A generalist R1-style vision-language action model for GUI agents,\" arXiv:2504.10458, 2025.",
+"verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R508)"
 }
 }

@@ -28,6 +28,7 @@ NEW = {
  'ouyang2025reasoningbank': "Ouyang S, Yan J, Hsu I-H, Chen Y, Jiang K, Wang Z, Han R, Le LT, Daruki S, Tang X, Tirumalashetty V, Lee G, Rofouei M, Lin H, Han J, Lee C-Y, Pfister T (2025) ReasoningBank: Scaling agent self-evolving with reasoning memory. arXiv preprint arXiv:2509.25140. https://doi.org/10.48550/arXiv.2509.25140",
  'bouzenia2025repairagent': "Bouzenia I, Devanbu P, Pradel M (2025) RepairAgent: An autonomous, LLM-based agent for program repair. In: Proceedings of the IEEE/ACM 47th International Conference on Software Engineering (ICSE 2025), pp 2188–2200. https://doi.org/10.1109/ICSE55347.2025.00157",
  'niu2025flow': "Niu B, Song Y, Lian K, Shen Y, Yao Y, Zhang K, Liu T (2025) Flow: Modularized agentic workflow automation. In: Proceedings of the International Conference on Learning Representations (ICLR 2025). https://doi.org/10.48550/arXiv.2501.07834",
+ 'pan2026codecor': "Pan R, Zhang H, Liu C (2026) CodeCoR: Enhancing LLM code generation via self-reflective multi-agent collaboration. In: Proceedings of the 17th International Conference on Internetware (Internetware '26), pp 369–381. https://doi.org/10.1145/3834680.3834719",  # round 13: Crossref record checked 18 Dec 2026
 # Recent reviews in Artificial Intelligence Review (related work, Section 1); Crossref and OpenAlex records fetched 9 Dec 2026, saved in round12/air_refs
  'abouali2025agentic': "Abou Ali M, Dornaika F, Charafeddine J (2025) Agentic AI: A comprehensive survey of architectures, applications, and future directions. Artificial Intelligence Review 59(1):11. https://doi.org/10.1007/s10462-025-11422-4",
  'alva2026agentic': "Alva LR, Pandey B (2026) Agentic AI systems in the age of generative models: Architectures, cloud scalability, and real-world applications. Artificial Intelligence Review 59(3):88. https://doi.org/10.1007/s10462-025-11458-6",
@@ -58,6 +59,8 @@ FIX = {
 }
 # Small corrections that change neither authors nor year (so no label moves): current arXiv titles, venue names, method names, spacing
 SUBS = {
+ 'lu2025arpo': [('ARPO:End-to-end', 'ARPO: End-to-end')],
+ 'luo2025guir1': [('GUI-R1 : A', 'GUI-R1: A')],
  'chen2025meta': [('Meta SecAlign: A secure foundation LLM against prompt injection attacks', 'Meta-SecAlign: Training LLMs against prompt injection for robust agents')],
  'yagoubi2026agentleak': [('AgentLeak: A full-stack benchmark for privacy leakage in multi-agent LLM systems', 'AgentLeak: A benchmark for internal-channel privacy leakage in multi-agent LLM systems')],
  'halloran2025mcp': [('In: Proceedings of the SPIE Defense + Security 2026, pp 140460A – 140460A', 'In: Assurance and Security for AI-enabled Systems 2026, Proceedings of SPIE, vol 14046, p 140460A')],
@@ -107,8 +110,8 @@ for k, pairs in SUBS.items():
     for a, b in pairs:
         assert a in d[k]['text'] or b in d[k]['text'], (k, a)
         d[k]['text'] = d[k]['text'].replace(a, b)
-fixgroups = {(d[k]['lab'], d[k]['year']) for k in FIX}   # groups that lose a member when its year or authors change
-fixsrc = {k: d[k].get('sources', []) for k in FIX}
+fixgroups = {(d[k]['lab'], d[k]['year']) for k in FIX if k in d}  # a FIX key may be absent after springer_refs rebuilds the file   # groups that lose a member when its year or authors change
+fixsrc = {k: d[k].get('sources', []) for k in FIX if k in d}
 ALL = {**NEW, **FIX}
 for k in ALL:
     d.pop(k, None)  # idempotent re-run
@@ -120,7 +123,7 @@ for k, t in ALL.items():
     kk = skey(*info[k])
     pos = next((i for i, o in enumerate(order) if skey(*info[o]) > kk), len(order))
     order.insert(pos, k)
-    d[k] = {'text': t, 'sources': [s for s in fixsrc[k] if 'correction' not in s] + ['round 12 correction 9 Dec 2026 (audit/ref_verify_r12.py)'] if k in FIX else ['round 12: Crossref record fetched 9 Dec 2026 (round12/air_refs)' if 'Artificial Intelligence Review' in t else 'round 12: page opened 1-3 Dec 2026']}
+    d[k] = {'text': t, 'sources': [s for s in fixsrc.get(k, []) if 'correction' not in s] + ['round 12 correction 9 Dec 2026 (audit/ref_verify_r12.py)'] if k in FIX else ['round 12: Crossref record fetched 9 Dec 2026 (round12/air_refs)' if 'Artificial Intelligence Review' in t else 'round 12: page opened 1-3 Dec 2026']}
 
 
 def lab_of(k):

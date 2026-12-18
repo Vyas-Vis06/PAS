@@ -3,8 +3,9 @@ below-floor records (round12/floor_screen/out, abstract-level coding). Writes fl
 import csv, glob, json, os, collections
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, '..', '..')
 C = json.load(open(os.path.join(R, 'prisma', 'counts.json'), encoding='utf-8'))
-rows = [r for f in sorted(glob.glob(os.path.join(H, '..', 'floor_screen', 'out', 'batch_*.csv')))
-        for r in csv.DictReader(open(f, encoding='utf-8'))]
+import sys; sys.path.insert(0, os.path.join(H, '..', 'floor_screen'))
+import floor_final  # noqa: E402  automated pass with the human decisions of round 13 applied
+rows = floor_final.rows()
 assert len(rows) == 5588 and len({r['record'] for r in rows}) == 5588
 inc = [r for r in rows if r['decision'] == 'include']
 LAY = ['Governance', 'Evaluation', 'Memory', 'Tools', 'Planning', 'Knowledge', 'Orchestration', 'Infrastructure',

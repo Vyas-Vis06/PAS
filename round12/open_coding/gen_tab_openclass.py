@@ -7,8 +7,8 @@ R = [json.load(open(os.path.join(H, f), encoding='utf-8')) for _, f in A]
 R = [r.get('nmf', r) for r in R]
 NAME = dict(EV='Evaluation', EX='Execution', GV='Governance', IN='Infrastructure', KN='Knowledge', ME='Memory',
             OB='Observability', OR='Orchestration', PL='Planning', TO='Tools')
-L = ['::table tab:openclass | Recovery of the PAS layers by three classifications that never saw the layer names, on the 299 included primary '
-     'studies. Each cell gives the verdict and the share of the layer\'s studies that fall in its main cluster. Recovered: one cluster is dominated by '
+L = ['::table tab:openclass | Recovery of the PAS layers by three classifications that never saw the layer names, on the 299 primary studies included before this version (the five added since are not in it)'
+     '. Each cell gives the verdict and the share of the layer\'s studies that fall in its main cluster. Recovered: one cluster is dominated by '
      'the layer; split: the layer is spread over two or more clusters; merged: it shares its cluster with other layers. Interaction has no primary '
      'study in the core. Last rows: agreement with the layer labels and the mean of 1,000 shuffled-label permutations',
      'Layer | ' + ' | '.join(a for a, _ in A)]

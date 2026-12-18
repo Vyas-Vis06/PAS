@@ -277,6 +277,8 @@ def collect():
         return {}
     recs = {}
     for k, v in REFS.items():
+        if v['text'].startswith('see refs_springer.json'):  # ponytail: round-12/13 keys, text added by round12/add_refs_r12.py
+            continue
         d = parse(v['text'])
         r = s2(k)
         ext = r.get('externalIds') or {}

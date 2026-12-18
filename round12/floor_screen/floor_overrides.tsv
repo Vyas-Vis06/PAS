@@ -1,0 +1,12 @@
+record	decision	reason	layer	type	property	source
+F0226	include	IC	Planning	System	Reliability	human consensus (round 13); automated pass: exclude
+F0314	exclude	EC2				human agreed (round 13); automated pass: include
+F0554	include	IC	Memory	Method	Memory integrity	human agreed (round 13); automated pass: exclude
+F0793	include	IC	Infrastructure	System	Throughput	human consensus (round 13); automated pass: exclude
+F1353	include	IC	Knowledge	Method	Cost	human consensus (round 13); automated pass: exclude
+F2496	exclude	EC1				human consensus (round 13); automated pass: include
+F2509	exclude	EC5				human consensus (round 13); automated pass: include
+F2791	include	IC	Knowledge	Method	Cost	human consensus (round 13); automated pass: exclude
+F4510	include	IC	Evaluation	Method	Evaluation validity	human consensus (round 13); automated pass: exclude
+F4561	include	IC	Evaluation	Benchmark	Evaluation validity	human consensus (round 13); automated pass: exclude
+F4897	exclude	EC1				human consensus (round 13); automated pass: include

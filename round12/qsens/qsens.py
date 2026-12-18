@@ -6,11 +6,15 @@ in each subset. Reads prisma/included.csv and prisma/counts.json only. synthesiz
 imported for its label dictionaries (LAYER, TYPE, MOD, PROP) and is not modified.
 
 Subsets
-  a   all 304 included records (the set counts.json is computed on; asserted to reproduce it)
-  a0  control: the 299 primary studies, specifications dropped (isolates the effect of dropping the 5 specs)
+  a   all 309 included records (the set counts.json is computed on; asserted to reproduce it)
+  a0  control: the 304 primary studies, specifications dropped (isolates the effect of dropping the 5 specs)
   b   peer-reviewed only: primary studies with Q1 == 1
   c   quality total QA >= 4 (of 5): primary studies
   d   peer-reviewed AND QA >= 4
+  Without Q3 (editor point 4, round 13), two cuts, both fixed by rule before looking at the findings:
+  c3w Q1+Q2+Q4+Q5 >= 3 of 4: at most one point short of the maximum, the rule of c (>= 4 of 5); d3w = peer-reviewed AND c3w
+  c3  Q1+Q2+Q4+Q5 >= 3.5 of 4: the smallest attainable total (steps of 0.5) at or above 80% of 4, the share of 4 of 5; d3 likewise
+  Table columns: a, b, c, d, c' (= c3w), c'' (= c3); d3w and d3 are reported in the text.
 Specifications carry no Q1-Q5 scores (AACODS only), so they are not in b, c or d.
 
 Run: python qsens.py   (writes qsens.json and gen_tab_qsens.md in this folder)
@@ -99,7 +103,7 @@ def ranked(d, exclude=()):
 # ---- principal findings: each returns (holds, short detail) for one subset's statistics
 def f01_layer_order(S):
     pl = [S['primary_layer'].get(n, 0) for n in LAYERS10]
-    broken = [f'{LAYERS10[k]} {pl[k]} < {LAYERS10[k + 1]} {pl[k + 1]}' for k in range(9) if not pl[k] > pl[k + 1]]
+    broken = [f'{LAYERS10[k]} {pl[k]} < {LAYERS10[k + 1]} {pl[k + 1]}' for k in range(9) if pl[k] < pl[k + 1]]  # ties hold
     return (not broken), ', '.join(str(x) for x in pl) + (f'; broken: {"; ".join(broken)}' if broken else '')
 
 
@@ -183,16 +187,16 @@ def f16_q4_weakest(S):
 
 
 FINDINGS = [
-    ('F01', 'c13b RQ1', 'Governance 88, evaluation 47, memory 31 ... observability 9 (descending order as listed)', f01_layer_order),
+    ('F01', 'c13b RQ1', 'Governance 88, evaluation 47, memory 32 ... observability 9 (descending order as listed, ties allowed)', f01_layer_order),
     ('F02', 'c13b RQ1', 'Ten of the eleven layers are the primary layer of at least one included study; interaction is none', f02_ten_layers),
     ('F03', 'c13b RQ4; c14 l.69', 'Observability is the least studied layer (primary layer of 9 studies)', f03_observability_thinnest),
     ('F04', 'c13b RQ2', 'Method studies outnumber system studies', f04_method_over_system),
-    ('F05', 'c13b RQ2', 'Cost is the production property most often targeted (66 studies, Foundational excluded)', f05_cost_top_property),
+    ('F05', 'c13b RQ2', 'Cost is the production property most often targeted (69 studies, Foundational excluded)', f05_cost_top_property),
     ('F06', 'c13b RQ2', 'Cost, then memory integrity, latency and throughput: these four are the most frequent properties', f06_named_four_are_top),
     ('F07', 'c13b RQ3', 'Accuracy and attack success rate dominate, then task success rate', f07_metric_order),
     ('F08', 'c13b RQ3', 'Text is the modality of most studies, then code', f08_text_then_code),
     ('F09', 'c13b RQ3; c14 l.73', 'Only a minority of benchmarks report cost', f09_bench_cost_minority),
-    ('F10', 'c13b RQ3; c14 l.73', 'pass^k is rare (literal pass^k; the text gives 8, which is the pass-type label)', f10_passk_rare),
+    ('F10', 'c13b RQ3; c14 l.73', 'pass^k is rare (literal pass^k; an earlier text gave 8, which was the pass-type label)', f10_passk_rare),
     ('F11', 'c13b RQ5; c14 l.61', 'Governance is the largest area (primary layer of most studies)', f11_governance_largest),
     ('F12', 'c13b RQ5', 'Among governance-primary studies, security, then safety, then privacy', f12_gov_security_safety_privacy),
     ('F13', 'c13b RQ5; c14 l.61', 'Most governance-primary studies date from 2025-2026', f13_gov_recent_majority),
@@ -211,6 +215,10 @@ def main():
         ('b', ('Peer-reviewed only (Q1 = 1)', [i for i in prim if i['Q1'] == 1])),
         ('c', ('Quality total >= 4 of 5', [i for i in prim if i['QA'] >= 4])),
         ('d', ('Peer-reviewed and quality >= 4', [i for i in prim if i['Q1'] == 1 and i['QA'] >= 4])),
+        ('c3', ('Quality without Q3 >= 3.5 of 4', [i for i in prim if i['QA'] - i['Q3'] >= 3.5])),
+        ('d3', ('Peer-reviewed and quality without Q3 >= 3.5', [i for i in prim if i['Q1'] == 1 and i['QA'] - i['Q3'] >= 3.5])),
+        ('c3w', ('Quality without Q3 >= 3 of 4', [i for i in prim if i['QA'] - i['Q3'] >= 3])),
+        ('d3w', ('Peer-reviewed and quality without Q3 >= 3', [i for i in prim if i['Q1'] == 1 and i['QA'] - i['Q3'] >= 3])),
     ])
     ST = {k: stats(v) for k, (_, v) in subsets.items()}
     checked = check_reproduces_counts(ST['a'])
@@ -233,8 +241,9 @@ def main():
     json.dump(out, open(os.path.join(QS, 'qsens.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
     # ---- table in the style of content/gen_tab_*.md
-    cols = ['a', 'b', 'c', 'd']
-    hdr = 'Finding | ' + ' | '.join(f'({k}) {subsets[k][0]}' for k in cols)
+    cols = ['a', 'b', 'c', 'd', 'c3w', 'c3']
+    tag = dict(a='a', b='b', c='c', d='d', c3w="c'", c3="c''")
+    hdr = 'Finding | ' + ' | '.join(f'({tag[k]}) {subsets[k][0]}' for k in cols)
     lines = ['Subset size | ' + ' | '.join(f'{ST[k]["n_primary"]} primary' + (f' + {ST[k]["specs"]} specs' if ST[k]['specs'] else '')
                                         for k in cols)]
     for r in res:
@@ -244,12 +253,16 @@ def main():
             mark = 'holds' if p['holds'] else 'does not hold'
             cells.append(f'{mark}: {p["detail"]}')
         lines.append(f'{r["id"]} {r["sentence"]} | ' + ' | '.join(cells))
-    cap = ('Principal findings re-tested on four subsets of the included studies: (a) all included records, the basis of '
-           'Table {tab:layersummary}; (b) peer-reviewed only; (c) quality total of 4 or more out of 5; (d) both. Specifications have no '
-           'Q1 to Q5 scores and are excluded from (b) to (d). Each cell states whether the finding holds in that subset and the '
+    cap = ('Principal findings re-tested on six subsets of the included studies: (a) all included records, the basis of '
+           'Table {tab:layersummary}; (b) peer-reviewed only; (c) quality total of 4 or more out of 5; (d) both; (c\') and (c\'\') leave out Q3 (baselines '
+           'or ablations), the item with low agreement: total of Q1, Q2, Q4 and Q5 of at least 3 out of 4 (c\', at most one point short '
+           'of the maximum, the rule of (c)) or at least 3.5 out of 4 (c\'\', the same share of the maximum as 4 of 5). '
+           'Specifications have no Q1 to Q5 scores and are excluded from (b) to (c\'\'). Each cell states whether the finding holds in that subset and the '
            'counts that decide it.')
-    open(os.path.join(QS, 'gen_tab_qsens.md'), 'w', encoding='utf-8').write(
-        f'::table tab:qsens | {cap}\n' + hdr + '\n' + '\n'.join(lines) + '\n::end\n')
+    body = f'::table tab:qsens | {cap}\n' + hdr + '\n' + '\n'.join(lines) + '\n::end\n'
+    for d_ in (QS, os.path.join(QS, '..', '..', 'content')):
+        os.makedirs(d_, exist_ok=True)
+        open(os.path.join(d_, 'gen_tab_qsens.md'), 'w', encoding='utf-8').write(body)
     print('wrote', os.path.join(QS, 'qsens.json'), 'and gen_tab_qsens.md')
 
 

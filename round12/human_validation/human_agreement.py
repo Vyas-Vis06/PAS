@@ -96,6 +96,19 @@ for f in sorted(glob.glob(os.path.join(FLOOR, 'batch_*.csv'))):
         auto.setdefault(r['record'], r['decision'].strip().lower())
 missing_auto = [i for i in ids if i not in auto]
 
+# human consensus (round 13): the decision both authors gave, or for the 21 disagreements the consensus they reached
+# together without the first pass (adjudication.xlsx, made by round13/adjudication/make_adjudication_sheet.py)
+CONS = {}
+ADJ = os.path.join(HERE, 'adjudication.xlsx')
+if os.path.exists(ADJ):
+    ws = openpyxl.load_workbook(ADJ, data_only=True)['Adjudication']
+    rows = list(ws.iter_rows(values_only=True)); h = list(rows[0])
+    adj = {r[0]: dict(zip(h, r)) for r in rows[1:] if r[0]}
+    dis_ids = {i for i in ids if A[i]['decision'] != V[i]['decision']}
+    assert set(adj) == dis_ids, 'adjudication sheet does not cover exactly the disagreements'
+    assert all((adj[i]['Consensus decision'] or '') in ('include', 'exclude') for i in adj), 'consensus decision missing'
+    CONS = {i: (adj[i]['Consensus decision'] if i in dis_ids else V[i]['decision']) for i in ids}
+
 res = {}
 for subset, sel in (('all', ids), ('main_pool', [i for i in ids if i.startswith('R')]),
                     ('below_floor', [i for i in ids if i.startswith('F')])):
@@ -107,6 +120,8 @@ for subset, sel in (('all', ids), ('main_pool', [i for i in ids if i.startswith(
         m = [auto[i] for i in sel_auto]
         block['Vyas_vs_auto'] = stats([V[i]['decision'] for i in sel_auto], m, 'Vyas', 'auto')
         block['Adhitya_vs_auto'] = stats([A[i]['decision'] for i in sel_auto], m, 'Adhitya', 'auto')
+        if CONS:
+            block['consensus_vs_auto'] = stats([CONS[i] for i in sel_auto], m, 'consensus', 'auto')
     res[subset] = block
 
 # exclusion reason agreement where both excluded
@@ -114,9 +129,10 @@ both_ex = [i for i in ids if A[i]['decision'] == V[i]['decision'] == 'exclude']
 res['reason_agreement_both_excluded'] = dict(
     n=len(both_ex), same_reason=sum(A[i]['reason'] == V[i]['reason'] for i in both_ex))
 res['disagreements'] = [dict(id=i, title=A[i]['title'], Vyas=V[i]['decision'], Vyas_reason=V[i]['reason'],
-                             Adhitya=A[i]['decision'], Adhitya_reason=A[i]['reason'], auto=auto.get(i))
+                             Adhitya=A[i]['decision'], Adhitya_reason=A[i]['reason'], auto=auto.get(i), consensus=CONS.get(i))
                         for i in ids if A[i]['decision'] != V[i]['decision']]
 res['missing_auto'] = missing_auto
+res['consensus'] = CONS
 json.dump(res, open(OUT, 'w'), indent=1)
 
 for subset in ('all', 'main_pool', 'below_floor'):

@@ -27,3 +27,15 @@ roman2026orchestral	EC5	IC4 audit, full reading: framework description without a
 shi2025retrieval	EC5	IC4 audit, full reading: tool-retrieval benchmark; the matching numbers are corpus statistics, and no production property is measured
 souza2025provagent	EC5	IC4 audit, full reading: provenance capture demonstrated on a use case; nothing is measured
 yang2025agentnet	EC5	IC4 audit, full reading: scalability reported only as accuracy against the number of agents; reliability and privacy are not measured
+pan2026codecor	INC	execution time, CPU, disk and network use measured against six code-generation frameworks
+ouyang2025reasoningbank	INC	token consumption per task measured against three memory baselines
+wang2024kgp	INC	latency of neighbour selection measured against knowledge-graph density
+lin2023agentsims	EC5	sandbox description; no production property is measured with numbers
+lu2025arpo	EC5	only the wall-clock time of training rollouts is measured, not a property of the agent in operation
+niu2025flow	INC	execution time measured over five runs per task against MetaGPT, CAMEL and AutoGen
+xiong2024watch	EC5	only training duration is reported; no cost or latency of the agent is measured
+fu2025agentrefine	EC5	its measure of resistance to perturbation is success under reworded action descriptions, a generalization measure, not reliability under faults or repeated runs
+luo2025guir1	EC5	reports the data efficiency of training only; no production property is measured
+xi2025agentprm	EC5	token counts are the cost of labelling training data for the reward model; no cost or latency of the agent is measured
+bouzenia2025repairagent	INC	time, tokens and monetary cost per repaired bug measured on Defects4J
+xie2023openagents	EC5	fault tolerance and streaming latency are described but not measured

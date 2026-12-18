@@ -1,4 +1,4 @@
-"""out/batch_*.csv + records_map.tsv -> screen_r12_summary.json: title/abstract screen of the new above-floor records of the revised search.
+"""out/batch_*.csv + records_map.tsv -> screen_r12_summary.json: title/abstract screen of the new above-floor records of the coverage search.
 EC5 records with >= 500 citations are eligible by the citation route of IC4 (the screener was not shown citation counts)."""
 import csv, glob, json, os, collections
 import numpy as np
@@ -42,7 +42,7 @@ out = dict(screened=len(rows), eligible=len(elig), eligible_property_route=len(p
 pg, po = pooled['Governance'], pooled['Orchestration']
 f = lambda d: ', '.join(d) if d else 'none'
 pv = '< 0.001' if vc['p'] < 0.001 else f"= {vc['p']:.3f}"
-out['sentence'] = (f"Of the {len(rows)} records that the revised search added above the floor, {len(elig)} ({100 * len(elig) / len(rows):.0f}%) are eligible on title and abstract "
+out['sentence'] = (f"Of the {len(rows)} records that the coverage search added above the floor, {len(elig)} ({100 * len(elig) / len(rows):.0f}%) met the criteria on title and abstract "
                    f"({len(prop)} by the production-property route, {len(cite)} by the citation route); the most common exclusions are capability-only studies "
                    f"({reasons['EC5'] - len(cite)}) and domain-specific studies ({reasons['EC1']}). The layer mix of the {len(prop)} property-route records differs from the cited core "
                    f"(chi-square {vc['chi2']:.1f}, p {pv}, V {vc['cramers_v']:.2f}; Holm-significant: {f([k.lower() for k in vc['holm_significant']])}), "

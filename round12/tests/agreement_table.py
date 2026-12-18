@@ -14,7 +14,7 @@ rows = [
     ('Title-abstract screening, main pool', la['n'], 'Haiku, Sonnet and Opus 5.5, each against the first pass',
      ' / '.join(pc(P[m]['agreement']) for m in ('haiku', 'sonnet', 'opus')), ' / '.join(k(P[m], ci='kappa_ci95') for m in ('haiku', 'sonnet', 'opus')), f"Fleiss {la['fleiss_automated']:.2f}"),
     ('Screening below the citation floor', fr['n'], 'Sonnet 5.5, second run', pc(fr['agree']), k(fr), '-'),
-    ('Screening of new records of the revised search', rc['n'], 'Haiku 5.5 against Sonnet 5.5', pc(rc['agree']), k(rc), f"{rc['ac1']:.2f}"),
+    ('Screening of new records of the coverage search', rc['n'], 'Haiku 5.5 against Sonnet 5.5', pc(rc['agree']), k(rc), f"{rc['ac1']:.2f}"),
     ('Recall reference set', gd['n'], 'Sonnet 5.5, second judge', pc(gd['agree']), k(gd), ac(gd)),
     ('Extraction: primary layer', ex['layer']['n'], 'Sonnet 5.5 from abstracts', pc(ex['layer']['agree']), k(ex['layer']), ac(ex['layer'])),
     ('Extraction: study type', ex['type']['n'], 'Sonnet 5.5 from abstracts', pc(ex['type']['agree']), k(ex['type']), ac(ex['type'])),

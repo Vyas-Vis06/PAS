@@ -1,0 +1,13 @@
+sid	short	layers	type	modality	bench_metric	contribution	props	Q2	Q3	Q5
+R171	Knowledge Graph Prompting	KN	M	T	HotpotQA, IIRC, 2WikiMQA, MuSiQue; accuracy, exact match	LLM agent traverses a knowledge graph built over multiple documents	LAT	1	1	1
+R127	ReasoningBank	ME	M	W	WebArena, Mind2Web, SWE-Bench-Verified; success rate, steps	Reasoning memory distilled from successful and failed experience, with memory-aware test-time scaling	COST	1	1	1
+R615	RepairAgent	TO	S	C	Defects4J; correct and plausible patches, cost per bug	Autonomous program-repair agent that calls repair tools under a finite-state guide	COST	1	1	1
+R426	Flow	OR	M	C	Website design, LaTeX Beamer, gobang game; success rate, human rating	Workflow as an activity-on-vertex graph that is refined during execution	LAT	0.5	1	1
+R083	CodeCoR	OR	M	C	HumanEval, MBPP, HumanEval-ET, MBPP-ET, DevEval, RAL-Bench; pass@1	Self-reflective multi-agent code generation that prunes low-quality intermediate outputs	COST	1	1	1
+R239	AgentSims	EV	S	T	Sandbox tasks; -	Open-source sandbox for task-based evaluation of LLM agents	EVAL	0	0	0
+R511	AgentPRM	PL	M	T	ALFWorld; success rate	Process reward models for training LLM agents	COST	1	1	0
+R621	OpenAgents	IA	S	W	User deployment; -	Open platform hosting data, plugin and web agents for everyday use	LAT,REL	0.5	0	0
+R309	ARPO	PL	M	G	OSWorld; success rate	End-to-end policy optimization for GUI agents with experience replay	COST	1	1	0
+R466	IPR	PL	M	T	WebShop, InterCodeSQL, ALFWorld; average reward	Iterative step-level process refinement for agent training	COST	1	1	0
+R495	AgentRefine	PL	M	T	ALFWorld, BabyAI, SciWorld, PDDL, Jericho; success rate, progress rate	Refinement tuning for agent generalization	REL	1	1	0
+R508	GUI-R1	PL	M	G	ScreenSpot, AndroidControl, GUI-Odyssey; accuracy	Reinforcement fine-tuning of a GUI action model	COST	1	1	0

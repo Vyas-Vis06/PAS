@@ -2,6 +2,7 @@
  "title": "The Production Agent Stack: replication package",
  "upload_type": "dataset",
  "license": "MIT",
+ "version": "v1.3-revision",
  "creators": [
   {
    "name": "Viswanath, Vyas",

@@ -1,0 +1,7 @@
+sid	short	key	rule	decision	property	primary_layer	note
+R083	CodeCoR	-	INC (REL,COST)	INC	Cost	Orchestration	system-level cost of the multi-agent workflow measured against six code-generation frameworks on full HumanEval (RQ3, Table 4: execution time, CPU use, disk and network I/O)
+R309	ARPO	-	not met	EC5	-	-	only the wall-clock time of training rollouts is measured (hours per epoch against number of parallel environments); no property of the trained agent in operation
+R466	IPR	-	INC (COST)	EC5	-	-	the rule's matches are one sentence on training duration ("three times the ETO training duration"); no cost or latency of the agent is measured
+R495	AgentRefine	-	not met	EC5	-	-	robustness is success under five rewritten action descriptions, a generalization measure, not reliability under faults or repeated runs
+R508	GUI-R1	-	not met	EC5	-	-	reports data efficiency of training (3K against 13M samples); no production property is measured
+R511	AgentPRM	-	INC (COST)	EC5	-	-	re-assessed on the screened paper (arXiv 2511.08325; round 12 read a different AgentPRM, arXiv 2502.10325): the token counts of Table 3 are the sampling cost of labelling training data for the reward model; no cost or latency of the agent in operation is measured

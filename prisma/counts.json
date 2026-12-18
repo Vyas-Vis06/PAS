@@ -18,13 +18,20 @@
   "E7": 4
  },
  "abstract": {
+  "E5": 164,
+  "INC": 229,
+  "E3": 3,
+  "E1": 1
+ },
+ "db_included": 213,
+ "db_abstract_included": 217,
+ "abstract_first_pass": {
   "E5": 176,
   "INC": 217,
   "E3": 3,
   "E1": 1
  },
- "db_included": 208,
- "db_abstract_included": 217,
+ "human_returned": 12,
  "om_assessed": 142,
  "om_excluded": {
   "EC4": 13,
@@ -33,55 +40,55 @@
   "EC2": 1
  },
  "om_included": 96,
- "total": 304,
+ "total": 309,
  "specs": 5,
- "new_refs": 193,
+ "new_refs": 200,
  "primary_layer": {
   "Governance": 88,
-  "Orchestration": 22,
+  "Orchestration": 24,
   "Planning": 26,
-  "Tools": 30,
+  "Tools": 31,
   "Evaluation": 47,
   "Execution": 11,
-  "Memory": 31,
+  "Memory": 32,
   "Infrastructure": 17,
   "Observability": 9,
-  "Knowledge": 23
+  "Knowledge": 24
  },
  "any_layer": {
   "Governance": 92,
-  "Orchestration": 33,
+  "Orchestration": 35,
   "Planning": 33,
-  "Tools": 43,
-  "Memory": 50,
+  "Tools": 44,
+  "Memory": 51,
   "Evaluation": 87,
   "Execution": 25,
   "Infrastructure": 17,
   "Interaction": 2,
   "Observability": 10,
-  "Knowledge": 25
+  "Knowledge": 26
  },
  "type": {
-  "Method": 158,
-  "System": 46,
+  "Method": 162,
+  "System": 47,
   "Empirical": 26,
   "Benchmark": 69,
   "Specification": 5
  },
  "modality": {
-  "Text": 239,
+  "Text": 240,
   "Multimodal": 9,
-  "Web": 16,
+  "Web": 17,
   "GUI/OS": 9,
-  "Code": 28,
+  "Code": 31,
   "Tabular": 3
  },
  "props": {
   "Safety": 25,
   "Foundational": 75,
-  "Cost": 66,
+  "Cost": 69,
   "Security": 64,
-  "Latency": 25,
+  "Latency": 27,
   "Memory integrity": 37,
   "Interoperability": 15,
   "Throughput": 10,
@@ -105,36 +112,36 @@
   "2020": 5,
   "2021": 3,
   "2022": 14,
-  "2023": 57,
-  "2024": 67,
-  "2025": 123,
+  "2023": 58,
+  "2024": 68,
+  "2025": 126,
   "2026": 28,
   "None": 6
  },
- "peer_reviewed": 200,
+ "peer_reviewed": 204,
  "workshop": 2,
- "preprint": 97,
- "n_primary": 299,
+ "preprint": 98,
+ "n_primary": 304,
  "q_mean": {
   "Q1": 0.67,
   "Q2": 0.94,
   "Q3": 0.97,
   "Q4": 0.54,
-  "Q5": 0.69
+  "Q5": 0.7
  },
  "qa_mean": 3.82,
- "reports_cost": 66,
+ "reports_cost": 69,
  "bench_cost": 3,
  "n_bench": 69,
  "gov_recent": 60,
- "mem_recent": 24,
+ "mem_recent": 25,
  "reliability_props": 11,
  "table_sizes": {
   "tab:planning": 26,
-  "tab:memstudies": 31,
-  "tab:kstudies": 23,
-  "tab:toolbench": 30,
-  "tab:orchstudies": 22,
+  "tab:memstudies": 32,
+  "tab:kstudies": 24,
+  "tab:toolbench": 31,
+  "tab:orchstudies": 24,
   "tab:bench": 47,
   "tab:obsstudies": 9,
   "tab:serving": 28,
@@ -142,14 +149,14 @@
  },
  "fulltext": {
   "DB": {
-   "sought": 217,
+   "sought": 229,
    "not_retrieved": 0,
-   "assessed": 217,
+   "assessed": 229,
    "excluded": {
-    "EC5": 8,
+    "EC5": 15,
     "EC3": 1
    },
-   "included": 208
+   "included": 213
   },
   "OM": {
    "sought": 98,
@@ -161,22 +168,22 @@
    "included": 96
   }
  },
- "ft_assessed": 315,
+ "ft_assessed": 327,
  "metrics": {
-  "accuracy": 84,
+  "accuracy": 85,
+  "success rate": 45,
   "attack success rate": 45,
-  "success rate": 43,
-  "cost": 24,
+  "cost": 25,
   "tokens": 14,
   "utility": 11,
   "F1": 10,
   "latency": 10,
-  "pass@k / pass^k": 8,
+  "pass@k / pass^k": 9,
   "throughput": 8,
   "resolve rate": 8,
   "progress rate": 1
  },
- "metric_passk": 8,
+ "metric_passk": 9,
  "modality_gui": 9,
  "seed_db": 24,
  "seed_all": 115

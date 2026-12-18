@@ -26,7 +26,11 @@ PROP = dict(COST='Cost', LAT='Latency', THR='Throughput', REL='Reliability', SEC
             SAFE='Safety', OBS='Observability', INTEROP='Interoperability', MEM='Memory integrity',
             EVAL='Evaluation validity', CIT='Foundational')
 # DB record -> already-cited key where titles differ slightly
-MANUAL_MAP = {'R342': 'r30', 'R477': 'r108'}
+MANUAL_MAP = {'R342': 'r30', 'R477': 'r108',
+              # round 13: studies included through the human double screening; their references live in refs_springer.json
+              'R171': 'wang2024kgp', 'R127': 'ouyang2025reasoningbank', 'R615': 'bouzenia2025repairagent',
+              'R426': 'niu2025flow', 'R083': 'pan2026codecor'}
+HUMAN_FD = os.path.join(REV, 'round12', 'human_validation', 'final_decisions.json')
 FLOOR_CIT = 500
 
 
@@ -46,6 +50,13 @@ def load():
     wk = {('ax:' + w['arxiv']['arxiv'] if w.get('arxiv') else 's2:' + w['s2']['paperId']): w for w in W}
     meta = json.load(open(os.path.join(HERE, 'ref_meta.json'), encoding='utf-8'))
     return R, S, absdec, wk, meta
+
+
+def ref_text_of(R, key):
+    t = R.REFS[key]['text']
+    if t.startswith('see refs_springer.json'):  # round-12/13 keys: the text is kept in refs_springer.json
+        t = json.load(open(os.path.join(REV, 'refs_springer.json'), encoding='utf-8'))[key]['text']
+    return t
 
 
 def make_key(rec, used):
@@ -130,6 +141,14 @@ def main():
     REFS = {k: v for k, v in R.REFS.items() if k not in review_keys}  # match only against the paper's own references
     used = set(REFS)
     db_rows = read_tsv('coding_db.tsv')
+    # round 13 (editor point 1): records that the first pass excluded on title and abstract and the two authors' double
+    # screening included (agreed or by consensus) go to full-text assessment like any other abstract inclusion.
+    # The first-pass decisions in absdec stay as they are (kappa_key.csv is built from them).
+    human_ret = sorted(r['sid'] for r in json.load(open(HUMAN_FD, encoding='utf-8'))['human_include'])
+    hrows = read_tsv('coding_db_human.tsv')
+    assert sorted(r['sid'] for r in hrows) == human_ret and all(absdec[s] != 'INC' for s in human_ret)
+    db_rows += hrows
+    absfinal = dict(absdec, **{s: 'INC' for s in human_ret})
     ref_rows = read_tsv('coding_refs.tsv')
 
     # ---- map DB records to existing keys
@@ -149,7 +168,7 @@ def main():
             new_refs[key] = dict(text=text, verified=note + f' (search record {r["sid"]})')
             ref_text = text
         else:
-            ref_text = REFS[key]['text']
+            ref_text = ref_text_of(R, key)
         included.append(dict(r, key=key, arm='DB', year=rec.get('year'), arxiv=arx, abstract=rec.get('abstract') or s['abstract'],
                              cites=rec.get('citationCount'), reftext=ref_text))
     db_keys = {i['key'] for i in included}
@@ -305,11 +324,13 @@ def main():
     # ---- counts for the flow diagram and the RQ answers
     ident = json.load(open(os.path.join(HERE, 'identification.json'), encoding='utf-8'))
     title = collections.Counter(s['title_decision'] for s in S.values())
-    absc = collections.Counter(absdec.values())
+    absc = collections.Counter(absfinal.values())   # after the human double screening (round 13)
+    absc_first = collections.Counter(absdec.values())
     prim = [i for i in included if i['type'] != 'P']
     cnt = dict(
         ident=ident, title=dict(title), abstract=dict(absc),
-        db_included=sum(i['arm'] == 'DB' for i in included), db_abstract_included=absc['INC'], om_assessed=len(om_assessed), om_excluded=dict(om_excl),
+        db_included=sum(i['arm'] == 'DB' for i in included), db_abstract_included=absc_first['INC'],
+        abstract_first_pass=dict(absc_first), human_returned=len(human_ret), om_assessed=len(om_assessed), om_excluded=dict(om_excl),
         om_included=sum(i['arm'] == 'OM' for i in included), total=len(included), specs=sum(i['type'] == 'P' for i in included),
         new_refs=len(new_refs), primary_layer=dict(collections.Counter(LAYER[i['layers'].split(',')[0]] for i in included)),
         any_layer=dict(collections.Counter(LAYER[c] for i in included for c in i['layers'].split(','))),
@@ -375,8 +396,10 @@ def main():
         'Layer | Studies | Study types | Modalities | Metrics | Production properties | Peer-reviewed | QA\n'
         + '\n'.join(srows) + '\n::end\n')
     # seed coverage. Denominator: every included primary study collected by hand (seed set, targeted searches), either arm
-    cnt['seed_db'] = sum(1 for i in included if i['arm'] == 'DB' and i['key'] in REFS)
-    cnt['seed_all'] = sum(1 for i in included if i['key'] in REFS and i['type'] != 'P')
+    # the round-13 keys were registered in refs.py only to carry their references; they came from the database search, not the seed set
+    seed = {k for k in REFS if k not in set(MANUAL_MAP.values()) - {'r30', 'r108'}}
+    cnt['seed_db'] = sum(1 for i in included if i['arm'] == 'DB' and i['key'] in seed)
+    cnt['seed_all'] = sum(1 for i in included if i['key'] in seed and i['type'] != 'P')
     assert 0 < cnt['seed_db'] <= cnt['seed_all'], (cnt['seed_db'], cnt['seed_all'])
     json.dump(cnt, open(os.path.join(HERE, 'counts.json'), 'w'), indent=1)
 
@@ -441,7 +464,9 @@ def main():
         f'{ident["to_screening"]} records went to title screening. Title screening excluded {title_ex} '
         f'(EC1 {ex_t.get("E1", 0)}, EC2 {ex_t.get("E2", 0)}, EC3 {ex_t.get("E3", 0)}, EC4 {ex_t.get("E4", 0)}, EC6 {ex_t.get("E7", 0)}). '
         f'The {ex_t["I"]} remaining records were screened on title and abstract against all criteria, which excluded {abs_ex} '
-        f'(EC5 {absc.get("E5", 0)}, EC3 {absc.get("E3", 0)}, EC1 {absc.get("E1", 0)}). The full texts of the remaining {fdb["sought"]} reports '
+        f'(EC5 {absc.get("E5", 0)}, EC3 {absc.get("E3", 0)}, EC1 {absc.get("E1", 0)}); this count is net of {len(human_ret)} records that '
+        f'the first pass had excluded as capability-only and that the two authors\' double screening of a random sample included '
+        f'(Section {{sec:humanval}}). The full texts of the remaining {fdb["sought"]} reports '
         f'were sought; {ftsent(fdb)}. '
         f'Through other methods we assessed {cnt["om_assessed"]} further records (the seed set of studies that the database arm did not '
         f'return, plus specifications and documentation). Of these, {om_ex} did not meet the criteria at the abstract stage '

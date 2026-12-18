@@ -80,6 +80,33 @@
     "Adhitya=exclude|auto=include": 10,
     "Adhitya=exclude|auto=exclude": 114
    }
+  },
+  "consensus_vs_auto": {
+   "n": 200,
+   "raters": [
+    "consensus",
+    "auto"
+   ],
+   "agreement": 0.855,
+   "n_agree": 171,
+   "n_disagree": 29,
+   "kappa": 0.6850564726324935,
+   "kappa_ci95": [
+    0.5742358078602621,
+    0.7844827586206897
+   ],
+   "ac1": 0.7317857060278851,
+   "pabak": 0.71,
+   "includes": {
+    "consensus": 76,
+    "auto": 67
+   },
+   "confusion": {
+    "consensus=include|auto=include": 57,
+    "consensus=include|auto=exclude": 19,
+    "consensus=exclude|auto=include": 10,
+    "consensus=exclude|auto=exclude": 114
+   }
   }
  },
  "main_pool": {
@@ -162,6 +189,33 @@
     "Adhitya=include|auto=exclude": 12,
     "Adhitya=exclude|auto=include": 6,
     "Adhitya=exclude|auto=exclude": 88
+   }
+  },
+  "consensus_vs_auto": {
+   "n": 145,
+   "raters": [
+    "consensus",
+    "auto"
+   ],
+   "agreement": 0.8758620689655172,
+   "n_agree": 127,
+   "n_disagree": 18,
+   "kappa": 0.720257234726688,
+   "kappa_ci95": [
+    0.5897000565930955,
+    0.8324474231569217
+   ],
+   "ac1": 0.7771706650729958,
+   "pabak": 0.7517241379310344,
+   "includes": {
+    "consensus": 51,
+    "auto": 45
+   },
+   "confusion": {
+    "consensus=include|auto=include": 39,
+    "consensus=include|auto=exclude": 12,
+    "consensus=exclude|auto=include": 6,
+    "consensus=exclude|auto=exclude": 88
    }
   }
  },
@@ -246,6 +300,33 @@
     "Adhitya=exclude|auto=include": 4,
     "Adhitya=exclude|auto=exclude": 26
    }
+  },
+  "consensus_vs_auto": {
+   "n": 55,
+   "raters": [
+    "consensus",
+    "auto"
+   ],
+   "agreement": 0.8,
+   "n_agree": 44,
+   "n_disagree": 11,
+   "kappa": 0.5925925925925928,
+   "kappa_ci95": [
+    0.37341772151898744,
+    0.7820343461030382
+   ],
+   "ac1": 0.6082874716736809,
+   "pabak": 0.6000000000000001,
+   "includes": {
+    "consensus": 25,
+    "auto": 22
+   },
+   "confusion": {
+    "consensus=include|auto=include": 18,
+    "consensus=include|auto=exclude": 7,
+    "consensus=exclude|auto=include": 4,
+    "consensus=exclude|auto=exclude": 26
+   }
   }
  },
  "reason_agreement_both_excluded": {
@@ -260,7 +341,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "F0793",
@@ -269,7 +351,8 @@
    "Vyas_reason": "EC1",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "F1353",
@@ -278,7 +361,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "F2496",
@@ -287,7 +371,8 @@
    "Vyas_reason": "IC",
    "Adhitya": "exclude",
    "Adhitya_reason": "EC1",
-   "auto": "include"
+   "auto": "include",
+   "consensus": "exclude"
   },
   {
    "id": "F2509",
@@ -296,7 +381,8 @@
    "Vyas_reason": "IC",
    "Adhitya": "exclude",
    "Adhitya_reason": "EC5",
-   "auto": "include"
+   "auto": "include",
+   "consensus": "exclude"
   },
   {
    "id": "F2791",
@@ -305,7 +391,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "F4510",
@@ -314,7 +401,8 @@
    "Vyas_reason": "EC4",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "F4561",
@@ -323,7 +411,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "F4897",
@@ -332,7 +421,8 @@
    "Vyas_reason": "IC",
    "Adhitya": "exclude",
    "Adhitya_reason": "EC1",
-   "auto": "include"
+   "auto": "include",
+   "consensus": "exclude"
   },
   {
    "id": "R077",
@@ -341,7 +431,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "include"
+   "auto": "include",
+   "consensus": "include"
   },
   {
    "id": "R083",
@@ -350,7 +441,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "R101",
@@ -359,7 +451,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "include"
+   "auto": "include",
+   "consensus": "include"
   },
   {
    "id": "R309",
@@ -368,7 +461,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "R466",
@@ -377,7 +471,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "R495",
@@ -386,7 +481,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "R508",
@@ -395,7 +491,8 @@
    "Vyas_reason": "EC5",
    "Adhitya": "include",
    "Adhitya_reason": "IC",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "include"
   },
   {
    "id": "R520",
@@ -404,7 +501,8 @@
    "Vyas_reason": "IC",
    "Adhitya": "exclude",
    "Adhitya_reason": "EC4",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "exclude"
   },
   {
    "id": "R538",
@@ -413,7 +511,8 @@
    "Vyas_reason": "IC",
    "Adhitya": "exclude",
    "Adhitya_reason": "EC1",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "exclude"
   },
   {
    "id": "R551",
@@ -422,7 +521,8 @@
    "Vyas_reason": "IC",
    "Adhitya": "exclude",
    "Adhitya_reason": "EC5",
-   "auto": "include"
+   "auto": "include",
+   "consensus": "exclude"
   },
   {
    "id": "R563",
@@ -431,7 +531,8 @@
    "Vyas_reason": "IC",
    "Adhitya": "exclude",
    "Adhitya_reason": "EC1",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "exclude"
   },
   {
    "id": "R679",
@@ -440,8 +541,211 @@
    "Vyas_reason": "IC",
    "Adhitya": "exclude",
    "Adhitya_reason": "EC4",
-   "auto": "exclude"
+   "auto": "exclude",
+   "consensus": "exclude"
   }
  ],
- "missing_auto": []
+ "missing_auto": [],
+ "consensus": {
+  "F0226": "include",
+  "F0283": "exclude",
+  "F0314": "exclude",
+  "F0554": "include",
+  "F0699": "exclude",
+  "F0793": "include",
+  "F0868": "include",
+  "F0986": "exclude",
+  "F1150": "exclude",
+  "F1162": "exclude",
+  "F1220": "exclude",
+  "F1278": "exclude",
+  "F1347": "exclude",
+  "F1353": "include",
+  "F1434": "include",
+  "F1458": "exclude",
+  "F1490": "include",
+  "F1583": "include",
+  "F1881": "exclude",
+  "F1914": "exclude",
+  "F2042": "include",
+  "F2065": "exclude",
+  "F2178": "include",
+  "F2496": "exclude",
+  "F2509": "exclude",
+  "F2553": "exclude",
+  "F2641": "exclude",
+  "F2648": "include",
+  "F2699": "exclude",
+  "F2791": "include",
+  "F2987": "exclude",
+  "F3078": "include",
+  "F3239": "exclude",
+  "F3278": "exclude",
+  "F3475": "include",
+  "F3606": "include",
+  "F3721": "include",
+  "F3827": "include",
+  "F4005": "exclude",
+  "F4134": "include",
+  "F4188": "exclude",
+  "F4416": "exclude",
+  "F4510": "include",
+  "F4530": "exclude",
+  "F4561": "include",
+  "F4751": "include",
+  "F4802": "exclude",
+  "F4897": "exclude",
+  "F4961": "exclude",
+  "F5024": "include",
+  "F5095": "exclude",
+  "F5119": "exclude",
+  "F5180": "include",
+  "F5310": "include",
+  "F5417": "include",
+  "R001": "exclude",
+  "R006": "exclude",
+  "R009": "include",
+  "R012": "exclude",
+  "R024": "exclude",
+  "R030": "exclude",
+  "R033": "include",
+  "R035": "exclude",
+  "R039": "exclude",
+  "R040": "exclude",
+  "R042": "include",
+  "R047": "exclude",
+  "R056": "exclude",
+  "R062": "include",
+  "R065": "exclude",
+  "R066": "exclude",
+  "R067": "exclude",
+  "R068": "include",
+  "R073": "exclude",
+  "R075": "exclude",
+  "R077": "include",
+  "R083": "include",
+  "R084": "exclude",
+  "R086": "exclude",
+  "R088": "exclude",
+  "R092": "exclude",
+  "R100": "exclude",
+  "R101": "include",
+  "R108": "include",
+  "R109": "exclude",
+  "R111": "exclude",
+  "R115": "exclude",
+  "R117": "exclude",
+  "R118": "include",
+  "R120": "include",
+  "R127": "include",
+  "R132": "include",
+  "R133": "include",
+  "R138": "include",
+  "R145": "include",
+  "R158": "include",
+  "R163": "exclude",
+  "R168": "exclude",
+  "R171": "include",
+  "R174": "exclude",
+  "R182": "exclude",
+  "R187": "exclude",
+  "R188": "exclude",
+  "R190": "exclude",
+  "R202": "include",
+  "R215": "exclude",
+  "R216": "exclude",
+  "R218": "exclude",
+  "R223": "include",
+  "R233": "exclude",
+  "R234": "include",
+  "R235": "exclude",
+  "R239": "include",
+  "R241": "exclude",
+  "R251": "exclude",
+  "R261": "include",
+  "R264": "include",
+  "R280": "include",
+  "R292": "include",
+  "R294": "include",
+  "R296": "exclude",
+  "R298": "exclude",
+  "R301": "include",
+  "R309": "include",
+  "R316": "include",
+  "R332": "exclude",
+  "R339": "exclude",
+  "R360": "exclude",
+  "R366": "include",
+  "R368": "include",
+  "R378": "exclude",
+  "R381": "exclude",
+  "R397": "exclude",
+  "R413": "include",
+  "R415": "exclude",
+  "R421": "exclude",
+  "R424": "exclude",
+  "R425": "exclude",
+  "R426": "include",
+  "R438": "exclude",
+  "R443": "exclude",
+  "R447": "exclude",
+  "R456": "exclude",
+  "R466": "include",
+  "R469": "exclude",
+  "R470": "exclude",
+  "R473": "exclude",
+  "R475": "include",
+  "R478": "include",
+  "R484": "exclude",
+  "R488": "exclude",
+  "R495": "include",
+  "R497": "exclude",
+  "R499": "exclude",
+  "R504": "exclude",
+  "R506": "exclude",
+  "R507": "exclude",
+  "R508": "include",
+  "R509": "exclude",
+  "R510": "exclude",
+  "R511": "include",
+  "R515": "include",
+  "R520": "exclude",
+  "R522": "include",
+  "R523": "exclude",
+  "R537": "include",
+  "R538": "exclude",
+  "R541": "exclude",
+  "R544": "exclude",
+  "R551": "exclude",
+  "R553": "exclude",
+  "R558": "include",
+  "R563": "exclude",
+  "R566": "exclude",
+  "R567": "exclude",
+  "R573": "exclude",
+  "R581": "exclude",
+  "R590": "exclude",
+  "R594": "exclude",
+  "R596": "exclude",
+  "R602": "exclude",
+  "R608": "include",
+  "R615": "include",
+  "R621": "include",
+  "R626": "include",
+  "R641": "exclude",
+  "R646": "exclude",
+  "R648": "exclude",
+  "R660": "exclude",
+  "R663": "exclude",
+  "R664": "exclude",
+  "R676": "exclude",
+  "R679": "exclude",
+  "R683": "exclude",
+  "R691": "exclude",
+  "R698": "include",
+  "R700": "exclude",
+  "R705": "exclude",
+  "R708": "include",
+  "R717": "include"
+ }
 }

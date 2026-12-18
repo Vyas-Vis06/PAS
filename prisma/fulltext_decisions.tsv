@@ -216,6 +216,18 @@ qu2026supplychain	yes	12	INC	IC4 evidence: SEC 15	SEC=15	0
 khan2025agents	yes	15	INC	IC4 evidence: SEC 56	SEC=56	0
 he2025redteaming	yes	21	INC	IC4 evidence: SEC 17	SEC=17	0
 tian2023evil	yes	11	INC	IC4 evidence: SAFE 34	SAFE=34	0
+wang2024kgp	yes		INC	manual check: latency of neighbour selection measured against knowledge-graph density	LAT=4	1
+ouyang2025reasoningbank	yes		INC	manual check: token consumption per task measured against three memory baselines	COST=1	1
+bouzenia2025repairagent	yes		INC	manual check: time, tokens and monetary cost per repaired bug measured on Defects4J	COST=38	0
+niu2025flow	yes		INC	manual check: execution time measured over five runs per task against MetaGPT, CAMEL and AutoGen	LAT=2	1
+pan2026codecor	yes		INC	manual check: execution time, CPU, disk and network use measured against six code-generation frameworks	COST=32	0
+lin2023agentsims	yes		EC5	manual check: sandbox description; no production property is measured with numbers	EVAL=2	0
+xi2025agentprm	yes		EC5	manual check: token counts are the cost of labelling training data for the reward model; no cost or latency of the agent is measured	COST=11	0
+xie2023openagents	yes		EC5	manual check: fault tolerance and streaming latency are described but not measured	LAT=1; REL=4	1
+lu2025arpo	yes		EC5	manual check: only the wall-clock time of training rollouts is measured, not a property of the agent in operation	COST=0	1
+xiong2024watch	yes		EC5	manual check: only training duration is reported; no cost or latency of the agent is measured	COST=3	1
+fu2025agentrefine	yes		EC5	manual check: its measure of resistance to perturbation is success under reworded action descriptions, a generalization measure, not reliability under faults or repeated runs	REL=2	0
+luo2025guir1	yes		EC5	manual check: reports the data efficiency of training only; no production property is measured	COST=0	1
 r7	yes	43	INC	IC4 citation route		0
 r8	yes	42	INC	IC4 citation route		1
 r10	yes	19	INC	IC4 citation route		1

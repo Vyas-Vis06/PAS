@@ -64,10 +64,10 @@ out['T3_recall'] = t3
 
 # T4 eligibility by citation band below the floor
 rm = {r['rid']: r for r in csv.DictReader(open(os.path.join(R, 'round12', 'floor_screen', 'records_map.tsv'), encoding='utf-8'), delimiter='\t')}
-dec = {}
-for f in sorted(glob.glob(os.path.join(R, 'round12', 'floor_screen', 'out', 'batch_*.csv'))):
-    for r in csv.DictReader(open(f, encoding='utf-8')):
-        dec[r['record']] = r['decision']
+sys.path.insert(0, os.path.join(R, 'round12', 'floor_screen'))
+import floor_final  # noqa: E402  automated pass with the human decisions of round 13 applied
+FLOOR = floor_final.rows()
+dec = {r['record']: r['decision'] for r in FLOOR}
 bands = [(0, 0), (1, 4), (5, 19), (20, 39), (40, 99)]
 t4 = {}
 for lo, hi in bands:
@@ -91,10 +91,9 @@ out['T4_citation_band'] = dict(bands=t4, by_window=t4w, spearman_cites_vs_eligib
 
 # T6 year trend of layer shares (below-floor eligible, by year)
 yr = collections.defaultdict(collections.Counter)
-for f in sorted(glob.glob(os.path.join(R, 'round12', 'floor_screen', 'out', 'batch_*.csv'))):
-    for r in csv.DictReader(open(f, encoding='utf-8')):
-        if r['decision'] == 'include':
-            yr[rm[r['record']]['year']][r['layer']] += 1
+for r in FLOOR:
+    if r['decision'] == 'include':
+        yr[rm[r['record']]['year']][r['layer']] += 1
 out['T6_below_floor_layer_by_year'] = {y: dict(c) for y, c in sorted(yr.items())}
 
 # T5 NMF stability: NMI vs k (full vocabulary) and 100 bootstrap resamples at the chosen k

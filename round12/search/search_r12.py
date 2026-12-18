@@ -328,7 +328,7 @@ def table():
         s, a = hits.get(('Semantic Scholar', k)), hits.get(('arXiv', k))
         rows.append(f"{k.capitalize()} | {C[k].replace('|', 'OR')} | {' / '.join(str(x[0]) for x in s) if s else P} | "
                     f"{' / '.join(x[1] for x in s) if s else P} | {AX_C[k]} | {a[0][0] if a else P} | {a[0][1] if a else P}")
-    cap = ('Revised search strings (round 12), window 2022-01-01 to 2026-11-30. Every query is block A AND block B AND one layer block C. '
+    cap = ('Coverage-search strings (round 12), window 2022-01-01 to 2026-11-30. Every query is block A AND block B AND one layer block C. '
            'Semantic Scholar (bulk search, title and abstract, computer science, no citation floor in the query; the floor is applied after retrieval): '
            f'A = {A.replace("|", "OR")}, B = {B.replace("|", "OR")}; each query ran for 2022-2024 and 2025-2026 (hits given in that order). '
            f'arXiv (export API): A in the abstract field; B = (agent OR agents OR agentic OR "multi-agent") and C in the title or the abstract field, '
