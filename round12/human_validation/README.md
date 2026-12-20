@@ -12,7 +12,7 @@ citation floor. Section 2.5 of the article reports the results.
 | final_decisions.py | Writes final_decisions.json: applies the human consensus (adjudication.xlsx), lists every record whose human decision differs from the first pass and what happened to it, and projects how many eligible records the first pass excluded outside the sample (Wilson interval). Reads ../gap2/gap2_decisions.tsv and ../../round13/adjudication/gap3_decisions.tsv. |
 | adjudication.xlsx | The adjudication sheet of the 21 disagreements (round 13): both authors' decisions, reasons and notes, no first-pass decision; consensus decision, reason, who settled it and when. Built by round13/adjudication/make_adjudication_sheet.py. |
 
-round12/gap2 holds the full-text assessment of the 7 records that both authors included against the first pass, and round13/adjudication/gap3 that of the 5 records the consensus included (plus AgentPRM re-read: gap2 had fetched a different paper of that name). It
+round12/gap2 holds the full-text assessment of the 7 records that both authors included against the first pass, and round13/adjudication/gap3 that of the 3 records the consensus included (plus AgentPRM re-read: gap2 had fetched a different paper of that name). The consensus was reached on a call on 19 Dec 2026: VV accepted AN's decision on 12 records and AN accepted VV's on 9 (adjudication.xlsx, Rationale column). It
 used the procedure of the main review (LLM-assisted, same production-property rule): gap2_fulltext.py downloads the
 full texts again and counts the evidence, and gap2_decisions.tsv gives the decision, property and layer per record.
 

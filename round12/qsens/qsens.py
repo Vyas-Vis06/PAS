@@ -15,6 +15,7 @@ Subsets
   c3w Q1+Q2+Q4+Q5 >= 3 of 4: at most one point short of the maximum, the rule of c (>= 4 of 5); d3w = peer-reviewed AND c3w
   c3  Q1+Q2+Q4+Q5 >= 3.5 of 4: the smallest attainable total (steps of 0.5) at or above 80% of 4, the share of 4 of 5; d3 likewise
   Table columns: a, b, c, d, c' (= c3w), c'' (= c3); d3w and d3 are reported in the text.
+  c45 Q3 kept, same strictness as c3: QA >= 4.5 of 5 (tests whether c3's changes come from the cut or from dropping Q3).
 Specifications carry no Q1-Q5 scores (AACODS only), so they are not in b, c or d.
 
 Run: python qsens.py   (writes qsens.json and gen_tab_qsens.md in this folder)
@@ -219,6 +220,7 @@ def main():
         ('d3', ('Peer-reviewed and quality without Q3 >= 3.5', [i for i in prim if i['Q1'] == 1 and i['QA'] - i['Q3'] >= 3.5])),
         ('c3w', ('Quality without Q3 >= 3 of 4', [i for i in prim if i['QA'] - i['Q3'] >= 3])),
         ('d3w', ('Peer-reviewed and quality without Q3 >= 3', [i for i in prim if i['Q1'] == 1 and i['QA'] - i['Q3'] >= 3])),
+        ('c45', ('Quality total >= 4.5 of 5 (Q3 kept)', [i for i in prim if i['QA'] >= 4.5])),
     ])
     ST = {k: stats(v) for k, (_, v) in subsets.items()}
     checked = check_reproduces_counts(ST['a'])

@@ -18,8 +18,8 @@
   "E7": 4
  },
  "abstract": {
-  "E5": 164,
-  "INC": 229,
+  "E5": 166,
+  "INC": 227,
   "E3": 3,
   "E1": 1
  },
@@ -31,7 +31,7 @@
   "E3": 3,
   "E1": 1
  },
- "human_returned": 12,
+ "human_returned": 10,
  "om_assessed": 142,
  "om_excluded": {
   "EC4": 13,
@@ -42,7 +42,7 @@
  "om_included": 96,
  "total": 309,
  "specs": 5,
- "new_refs": 200,
+ "new_refs": 198,
  "primary_layer": {
   "Governance": 88,
   "Orchestration": 24,
@@ -149,11 +149,11 @@
  },
  "fulltext": {
   "DB": {
-   "sought": 229,
+   "sought": 227,
    "not_retrieved": 0,
-   "assessed": 229,
+   "assessed": 227,
    "excluded": {
-    "EC5": 15,
+    "EC5": 13,
     "EC3": 1
    },
    "included": 213
@@ -168,7 +168,7 @@
    "included": 96
   }
  },
- "ft_assessed": 327,
+ "ft_assessed": 325,
  "metrics": {
   "accuracy": 85,
   "success rate": 45,

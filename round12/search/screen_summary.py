@@ -46,7 +46,7 @@ out['sentence'] = (f"Of the {len(rows)} records that the coverage search added a
                    f"({len(prop)} by the production-property route, {len(cite)} by the citation route); the most common exclusions are capability-only studies "
                    f"({reasons['EC5'] - len(cite)}) and domain-specific studies ({reasons['EC1']}). The layer mix of the {len(prop)} property-route records differs from the cited core "
                    f"(chi-square {vc['chi2']:.1f}, p {pv}, V {vc['cramers_v']:.2f}; Holm-significant: {f([k.lower() for k in vc['holm_significant']])}), "
-                   f"but against the eligible below-floor records, which were coded the same way from abstracts, only {f([k.lower() for k in vb['holm_significant']])} differs after Holm correction "
+                   f"but against the candidate records below the floor, which were coded the same way from abstracts, only {f([k.lower() for k in vb['holm_significant']])} differs after Holm correction "
                    f"(overall chi-square {vb['chi2']:.1f}, p {'< 0.001' if vb['p'] < 0.001 else f'= {vb[chr(112)]:.3f}'}, V {vb['cramers_v']:.2f}); with interaction left out the two do not differ "
                    f"(chi-square {vb['without_interaction']['chi2']:.1f}, p = {vb['without_interaction']['p']:.2f}). Apart from interaction, which has a search block of its own only in the revised strings, the new records therefore resemble other recent eligible work. "
                    f"Added to the core, they would lower the governance share from {pg['core_pct']:.0f}% to {pg['pooled_pct']:.0f}% (it stays the largest layer) and move orchestration from rank {po['core_rank']} ({po['core_pct']:.0f}%) to rank {po['pooled_rank']} ({po['pooled_pct']:.0f}%). "

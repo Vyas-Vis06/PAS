@@ -2190,25 +2190,11 @@
   "chars": 26314,
   "retrieved_utc": "2026-12 (round 12 gap2 / round 13 gap3)"
  },
- "lu2025arpo": {
-  "source": "arXiv",
-  "url": "https://arxiv.org/pdf/2505.16282",
-  "pages": "",
-  "chars": 36723,
-  "retrieved_utc": "2026-12 (round 12 gap2 / round 13 gap3)"
- },
  "niu2025flow": {
   "source": "arXiv",
   "url": "https://arxiv.org/pdf/2501.07834",
   "pages": "",
   "chars": 78306,
-  "retrieved_utc": "2026-12 (round 12 gap2 / round 13 gap3)"
- },
- "xiong2024watch": {
-  "source": "arXiv",
-  "url": "https://arxiv.org/pdf/2406.11176",
-  "pages": "",
-  "chars": 60077,
   "retrieved_utc": "2026-12 (round 12 gap2 / round 13 gap3)"
  },
  "fu2025agentrefine": {

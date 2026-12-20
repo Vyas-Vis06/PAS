@@ -7,7 +7,5 @@ R083	CodeCoR	OR	M	C	HumanEval, MBPP, HumanEval-ET, MBPP-ET, DevEval, RAL-Bench; 
 R239	AgentSims	EV	S	T	Sandbox tasks; -	Open-source sandbox for task-based evaluation of LLM agents	EVAL	0	0	0
 R511	AgentPRM	PL	M	T	ALFWorld; success rate	Process reward models for training LLM agents	COST	1	1	0
 R621	OpenAgents	IA	S	W	User deployment; -	Open platform hosting data, plugin and web agents for everyday use	LAT,REL	0.5	0	0
-R309	ARPO	PL	M	G	OSWorld; success rate	End-to-end policy optimization for GUI agents with experience replay	COST	1	1	0
-R466	IPR	PL	M	T	WebShop, InterCodeSQL, ALFWorld; average reward	Iterative step-level process refinement for agent training	COST	1	1	0
 R495	AgentRefine	PL	M	T	ALFWorld, BabyAI, SciWorld, PDDL, Jericho; success rate, progress rate	Refinement tuning for agent generalization	REL	1	1	0
 R508	GUI-R1	PL	M	G	ScreenSpot, AndroidControl, GUI-Odyssey; accuracy	Reinforcement fine-tuning of a GUI action model	COST	1	1	0

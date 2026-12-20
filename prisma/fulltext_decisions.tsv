@@ -224,8 +224,6 @@ pan2026codecor	yes		INC	manual check: execution time, CPU, disk and network use 
 lin2023agentsims	yes		EC5	manual check: sandbox description; no production property is measured with numbers	EVAL=2	0
 xi2025agentprm	yes		EC5	manual check: token counts are the cost of labelling training data for the reward model; no cost or latency of the agent is measured	COST=11	0
 xie2023openagents	yes		EC5	manual check: fault tolerance and streaming latency are described but not measured	LAT=1; REL=4	1
-lu2025arpo	yes		EC5	manual check: only the wall-clock time of training rollouts is measured, not a property of the agent in operation	COST=0	1
-xiong2024watch	yes		EC5	manual check: only training duration is reported; no cost or latency of the agent is measured	COST=3	1
 fu2025agentrefine	yes		EC5	manual check: its measure of resistance to perturbation is success under reworded action descriptions, a generalization measure, not reliability under faults or repeated runs	REL=2	0
 luo2025guir1	yes		EC5	manual check: reports the data efficiency of training only; no production property is measured	COST=0	1
 r7	yes	43	INC	IC4 citation route		0

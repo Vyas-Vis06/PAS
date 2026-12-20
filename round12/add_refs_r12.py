@@ -59,7 +59,6 @@ FIX = {
 }
 # Small corrections that change neither authors nor year (so no label moves): current arXiv titles, venue names, method names, spacing
 SUBS = {
- 'lu2025arpo': [('ARPO:End-to-end', 'ARPO: End-to-end')],
  'luo2025guir1': [('GUI-R1 : A', 'GUI-R1: A')],
  'chen2025meta': [('Meta SecAlign: A secure foundation LLM against prompt injection attacks', 'Meta-SecAlign: Training LLMs against prompt injection for robust agents')],
  'yagoubi2026agentleak': [('AgentLeak: A full-stack benchmark for privacy leakage in multi-agent LLM systems', 'AgentLeak: A benchmark for internal-channel privacy leakage in multi-agent LLM systems')],

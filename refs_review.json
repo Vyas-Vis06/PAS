@@ -783,14 +783,6 @@
 "text": "T. Xie et al., \"OpenAgents: An open platform for language agents in the wild,\" arXiv:2310.10634, 2023.",
 "verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R621)"
 },
-"lu2025arpo": {
-"text": "F. Lu, Z. Zhong, S. Liu, C.-W. Fu, and J. Jia, \"ARPO:End-to-end policy optimization for GUI agents with experience replay,\" arXiv:2505.16282, 2025.",
-"verified": "Semantic Scholar record (preprint); arXiv identifier checked (search record R309)"
-},
-"xiong2024watch": {
-"text": "W. Xiong et al., \"Watch every step! LLM agent learning via iterative step-level process refinement,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2024, pp. 1556-1572, doi: 10.18653/v1/2024.emnlp-main.93.",
-"verified": "Semantic Scholar record; year from Crossref + Crossref DOI 10.18653/v1/2024.emnlp-main.93 (search record R466)"
-},
 "fu2025agentrefine": {
 "text": "D. Fu et al., \"AgentRefine: Enhancing agent generalization through refinement tuning,\" in Proc. Int. Conf. Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2501.01702",
 "verified": "Semantic Scholar record; venue/year confirmed on OpenReview (ICLR 2025) (search record R495)"

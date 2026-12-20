@@ -87,25 +87,25 @@
     "consensus",
     "auto"
    ],
-   "agreement": 0.855,
-   "n_agree": 171,
-   "n_disagree": 29,
-   "kappa": 0.6850564726324935,
+   "agreement": 0.89,
+   "n_agree": 178,
+   "n_disagree": 22,
+   "kappa": 0.7584806235591174,
    "kappa_ci95": [
-    0.5742358078602621,
-    0.7844827586206897
+    0.6557659208261617,
+    0.8481561822125815
    ],
-   "ac1": 0.7317857060278851,
-   "pabak": 0.71,
+   "ac1": 0.7981651376146789,
+   "pabak": 0.78,
    "includes": {
-    "consensus": 76,
+    "consensus": 73,
     "auto": 67
    },
    "confusion": {
-    "consensus=include|auto=include": 57,
-    "consensus=include|auto=exclude": 19,
-    "consensus=exclude|auto=include": 10,
-    "consensus=exclude|auto=exclude": 114
+    "consensus=include|auto=include": 59,
+    "consensus=include|auto=exclude": 14,
+    "consensus=exclude|auto=include": 8,
+    "consensus=exclude|auto=exclude": 119
    }
   }
  },
@@ -197,25 +197,25 @@
     "consensus",
     "auto"
    ],
-   "agreement": 0.8758620689655172,
-   "n_agree": 127,
-   "n_disagree": 18,
-   "kappa": 0.720257234726688,
+   "agreement": 0.8896551724137931,
+   "n_agree": 129,
+   "n_disagree": 16,
+   "kappa": 0.7483731019522777,
    "kappa_ci95": [
-    0.5897000565930955,
-    0.8324474231569217
+    0.6240559125239545,
+    0.8560714679607367
    ],
-   "ac1": 0.7771706650729958,
-   "pabak": 0.7517241379310344,
+   "ac1": 0.8036061965631085,
+   "pabak": 0.7793103448275862,
    "includes": {
-    "consensus": 51,
+    "consensus": 49,
     "auto": 45
    },
    "confusion": {
     "consensus=include|auto=include": 39,
-    "consensus=include|auto=exclude": 12,
+    "consensus=include|auto=exclude": 10,
     "consensus=exclude|auto=include": 6,
-    "consensus=exclude|auto=exclude": 88
+    "consensus=exclude|auto=exclude": 90
    }
   }
  },
@@ -307,25 +307,25 @@
     "consensus",
     "auto"
    ],
-   "agreement": 0.8,
-   "n_agree": 44,
-   "n_disagree": 11,
-   "kappa": 0.5925925925925928,
+   "agreement": 0.8909090909090909,
+   "n_agree": 49,
+   "n_disagree": 6,
+   "kappa": 0.7761194029850745,
    "kappa_ci95": [
-    0.37341772151898744,
-    0.7820343461030382
+    0.5947756195579371,
+    0.9260752688172043
    ],
-   "ac1": 0.6082874716736809,
-   "pabak": 0.6000000000000001,
+   "ac1": 0.7875080489375401,
+   "pabak": 0.7818181818181817,
    "includes": {
-    "consensus": 25,
+    "consensus": 24,
     "auto": 22
    },
    "confusion": {
-    "consensus=include|auto=include": 18,
-    "consensus=include|auto=exclude": 7,
-    "consensus=exclude|auto=include": 4,
-    "consensus=exclude|auto=exclude": 26
+    "consensus=include|auto=include": 20,
+    "consensus=include|auto=exclude": 4,
+    "consensus=exclude|auto=include": 2,
+    "consensus=exclude|auto=exclude": 29
    }
   }
  },
@@ -362,7 +362,7 @@
    "Adhitya": "include",
    "Adhitya_reason": "IC",
    "auto": "exclude",
-   "consensus": "include"
+   "consensus": "exclude"
   },
   {
    "id": "F2496",
@@ -372,7 +372,7 @@
    "Adhitya": "exclude",
    "Adhitya_reason": "EC1",
    "auto": "include",
-   "consensus": "exclude"
+   "consensus": "include"
   },
   {
    "id": "F2509",
@@ -392,7 +392,7 @@
    "Adhitya": "include",
    "Adhitya_reason": "IC",
    "auto": "exclude",
-   "consensus": "include"
+   "consensus": "exclude"
   },
   {
    "id": "F4510",
@@ -412,7 +412,7 @@
    "Adhitya": "include",
    "Adhitya_reason": "IC",
    "auto": "exclude",
-   "consensus": "include"
+   "consensus": "exclude"
   },
   {
    "id": "F4897",
@@ -422,7 +422,7 @@
    "Adhitya": "exclude",
    "Adhitya_reason": "EC1",
    "auto": "include",
-   "consensus": "exclude"
+   "consensus": "include"
   },
   {
    "id": "R077",
@@ -452,7 +452,7 @@
    "Adhitya": "include",
    "Adhitya_reason": "IC",
    "auto": "include",
-   "consensus": "include"
+   "consensus": "exclude"
   },
   {
    "id": "R309",
@@ -462,7 +462,7 @@
    "Adhitya": "include",
    "Adhitya_reason": "IC",
    "auto": "exclude",
-   "consensus": "include"
+   "consensus": "exclude"
   },
   {
    "id": "R466",
@@ -472,7 +472,7 @@
    "Adhitya": "include",
    "Adhitya_reason": "IC",
    "auto": "exclude",
-   "consensus": "include"
+   "consensus": "exclude"
   },
   {
    "id": "R495",
@@ -522,7 +522,7 @@
    "Adhitya": "exclude",
    "Adhitya_reason": "EC5",
    "auto": "include",
-   "consensus": "exclude"
+   "consensus": "include"
   },
   {
    "id": "R563",
@@ -560,7 +560,7 @@
   "F1220": "exclude",
   "F1278": "exclude",
   "F1347": "exclude",
-  "F1353": "include",
+  "F1353": "exclude",
   "F1434": "include",
   "F1458": "exclude",
   "F1490": "include",
@@ -570,13 +570,13 @@
   "F2042": "include",
   "F2065": "exclude",
   "F2178": "include",
-  "F2496": "exclude",
+  "F2496": "include",
   "F2509": "exclude",
   "F2553": "exclude",
   "F2641": "exclude",
   "F2648": "include",
   "F2699": "exclude",
-  "F2791": "include",
+  "F2791": "exclude",
   "F2987": "exclude",
   "F3078": "include",
   "F3239": "exclude",
@@ -591,10 +591,10 @@
   "F4416": "exclude",
   "F4510": "include",
   "F4530": "exclude",
-  "F4561": "include",
+  "F4561": "exclude",
   "F4751": "include",
   "F4802": "exclude",
-  "F4897": "exclude",
+  "F4897": "include",
   "F4961": "exclude",
   "F5024": "include",
   "F5095": "exclude",
@@ -629,7 +629,7 @@
   "R088": "exclude",
   "R092": "exclude",
   "R100": "exclude",
-  "R101": "include",
+  "R101": "exclude",
   "R108": "include",
   "R109": "exclude",
   "R111": "exclude",
@@ -670,7 +670,7 @@
   "R296": "exclude",
   "R298": "exclude",
   "R301": "include",
-  "R309": "include",
+  "R309": "exclude",
   "R316": "include",
   "R332": "exclude",
   "R339": "exclude",
@@ -690,7 +690,7 @@
   "R443": "exclude",
   "R447": "exclude",
   "R456": "exclude",
-  "R466": "include",
+  "R466": "exclude",
   "R469": "exclude",
   "R470": "exclude",
   "R473": "exclude",
@@ -716,7 +716,7 @@
   "R538": "exclude",
   "R541": "exclude",
   "R544": "exclude",
-  "R551": "exclude",
+  "R551": "include",
   "R553": "exclude",
   "R558": "include",
   "R563": "exclude",

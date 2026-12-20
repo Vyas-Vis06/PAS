@@ -2700,30 +2700,6 @@
 "abstract": ""
 },
 {
-"key": "lu2025arpo",
-"arm": "DB",
-"sid": "R309",
-"short": "ARPO",
-"arxiv": "2505.16282",
-"props": "COST",
-"type": "M",
-"cites": 74,
-"reftext": "F. Lu, Z. Zhong, S. Liu, C.-W. Fu, and J. Jia, \"ARPO:End-to-end policy optimization for GUI agents with experience replay,\" arXiv:2505.16282, 2025.",
-"abstract": ""
-},
-{
-"key": "xiong2024watch",
-"arm": "DB",
-"sid": "R466",
-"short": "IPR",
-"arxiv": "2406.11176",
-"props": "COST",
-"type": "M",
-"cites": 110,
-"reftext": "W. Xiong et al., \"Watch every step! LLM agent learning via iterative step-level process refinement,\" in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2024, pp. 1556-1572, doi: 10.18653/v1/2024.emnlp-main.93.",
-"abstract": ""
-},
-{
 "key": "fu2025agentrefine",
 "arm": "DB",
 "sid": "R495",

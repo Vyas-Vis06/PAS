@@ -31,9 +31,7 @@ pan2026codecor	INC	execution time, CPU, disk and network use measured against si
 ouyang2025reasoningbank	INC	token consumption per task measured against three memory baselines
 wang2024kgp	INC	latency of neighbour selection measured against knowledge-graph density
 lin2023agentsims	EC5	sandbox description; no production property is measured with numbers
-lu2025arpo	EC5	only the wall-clock time of training rollouts is measured, not a property of the agent in operation
 niu2025flow	INC	execution time measured over five runs per task against MetaGPT, CAMEL and AutoGen
-xiong2024watch	EC5	only training duration is reported; no cost or latency of the agent is measured
 fu2025agentrefine	EC5	its measure of resistance to perturbation is success under reworded action descriptions, a generalization measure, not reliability under faults or repeated runs
 luo2025guir1	EC5	reports the data efficiency of training only; no production property is measured
 xi2025agentprm	EC5	token counts are the cost of labelling training data for the reward model; no cost or latency of the agent is measured

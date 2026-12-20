@@ -16,14 +16,14 @@
   },
   {
    "id": "F1353",
-   "final": "include",
+   "final": "exclude",
    "auto": "exclude",
    "in_review": false,
    "settled_by": "Consensus VV+AN"
   },
   {
    "id": "F2496",
-   "final": "exclude",
+   "final": "include",
    "auto": "include",
    "in_review": false,
    "settled_by": "Consensus VV+AN"
@@ -37,7 +37,7 @@
   },
   {
    "id": "F2791",
-   "final": "include",
+   "final": "exclude",
    "auto": "exclude",
    "in_review": false,
    "settled_by": "Consensus VV+AN"
@@ -51,14 +51,14 @@
   },
   {
    "id": "F4561",
-   "final": "include",
+   "final": "exclude",
    "auto": "exclude",
    "in_review": false,
    "settled_by": "Consensus VV+AN"
   },
   {
    "id": "F4897",
-   "final": "exclude",
+   "final": "include",
    "auto": "include",
    "in_review": false,
    "settled_by": "Consensus VV+AN"
@@ -74,26 +74,26 @@
    "id": "R083",
    "final": "include",
    "auto": "exclude",
-   "in_review": false,
+   "in_review": true,
    "settled_by": "Consensus VV+AN"
   },
   {
    "id": "R101",
-   "final": "include",
+   "final": "exclude",
    "auto": "include",
    "in_review": true,
    "settled_by": "Consensus VV+AN"
   },
   {
    "id": "R309",
-   "final": "include",
+   "final": "exclude",
    "auto": "exclude",
    "in_review": false,
    "settled_by": "Consensus VV+AN"
   },
   {
    "id": "R466",
-   "final": "include",
+   "final": "exclude",
    "auto": "exclude",
    "in_review": false,
    "settled_by": "Consensus VV+AN"
@@ -128,7 +128,7 @@
   },
   {
    "id": "R551",
-   "final": "exclude",
+   "final": "include",
    "auto": "include",
    "in_review": true,
    "settled_by": "Consensus VV+AN"
@@ -168,6 +168,15 @@
    "kept_because": "citation route"
   },
   {
+   "id": "R101",
+   "title": "A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts",
+   "route": "consensus",
+   "first_pass_note": "R101 INC # memory compression",
+   "in_review": true,
+   "key": "lee2024a",
+   "kept_because": "full text: IC4 evidence: MEM 28"
+  },
+  {
    "id": "R235",
    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
    "route": "agreed",
@@ -184,15 +193,6 @@
    "in_review": true,
    "key": "r35",
    "kept_because": "citation route"
-  },
-  {
-   "id": "R551",
-   "title": "Stop Overvaluing Multi-Agent Debate -- We Must Rethink Evaluation and Embrace Model Heterogeneity",
-   "route": "consensus",
-   "first_pass_note": "R551 INC # cost and evaluation practice of debate",
-   "in_review": true,
-   "key": "zhang2025stop",
-   "kept_because": "full text: IC4 evidence: COST 15, EVAL 8"
   },
   {
    "id": "R553",
@@ -250,17 +250,6 @@
    "route": "agreed"
   },
   {
-   "sid": "R309",
-   "short": "ARPO",
-   "key": "-",
-   "rule": "not met",
-   "decision": "EC5",
-   "property": "-",
-   "primary_layer": "-",
-   "note": "only the wall-clock time of training rollouts is measured (hours per epoch against number of parallel environments); no property of the trained agent in operation",
-   "route": "consensus"
-  },
-  {
    "sid": "R426",
    "short": "Flow",
    "key": "niu2025flow",
@@ -270,17 +259,6 @@
    "primary_layer": "Orchestration",
    "note": "execution time measured over five runs per task against MetaGPT, CAMEL and AutoGen (Appendix B.6); the rule missed it because the table is after the references",
    "route": "agreed"
-  },
-  {
-   "sid": "R466",
-   "short": "IPR",
-   "key": "-",
-   "rule": "INC (COST)",
-   "decision": "EC5",
-   "property": "-",
-   "primary_layer": "-",
-   "note": "the rule's matches are one sentence on training duration (\"three times the ETO training duration\"); no cost or latency of the agent is measured",
-   "route": "consensus"
   },
   {
    "sid": "R495",
@@ -371,45 +349,15 @@
    "route": "consensus"
   },
   {
-   "id": "F1353",
-   "auto": "exclude",
-   "final": "include",
-   "route": "consensus"
-  },
-  {
-   "id": "F2496",
-   "auto": "include",
-   "final": "exclude",
-   "route": "consensus"
-  },
-  {
    "id": "F2509",
    "auto": "include",
    "final": "exclude",
    "route": "consensus"
   },
   {
-   "id": "F2791",
-   "auto": "exclude",
-   "final": "include",
-   "route": "consensus"
-  },
-  {
    "id": "F4510",
    "auto": "exclude",
    "final": "include",
-   "route": "consensus"
-  },
-  {
-   "id": "F4561",
-   "auto": "exclude",
-   "final": "include",
-   "route": "consensus"
-  },
-  {
-   "id": "F4897",
-   "auto": "include",
-   "final": "exclude",
    "route": "consensus"
   }
  ],

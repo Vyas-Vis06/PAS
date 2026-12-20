@@ -168,11 +168,11 @@
    61,
    311,
    106,
-   71,
-   312,
-   478,
+   69,
+   313,
+   479,
    144,
-   396,
+   395,
    148,
    131,
    36
@@ -190,9 +190,9 @@
    8,
    8
   ],
-  "chi2": 32.93,
+  "chi2": 32.97,
   "dof": 10,
-  "p": 0.00028032766001833244,
+  "p": 0.0002757529816597643,
   "cramers_v": 0.12,
   "holm_significant": {
    "Interaction": 0.0076
@@ -211,11 +211,11 @@
     3.8
    ],
    "Knowledge": [
-    3.2,
+    3.1,
     2.8
    ],
    "Memory": [
-    14.2,
+    14.3,
     9.4
    ],
    "Governance": [
@@ -244,9 +244,9 @@
    ]
   },
   "without_interaction": {
-   "chi2": 14.95,
+   "chi2": 15.01,
    "dof": 9,
-   "p": 0.09240044554597492
+   "p": 0.09077513473330504
   }
  },
  "core_pooled_with_new": {
@@ -323,7 +323,7 @@
   "Mind2Web: Towards a Generalist Agent for the Web",
   "Language Models can Solve Computer Tasks"
  ],
- "sentence": "Of the 597 records that the coverage search added above the floor, 110 (18%) met the criteria on title and abstract (106 by the production-property route, 4 by the citation route); the most common exclusions are capability-only studies (175) and domain-specific studies (110). The layer mix of the 106 property-route records differs from the cited core (chi-square 58.5, p < 0.001, V 0.38; Holm-significant: governance, orchestration, interaction), but against the eligible below-floor records, which were coded the same way from abstracts, only interaction differs after Holm correction (overall chi-square 32.9, p < 0.001, V 0.12); with interaction left out the two do not differ (chi-square 14.9, p = 0.09). Apart from interaction, which has a search block of its own only in the revised strings, the new records therefore resemble other recent eligible work. Added to the core, they would lower the governance share from 28% to 24% (it stays the largest layer) and move orchestration from rank 7 (8%) to rank 3 (11%). These records would go to full-text assessment in a further update; they are not added to the review pool. A blind re-screen of a stratified sample of 150 of these records by Claude Haiku (the screen itself was by Claude Sonnet) agrees on 91% of decisions (kappa 0.71 [0.56, 0.84], AC1 0.86; 31 against 31 inclusions), in line with the 0.66 of the Haiku re-screen of the main pool. Of the 26 reference-set studies among these records, the screen includes 10 and excludes 14 as capability-only, a criterion the reference-set judge did not apply; on the criteria both share it includes 10 of 12. ",
+ "sentence": "Of the 597 records that the coverage search added above the floor, 110 (18%) met the criteria on title and abstract (106 by the production-property route, 4 by the citation route); the most common exclusions are capability-only studies (175) and domain-specific studies (110). The layer mix of the 106 property-route records differs from the cited core (chi-square 58.5, p < 0.001, V 0.38; Holm-significant: governance, orchestration, interaction), but against the candidate records below the floor, which were coded the same way from abstracts, only interaction differs after Holm correction (overall chi-square 33.0, p < 0.001, V 0.12); with interaction left out the two do not differ (chi-square 15.0, p = 0.09). Apart from interaction, which has a search block of its own only in the revised strings, the new records therefore resemble other recent eligible work. Added to the core, they would lower the governance share from 28% to 24% (it stays the largest layer) and move orchestration from rank 7 (8%) to rank 3 (11%). These records would go to full-text assessment in a further update; they are not added to the review pool. A blind re-screen of a stratified sample of 150 of these records by Claude Haiku (the screen itself was by Claude Sonnet) agrees on 91% of decisions (kappa 0.71 [0.56, 0.84], AC1 0.86; 31 against 31 inclusions), in line with the 0.66 of the Haiku re-screen of the main pool. Of the 26 reference-set studies among these records, the screen includes 10 and excludes 14 as capability-only, a criterion the reference-set judge did not apply; on the criteria both share it includes 10 of 12. ",
  "recheck": {
   "n": 150,
   "agree": 0.907,

@@ -10,10 +10,7 @@ CODES = {  # record: (layer, type, property), abstract-level, same vocabulary as
     'F0226': ('Planning', 'System', 'Reliability'),        # verifier-backed PDDL planning, correctness of plans
     'F0554': ('Memory', 'Method', 'Memory integrity'),      # dual-track fact memory, consolidation and reuse of facts
     'F0793': ('Infrastructure', 'System', 'Throughput'),    # memory-system synthesizer for agentic inference NPUs
-    'F1353': ('Knowledge', 'Method', 'Cost'),               # multi-agent RAG workflow against long-context cost
-    'F2791': ('Knowledge', 'Method', 'Cost'),               # knowledge exchange with epistemic caching and resource allocation
     'F4510': ('Evaluation', 'Method', 'Evaluation validity'),  # multi-agent debate as faithfulness evaluator
-    'F4561': ('Evaluation', 'Benchmark', 'Evaluation validity'),  # mobile-agent benchmark with automated task checking
 }
 fd = json.load(open(os.path.join(HV, 'final_decisions.json'), encoding='utf-8'))
 

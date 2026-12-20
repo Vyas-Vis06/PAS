@@ -13,6 +13,8 @@ from fulltext_assess import evidence, experimental_part, released, MIN_HITS  # n
 from gap2_fulltext import fetch  # noqa: E402
 RECS = [  # sid, arXiv id, short, properties
     ('R083', '2501.07811', 'CodeCoR', ['REL', 'COST']),
+    # R309 and R466 were read here while AN's decision stood on all 21 rows; the consensus of 19 Dec 2026 excludes both on
+    # title and abstract, so they are not returned and gap3_decisions.tsv omits them (both were EC5 here in any case).
     ('R309', '2505.16282', 'ARPO', ['COST', 'LAT']),
     ('R466', '2406.11176', 'IPR', ['COST', 'LAT']),
     ('R495', '2501.01702', 'AgentRefine', ['REL']),

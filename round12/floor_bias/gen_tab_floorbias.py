@@ -11,7 +11,7 @@ for block, title in (('layer', 'Primary layer'), ('prop', 'Production property')
 cap = (f"::table tab:floorbias | The most-cited core beside the {d['eligible']:,} records below the citation floor that met the criteria on title and abstract "
        f"(of {d['screened']:,} screened). Core counts come from full-text coding, below-floor counts from one automated title-and-abstract pass, "
        "so the two columns are compared as shares and not added. Layer shares are of the included studies of the core "
-       f"({sum(d['layer']['core'].values())}) and of the eligible records below the floor; a core study can target more than one production property, "
+       f"({sum(d['layer']['core'].values())}) and of the candidate records below the floor; a core study can target more than one production property, "
        f"so property shares are of the {sum(d['prop']['core'].values())} property codes of the core (the citation-route code Foundational is left out) "
        f"and of the {sum(d['prop']['below'].values()):,} codes below the floor. Sorted by share in the core")
 open(os.path.join(H, '..', '..', 'content', 'gen_tab_floorbias.md'), 'w', encoding='utf-8', newline='\n').write(cap + '\n' + '\n'.join(rows) + '\n::end\n')

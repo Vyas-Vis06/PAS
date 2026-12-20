@@ -25,12 +25,12 @@ CHECKS = [
     ('recall of both searches after the floor', 'round12/search/gold/recall_r12.json', ['overall', 'recall_after_floor'], 0.3591),
     ('new above-floor records screened (coverage search)', 'round12/search/screen_r12_summary.json', ['screened'], 597),
     ('new above-floor records meeting the criteria on title and abstract', 'round12/search/screen_r12_summary.json', ['eligible'], 110),
-    ('floor bias, layer mix chi-square', 'round12/tests/stats_r12.json', ['T2_floor_bias', 'layer', 'chi2'], 76.69),
-    ('floor bias, layer mix Cramer V', 'round12/tests/stats_r12.json', ['T2_floor_bias', 'layer', 'cramers_v'], 0.175),
+    ('floor bias, layer mix chi-square', 'round12/tests/stats_r12.json', ['T2_floor_bias', 'layer', 'chi2'], 77.53),
+    ('floor bias, layer mix Cramer V', 'round12/tests/stats_r12.json', ['T2_floor_bias', 'layer', 'cramers_v'], 0.176),
     ('reference-set second judge, kappa', 'round12/tests/agreement_r12.json', ['gold', 'kappa'], 0.88),
-    ('below-floor records meeting the criteria', 'round12/floor_bias/floor_bias.json', ['eligible'], 2194),
+    ('below-floor records meeting the criteria', 'round12/floor_bias/floor_bias.json', ['eligible'], 2193),
     ('two authors, blind screening of 200, kappa', 'round12/human_validation/human_result.json', ['all', 'human_vs_human', 'kappa'], 0.774),
-    ('authors\' consensus against the first pass, kappa', 'round12/human_validation/human_result.json', ['all', 'consensus_vs_auto', 'kappa'], 0.685),
+    ('authors\' consensus against the first pass, kappa', 'round12/human_validation/human_result.json', ['all', 'consensus_vs_auto', 'kappa'], 0.758),
     ('quality subset without Q3 (>= 3 of 4), studies', 'round12/qsens/qsens.json', ['subsets', 'c3w', 'n_primary'], 191),
 ]
 
